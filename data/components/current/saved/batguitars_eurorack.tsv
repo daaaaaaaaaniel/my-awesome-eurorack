@@ -1,0 +1,129 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	J8, J2, J6, J4, J3, J1, J5, J9, J7, J11, J12, J10	12	PJ301_THONKICONNTME	WQP_PJ_301M_TME	0	3	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC3	1	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top		LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882							
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R24, R67, R69, R27, R25, R26	6	2.0k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C13, C9, C22, C21, C5, C30, C41, C14, C36, C45, C12, C26, C46, C15, C52, C47, C33, C48, C25, C27, C42, C50	22	100n	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	L2, L1, L5, L6, L12	5	1k@1MHz	0603	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	L4	1	1u/0.75A	R1210	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC4, IC2	2	MCP6004	TSSOP14_065	14	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R36, R83, R82, R81, R75, R80, R17, R15, R11, R14, R68, R70, R49, R5, R84	15	10k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C18, C28, C29, C4, C3, C6, C7, C16	8	10u	C0603	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	JP2	1		1X04	0	4	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	SW3, SW4	2		TACTILE_SWITCH_SMD_JLEAD	4	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC8	1	4051PW	TSSOP16_065	16	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	JP1	1	M05X2SHD	2X5-SHROUDED	0	10	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	JP3	1		1X02	0	2	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	SW1, SW2	2	LP4OA1PBCT	LP4OA1PBCT	0	8	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC11	1	STM32H743VIT6	TQFP100	100	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C69, C72, C66	3	2.2u	C0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C63, C65, C61, C62, C68, C70, C71, C67, C53, C58, C56	11	100n	C0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R2, R3	2	220	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C60, C57	2	18p	C0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	Q1	1	8MHz	CTS406	4	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R90	1	220	R0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C8, C19, C11	3	1.0n	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R8, R33, R35, R21, R38, R29, R79, R78, R87, R88	10	100k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R9, R30, R19, R18, R12	5	33k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R13, R28, R16	3	200k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	D4, D9, D5, D11, D14, D7, D6, D8, D15, D10, D12, D13	12	16V	0603	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C24, C23, C20	3	2.2n	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R41, R40, R31	3	20k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R39, R42, R34	3	120k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	D3	1	BAT54S	SOT23	3	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R20, R10, R56, R57, R58, R59	6	1.0k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R86, R85	2	1.0M	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R74, R73, R53, R52, R51, R50	6	12k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C44, C43	2	680p	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC9, IC10	2	NJM2068	TSSOP08	8	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C31, C32, C37, C40	4	220p	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R54, R55, R60, R61	4	30k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R76, R77	2	1.0k	R0603	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C54, C59, C55	3	47u	C0805	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	L7, L11	2	1k@1MHz	0603	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R22, R7, R23, R44, R45	5	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R43, R46, R62, R63, R64, R65, R66	7	10kB	ALPS_POT_NARROW	0	5	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R4, R1	2	39	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R91, R94, R93, R92	4	2.0k	R0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R32, R37	2	33	R1206	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC1	1	MCP16311MS	MSOP-8	8	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C10, C17	2	2.2u	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R6	1	31.6k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC7	1	PCM3060	TSSOP28	28	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R48	1	220k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R72, R71	2	8.2k	R0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC6	1	UA78M05DCY	SOT223	4	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C49, C51	2	330p	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C35, C34	2	2.2n	C0603	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	IC5	1	LD2981ABU33	SOT89	4	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C2, C1	2	10u	C0805	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C38, C39	2	1.2n	C0402	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	L3	1	15u/0.73A	R1210	2	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	C64	1	1.2n	C0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	U$4	1		CE_MEDIUM	0	0	no			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	U$3	1		FCC_MEDIUM	0	0	no			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	U$2	1		ROHS_BIG	0	0	no			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	LED5, LED2, LED3, LED4	4	INL-3AW30	LED3MM	0	2	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	LED1	1	ASMB-KTF0-0A306	PLCC-4-2220	4	0	yes			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	U$1	1		VLP-XXX-X	0	0	no			top														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.brd	board	R47, R89, R95	3	100	R0402	2	0	yes			bottom														
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R36, R83, R82, R81, R75, R80, R17, R15, R11, R14, R68, R70, R49, R5, R84	15	10k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	JP2	1		1X04	0	4																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	JP3	1		1X02	0	2																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC11	1	STM32H743VIT6	TQFP100	100	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C69, C72, C66, C10, C17	5	2.2u	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C63, C65, C61, C62, C68, C70, C71, C67, C9, C22, C53, C58, C56, C13, C21, C5, C30, C41, C14, C36, C45, C12, C26, C46, C15, C52, C47, C33, C48, C25, C27, C42, C50	33	100n	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R2, R3, R90	3	220	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C60, C57	2	18p	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	Q1	1	8MHz	CTS406	4	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	FRAME1, FRAME2, FRAME3, FRAME4, FRAME5, FRAME6, FRAME7, FRAME8	8			0	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	J2, J6, J4, J3, J1, J5, J10, J8, J7, J11, J12	11	PJ301_THONKICONNTME	WQP_PJ_301M_TME	0	3																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC4, IC2	2	MCP6004	TSSOP14_065	14	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C8, C19, C11	3	1.0n	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R8, R33, R35, R21, R38, R29, R79, R78, R87, R88	10	100k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R9, R30, R19, R18, R12	5	33k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R13, R28, R16	3	200k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	D4, D9, D5, D11, D14, D7, D6, D8, D15, D13, D10, D12	12	16V	0603	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C24, C23, C20	3	2.2n	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R41, R40, R31	3	20k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R39, R42, R34	3	120k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	D3	1	BAT54S	SOT23	3	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	J9	1		WQP_PJ_301M_TME	0	3																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R20, R10, R56, R57, R58, R59	6	1.0k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R86, R85	2	1.0M	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R74, R73, R53, R52, R51, R50	6	12k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C44, C43	2	680p	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R67, R69, R91, R27, R25, R26, R94, R93, R92, R24	10	2.0k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C28, C29, C18, C4, C3, C6, C7, C16	8	10u	C0603	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC9, IC10	2	NJM2068	TSSOP08	8	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C31, C32, C37, C40	4	220p	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R54, R55, R60, R61	4	30k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R76, R77	2	1.0k	R0603	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C54, C59, C55	3	47u	C0805	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	L7, L2, L1, L5, L6, L11, L12	7	1k@1MHz	0603	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC8	1		TSSOP16_065	16	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R22, R7, R23, R44, R45	5	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R43, R46, R62, R63, R64, R65, R66	7	10kB	ALPS_POT_NARROW	0	5																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	SW3, SW4	2		TACTILE_SWITCH_SMD_JLEAD	4	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	SW1, SW2	2		LP4OA1PBCT	0	8																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R4, R1	2	39	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC3	1	LM4040B10	DBZ_R-PDSO-G3	3	0						LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882							
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	L4	1	1u/0.75A	R1210	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R32, R37	2	33	R1206	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC1	1		MSOP-8	8	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R6	1	31.6k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC7	1	PCM3060	TSSOP28	28	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R48	1	220k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R72, R71	2	8.2k	R0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC6	1		SOT223	4	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C49, C51	2	330p	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C35, C34	2	2.2n	C0603	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	IC5	1	LD2981ABU33	SOT89	4	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C2, C1	2	10u	C0805	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	C38, C39, C64	3	1.2n	C0402	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	L3	1	15u/0.73A	R1210	2	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	LED5, LED2, LED3, LED4	4	INL-3AW30	LED3MM	0	2																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	LED1	1	ASMB-KTF0-0A306	PLCC-4-2220	4	0																		
+batguitars/eurorack	beads/hardware_design/pcb/beads_v51.sch	schematic	R47, R89, R95	3	100	R0402	2	0																		

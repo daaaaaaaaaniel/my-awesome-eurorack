@@ -1,0 +1,58 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/small_projects	Euro5VDCDC.brd	board	DCDC1	1	MEANWELL SPA02A-05	MEANWELL_SPA02	0	7	yes			top														
+L71/small_projects	Euro5VDCDC.brd	board	JP1	1		2X08	0	16	yes			top														
+L71/small_projects	Euro5VDCDC.brd	board	C1, C2	2	1u	C1206K	2	0	yes			bottom														
+L71/small_projects	Euro5VDCDC.sch	schematic	DCDC1	1	MEANWELL SPA02A-05	MEANWELL_SPA02	0	7																		
+L71/small_projects	Euro5VDCDC.sch	schematic	JP1	1		2X08	0	16																		
+L71/small_projects	Euro5VDCDC.sch	schematic	C1, C2	2	1u	C1206K	2	0																		
+L71/small_projects	Eurorack_mini_psu.brd	board	C1, C3	2	100uF	E2,5-6	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	C2, C4	2	100nF	C025-025X050	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	DO1, DO2	2	1N4004_7.5MM	DO41-7	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	IC1	1	7805TV	TO220V	0	3	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	JP1, JP2, JP3	3		2X08	0	16	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	LED1	1	PSU LED	LED3MM	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	LED2	1	-12V OK	LED3MM	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	LED3	1	+12V OK	LED3MM	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	LED4	1	+5V OK	LED3MM	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	PAD1	1	V+ in	2,15/1,0	0	1	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	PAD2, PAD5	2	GND in	2,15/1,0	0	1	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	PAD3	1	Sw 2	2,15/1,0	0	1	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	PAD4	1	Sw 1	2,15/1,0	0	1	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	PWS1	1	TEL 5-1222	TEN3XXXX	0	8	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	R1, R2, R3	3	27k	0207/7	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.brd	board	R4	1	10k	0207/7	0	2	yes			top														
+L71/small_projects	Eurorack_mini_psu.sch	schematic	FRAME1	1			0	0																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	PWS1	1	TEL 5-1222	TEN3XXXX	0	8																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	PAD1	1	V+ in	2,15/1,0	0	1																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	PAD2, PAD5	2	GND in	2,15/1,0	0	1																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	PAD3	1	Sw 2	2,15/1,0	0	1																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	PAD4	1	Sw 1	2,15/1,0	0	1																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	DO1, DO2	2		DO41-7	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	C1, C3	2	100uF	E2,5-6	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	C2, C4	2	100nF	C025-025X050	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	IC1	1		TO220V	0	3																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	JP1, JP2, JP3	3		2X08	0	16																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	LED1	1	PSU LED	LED3MM	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	LED2	1	-12V OK	LED3MM	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	LED3	1	+12V OK	LED3MM	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	LED4	1	+5V OK	LED3MM	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	R1, R2, R3	3	27k	0207/7	0	2																		
+L71/small_projects	Eurorack_mini_psu.sch	schematic	R4	1	10k	0207/7	0	2																		
+L71/small_projects	Eurorack_passive_dist.brd	board	U$1, U$10, U$11, U$12, U$13, U$14, U$15, U$16, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9	16	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/small_projects	Eurorack_passive_dist.sch	schematic	FRAME1	1			0	0																		
+L71/small_projects	Eurorack_passive_dist.sch	schematic	U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11, U$12, U$13, U$14, U$15, U$16	16		WQP-PJ301M-12_JACK	0	3																		
+L71/small_projects	PassiveLPG.brd	board	C1, C2	2	10n	C050-025X075	0	2	yes			top														
+L71/small_projects	PassiveLPG.brd	board	CV, CV1, IN, IN1, OUT, OUT1	6	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/small_projects	PassiveLPG.brd	board	LED1, LED2	2		LED5MM	0	2	yes			bottom														
+L71/small_projects	PassiveLPG.brd	board	R1, R4	2	PHOTOCELLPTH	PHOTOCELL	0	2	yes			bottom														
+L71/small_projects	PassiveLPG.brd	board	R2, R5	2	3k3	0207/7	0	2	yes			top														
+L71/small_projects	PassiveLPG.brd	board	R3, R6	2	10k	0207/7	0	2	yes			top														
+L71/small_projects	PassiveLPG.brd	board	R7, R8	2	B100k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/small_projects	PassiveLPG.sch	schematic	FRAME1	1			0	0																		
+L71/small_projects	PassiveLPG.sch	schematic	R1, R4	2		PHOTOCELL	0	2																		
+L71/small_projects	PassiveLPG.sch	schematic	CV, IN, OUT, CV1, IN1, OUT1	6		WQP-PJ301M-12_JACK	0	3																		
+L71/small_projects	PassiveLPG.sch	schematic	C1, C2	2	10n	C050-025X075	0	2																		
+L71/small_projects	PassiveLPG.sch	schematic	R2, R5	2	3k3	0207/7	0	2																		
+L71/small_projects	PassiveLPG.sch	schematic	R3, R6	2	10k	0207/7	0	2																		
+L71/small_projects	PassiveLPG.sch	schematic	LED1, LED2	2		LED5MM	0	2																		
+L71/small_projects	PassiveLPG.sch	schematic	R7, R8	2	B100k	ALPS_POT_VERTICAL	0	5																		

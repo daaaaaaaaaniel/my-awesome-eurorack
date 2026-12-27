@@ -1,0 +1,433 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C29, C32	2	18p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D11, D100, D200	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC4, IC9	2	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC8	1	lm79l09	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R62	1	1.0k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R66	1	20k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom.zip!Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C29, C32	2	18p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	D11, D100, D200	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC4, IC9	2	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	IC8	1	lm79l09	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R62	1	1.0k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	R66	1	20k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html	iBOM	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	D200, D100, D11	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R11, R12, R17, R31, R44, R45	6	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC4	1	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28	17	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	IC8	1	lm7909	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.0.brd	board	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC1	1		SO16	16	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC2, IC5, IC6	3		SO14	14	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC3	1		SOIC16N	16	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	D200, D100, D11	3	1N5819HW	SOD123	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C100, C200	2	4.7u	PANASONIC_A	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R7, R8, R29, R38, R46	5	10k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	D1, D2, D3, D4, D5, D6	6		SOD123	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R9, R10, R37, R49	4	510	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R11, R12, R17, R31, R44, R45	6	100k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R13, R14, R22, R26, R39	5	15k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C1, C2, C6, C9	4	560p	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C3, C4	2	1n	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC4	1		SO08	8	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R18	1	47k (was 62k)	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	SW1	1	submini-2T	SPDT-SUB	0	3																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	Q1	1	2n3904	SOT23-3	3	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R21	1	62k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R36	1	150k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R40	1	1.5k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28	17	100n	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C7, C8, C10	3	220p	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R50	1	470k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC7	1	lm78l09	78LXX	0	3																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	IC8	1	lm7909	79LXX	0	3																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	C15, C16	2	10u	PANASONIC_A	2	0																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12		WQP_PJ_301M6	0	3																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5																		
+KittenVillage/Benjolin	benjolin_1.0.sch	schematic	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0																		
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R40	1	1.5k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R11, R12, R17, R31, R44, R45	6	100k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28	17	100n	C0603														benjolin_1.0_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R51, R52, R53	3	10k	ALPS_POT_NARROW														benjolin_1.0_BOM						
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS														benjolin_1.0_BOM						
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R7, R8, R29, R38, R46	5	10k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C15, C16	2	10u	PANASONIC_A														benjolin_1.0_BOM	POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R36	1	150k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R13, R14, R22, R26, R39	5	15k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123														benjolin_1.0_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	D11, D100, D200	3	1N5819HW	SOD123														benjolin_1.0_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C3, C4	2	1n	C0603														benjolin_1.0_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	D7, D8, D9, D10	4	1n4004	DO-214AC														benjolin_1.0_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C7, C8, C10	3	220p	C0603														benjolin_1.0_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	Q1	1	2n3904	SOT23-3														benjolin_1.0_BOM	NPN transistor					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C100, C200	2	4.7u	PANASONIC_A														benjolin_1.0_BOM	POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC1	1	4021D	SO16														benjolin_1.0_BOM	8-bit static SHIFT REGISTER					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R50	1	470k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R18	1	47k (was 62k)	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R9, R10, R37, R49	4	510	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	C1, C2, C6, C9	4	560p	C0603														benjolin_1.0_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	R21	1	62k	R0603														benjolin_1.0_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	JP1	1	M05X2PTH	AVR_ICSP														benjolin_1.0_BOM	Header 5x2					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6														benjolin_1.0_BOM						
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC3	1	SSM2164S	SOIC16N														benjolin_1.0_BOM						
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC4	1	TL072D	SO08														benjolin_1.0_BOM	OP AMP					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC2, IC5, IC6	3	TL074D	SO14														benjolin_1.0_BOM	OP AMP					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC7	1	lm78l09	78LXX														benjolin_1.0_BOM	VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	IC8	1	lm79l09	79LXX														benjolin_1.0_BOM	VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.0_BOM.xlsx	BOM	SW1	1	submini-2T	SPDT-SUB														benjolin_1.0_BOM	SPDT Switch					
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	D200, D100, D11	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC4, IC9	2	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	IC8	1	lm79l09	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R62	1	1.0k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	C29, C32	2	18p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1.brd	board	R66	1	20k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C1, C2, C6, C9	4	560p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C10, C7, C8	3	220p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C100, C200	2	4.7u	PANASONIC_A																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31, C5	19	100n	C0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C15, C16	2	10u	PANASONIC_A																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C29, C32	2	18p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	C3, C4	2	1n	C0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	D10, D7, D8, D9	4	1n4004	DO-214AC																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	D100, D11, D200	3	1N5819HW	SOD123																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	IC1	1	4021D	SO16																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	IC2, IC5, IC6	3	TL074D	SO14																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	IC3	1	SSM2164S	SOIC16N																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	IC4, IC9	2	TL072D	SO08																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	Q1	1	2n3904	SOT23-3																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R1, R2, R30, R35, R4, R41, R42, R43, R6	9	51k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R10, R37, R49, R9	4	510	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R13, R14, R22, R26, R39	5	15k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R15, R16, R19, R20, R23, R24, R25, R27, R28, R3, R32, R33, R34, R47, R48, R5	16	30k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R18	1	47k (was 62k)	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R21	1	62k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R29, R38, R46, R7, R8	5	10k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R36	1	150k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R40	1	1.5k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R50	1	470k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R62	1	1.0k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.1_2020-08-08.zip!CAMOutputs/Assembly/PnP_benjolin_1.6.1_front.txt	placement file	R66	1	20k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	D200, D100, D11	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC4, IC9	2	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	IC8	1	lm79l09	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R62	1	1.0k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	C29, C32	2	18p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.5.brd	board	R66	1	20k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC1	1	4021D	SO16	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC2, IC5, IC6	3	TL074D	SO14	14	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC3	1	SSM2164S	SOIC16N	16	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	D200, D100, D11	3	1N5819HW	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C100, C200	2	4.7u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R7, R8, R29, R38, R46	5	10k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R9, R10, R37, R49	4	510	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R13, R14, R22, R26, R39	5	15k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C1, C2, C6, C9	4	560p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C3, C4	2	1n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC4, IC9	2	TL072D	SO08	8	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R18	1	47k (was 62k)	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	Q1	1	2n3904	SOT23-3	3	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R21	1	62k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R36	1	150k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R40	1	1.5k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C7, C8, C10	3	220p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R50	1	470k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC7	1	lm78l09	78LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	IC8	1	lm79l09	79LXX	0	3	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C15, C16	2	10u	PANASONIC_A	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R62	1	1.0k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	C29, C32	2	18p	C0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.brd	board	R66	1	20k	R0603	2	0	yes			top														
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC1	1		SO16	16	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC2, IC5, IC6	3		SO14	14	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC3	1		SOIC16N	16	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	D200, D100, D11	3	1N5819HW	SOD123	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C100, C200	2	4.7u	PANASONIC_A	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R7, R8, R29, R38, R46	5	10k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	D1, D2, D3, D4, D5, D6	6		SOD123	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R9, R10, R37, R49	4	510	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R13, R14, R22, R26, R39	5	15k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C1, C2, C6, C9	4	560p	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C3, C4	2	1n	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC4, IC9	2		SO08	8	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R18	1	47k (was 62k)	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	SW1	1	submini-2T	SPDT-SUB	0	3																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	Q1	1	2n3904	SOT23-3	3	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R21	1	62k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R36	1	150k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R40	1	1.5k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C7, C8, C10	3	220p	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R50	1	470k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC7	1	lm78l09	78LXX	0	3																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	IC8	1	lm79l09	79LXX	0	3																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C15, C16	2	10u	PANASONIC_A	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	J5, J6, J8, J7, J9, J10, J11, J12, J1, J2, J3, J4	12		WQP_PJ_301M6	0	3																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R51, R52, R53	3	10k	ALPS_POT_NARROW	0	5																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS	0	5																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	D7, D8, D9, D10	4	1n4004	DO-214AC	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R62	1	1.0k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	C29, C32	2	18p	C0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6.sch	schematic	R66	1	20k	R0603	2	0																		
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C1, C2, C6, C9	4	560p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C10, C7, C8	3	220p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C100, C200	2	4.7u	PANASONIC_A																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31, C5	19	100n	C0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C15, C16	2	10u	PANASONIC_A																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C29, C32	2	18p	C0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	C3, C4	2	1n	C0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	D10, D7, D8, D9	4	1n4004	DO-214AC																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	D100, D11, D200	3	1N5819HW	SOD123																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	IC1	1	4021D	SO16																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	IC2, IC5, IC6	3	TL074D	SO14																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	IC3	1	SSM2164S	SOIC16N																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	IC4, IC9	2	TL072D	SO08																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	Q1	1	2n3904	SOT23-3																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R1, R2, R30, R35, R4, R41, R42, R43, R6	9	51k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R10, R37, R49, R9	4	510	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R13, R14, R22, R26, R39	5	15k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R15, R16, R19, R20, R23, R24, R25, R27, R28, R3, R32, R33, R34, R47, R48, R5	16	30k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R18	1	47k (was 62k)	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R21	1	62k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R29, R38, R46, R7, R8	5	10k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R36	1	150k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R40	1	1.5k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R50	1	470k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R62	1	1.0k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/PnP_benjolin_1.6_front.txt	placement file	R66	1	20k	R0603																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R62	1	1.0k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R40	1	1.5k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603															CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R51, R52, R53	3	10k	ALPS_POT_NARROW																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R7, R8, R29, R38, R46	5	10k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C15, C16	2	10u	PANASONIC_A															POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R36	1	150k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R13, R14, R22, R26, R39	5	15k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C29, C32	2	18p	C0603															CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123															DIODE					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	D11, D100, D200	3	1N5819HW	SOD123															DIODE					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C3, C4	2	1n	C0603															CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	D7, D8, D9, D10	4	1n4004	DO-214AC															DIODE					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R66	1	20k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C7, C8, C10	3	220p	C0603															CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	Q1	1	2n3904	SOT23-3															NPN transistor					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C100, C200	2	4.7u	PANASONIC_A															POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC1	1	4021D	SO16															8-bit static SHIFT REGISTER					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R50	1	470k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R18	1	47k (was 62k)	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R9, R10, R37, R49	4	510	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	C1, C2, C6, C9	4	560p	C0603															CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	R21	1	62k	R0603															RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC3	1	SSM2164S	SOIC16N																				
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC4, IC9	2	TL072D	SO08															OP AMP					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC2, IC5, IC6	3	TL074D	SO14															OP AMP					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC7	1	lm78l09	78LXX															VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	IC8	1	lm79l09	79LXX															VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.6_2019-12-21.zip!CAMOutputs/Assembly/benjolin_1.6.txt	BOM	SW1	1	submini-2T	SPDT-SUB															SPDT Switch					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R62	1	1.0k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R40	1	1.5k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R11, R12, R17, R31, R44, R45, R63, R64, R65	9	100k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C5, C11, C12, C13, C14, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C30, C31	19	100n	C0603														benjolin_1.6_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R51, R52, R53	3	10k	ALPS_POT_NARROW														benjolin_1.6_BOM						
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R54, R55, R56, R57, R58, R59, R60, R61	8	10k	ALPS_POT_VERTICAL_PS														benjolin_1.6_BOM						
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R7, R8, R29, R38, R46	5	10k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C15, C16	2	10u	PANASONIC_A														benjolin_1.6_BOM	POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R36	1	150k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R13, R14, R22, R26, R39	5	15k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C29, C32	2	18p	C0603														benjolin_1.6_BOM	CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	D1, D2, D3, D4, D5, D6	6	1N4148W-7	SOD123														benjolin_1.6_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	D11, D100, D200	3	1N5819HW	SOD123														benjolin_1.6_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C3, C4	2	1n	C0603														benjolin_1.6_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	D7, D8, D9, D10	4	1n4004	DO-214AC														benjolin_1.6_BOM	DIODE					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R66	1	20k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C7, C8, C10	3	220p	C0603														benjolin_1.6_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	Q1	1	2n3904	SOT23-3														benjolin_1.6_BOM	NPN transistor					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R27, R28, R32, R33, R34, R47, R48	16	30k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C100, C200	2	4.7u	PANASONIC_A														benjolin_1.6_BOM	POLARIZED CAPACITOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC1	1	4021D	SO16														benjolin_1.6_BOM	8-bit static SHIFT REGISTER					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R50	1	470k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R18	1	47k (was 62k)	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R9, R10, R37, R49	4	510	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	C1, C2, C6, C9	4	560p	C0603														benjolin_1.6_BOM	CAPACITOR, European symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	R21	1	62k	R0603														benjolin_1.6_BOM	RESISTOR, American symbol					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	JP1	1	M05X2PTH	AVR_ICSP														benjolin_1.6_BOM	Header 5x2					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6														benjolin_1.6_BOM						
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC3	1	SSM2164S	SOIC16N														benjolin_1.6_BOM						
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC4, IC9	2	TL072D	SO08														benjolin_1.6_BOM	OP AMP					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC2, IC5, IC6	3	TL074D	SO14														benjolin_1.6_BOM	OP AMP					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC7	1	lm78l09	78LXX														benjolin_1.6_BOM	VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	IC8	1	lm79l09	79LXX														benjolin_1.6_BOM	VOLTAGE REGULATOR					
+KittenVillage/Benjolin	benjolin_1.6_BOM.xlsx	BOM	SW1	1	submini-2T	SPDT-SUB														benjolin_1.6_BOM	SPDT Switch					

@@ -1,0 +1,15 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p786	Delay.Chorus PT2399 CTRL.brd	board	2	C16, C32	1u	1206	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	C26	.01u	C5B2.5	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	C30	10u	CPOL-RADIAL-10UF-25V	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	C33	.022u	C5B2.5	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	C34	2200p	C5B2.5	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	2	C35, C36	.1u	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	6	R11, R12, R25, R26, R31, R32	100K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	R43	B100K	RTRIM3314G	panel hardware	SMD			3	0	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	8	IN_LVL, TIME, TIME_AMT, FB, FB_AMT, WET_LVL, WET_AMT, DRY_LVL	B100K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	S1		M9040P	panel hardware	THT			0	3	yes			bottom																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	S2		M9040P2	panel hardware	THT			0	6	yes			bottom																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	5	IN, TIME_CV, FB_CV, WET_CV, OUT		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	R44	1K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 CTRL.brd	board	1	R45	LDR	1/6W-RES	other	THT			0	2	yes			bottom																	no			

@@ -1,0 +1,47 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R2,R10,R15,R16,R17,R18,R19,R20	8																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R3,R6,R9,R13	4																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R1,R4,R5,R7,R8,R11,R12,R14	8																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	LED1,LED2,LED3,LED4	4																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P2	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P4	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P6	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P8	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P1	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P3	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P5	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	P7	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R33	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R34	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R36	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	R35	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	PJ-3410	12																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	https://www.thonk.co.uk/shop/rogan-bSmall	1																	shop rogan bSmall					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_control_rev1.1.pdf	BOM	Quatro_control_rev1.1.zip	1																						
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R1,R4,R23,R26,R36,R39,R49,R52	8	510																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R14,R20,R27,R30	4	1.2k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R57,R58,R61,R63	4	4.7k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R8,R9,R11,R16,R18,R19,R29,R31,R32,R44,R45,R53,R54,R55	14	5.1k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R12,R15,R28	3	5.6k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R41,R42	2	10k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R3,R6,R21,R24,R34,R37,R47,R50	8	100k																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R2,R5,R7,R10,R13,R17,R22,R25	8	1M																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	R56,R59,R60,R62	4	10M																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	D5,D6	2	1N4733 or 1N5231A																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	D1,D2,D3,D4	4	1N5819																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	L1,L2	2	2743001111 (Mouser)																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	U3,U4,U5,U6,U7	5	14pin																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	U1,U2	2	16pin																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	C1,C4,C5,C6,C7,C10,C11,C12,C15,C16,C17,C20	12	100pF																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	C2,C3,C8,C9,C13,C14,C18,C19	8	560pF																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35,C36	14	100nF																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	C21,C22	2	22uF Panasonic																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	U1,U2	2	AS2164																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	U3,U4,U5,U6,U7	5	TL074																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	H1,H2	4	VCA_1_2-VCA_3_4																					the quantity is 4, but there are 2 references
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	H3	1	LEDS																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	H4	1	RAILS																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	JP1	1	POWER																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	Quatro_main_rev1.1.zip	1	Main Board																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	710-970110321 (Mouser)	2	Standoff (Mouser or Thonk)																					
+PoloAudiovisual/Quatro	Quatro_rev1.1/Schematics & BOM/BOM_Quatro_main_rev1.1.pdf	BOM	---	4	Standoff screw																					

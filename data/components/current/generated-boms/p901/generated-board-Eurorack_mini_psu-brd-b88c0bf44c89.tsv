@@ -1,0 +1,13 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p901	Eurorack_mini_psu.brd	board	2	C1, C3	100uF	E2,5-6	other	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	2	C2, C4	100nF	C025-025X050	other	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	2	DO1, DO2	1N4004_7.5MM	DO41-7	other	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	IC1	7805TV	TO220V	transistor	THT			0	3	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	3	JP1, JP2, JP3		2X08	panel hardware	THT			0	16	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	LED1	PSU LED	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	LED2	-12V OK	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	LED3	+12V OK	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	LED4	+5V OK	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	PWS1	TEL 5-1222	TEN3XXXX	unknown	THT			0	8	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	3	R1, R2, R3	27k	0207/7	other	THT			0	2	yes			top																	no			
+p901	Eurorack_mini_psu.brd	board	1	R4	10k	0207/7	other	THT			0	2	yes			top																	no			

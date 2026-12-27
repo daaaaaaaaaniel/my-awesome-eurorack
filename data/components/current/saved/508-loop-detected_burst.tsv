@@ -1,0 +1,155 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C3,C14,C160	3	1uF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C1,C2,C4,C5,C13,C15,C18,C20,C21,C22	10	0.1uF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C6,C32	2	10nF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C16,C17	2	68nF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C25,C30	2	10uF	C0805															Capacitor 373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C26,C29	2	100pF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	D7,D8,D14,D15	4	1N4148	SOD-80C							SEMTECH	1N4148	C14516											
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R10,R25,R26,R8	4	100k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R14	1	1k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R15,R16,R19	3	22k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	H1,H2,H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R24,R27	2	1M	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U4,U35	2	AP2210K-ADJTRG1	SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR							Diodes Incorporated	AP2210K-ADJTRG1	C507874						236104 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U7	1	TL072_SMD	SO08																				
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	5V,GD	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1									C81276											
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C7	1	WIMA .47uF	WIMA 2.5LS 4.7MM SQR							WIMA	MKS0C031000C00					Supplier Part: MKS02104M1		Search kw aspx kw MKS02104M1 20WIMA					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	D13,D16	2	1N5819	SOD-123_FOR-5819							Diodes Incorporated	1N5819HWQ-7-F	C460770						301422 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	F1,F2	2	Ferrite	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK							BOOMELE	IDC Box 2.54mm 2X5P	C5665											
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U2	1	CD4029BCSJ	SOIC16N															Presettable BinaryDecade UpDown Counter					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U3	1	DG408DY-E3	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL							VISHAY	DG408DY-E3	C76447						241229 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U8,U5	2	CD40106BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI	CD40106BM96	C38184						7253 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U10	1	NCV2951CDR2G	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL							ON(安森美)	NCV2951CDR2G	C603885						global html c k C9843					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U17	1	74HC283	SOIC-16_150MIL							TI	CD74HC283M96			296-31579-1-ND									
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	VR1,VR7	2	10k	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	VR2	1	1M	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U11	1	CD4081BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	CD4081BM96	C40551						7253 html					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U13	1	CD4017BCM	SOIC16N															Decade CounterDivider with 10 Decoded Outputs					
+508-loop-detected/burst	BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U14	1	CD4013BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	CD4013BM96	C13527						7253 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C3,C8,C13,C18,C24,C27,C28	7	0.1uF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C9,C12,C2	3	2.2uF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C10,C11	2	1uF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	D5,D9,D10,D11,D12,D4,D6	7	1N4148	SOD-80C							SEMTECH	1N4148	C14516											
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	H1,H2,H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	Q1,Q4	2	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR							KEC	2n3904S-RTK/PS	C18536						70837 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R22,R29,R13	3	10k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R39,R40,R41,R42,R43,R44,R45	7	2k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R12	1	12k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U2,U9	2	AP331AWG-7	SOT-25-5_L3.0-W1.8-P0.95-LS3.0-BR							DIODES	AP331AWG-7	C151034						70677 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U12	1	74LS47-fixed	SOIC-16_L10.0-W6.2-H1.75-PITCH1.27-BL															licenses lgpl 2 1 html datasheet pdf view 51080 FAIRCHILD 74LS47 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R5	1	1k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R11,R6,R9,R10,R18,R20,R21,R28,R30	9	100k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C1	1	10nF	C0805															373011 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R8,R17	2	15k	R0805															142685 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U3	1	TL072_SMD	SO08																				
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	DOWN-TRIG,EXT-CLOCK,OUT,TRIG-IN,UP-TRIG	5	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	RETRIG,UP-DN	2	SUBMINI_SPDT	SUBMINI_TOGGLE																				
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U14R	1	8mm-7-segment	8MM-7-SEGMENT																				
+508-loop-detected/burst	BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	VR3	1	B1M	9MM_SNAP-IN_POT																				
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	5V, GD	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C1, C2, C4, C5, C13, C15, C18, C20, C21, C22	10	0.1uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C3, C14, C160	3	1uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C6, C32	2	10nF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C7	1	WIMA .47uF	WIMA 2.5LS 4.7MM SQR						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C16, C17	2	68nF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C25, C30	2	10uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	C26, C29	2	100pF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	D7, D8, D14, D15	4	1N4148	SOD-80C						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	D13, D16	2	1N5819	SOD-123_FOR-5819						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	F1, F2	2	Ferrite	R0805						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	H1, H2, H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	R8, R10, R25, R26	4	100k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	R14	1	1k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	R15, R16, R19	3	22k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	R24, R27	2	1M	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U2	1	CD4029BCSJ	SOIC16N						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U3	1	DG408DY-E3	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U4, U35	2	AP2210K-ADJTRG1	SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U5, U8	2	CD40106BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U7	1	TL072_SMD	SO08						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U10	1	NCV2951CDR2G	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U11	1	CD4081BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U13	1	CD4017BCM	SOIC16N						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U14	1	CD4013BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	U17	1	74HC283	SOIC-16_150MIL						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	VR1, VR7	2	10k	PV36W-MULTITURN-TRIMMER						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-back-v1.0_2022-12-26.csv	placement file	VR2	1	1M	PV36W-MULTITURN-TRIMMER						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	C1	1	10nF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	C2, C9, C12	3	2.2uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	C3, C8, C13, C18, C24, C27, C28	7	0.1uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	C10, C11	2	1uF	C0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	D4, D5, D6, D9, D10, D11, D12	7	1N4148	SOD-80C						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	DOWN-TRIG, EXT-CLOCK, OUT, TRIG-IN, UP-TRIG	5	THONKICONNNEW	THONKICONN-TIGHT						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	H1, H2, H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	Q1, Q4	2	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R5	1	1k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R6, R9, R10, R18, R20, R21, R28, R30	8	100k	R0805						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R8, R17	2	15k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R11	1	100k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R12	1	12k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R13, R22, R29	3	10k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	R39, R40, R41, R42, R43, R44, R45	7	2k	R0805						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	RETRIG, UP-DN	2	SUBMINI_SPDT	SUBMINI_TOGGLE						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	U2, U9	2	AP331AWG-7	SOT-25-5_L3.0-W1.8-P0.95-LS3.0-BR						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	U3	1	TL072_SMD	SO08						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	U12	1	74LS47-fixed	SOIC-16_L10.0-W6.2-H1.75-PITCH1.27-BL						B														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	U14R	1	8mm-7-segment	8MM-7-SEGMENT						T														
+508-loop-detected/burst	PickAndPlace_PCB_burst-front-v1.0_2022-12-26.csv	placement file	VR3	1	B1M	9MM_SNAP-IN_POT						T														
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C3, C14, C160	3	1uF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C1, C2, C4, C5, C13, C15, C18, C20, C21, C22	10	0.1uF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C6, C32	2	10nF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C16, C17	2	68nF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C25, C30	2	10uF	C0805															Capacitor 373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C26, C29	2	100pF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	D7, D8, D14, D15	4	1N4148	SOD-80C							SEMTECH	1N4148	C14516											
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R8, R10, R25, R26	4	100k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R14	1	1k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R15, R16, R19	3	22k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	H1, H2, H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	R24, R27	2	1M	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U4, U35	2	AP2210K-ADJTRG1	SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR							Diodes Incorporated	AP2210K-ADJTRG1	C507874						236104 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U7	1	TL072_SMD	SO08																				
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	GD, 5V	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1									C81276											
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	C7	1	WIMA .47uF	WIMA 2.5LS 4.7MM SQR							WIMA	MKS0C031000C00					Supplier Part: MKS02104M1		Search kw aspx kw MKS02104M1 20WIMA					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	D13, D16	2	1N5819	SOD-123_FOR-5819							Diodes Incorporated	1N5819HWQ-7-F	C460770						301422 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	F1, F2	2	Ferrite	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK							BOOMELE	IDC Box 2.54mm 2X5P	C5665											
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U2	1	CD4029BCSJ	SOIC16N															Presettable BinaryDecade UpDown Counter					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U3	1	DG408DY-E3	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL							VISHAY	DG408DY-E3	C76447						241229 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U5, U8	2	CD40106BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI	CD40106BM96	C38184						7253 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U10	1	NCV2951CDR2G	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL							ON(安森美)	NCV2951CDR2G	C603885						global html c k C9843					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U17	1	74HC283	SOIC-16_150MIL							TI	CD74HC283M96			296-31579-1-ND									
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	VR1, VR7	2	10k	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	VR2	1	1M	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U11	1	CD4081BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	CD4081BM96	C40551						7253 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U13	1	CD4017BCM	SOIC16N															Decade CounterDivider with 10 Decoded Outputs					
+508-loop-detected/burst	fixed-BOM_PCB_burst-back-v1.0_2022-12-26.csv	BOM	U14	1	CD4013BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	CD4013BM96	C13527						7253 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C3, C8, C13, C18, C24, C27, C28	7	0.1uF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C2, C9, C12	3	2.2uF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C10, C11	2	1uF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	D4, D5, D6, D9, D10, D11, D12	7	1N4148	SOD-80C							SEMTECH	1N4148	C14516											
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	H1, H2, H3	3	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	Q1, Q4	2	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR							KEC	2n3904S-RTK/PS	C18536						70837 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R13, R22, R29	3	10k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R39, R40, R41, R42, R43, R44, R45	7	2k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R12	1	12k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U2, U9	2	AP331AWG-7	SOT-25-5_L3.0-W1.8-P0.95-LS3.0-BR							DIODES	AP331AWG-7	C151034						70677 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U12	1	74LS47-fixed	SOIC-16_L10.0-W6.2-H1.75-PITCH1.27-BL															licenses lgpl 2 1 html datasheet pdf view 51080 FAIRCHILD 74LS47 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R5	1	1k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R6, R9, R10, R11, R18, R20, R21, R28, R30	9	100k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	C1	1	10nF	C0805															373011 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	R8, R17	2	15k	R0805															142685 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U3	1	TL072_SMD	SO08																				
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	H4	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	DOWN-TRIG, EXT-CLOCK, OUT, TRIG-IN, UP-TRIG	5	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	RETRIG, UP-DN	2	SUBMINI_SPDT	SUBMINI_TOGGLE																				
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	U14R	1	8mm-7-segment	8MM-7-SEGMENT																				
+508-loop-detected/burst	fixed-BOM_PCB_burst-front-v1.0_2022-12-26.csv	BOM	VR3	1	B1M	9MM_SNAP-IN_POT																				

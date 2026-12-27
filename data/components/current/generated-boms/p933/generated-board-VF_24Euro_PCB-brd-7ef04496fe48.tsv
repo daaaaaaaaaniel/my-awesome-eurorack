@@ -1,0 +1,20 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	C1	1uf	C050-025X075	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	2	C2, C3	100 uf	E2,5-7	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	C4	.01uf	C050-025X075	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	C5	0.1uf	C050-025X075	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	2	R1, R10	100k	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R2	220k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R3	5k	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R4	10k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R5	220r	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	2	R6, R9	10k	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R7	100k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	R8	100ka	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	3	T1, T2, T3	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	U$1	T-80-T-SPDT-ON-OFF-ON	M9040P	panel hardware	THT			0	3	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	2	U1, U2	THONKICONNNEW	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	POWER		MA05-2	panel hardware	THT			0	10	yes			bottom																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	IC3	78L09	78LXX	other	THT			0	3	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	2	C10, C8	100uf	E2,5-7	other	THT			0	2	yes			top																	no			
+p933	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	1	D1	1N4001	DO41-10	other	THT			0	2	yes			top																	no			

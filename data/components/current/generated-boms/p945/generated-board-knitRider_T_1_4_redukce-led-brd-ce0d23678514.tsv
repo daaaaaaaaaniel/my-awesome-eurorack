@@ -1,0 +1,30 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	31	B6, B5, B4, B7, B8, B3, B2, B16, B15, B14, B23, B13, B12, B19, B11, B10, B17, B9, B30, B22, B29, B21, B20, B28, B25, B18, B24, B27, B26, B_31, B32	_	TACTILE_SWITCH_TALL	panel hardware	SMD			4	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	B1	PUSH_MOMENTARYSMD-4	TACTILE_SWITCH_TALL	panel hardware	SMD			4	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	32	L_1, L_11, L_6, L_16, L_12, L_7, L_4, L_15, L_5, L_8, L_13, L_21, L_30, L_14, L_22, L_29, L_17, L_24, L_28, L_18, L_23, L_27, L_3, L_20, L_26, L_10, L_19, L_25, L_2, L_9, _L_32, _L_31	LED_SMT	LED_0603	panel hardware	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	32	R1, R2, R3, R4, R5, R6, R7, R8, R_10, R_11, R_12, R_13, R_14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R_9, R_31, _R_32	x	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	JP4		2X3-NS	panel hardware	THT			0	6	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	JP5		1X03_LOCK	panel hardware	THT			0	3	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	32	_D1, _D2, _D3, _D4, _D5, _D6, _D7, _D8, _D9, _D10, _D11, _D12, _D13, _D14, _D15, _D16, _D17, _D18, _D19, _D20, _D21, _D22, _D23, _D24, _D25, _D26, _D27, _D28, _D29, _D30, _D31, _D32	4148	DIODE_0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	R9	1M	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	R10	10k	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	Q2	2N3906	SOT23	transistor	SMD			3	0	yes			top		MMBT3906LT1G	C53444														no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	2	IC2, IC3	74595D	SO16	chip	SMD			16	0	yes			top		SN74HC595DR															no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	U1	7805_1A	DPAK	transistor	SMD			3	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	F3	100mA	PTC0805	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	D3	SL1M	SOD123	other	SMD			2	0	yes			top		SL1M															no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	C12	10uF	CPOL_4MM	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	C14	100nF	CAPACITOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	JP2	PWR_CON_WITHOUT_LABLES	PWR_CON_WITHOUT_LABLES	panel hardware	THT			0	10	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	IC4	4050	SO16	chip	SMD			16	0	yes			top		CD4050BDR															no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	R31	RESISTOR0603	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	U$8	SD_CARD_SLOT	MICRO_SD_CARD_SLOT	chip	SMD			13	0	yes			bottom																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	3	C6, C7, C10	100n	CAPACITOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	U3	78L33	SOT23-5	chip	SMD			5	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	4	C8, C11, C16, C17		CAPACITOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	C9	CPOL_4MM	CPOL_4MM	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	IC_1	ATMEGA328P-AU	TQFP32	chip	SMD			32	0	yes			top		ATMEGA328P-AU	C14877														no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	R32	100k	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	U$14	CSTCR6M00G53Z	CSTCR6M	chip	SMD			3	0	yes			top		CSTCR6M00G53-R0															no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	JP12		1X06_LOCK	panel hardware	THT			0	6	yes			top																	no			
+p945	_eagle files/knitRider_T_1_4_redukce led.brd	board	1	U$15	"2X3POGO"""	2X3_POGO	panel hardware	THT			0	6	yes			top																	no			

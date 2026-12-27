@@ -1,0 +1,7 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+caseyjholmes/ATMX	passive attenumixer.brd	board	J1, J2, J3, J4, J5, J6, J7, J8	8	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+caseyjholmes/ATMX	passive attenumixer.brd	board	R1, R2, R3, R4	4	100k A	9MM_SNAP-IN_POT	0	5	yes			top														
+caseyjholmes/ATMX	passive attenumixer.sch	schematic	R1, R2, R3, R4	4	100k A	9MM_SNAP-IN_POT	0	5																		
+caseyjholmes/ATMX	passive attenumixer.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8	8		WQP-PJ301M-12_JACK	0	3																		
+caseyjholmes/ATMX	passive attenumixer_PCB_GERBERS_2023-05-28.zip!CAMOutputs/Assembly/passive attenumixer.txt	BOM	R1, R2, R3, R4	4	100k A	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+caseyjholmes/ATMX	passive attenumixer_PCB_GERBERS_2023-05-28.zip!CAMOutputs/Assembly/passive attenumixer.txt	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					

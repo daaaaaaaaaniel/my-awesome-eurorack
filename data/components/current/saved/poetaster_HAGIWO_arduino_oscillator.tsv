@@ -1,0 +1,101 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	C1,C2,C3,C4	4	4.7n	RAD-0.1																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	C5	1	10n	RAD-0.1																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	C6	1	4.7u	RAD-0.1																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	C7,C8	2	10u	CAP-D4.0×F1.5																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	C9,C10,C11,C12	4	100n	RAD-0.1																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	D1,D2	2	BAT43	DO-34_BD1.6-L3.0-P7.00-D0.6-RD																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	EP1	1	EURORACK_POWERHEADER	EURORACK_POWER																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	FRQ,P1_POT,P2_POT	3	10-100k	R09-5KΩ															item 1005002222402620 html					
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	GAIN	1	100k	TRIMPOT															item 1005006157105408 html					
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	H1,H2	2	Header-Male-2.54_1x8	HDR-TH_8P-P2.54-V-M																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	J1,J6	2	HDR-M-2.54_1x9	HDR-M-2.54_1X9																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	J2, J3, J4, J5, J7, J8	6	P1_CV, MODE_CV, P2CV,GAIN_CV,V_OCT,OUT	THONKICONN_1															item 4000105739424 html					
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	LED1	1	LED RGB	GEK_RGB_LED															de de shop produkt led 5 mm bedrahtet 4 pin rot gruen blau 700 1300 300 mcd 60 231040					
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R1,R2,R7	3	22k	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R3	1	499k 0.5%	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R4,R9	2	3.9k 0.5%	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R5,R6,R8	3	4k7	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R10	1	220	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R11,R14	2	47k	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R12	1	100	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R13	1	330k	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R15	1	1k	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	R16	1	68k	R_AXIAL-0.3																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	U1	1	ARDUINO_NANO	ARDUINO_NANO_WITHMOUNTINGHOLES																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	U3	1	7805	TO-220-3_L10.0-W4.5-P2.54-L																				
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	U4	1	TOGGLE SWITCH SPDT	MINI TOGGLE SWITCH SPDT ON-ON															item 4000638047913 html					
+poetaster/HAGIWO_arduino_oscillator	BOM.csv	BOM	U2	1	TL072CP	DIP-8_L9.4-W6.4-P2.54-LS9.1-BL																				
+poetaster/HAGIWO_arduino_oscillator	design files/panel/kicad/panel_design.kicad_pcb	board	G***, G***, G***, G***, G***, G***	6	LOGO	LOGO	0	0		THT		top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	H2	1	Header-Male-2.54_1x8	easyeda:HDR-TH_8P-P2.54-V-M	0	8	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	J1	1	HDR-M-2.54_1x9	easyeda:HDR-M-2.54_1X9	0	9	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	R14	1	47k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	R16	1	68k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	R13	1	330k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	R15	1	1k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	C12	1	100n	easyeda:RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	J2	1	P1_CV	easyeda:THONKICONN_1	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	J3	1	MODE_CV	easyeda:THONKICONN_1	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	J7	1	GAIN_CV	easyeda:THONKICONN_1	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	J8	1	OUT	easyeda:THONKICONN_1	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	U4	1	TOGGLE SWITCH SPDT	easyeda:MINI TOGGLE SWITCH SPDT ON-ON	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	FRQ, P1_POT, P2_POT	3	10-100k	easyeda:R09-5KΩ	0	5	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	LED1	1	LED RGB	easyeda:GEK_RGB_LED	0	4	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	R12	1	100	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	, 	2		AutoGenerated:MountingHole_3.00mm	0	0	no			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board		1		AutoGenerated:Pad_2.40mm	0	1	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb.kicad_pcb	board	, , 	3		AutoGenerated:Pad_2.70mm	0	1	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	H2	1	Header-Male-2.54_1x8	HDR-TH_8P-P2.54-V-M	0	8	yes			bottom	Ckmtw	210S-1*8P L=11.6MMGold-plated black	C124381											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	J1	1	HDR-M-2.54_1x9	HDR-M-2.54_1X9	0	9	yes			bottom			C225484											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	R14	1	47k	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	R16	1	68k	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	R13	1	330k	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	R15	1	1k	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	C12	1	100n	RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	J2	1	P1_CV	THONKICONN_1	0	3	yes			top										Thonk				
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	J3	1	MODE_CV	THONKICONN_1	0	3	yes			top										Thonk				
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	J7	1	GAIN_CV	THONKICONN_1	0	3	yes			top										Thonk				
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	J8	1	OUT	THONKICONN_1	0	3	yes			top										Thonk				
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	U4	1	TOGGLE SWITCH SPDT	MINI TOGGLE SWITCH SPDT ON-ON	0	3	yes			top	Tayda Electronics					A-4568				Mini Toggle Switch SPDT On-On				
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	FRQ, P1_POT, P2_POT	3	10-100k	R09-5KΩ	0	5	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	LED1	1	LED RGB	GEK_RGB_LED	0	4	yes			top	KENTO	φ5 RGB LED	C32985											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/control_pcb_easyeda.json	board	R12	1	100	R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	C4, C1, C2, C3	4	4.7n	easyeda:RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	C6	1	4.7u	easyeda:RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	C7, C8	2	10u	easyeda:CAP-D4.0×F1.5	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R9, R4	2	3.9k 0.5%	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R11	1	47k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	U2	1	TL072CP	easyeda:DIP-8_L9.4-W6.4-P2.54-LS9.1-BL	0	8	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	U3	1	7805	easyeda:TO-220-3_L10.0-W4.5-P2.54-L	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	U1	1	ARDUINO_NANO	easyeda:ARDUINO_NANO_WITHMOUNTINGHOLES	0	31	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	GAIN	1	100k	easyeda:TRIMPOT	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	C5	1	10n	easyeda:RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	C9, C10, C11	3	100n	easyeda:RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	J1	1	HDR-M-2.54_1x9	easyeda:HDR-M-2.54_1X9	0	9	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R1, R2, R7	3	22k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R3	1	499k 0.5%	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R5, R6, R8	3	4k7	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	R10	1	220	easyeda:R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	D1, D2	2	BAT43	easyeda:DO-34_BD1.6-L3.0-P7.00-D0.6-RD	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	H1	1	Header-Male-2.54_1x8	easyeda:HDR-TH_8P-P2.54-V-M	0	8	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb.kicad_pcb	board	, , , , , , , , , 	10		AutoGenerated:Pad_1.41mm	0	1	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C4	1	4.7n	RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C6	1	4.7u	RAD-0.1	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C7, C8	2	10u	CAP-D4.0×F1.5	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R9	1	3.9k 0.5%	R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R11	1	47k	R_AXIAL-0.3	0	2	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	U2	1	TL072CP	DIP-8_L9.4-W6.4-P2.54-LS9.1-BL	0	8	yes			top	TI	TL072CP	C7236											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	U3	1	7805	TO-220-3_L10.0-W4.5-P2.54-L	0	3	yes			top	STMicroelectronics	L7805CV-DG	C3795											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	U1	1	ARDUINO_NANO	ARDUINO_NANO_WITHMOUNTINGHOLES	0	30	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	GAIN	1	100k	TRIMPOT	0	3	yes			top														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C1, C2, C3	3	4.7n	RAD-0.1	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C5	1	10n	RAD-0.1	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	C9, C10, C11	3	100n	RAD-0.1	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	J1	1	HDR-M-2.54_1x9	HDR-M-2.54_1X9	0	9	yes			bottom			C225484											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R1, R2, R7	3	22k	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R3	1	499k 0.5%	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R4	1	3.9k 0.5%	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R5, R6, R8	3	4k7	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	R10	1	220	R_AXIAL-0.3	0	2	yes			bottom														
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	D1, D2	2	BAT43	DO-34_BD1.6-L3.0-P7.00-D0.6-RD	0	2	yes			bottom	Nexperia	BAT85,133	C134301											
+poetaster/HAGIWO_arduino_oscillator	design files/pcb/main_pcb_easyeda.json	board	H1	1	Header-Male-2.54_1x8	HDR-TH_8P-P2.54-V-M	0	8	yes			bottom	Ckmtw	210S-1*8P L=11.6MMGold-plated black	C124381											

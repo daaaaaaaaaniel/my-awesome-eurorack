@@ -1,0 +1,110 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	U1	1	ATMEGA328	TQFP-32	32	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	J1-CLK-IN, J2-OUT1, J3-OUT2, J4-OUT3, J5-OUT4, J6-OUT5, J7-OUT6, J8-OUT7, J9-OUT8, J10-ROTATE, J11-RST-SLP	11	PJ301M-12	PJ301M-12	0	3																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	IC1, IC2	2		TSSOP14	14	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	X1	1	16MHz	FA-238	4	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	C1, C2	2	9pF	C0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	R1, R2, R3	3	470	R0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	R4, R5, R6, R7, R8, R9, R10, R11	8	1k	R0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R25	11	10k	R0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	D1, D2, D3	3	BAT54S	SOT23	3	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	C3, C4, C5	3	330pF	C0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	L1	1	BEAD	0603	2	0								875-MI0603K300R-10										
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED1	1	White	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	VR1	1	78M05	DPAK	3	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	VR2	1	78L09	SOT89	4	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED2	1	Blue	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED3, LED9	2	Red or blue	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED4, LED7	2	Green	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED5	1	Red or green	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	LED6, LED8	2	Blue or green	LED-T1	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	POWER	1	HEADER-2X8-SMT	HEADER-2X8-SMT-SHROUDED	16	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	D4, D5	2	B140-E3	SMA	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	C6, C7, C8	3	47uF	C-POL-5	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	5VSEL	1	HEADER-1X3-TH	HEADER-1X3-TH	0	3																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	JP1	1	1x2-TH	HEADER-1X2-TH	0	2																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	'DUINO	1	HEADER-1X6-TH	HEADER-1X6-TH	0	6																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	C9, C10, C11	3	0.1uF	C0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	BREAKOUT	1	HEADER-2x8-SMT	HEADER-2X8-SMT	16	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	ISP	1	HEADER-2X3-SMT	HEADER-2X3-SMT	6	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	RCD||SCM	1	solder-blob	SJ_2	3	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	R22, R23, R24, R26	4	470k	R0603	2	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	FRAME1, FRAME2	2			0	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	H4, H5, H6	3		HEADER-2X3-SMT	6	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	IC3	1	TL072	SOIC8	8	0																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	TR24	1	10k	PIHER-6MM	0	3																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/eagle/clocker-12b.sch	schematic	H7, H8, H9	3		HEADER-2X3-TH-BOTTOM	0	6																		
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	U1	1	ATMEGA328	clocker-12b:TQFP-32	32	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	J1-CLK-IN1, J2-OUT1, J3-OUT2, J4-OUT3, J5-OUT4, J6-OUT5, J7-OUT6, J8-OUT7, J9-OUT8, J10-ROTATE1, J11-RST-SLP1	11	PJ301M-12	clocker-12b:PJ301M-12	0	3	yes			bottom														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	IC1, IC2	2	40106BPWR	clocker-12b:TSSOP14	14	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	X1	1	16MHz	clocker-12b:FA-238	4	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	C1, C2	2	9pF	clocker-12b:C0603	2	0	yes			top									C0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	R1, R2, R3	3	470	clocker-12b:R0603	2	0	yes			top									R0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	R4, R5, R6, R7, R8, R9, R10, R11	8	1k	clocker-12b:R0603	2	0	yes			top									R0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R25	11	10k	clocker-12b:R0603	2	0	yes			top									R0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	D1, D2, D3	3	BAT54S	clocker-12b:SOT23	3	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	C3, C4, C5	3	330pF	clocker-12b:C0603	2	0	yes			top									C0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	L1	1	BEAD	clocker-12b:0603	2	0	yes			top									0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED1	1	White	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	VR1	1	78M05	clocker-12b:DPAK	3	0	yes			top									DPAK					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	VR2	1	78L09	clocker-12b:SOT89	4	0	yes			top									SOT-89					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED2	1	Blue	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED3, LED9	2	Red or blue	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED4, LED7	2	Green	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED5	1	Red or green	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	LED6, LED8	2	Blue or green	clocker-12b:LED-T1	0	2	yes			bottom									T1, 3mm LED					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	POWER1	1	HEADER-2X8-SMT	clocker-12b:HEADER-2X8-SMT-SHROUDED	16	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	D4, D5	2	B140-E3	clocker-12b:SMA	2	0	yes			top									SMA Diode					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	C6, C7, C8	3	47uF	clocker-12b:C-POL-5	2	0	yes			top									Polarized Electrolytic Capacitor, 5mm					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	5VSEL1	1	HEADER-1X3-TH	clocker-12b:HEADER-1X3-TH	0	3	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	JP1	1	1x2-TH	clocker-12b:HEADER-1X2-TH	0	2	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	'DUINO1	1	HEADER-1X6-TH	clocker-12b:HEADER-1X6-TH	0	6	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	C9, C10, C11	3	0.1uF	clocker-12b:C0603	2	0	yes			top									C0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	BREAKOUT1	1	HEADER-2x8-SMT	clocker-12b:HEADER-2X8-SMT	16	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	ISP1	1	HEADER-2X3-SMT	clocker-12b:HEADER-2X3-SMT	6	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	RCD||SCM1	1	solder-blob	clocker-12b:SJ_2	3	0	yes			top									<b>Solder jumper</b>					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	R22, R23, R24, R26	4	470k	clocker-12b:R0603	2	0	yes			top									R0603					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	H4, H5, H6	3	HEADER-2X3-B2B-MALESMT	clocker-12b:HEADER-2X3-SMT	6	0	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	IC3	1	TL072	clocker-12b:SOIC8	8	0	yes			top									SOIC8					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	TR24	1	10k	clocker-12b:PIHER-6MM	0	3	yes			top									Piher 6mm trimmer					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.kicad_pcb	board	H7, H8, H9	3	HEADER-2X3-B2B-FEMALETH-BOT	clocker-12b:HEADER-2X3-TH-BOTTOM	0	6	yes			top														
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	U1	1	ATMEGA328	clocker-12b:TQFP-32																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	J1-CLK-IN1, J2-OUT1, J3-OUT2, J4-OUT3, J5-OUT4, J6-OUT5, J7-OUT6, J8-OUT7, J9-OUT8, J10-ROTATE1, J11-RST-SLP1	11	PJ301M-12	clocker-12b:PJ301M-12																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	IC1, IC2	2	40106BPWR	clocker-12b:TSSOP14																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	X1	1	16MHz	clocker-12b:FA-238																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	C1, C2	2	9pF	clocker-12b:C0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	R1, R2, R3	3	470	clocker-12b:R0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	R4, R5, R6, R7, R8, R9, R10, R11	8	1k	clocker-12b:R0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R25	11	10k	clocker-12b:R0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#SUPPLY01, #SUPPLY02, #SUPPLY03, #SUPPLY04, #SUPPLY05, #SUPPLY06, #SUPPLY07, #SUPPLY08, #SUPPLY09, #SUPPLY028, #SUPPLY029, #SUPPLY030, #SUPPLY031, #SUPPLY032, #SUPPLY038, #SUPPLY012, #SUPPLY013, #SUPPLY014, #SUPPLY015, #SUPPLY016, #SUPPLY010, #SUPPLY011, #SUPPLY019, #SUPPLY020, #SUPPLY017, #SUPPLY018, #SUPPLY021	27	GND																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#P+01, #P+02, #P+03, #P+04, #P+06, #P+07, #P+08, #P+09, #P+05, #P+010, #P+011	11	+5V																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	D1, D2, D3	3	BAT54S	clocker-12b:SOT23																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	C3, C4, C5	3	330pF	clocker-12b:C0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED1	1	White	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#+9V02, #+9V03, #+9V04	3	+9V																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED2	1	Blue	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#U$02, #U$03	2	VREF																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED3, LED9	2	Red or blue	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED4, LED7	2	Green	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED5	1	Red or green	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	LED6, LED8	2	Blue or green	clocker-12b:LED-T1																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	'DUINO1	1	HEADER-1X6-TH	clocker-12b:HEADER-1X6-TH																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	C9, C10, C11	3	0.1uF	clocker-12b:C0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	BREAKOUT1	1	HEADER-2x8-SMT	clocker-12b:HEADER-2X8-SMT																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	ISP1	1	HEADER-2X3-SMT	clocker-12b:HEADER-2X3-SMT																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#+12V03, #+12V01, #+12V02, #+12V04	4	+12V																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	RCD||SCM1	1	solder-blob	clocker-12b:SJ_2																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	R22, R23, R24, R26	4	470k	clocker-12b:R0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	H4, H5, H6, H5	4	HEADER-2X3-B2B-MALESMT	clocker-12b:HEADER-2X3-SMT																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	#AGND03, #AGND04, #AGND06, #AGND07, #AGND08, #AGND09, #AGND010, #AGND011, #AGND012, #AGND013, #AGND014, #AGND015, #AGND016, #AGND017, #AGND018, #AGND019, #AGND020, #AGND05, #AGND01, #AGND02	20	GND2																					
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	H7, H8, H9, H8	4	HEADER-2X3-B2B-FEMALETH-BOT	clocker-12b:HEADER-2X3-TH-BOTTOM																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	L1	1	BEAD	clocker-12b:0603																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	VR1	1	78M05	clocker-12b:DPAK																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	VR2	1	78L09	clocker-12b:SOT89																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	POWER1	1	HEADER-2X8-SMT	clocker-12b:HEADER-2X8-SMT-SHROUDED																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	D4, D5	2	B140-E3	clocker-12b:SMA																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	C6, C7, C8	3	47uF	clocker-12b:C-POL-5																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	5VSEL1	1	HEADER-1X3-TH	clocker-12b:HEADER-1X3-TH																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	JP1	1	1x2-TH	clocker-12b:HEADER-1X2-TH																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	IC3	1	TL072	clocker-12b:SOIC8																				
+4ms/pcb-RCD-SCM-clocker	pcb-v1.2/kicad/clocker-12b.sch	schematic	TR24	1	10k	clocker-12b:PIHER-6MM																				

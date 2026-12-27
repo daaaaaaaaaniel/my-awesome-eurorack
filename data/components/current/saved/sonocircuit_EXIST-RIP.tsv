@@ -1,0 +1,31 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.brd	board	LINK_HEADER_NO_POWER!!!	1		2X8	0	16	yes			bottom														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.brd	board	R_IN, L_IN	2	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.brd	board	POT1	1		DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.brd	board	LIFT!	1		9450-2	0	6	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.sch	schematic	R_IN, L_IN	2		WQP-PJ301M-12_JACK	0	3																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.sch	schematic	LINK_HEADER_NO_POWER!!!	1		2X8	0	16																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.sch	schematic	POT1	1		DUAL_9MM_SNAP-IN_POT	0	8																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Intellijel_PCB.sch	schematic	LIFT!	1		9450-2	0	6																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	J1	1		2X8	0	16	yes			bottom														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	R_IN, L_IN	2	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	POT	1		DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	LIFT!	1		9450-2	0	6	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	J2	1		1X03	0	3	yes			bottom														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.sch	schematic	R_IN, L_IN	2		WQP-PJ301M-12_JACK	0	3																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.sch	schematic	J1	1		2X8	0	16																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.sch	schematic	POT	1		DUAL_9MM_SNAP-IN_POT	0	8																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.sch	schematic	LIFT!	1		9450-2	0	6																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.sch	schematic	J2	1		1X03	0	3																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	LINK_HEADER	1		2X8	0	16	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	J3	1		2X3	0	6	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	J5, J6	2		1X03_LONGPADS	0	3	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	J4	1	22-27-2031-03	6410-03	0	3	yes			top	MOLEX													
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	J1, J2	2		1X02	0	2	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.brd	board	T-LEFT, T-RIGHT	2	CINE-TRAFO	CIRC-TRAFO	0	8	yes			top														
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	T-LEFT, T-RIGHT	2		CIRC-TRAFO	0	8																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	J5, J6	2		1X03_LONGPADS	0	3																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	LINK_HEADER	1		2X8	0	16																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	J3	1		2X3	0	6																		
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	J4	1		6410-03	0	3					MOLEX													
+sonocircuit/EXIST-RIP	EXIST-EAGLE FILES/EXIST_Transformer_PCB.sch	schematic	J2, J1	2		1X02	0	2																		

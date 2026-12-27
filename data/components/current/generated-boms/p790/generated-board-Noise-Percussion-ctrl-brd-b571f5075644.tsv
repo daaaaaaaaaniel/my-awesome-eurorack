@@ -1,0 +1,16 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p790	Noise Percussion ctrl.brd	board	2	C13, C15	.01u	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	14	CV.1, CV.2, DK1, DK2, HP_N, IN1, IN2, LP_N, MIX, OUT1, OUT2, TR1, TR2, W_N		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p790	Noise Percussion ctrl.brd	board	2	D2, D4		LED3MM	panel hardware	THT			0	2	yes			bottom																	no			
+p790	Noise Percussion ctrl.brd	board	2	DECAY1, DECAY2	A500K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p790	Noise Percussion ctrl.brd	board	2	LVL1, LVL2	B100K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p790	Noise Percussion ctrl.brd	board	2	R18, R24	220R	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	7	R19, R20, R27, R28, R41, R54, R60	1K	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	1	R21		0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	4	R22, R25, R33, R46	100K	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	R26, R23	2.2K	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	R29, R42	4.7K	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	R30, R43	10R	0805	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	Q4, Q5		SOT23-BEC	transistor	SMD			3	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	D5, D6		SOD-123	other	SMD			2	0	yes			top																	no			
+p790	Noise Percussion ctrl.brd	board	2	RL1, RL2	150K	0805	unknown	SMD			2	0	yes			top																	no			

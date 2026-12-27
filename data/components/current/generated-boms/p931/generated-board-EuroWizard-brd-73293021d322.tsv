@@ -1,0 +1,46 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p931	Wizard/schematics/EuroWizard.brd	board	3	USB, TGP1-4, LGP1-5		1X05	panel hardware	THT			0	5	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	ADC, EXTSPI		1X04	panel hardware	THT			0	4	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	9	R2, R8, R9, R31, R32, R12, R5, R3, R50	100k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	7	R14, R17, R28, R21, R35, R37, R48	10k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	9	R13, R40, R42, R27, R30, R33, R38, R904, R902	1k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	8	R16, R19, R15, R18, R26, R22, R25, R20	4k7	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	PWR		1X03	panel hardware	THT			0	3	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	LGP6-7		1X02	panel hardware	THT			0	2	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	10	IN_L, IN_R, OUT_L, OUT_R, CV_A, CV_B, CV_F, CV_G, TRF, TRA	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	5	POT_A, POT_B, POT_C, POT_D, POT_E	POT-ALPS-RK09L1140	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	IC4	TL074	SO14	chip	SMD			14	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	R23, R24	33k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	4	R39, R41, R53, R903	100R	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	10	C15, C20, C19, C9, C6, C17, C12, C3, C23, C24	100n	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	D1, D2	BAT54S	SOT23	other	SMD			3	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	C2, C4	10u	UD-4X5,8_NICHICON	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	IC3, IC2	NE5532D	SO08	chip	SMD			8	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	BOOT		1X03	panel hardware	THT			0	3	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	4	R4, R11, R1, R6	22k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	R7, R10	91R	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	IC5	LM4040B10	DBZ_R-PDSO-G3	chip	SMD			3	0	yes			bottom	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT					OC_FARNELL: 1771733 | OC_NEWARK: 43K3376										no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	R29	150R	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	C7, C8	2n7	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	ANG1, ANG2		1X06	panel hardware	THT			0	6	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	4	C11, C16, C21, C22	100p	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	4	C13, C10, C14, C18	1n	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	3	R45, R44, R43	510R	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	JP8	M05X2PTH	AVR_ICSP	panel hardware	THT			0	10	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	Q2	SI2309CDS	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1779264										no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	Q1	BSS123	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1843725										no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	C1	100n 16v	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	C5	47u	UD-4X5,8_NICHICON	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	LED1	MULTICOMP_703-1028	RGB-LED-703-1028	panel hardware	SMD			4	0	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	BUS		JST-B3B-PH-KL	panel hardware	THT			0	3	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	R34, R36	20k	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	Q903, Q3	BC846	SOT23	transistor	SMD			3	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	R49	1M	0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	JP14		1X06	panel hardware	THT			0	6	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	5	SW1, SW2, SW3, SW4, SW5	B3F-1000	B3F-10XX	panel hardware	THT			0	4	yes			top		B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542										no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	U3	MIC2005	SOT23-6	chip	SMD			6	0	yes			bottom							OC_FARNELL: 2509882										no			
+p931	Wizard/schematics/EuroWizard.brd	board	2	C25, C26	10u	C0603	other	SMD			2	0	yes			bottom																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	X3	KUSBVX	KUSBVX	unknown	THT			0	6	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	JP13		JP1	panel hardware	THT			0	2	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	X5	USBPTH-VERTICAL	USB-B-PTH-VERTICAL	panel hardware	THT			0	6	yes			top																	no			
+p931	Wizard/schematics/EuroWizard.brd	board	1	IC1	7805TV	TO220V	transistor	THT			0	3	yes			bottom																	no			

@@ -1,0 +1,145 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	C1	1	100n	C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	C2	1	CP	CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	C3	1	3.3Uf	CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	C4	1	100nf	C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	D1	1	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	H2	1	MountingHole	MountingHole_3mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	J1	1	Conn_01x10	PinHeader_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	J4	1	Conn_02x05_Odd_Even	IDC-Header_2x05_P2.54mm_Vertical																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	J5	1	Conn_01x08	PinHeader_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	R1, R2, R3, R4, R5, R6, R7, R8	8	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	U2	1	74HC595	DIP-16_W7.62mm																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	U3	1	ARDUINO_PRO_MINI	MODULE_ARDUINO_PRO_MINI																				
+Quinienl/LittleBen	Back/gerber.zip!bom.csv	BOM	U4	1	L7805	TO-220-3_Vertical																				
+Quinienl/LittleBen	Back/gerber.zip!positions.csv	placement file	C1, C4, D1, J1, J5, R1, R2, R3, R4, R5, R6, R7, R8, U2	14								top														
+Quinienl/LittleBen	Back/gerber.zip!positions.csv	placement file	C2, C3, J4, U3, U4	5								bottom														
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	ClockOut1, ClockOut2, ClockOut3, ClockOut4, Play1, ResetOut1, ResetOut2, ResetOut3, ResetOut4, Stop1	10	AudioJack2_SwitchT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	D2, D3	2	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	H1	1	MountingHole	MountingHole_3mm																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	J2	1	Conn_01x10	PinSocket_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	J3	1	Conn_01x08	PinSocket_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	J6	1	Oled	PinHeader_1x04_P2.54mm_Vertical																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	J7	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	Q1, Q2	2	2N3906	TO-92_Inline_Wide																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	R10, R13	2	1m	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	R11, R12, R14, R9	4	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	R15	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	SW1	1	Rotary_Encoder_Switch	RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm																				
+Quinienl/LittleBen	Front/gerber.zip!bom.csv	BOM	SW_PLAY1, SW_STOP1	2	SW_Push	TL2230																				
+Quinienl/LittleBen	Front/gerber.zip!positions.csv	placement file	ClockOut1, ClockOut2, ClockOut3, ClockOut4, D2, D3, J6, Play1, Q1, Q2, R10, R11, R12, R13, R14, R15, R9, ResetOut1, ResetOut2, ResetOut3, ResetOut4, SW1, SW_PLAY1, SW_STOP1, Stop1	25								top														
+Quinienl/LittleBen	Front/gerber.zip!positions.csv	placement file	J2, J3, J7	3								bottom														
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	ClockOut1, ClockOut2, ClockOut3, ClockOut4, ResetOut1, ResetOut2, ResetOut3, ResetOut4, Stop1, Play1	10	AudioJack2_SwitchT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	SW_PLAY1, SW_STOP1	2	SW_Push	e-switch:TL2230	0	6	yes	THT		top									DPDT Latching Mini Push Button Switch 7mmx7mm					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	SW1	1	Rotary_Encoder_Switch	Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm	0	6	yes	THT		top									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC12E/EC12E1240405.html & http://cdn-reichelt.de/documents/datenblatt/F100/402097STEC12E08.PDF					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	Q1, Q2	2	2N3906	Package_TO_SOT_THT:TO-92_Inline_Wide	0	3	yes	THT		top									TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	R9, R11, R12, R14	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	R10, R13	2	1m	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	H1, H2	2	MountingHole	MountingHole:MountingHole_3mm	0	0	no		not in placement file	top									Mounting Hole 3mm, no annular					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	C1	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	C4	1	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	D1, D3, D2	3	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical	0	10	yes	THT		top									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J5	1	Conn_01x08	Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical	0	8	yes	THT		top									Through hole straight pin header, 1x08, 2.54mm pitch, single row					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	R1, R2, R3, R4, R5, R6, R7, R8	8	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	R15	1	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	U2	1	74HC595	Package_DIP:DIP-16_W7.62mm	0	16	yes	THT		top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J6	1	Oled	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J2	1	Conn_01x10	Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole straight socket strip, 1x10, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J3	1	Conn_01x08	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical	0	8	yes	THT		bottom									Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	C2	1	CP	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	C3	1	3.3Uf	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J4	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	U4	1	L7805	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes	THT		bottom									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	J7	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+Quinienl/LittleBen	LittleBenv2.kicad_pcb	board	U3	1	ARDUINO_PRO_MINI	ArduinoProMini:MODULE_ARDUINO_PRO_MINI	0	34	yes	THT		bottom	SparkFun Electronics													
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	ClockOut1, ClockOut2, ClockOut3, ClockOut4, ResetOut1, ResetOut2, ResetOut3, ResetOut4, Stop1, Play1	10	AudioJack2_SwitchT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8	8	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	SW1	1	Rotary_Encoder_Switch	Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	SW_PLAY1, SW_STOP1	2	SW_Push	e-switch:TL2230																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J2	1	Conn_01x10	Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	U2	1	74HC595	Package_DIP:DIP-16_W7.62mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	C1	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J5	1	Conn_01x08	Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J3	1	Conn_01x08	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J4	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	C2	1	22uf	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	U4	1	L7805	Package_TO_SOT_THT:TO-220-3_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	C3	1	3.3Uf	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	C4	1	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	R9, R11, R14, R12	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	R10, R13	2	1m	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	Q1, Q2	2	2N3906	Package_TO_SOT_THT:TO-92_Inline_Wide																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	R15	1	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	H1, H2	2	MountingHole	MountingHole:MountingHole_3mm																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	D1, D2, D3	3	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J7	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	J6	1	Oled	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.kicad_sch	schematic	U3	1	ARDUINO_PRO_MINI	ArduinoProMini:MODULE_ARDUINO_PRO_MINI							SparkFun Electronics													
+Quinienl/LittleBen	LittleBenv2.sch	schematic	ClockOut1, ClockOut2, ClockOut3, ClockOut4, ResetOut1, ResetOut2, ResetOut3, ResetOut4, Stop1, Play1	10	AudioJack2_SwitchT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8	8	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	J1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	SW1	1	Rotary_Encoder_Switch	Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	SW_PLAY1, SW_STOP1	2	SW_Push	e-switch:TL2230																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	U1	1	TM1637Display	e-switch:TM1637																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	U2	1	74HC595	Package_DIP:DIP-16_W7.62mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	C1	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	J2	1	Conn_01x10	Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	J3	1	Conn_01x08	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	J4	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	C2	1	CP	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	U4	1	L7805	Package_TO_SOT_THT:TO-220-3_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	C3	1	3.3Uf	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	C4	1	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	XA1	1	Arduino_Mini_01_Socket	Arduino:Arduino_Mini_Socket																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	J5	1	Conn_01x08	Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	R11, R9, R14, R12	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	Q1, Q2	2	2N3906	Package_TO_SOT_THT:TO-92_Inline_Wide																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	R10, R13	2	1m	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	H1, H2	2	MountingHole	MountingHole:MountingHole_3mm																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	D1	1	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+Quinienl/LittleBen	LittleBenv2.sch	schematic	R15	1	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	ClockOut1, ClockOut2, ClockOut3, ClockOut4, ResetOut1, ResetOut2, ResetOut3, ResetOut4, Stop1, Play1	10	AudioJack2_SwitchT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	SW_PLAY1, SW_STOP1	2	SW_Push	TL2230	0	6				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	SW1	1	Rotary_Encoder_Switch	RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm	0	7				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	Q1, Q2	2	2N3906	TO-92_Inline_Wide	0	3				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	R9, R11, R12, R14	4	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	R10, R13	2	1m	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	H1, H2	2	MountingHole	MountingHole_3mm	0	1				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	C1, C4	2	100n	C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	D1, D3, D2	3	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J1	1	Conn_01x10	PinHeader_1x10_P2.54mm_Vertical	0	10				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J5	1	Conn_01x08	PinHeader_1x08_P2.54mm_Vertical	0	8				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	R1, R2, R3, R4, R5, R6, R7, R8	8	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	R15	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	U2	1	74HC595	DIP-16_W7.62mm	0	16				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J6	1	Oled	PinHeader_1x04_P2.54mm_Vertical	0	4				top														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J2	1	Conn_01x10	PinSocket_1x10_P2.54mm_Vertical	0	10				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J3	1	Conn_01x08	PinSocket_1x08_P2.54mm_Vertical	0	8				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	C2	1	22uf	CP_Radial_D6.3mm_P2.50mm	0	2				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	C3	1	3.3Uf	CP_Radial_D6.3mm_P2.50mm	0	2				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J4	1	Conn_02x05_Odd_Even	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	U4	1	L7805	TO-220-3_Vertical	0	3				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	J7	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical	0	2				bottom														
+Quinienl/LittleBen	bom/ibomv2.html	iBOM	U3	1	ARDUINO_PRO_MINI	MODULE_ARDUINO_PRO_MINI	0	34				bottom														
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-639484B1	1	G***	kibuzzard-639484B1	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948DC3	1	G***	kibuzzard-63948DC3	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948E1C	1	G***	kibuzzard-63948E1C	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63947FA2	1	G***	kibuzzard-63947FA2	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948A6D	1	G***	kibuzzard-63948A6D	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948A7B	1	G***	kibuzzard-63948A7B	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948E0F	1	G***	kibuzzard-63948E0F	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948DA3	1	G***	kibuzzard-63948DA3	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-639484E0	1	G***	kibuzzard-639484E0	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948D75	1	G***	kibuzzard-63948D75	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63947606	1	G***	kibuzzard-63947606	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948664	1	G***	kibuzzard-63948664	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948D90	1	G***	kibuzzard-63948D90	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948DB2	1	G***	kibuzzard-63948DB2	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-63948D82	1	G***	kibuzzard-63948D82	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+Quinienl/LittleBen	panel.kicad_pcb	board	REF**	1	OSHW-Logo2_7.3x6mm_SilkScreen	Symbol:OSHW-Logo2_7.3x6mm_SilkScreen	0	0			not in BOM | not in placement file	bottom									Open Source Hardware Symbol					
+Quinienl/LittleBen	panel.kicad_pcb	board	REF**	1	WEEE-Logo_4.2x6mm_SilkScreen	Symbol:WEEE-Logo_4.2x6mm_SilkScreen	0	0			not in BOM | not in placement file	bottom									Waste Electrical and Electronic Equipment Directive					
+Quinienl/LittleBen	panel.kicad_pcb	board	REF**	1	ESD-Logo_6.6x6mm_SilkScreen	Symbol:ESD-Logo_6.6x6mm_SilkScreen	0	0			not in BOM | not in placement file	bottom									Electrostatic discharge Logo					
+Quinienl/LittleBen	panel.kicad_pcb	board	REF**	1	KiCad-Logo2_5mm_SilkScreen	Symbol:KiCad-Logo2_5mm_SilkScreen	0	0			not in BOM | not in placement file	bottom									KiCad Logo					
+Quinienl/LittleBen	panel.kicad_pcb	board	kibuzzard-639724E7	1	G***	kibuzzard-639724E7	0	0			board only | not in BOM | not in placement file	bottom									Generated with KiBuzzard					

@@ -1,0 +1,80 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U1	PCM9211PT	QFP50P900X900X160-48N	chip	SMD			48	0	yes			top	Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	I2C_CONTROL	HW4-SMD-2.0	HW4-SMD-2.0-90D	unknown	SMD			6	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	Q2, Q5	S8050	SOT23	transistor	SMD			3	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	4	C34, C85, C38, C39	10uF	DISCRETE_C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	FB3	100Mhz@120R	R0805	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	PCM5101	U11	PW20_TEX	unknown	SMD			20	0	yes			top	Texas Instruments	PCM5101APW															no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U2	ESP32­S2­SOLO	ESP32-­S2-­SOLO	chip	SMD			41	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	RST, BOOT	TS24CA	2*4*3.5MM	unknown	SMD			4	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	D13	1N4148WS	SOD323	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U15	H11L1SR2M	SOP-6-2.54MM	chip	SMD			6	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	C106	22uF/16V	0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	9	D14, D8, D9, D10, D1, D2, D3, D4, D5	SS34	DO-214AC	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	D12	SMF05C	SOT363	other	SMD			6	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	SD1		9P-SMD-W/-RING	unknown	SMD			13	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	10	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	NV-PJ3410_STEREO	NV-PJ3410_SOCKET	panel hardware	THT			0	4	yes			bottom																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	I2C_HOST	HW4-SMD-2.0	HW4-SMD-2.0-90D	unknown	SMD			6	0	yes			bottom																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U4	TL074CD	SOIC127P600X175-14N	chip	SMD			14	0	yes			top	Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U6	HX3608	SOT-23-6	chip	SMD			6	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	C29	22pF	C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	L3	3.3µH/±30%/3.4A	CR54	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	4	C30, C32, C53, C54	1uF	C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	3	C31, C56, C18	10uF	C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	1-10VPP	218-4LPSTR	SW_218-4LPSTR	panel hardware	SMD			8	0	yes			top	CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	C6	68nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	C17	4.7nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	21	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C33	100nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R3	150R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	3	R35, R50, R51	470R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R36	220R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R37, R38	22R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	3	R20, R6, R71	13.1K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	32	R21, R8, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13, R14, R31, R32, R33, R75, R76, R77, R78, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89	10K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R7, R5	39.7K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R44	NC	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R45, R46	51R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C9, C10	1nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R25, R26	2.2K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R29, R30	22K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	8	R1, R2, R52, R53, R34, R54, R68, R69	5.1K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R10, R27	30K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	4	R22, R28, R66, R67	51K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C48, C49	2.2uF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C50, C51	2.2nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R4	680R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R18	4.65K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	7	R19, R11, R55, R57, R58, R59, R60	100K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R16	0R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	13	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3, C63, C64	10uF/10V/TAN	SMC_Z	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R24	2R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U8	TS5205	SOT25	chip	SMD			5	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R17	10R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R23	1K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	Q3	DMP4065SQ	SOT23-3	transistor	SMD			3	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	T1	SM77H	SM77H	other	SMD			4	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U5	ADS1015IDGSR	SOP50P490X110-10N	chip	SMD			10	0	yes			top	Texas Instruments								                                                      12-bit, 3.3-kSPS, 4-channel, delta-sigma ADC with PGA, oscillator, VREF, comparator and I2C                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	HOST	DEBUG6	DEBUG*6	unknown	THT			0	6	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U3	GP8413	ESOP-10-EP-150MIL	chip	SMD			11	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	L1	10µH	CR54	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R56	22.2K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C21, C28	2.2uF	C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	MB14F	MB14F	MBF	unknown	SMD			4	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U12	MT2492	SOT23-6	chip	SMD			6	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	C55	22nF	C0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	D6	BZX84C3V3	TO236	other	SMD			3	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C19, C27	22uF	C1206	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R15	10R	R0603	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	4	R61, R62, R63, R64	100R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C57, C58	220pF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R65	75R	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	3	D7, D15, D16	DIODE_PGB-0603MP	DIODE_PGB-0603MP	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C59, C60	100pF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	R73, R74	100	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	2	C65, C66	10nF	DISCRETE_C0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	P1	2X5P-SMT2.542	2*5P-SMT2.54-HORN	panel hardware	SMD			10	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U9	78L05-150	VREG_UA78L05ACPKG4	chip	SMD			3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U10	78L33	VREG_UA78L05ACPKG4	chip	SMD			3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              								no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	U7	SGM2209-ADJ	SOT-25	chip	SMD			5	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	R70	120K	DISCRETE_R0402	other	SMD			2	0	yes			top																	no			
+p912	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1	USB1	TYPE-C-31-M-12	TYPE-C-31-M-12	unknown	SMD			12	4	yes			top																	no			

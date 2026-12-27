@@ -1,0 +1,178 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+gerb-ster/Vulcan-DCO	README.md	BOM	A0		27.5 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A1		55 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A2		110 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A3		220 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A4		440 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A5		880 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A6		1760 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A7		3520 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	README.md	BOM	A8		7040 Hz															CV to Frequencies						
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	PWR_CON	1		1X03															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	IO_CON1, IO_CON2	2		1X04															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	CV, LIN_FM, PULSE_OUT, PWM, SAW_OUT, SINE_OUT, SQR_OUT, SUB_SQR_OUT, TRI_OUT	9		WQP-PJ301M-12_JACK																				
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	R1, R4, R7, R15	4	100k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	COURSE, FINE, LIN_FM_ATTN, PULSE_WIDTH, PWM_ATTN	5	100k lin	EVUF															9 mm Square Rotary Potentiometers					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	R2, R3	2	12k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	R6, R8, R9, R10, R11, R12	6	1k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	R5	1	3.3M	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-ioboard.html	BOM	R13	1	330k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	PWR	1		ML10															HARTING					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	TP1, TP2	2		1X01															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	PWR_CON	1		1X03															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IO_CON1, IO_CON2	2		1X04															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	ICSP	1		2X03															PIN HEADER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	VR1	1		TO92-CLP															VOLTAGE REGULATOR					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C3, C4, C7, C8, C13, C14, C16, C17, C18	9	.1uF	C050-024X044															CAPACITOR, European symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R41	1	1.2k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C2	1	1.5nF	C050-024X044															CAPACITOR, European symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	VREF_SET	1	100k	S64YW															POTENTIOMETER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R5, R15, R16, R17, R21, R30, R34	7	100k .1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R4, R7, R35, R38	4	10k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C11, C12, C19	3	10uf	E2,5-5															POLARIZED CAPACITOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R37	1	12k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R11, R23, R32, R42	4	150k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R40	1	15k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R29	1	18k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	D1, D2	2	1N4148	DO35-7															DIODE					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R3, R9, R10	3	1k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	D3, D4, D5, D6	4	1n4148	DO35-7															DIODE					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C1	1	1nF	C050-025X075															CAPACITOR, European symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R2	1	2.2k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R1, R18, R31	3	200k .1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	Q1	1	20Mhz	QS															CRYSTAL					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	CV_OFFSET	1	20k	S64YW															POTENTIOMETER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R27	1	20k 1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R39	1	22k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C9, C10	2	22pF	C050-024X044															CAPACITOR, European symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R28	1	24k 1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R14	1	27k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R22, R24	2	300k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R8	1	330r	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R13	1	33k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R6	1	33k .1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	T1	1	3904	TO92-EBC															NPN Transistror					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IC6	1	4013N	DIL14															Dual D FLIP FLOP, set/reset					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R36	1	470k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R12, R25	2	47k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	C15	1	47pF	C050-024X044															CAPACITOR, European symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	TRI_SINE_SYM	1	50k	S64YW															POTENTIOMETER					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R33	1	50k .1%	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R19, R26	2	6.8k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	R20	1	68k	0207/7															RESISTOR, American symbol					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IC3	1	7805L	TO92															Positive VOLTAGE REGULATOR					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IC1	1	MCP4921P	DIL8															MCP4921: 12-bit DAC					
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IC4	1	TINY24/44/84-PU	DIL14																				
+gerb-ster/Vulcan-DCO	schematics/BOM/Vulcan-DCO-mainboard.html	BOM	IC2, IC5, IC7	3	TL084P	DIL14															OP AMP					
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	PWR_CON	1		1X03	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	COURSE, FINE, PULSE_WIDTH, LIN_FM_ATTN, PWM_ATTN	5	100k lin	EVUF	0	5	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	R4, R7, R15, R1	4	100k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	R5	1	3.3M	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	R6, R8, R9, R10, R12, R11	6	1k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	CV, PWM, SQR_OUT, SUB_SQR_OUT, SAW_OUT, TRI_OUT, PULSE_OUT, SINE_OUT, LIN_FM	9		WQP-PJ301M-12_JACK	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	R13	1	330k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	R2, R3	2	12k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.brd	board	IO_CON2, IO_CON1	2		1X04	0	4	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	PWR_CON	1		1X03	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	COURSE, FINE, PULSE_WIDTH, LIN_FM_ATTN, PWM_ATTN	5	100k lin	EVUF	0	5																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	R4, R7, R15, R1	4	100k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	R5	1	3.3M	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	R6, R8, R9, R10, R12, R11	6	1k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	CV, PWM, SQR_OUT, SUB_SQR_OUT, SAW_OUT, TRI_OUT, PULSE_OUT, SINE_OUT, LIN_FM	9		WQP-PJ301M-12_JACK	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	R13	1	330k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	FRAME1	1			0	0																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	R2, R3	2	12k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/ioboard/ioboard.sch	schematic	IO_CON2, IO_CON1	2		1X04	0	4																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C1	1	1nF	C050-025X075	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C10, C9	2	22pF	C050-024X044	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C12, C11, C19	3	10uf	E2,5-5	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C13, C14, C3, C4, C7, C8, C16, C17, C18	9	.1uF	C050-024X044	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C2	1	1.5nF	C050-024X044	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	CV_OFFSET	1	20k	S64YW	0	4	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	D1, D2	2	1N4148	DO35-7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IC1	1	MCP4921P	DIL8	0	8	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IC2, IC5, IC7	3	TL084P	DIL14	0	14	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IC3	1	7805L	TO92	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IC4	1	TINY24/44/84-PU	DIL14	0	14	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IC6	1	4013N	DIL14	0	14	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	ICSP	1		2X03	0	6	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	Q1	1	20Mhz	QS	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R1, R18, R31	3	200k .1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R10, R3, R9	3	1k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R11, R23, R32, R42	4	150k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R12, R25	2	47k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R13	1	33k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R14	1	27k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R15, R16, R17, R21, R5, R30, R34	7	100k .1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R19, R26	2	6.8k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R2	1	2.2k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R20	1	68k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R22, R24	2	300k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R27	1	20k 1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R28	1	24k 1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R29	1	18k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R4, R7, R35, R38	4	10k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R6	1	33k .1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R8	1	330r	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	T1	1	3904	TO92-EBC	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	TP1, TP2	2		1X01	0	1	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	VR1	1		TO92-CLP	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	VREF_SET	1	100k	S64YW	0	4	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R33	1	50k .1%	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	D3, D4, D5, D6	4	1n4148	DO35-7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	C15	1	47pF	C050-024X044	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	TRI_SINE_SYM	1	50k	S64YW	0	4	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R36	1	470k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R37	1	12k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R39	1	22k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R40	1	15k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	R41	1	1.2k	0207/7	0	2	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	PWR_CON	1		1X03	0	3	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	IO_CON2, IO_CON1	2		1X04	0	4	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.brd	board	PWR	1		ML10	0	10	yes			top														
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	IC1	1		DIL8	0	8																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R1, R18, R31	3	200k .1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C1	1	1nF	C050-025X075	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	T1	1	3904	TO92-EBC	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R2	1	2.2k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R3, R9, R10	3	1k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R4, R7, R35, R38	4	10k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C2	1	1.5nF	C050-024X044	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R5, R15, R16, R17, R21, R30, R34	7	100k .1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R6	1	33k .1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	IC4, IC2, IC5, IC6, IC7	5		DIL14	0	14																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C3, C4, C7, C8, C13, C14, C16, C17, C18	9	.1uF	C050-024X044	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	Q1	1	20Mhz	QS	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C9, C10	2	22pF	C050-024X044	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	VR1	1		TO92-CLP	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R8	1	330r	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	VREF_SET	1	100k	S64YW	0	4																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	CV_OFFSET	1	20k	S64YW	0	4																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R13	1	33k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R14	1	27k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	D1, D2	2	1N4148	DO35-7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	IC3	1		TO92	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C12, C11, C19	3	10uf	E2,5-5	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	ICSP	1		2X03	0	6																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	FRAME2	1			0	0																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	TP2, TP1	2		1X01	0	1																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R11, R23, R32, R42	4	150k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R12, R25	2	47k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R19, R26	2	6.8k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R20	1	68k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R22, R24	2	300k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R27	1	20k 1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R28	1	24k 1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R29	1	18k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R33	1	50k .1%	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	D3, D4, D5, D6	4	1n4148	DO35-7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	C15	1	47pF	C050-024X044	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	TRI_SINE_SYM	1	50k	S64YW	0	4																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R36	1	470k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R37	1	12k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R39	1	22k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R40	1	15k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	R41	1	1.2k	0207/7	0	2																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	PWR_CON	1		1X03	0	3																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	IO_CON2, IO_CON1	2		1X04	0	4																		
+gerb-ster/Vulcan-DCO	schematics/src/mainboard/mainboard.sch	schematic	PWR	1		ML10	0	10																		

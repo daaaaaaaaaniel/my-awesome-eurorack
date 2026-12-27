@@ -1,0 +1,104 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J2	1	LineIn2	4ms_Jack:EighthInch_Stereo_PJ366ST	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP419GR		Audio 3.5mm Jack, stereo, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J1	1	LineIn1	4ms_Jack:EighthInch_Stereo_PJ366ST	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP419GR		Audio 3.5mm Jack, stereo, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	R17, R13, R15, R11	4	510	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J3	1	In_L	4ms_Jack:EighthInch_PJ398SM	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP518MA		Audio 3.5mm Jack, mono, switched, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J9	1	HeadphoneOut	4ms_Jack:EighthInch_Stereo_PJ366ST	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP419GR		Audio 3.5mm Jack, stereo, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J4	1	In_R	4ms_Jack:EighthInch_PJ398SM	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP518MA		Audio 3.5mm Jack, mono, switched, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	RV1, RV2	2	50kB	4ms_Potentiometer:Potentiometer_Alps_RK09L_Double_Vertical	0	8	yes	THT		top									Potentiometer, vertical, Alps RK09L Double, http://www.alps.com/prod/info/E/HTML/Potentiometer/RotaryPotentiometers/RK09L/RK09L_list.html					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	POT2	1	9mm_Dual_50k_DShaft_DualRow	4ms_Potentiometer:Potentiometer_Alps_RK09L_Double_Vertical	0	8	yes	THT		top	Top-Up						Part Number: 9M2V5BNB-D-15F-B50K-19WE		Potentiometer, vertical, Alps RK09L Double, http://www.alps.com/prod/info/E/HTML/Potentiometer/RotaryPotentiometers/RK09L/RK09L_list.html					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J5	1	Out_L	4ms_Jack:EighthInch_PJ398SM	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP518MA		Audio 3.5mm Jack, mono, switched, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J6	1	Out_R	4ms_Jack:EighthInch_PJ398SM	0	3	yes	THT		top	Wenzhou QingPu Electronics Co						Part Number: WQP-WQP518MA		Audio 3.5mm Jack, mono, switched, PC-pin Vertical					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	J12, J10, J11	3	Socket_02x05_P2.54mm_H5mm_TH	4ms_Connector:Socket_2x05_2.54mm_TH	0	10	yes	THT		bottom	Samtec						Part Number: CES-110-01-G-D		HEADER 2x5 FEMALE PINS 0.100” 180deg Low Profile Height=5.08mm					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R24, R21, R22, R23	4	510	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	D1, D8, D5, D7, D4, D2, D3, D6	8	B5817W	4ms_Diode:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R32, R30, R31, R29	4	10K	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R4, R2, R3, R1	4	1M	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C19, C20, C18, C5, C7, C6, C8, C17	8	4.7u	4ms_Capacitor:C_0805	2	0	yes	SMD		top									C0805					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R35, R34, R33, R36	4	75	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C9, C10	2	10p	4ms_Capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C23, C24	2	22u	4ms_Capacitor:C_0805	2	0	yes	SMD		top									C0805					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	FB2, FB1	2	FerriteBead	Inductor_SMD:L_0603_1608Metric	2	0	yes	SMD		top									Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C4, C1, C3, C2	4	68p	4ms_Capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C28, C27, C25, C26	4	100n	4ms_Capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C13, C11, C12, C14	4	22p	4ms_Capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	C16, C15	2	10u	4ms_Capacitor:C_0805	2	0	yes	SMD		top									C0805					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	U4, U5	2	NE5532	4ms_Package_SOIC:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm	8	0	yes	SMD		top									SOIC, 8 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ada4898-1_4898-2.pdf#page=29), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R19, R20	2	39K	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	D14, D13	2	B5819W	4ms_Diode:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R14, R5, R8, R7, R6, R18, R12, R16	8	10k	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	U1	1	TL072	4ms_Package_SOIC:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm	8	0	yes	SMD		top			C90748						SOIC, 8 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ada4898-1_4898-2.pdf#page=29), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	R9, R10	2	100K	4ms_Resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	U2, U3	2	OPA1642	4ms_Package_SOIC:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm	8	0	yes	SMD		top									SOIC, 8 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ada4898-1_4898-2.pdf#page=29), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	J7	1	Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes	THT	not in BOM | not in placement file	bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	J16, J18	2	L	4ms_Connector:Pins_1x02_2.54mm_TH	0	2	yes	THT	not in BOM | not in placement file	bottom	TAD						Part Number: 1-0201FBV0T		HEADER 1x2 MALE PINS 0.100” 180deg					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	J8	1	Output_Norm	4ms_Connector:Pins_2x03_2.54mm_TH	0	6	yes	THT	not in BOM | not in placement file	bottom	Cixi Langlin						Part Number: LL1009-2A, 2.54MM 2*3PIN HEADER,LENGTH=20MM		Through hole straight socket strip, 2x03, 2.54mm pitch, double rows					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	J13, J14, J15	3	Socket_02x05_P2.54mm_H5mm_TH	4ms_Connector:Socket_2x05_2.54mm_TH	0	10	yes	THT	not in BOM | not in placement file	bottom	Samtec						Part Number: CES-110-01-G-D		HEADER 2x5 FEMALE PINS 0.100” 180deg Low Profile Height=5.08mm					
+VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	J19, J17	2	R	4ms_Connector:Pins_1x02_2.54mm_TH	0	2	yes	THT	not in BOM | not in placement file	bottom	TAD						Part Number: 1-0201FBV0T		HEADER 1x2 MALE PINS 0.100” 180deg					
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J2		LineIn2	EighthInch_Stereo_PJ366ST																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J1		LineIn1	EighthInch_Stereo_PJ366ST																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	R17		510	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	R13		510	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	R15		510	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J3		In_L	EighthInch_PJ398SM																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J9		HeadphoneOut	EighthInch_Stereo_PJ366ST																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	R11		510	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J4		In_R	EighthInch_PJ398SM																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	RV1		50kB	Potentiometer_Alps_RK09L_Double_Vertical																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	POT2		9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	RV2		50kB	Potentiometer_Alps_RK09L_Double_Vertical																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J5		Out_L	EighthInch_PJ398SM																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J6		Out_R	EighthInch_PJ398SM																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J12		Socket_02x05_P2.54mm_H5mm_TH	Socket_2x05_2.54mm_TH																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J10		Socket_02x05_P2.54mm_H5mm_TH	Socket_2x05_2.54mm_TH																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	J11		Socket_02x05_P2.54mm_H5mm_TH	Socket_2x05_2.54mm_TH																				
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	FB1,FB2		FerriteBead	L_0603_1608Metric									C1002											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R33,R34,R35,R36		75	R_0603									C112309											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C25,C26,C27,C28		100n	C_0603									C14663											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C15,C16		10u	C_0805									C15850											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C10,C9		10p	C_0603									C1634											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C11,C12,C13,C14		22p	C_0603									C1653											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C1,C2,C3,C4		68p	C_0603									C1680											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C17,C18,C19,C20,C5,C6,C7,C8		4.7u	C_0805									C1779											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R1,R2,R3,R4		1M	R_0603									C22935											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R19,R20		39K	R_0603									C23153											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R21,R22,R23,R24		510	R_0603									C23193											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R10,R9		100K	R_0603									C25803											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	R12,R14,R16,R18,R29,R30,R31,R32,R5,R6,R7,R8		10k	R_0603									C25804											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	C23,C24		22u	C_0805									C45783											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	U2,U3		OPA1642	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm									C67640											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	U1		TL072	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm									C6961											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	D1,D2,D3,D4,D5,D6,D7,D8		B5817W	D_SOD-123									C7420328											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	U4,U5		NE5532	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm									C7426											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	D13,D14		B5819W	D_SOD-123									C8598											
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J1	1	LineIn1	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J10, J11, J12	3	Socket_02x05_P2.54mm_H5mm_TH	Socket_2x05_2.54mm_TH						bottom														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J2	1	LineIn2	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J3	1	In_L	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J4	1	In_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J5	1	Out_L	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J6	1	Out_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	J9	1	HeadphoneOut	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	POT2	1	9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	R11, R13, R15, R17	4	510	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	RV1, RV2	2	50kB	Potentiometer_Alps_RK09L_Double_Vertical						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C1, C2, C3, C4	4	68p	C_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C10, C9	2	10p	C_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C11, C12, C13, C14	4	22p	C_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C15, C16	2	10u	C_0805						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C17, C18, C19, C20, C5, C6, C7, C8	8	4.7u	C_0805						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C23, C24	2	22u	C_0805						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	C25, C26, C27, C28	4	100n	C_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	D1, D2, D3, D4, D5, D6, D7, D8	8	B5817W	D_SOD-123						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	D13, D14	2	B5819W	D_SOD-123						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	FB1, FB2	2	FerriteBead	L_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R1, R2, R3, R4	4	1M	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R10, R9	2	100K	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R12, R14, R16, R18, R5, R6, R7, R8	8	10k	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R19, R20	2	39K	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R21, R22, R23, R24	4	510	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R29, R30, R31, R32	4	10K	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	R33, R34, R35, R36	4	75	R_0603						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	U1	1	TL072	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	U2, U3	2	OPA1642	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm						top														
+VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	U4, U5	2	NE5532	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm						top														

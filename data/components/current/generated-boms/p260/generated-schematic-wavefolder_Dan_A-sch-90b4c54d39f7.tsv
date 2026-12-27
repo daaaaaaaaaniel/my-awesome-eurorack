@@ -1,0 +1,22 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	U2	TL071		chip	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	U1	TL074		chip	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	4	R8, R9, R15, R14	1k		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	11	R5, R4, R3, R6, R16, R17, R23, R10, R13, R24, R25	10k		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	8	D3, D5, D7, D2, D4, D6, D8, D1	LED		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	2	R2, R1	47k		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	J2	Signal In		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	J1	CV In		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	J3	Signal Out		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	SW1	timbre		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	R7	20k		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	5	Timbre_1, Timbre_2, DRY/WET1, GAIN1, DC-offset1	100k		unknown	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	R19	Vactrol 1 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical	other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	R20	Vactrol 2 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical	other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	2	R11, R12	1K		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	D10	VACTROL 2 LED		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	D11	VACTROL 1 LED		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	2	D9, D12	1N4148		other	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	J4	CV Timebre_2		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	J5	CV Timbre_1		panel hardware	unknown																									no			
+p260	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	1	C1	10uF		other	unknown																									no			

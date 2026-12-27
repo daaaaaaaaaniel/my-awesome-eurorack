@@ -1,0 +1,53 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+attowatt/i2c2midi	README.md	BOM	T36		Teensy 3.6 (with pins or without pins), or Teensy 4.1															BOM						
+attowatt/i2c2midi	README.md	BOM	C1		10 uF capacitor															BOM						
+attowatt/i2c2midi	README.md	BOM	C2		10 uF capacitor															BOM						
+attowatt/i2c2midi	README.md	BOM	D1		LED 3 mm															BOM						
+attowatt/i2c2midi	README.md	BOM	D2		LED 3 mm															BOM						
+attowatt/i2c2midi	README.md	BOM	IC1		LM1117 5V regulator (SOT-223 package)															BOM						
+attowatt/i2c2midi	README.md	BOM	R1		47 Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	R2		47 Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	R3		2.2k Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	R4		2.2k Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	R5		220 Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	R6		220 Ω resistor															BOM						
+attowatt/i2c2midi	README.md	BOM	I2C		2x3 male pin header angled															BOM						
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	C1, C2	2	10 uF	C050-025X075	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	R4, R3	2	2.2k	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	R1, R2	2	47	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	R6, R5	2	220	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	POW	1	EURO_POWER_HEADERLOCK_PADS	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	I2C	1		MA03-2	0	6	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	U$1	1	PINHD-1X10	1X10-BIG	0	10	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	IC1	1	LD117AS50TR	SOT223	4	0	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-A.brd	board	U$3	1	TEENSY_3.6_ALL_PINS	TEENSY_3.6_ALL_PINS	0	53	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-B.brd	board	D1, D2	2		LED3MM	0	2	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-B.brd	board	U1	1	THONKI-STEREO	WQP-PJ366ST_JACK	0	3	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-B.brd	board	X1	1	KUSBVX	KUSBVX	0	6	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board-B.brd	board	U$2	1	PINHD-1X10	1X10-BIG	0	10	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	C1, C2	2	10 uF	C050-025X075	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	D1, D2	2		LED3MM	0	2	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	R4, R3	2	2.2k	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	R1, R2	2	47	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	R6, R5	2	220	10MM_RESISTOR	0	2	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	TRS	1	THONKI-STEREO	WQP-PJ366ST_JACK	0	3	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	POW	1	EURO_POWER_HEADERLOCK_PADS	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	I2C	1		MA03-2	0	6	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	U$1, U$2	2	PINHD-1X10	1X10-BIG	0	10	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	IC1	1	LD117AS50TR	SOT223	4	0	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	U$3	1	TEENSY_3.6_ALL_PINS	TEENSY_3.6_ALL_PINS	0	53	yes			bottom														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.brd	board	USB	1	KUSBVX	KUSBVX	0	6	yes			top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	R4, R3	2	2.2k	10MM_RESISTOR	0	2																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	R1, R2	2	47	10MM_RESISTOR	0	2																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	C1, C2	2	10 uF	C050-025X075	0	2																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	TRS	1		WQP-PJ366ST_JACK	0	3																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	R6, R5	2	220	10MM_RESISTOR	0	2																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	D1, D2	2		LED3MM	0	2																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	POW	1		EURO_PWR_HEADER_LOCK	0	10																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	I2C	1		MA03-2	0	6																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	U$1, U$2	2		1X10-BIG	0	10																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	IC1	1	LD117AS50TR	SOT223	4	0																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	U$3	1		TEENSY_3.6_ALL_PINS	0	53																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/board.sch	schematic	USB	1		KUSBVX	0	6																		
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/panel.brd	board	E$1	1		PANEL_THONK_SOCKET	0	1				top														
+attowatt/i2c2midi	hardware/hardware-MK2/eagle/panel.brd	board	E$2	1		PANEL_4HP	0	0				top														

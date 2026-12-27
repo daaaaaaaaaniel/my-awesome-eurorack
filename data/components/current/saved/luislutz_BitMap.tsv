@@ -1,0 +1,125 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R31, R32, R33, R34, R35, R36, R37, R38, R83, R83, R85, R86, R87, R88, R89, R90	16	1K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R72, R76, R77, R78, R79, R80, R81, R82	8	10K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R39, R40, R41, R42, R43, R44, R45, R46	8	~3.3K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R49, R50, R51. R52, R53, R54, R55, R56	8	~75K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R74	1	470R	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R68	1	680R	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R70, R15, R23, R29, R30, R69, R92, R94	9	1K	THT 1/4W														Resistors THT						the quantity is 9, but there are 8 references
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R63	1	1.8K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R5, R6, R7, R8, R9, R10, R11, R12, R16, R17, R18, R19, R20, R21, R22	15	5.1K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R24, R26, R25, R27, R28, R47, R48, R57, R58, R65, R66, R67, R71, R75, R91, R93	16	10K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R59, R62	2	20K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R73	1	22K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R2, R60, R61	3	47K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R15	1	91K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R1, R3, R95,	3	100K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R4,	1	200k	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R14	1	220K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	R64	1	1M	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C25	16	100n	Ceramic															100nf 50v multilayer monolithic ceramic capacitor 2 54mm vishay html					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C21	1	22n	Film																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C20	1	68n	Film																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C1	1	100n	Film																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C23	1	680n	Film																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	C2, C3, C19, C24	4	10u	Elko																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	D1	1	LED	LED 3mm round																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	D2, D3, D4, D5, D6, D7, D8, D9	8	ADC	LED 3mm round																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	DAC	LED 3mm round																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	D19	1	BAT43																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	D18, D20	2	1N4148																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV3	1	100K	Trim																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV6, RV9, RV12	3	2K	Trim																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV4, RV5, RV14	3	10K	Trim																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV10	1	Shaft	Pot																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV2, RV11, RV8	3	Shaft	Pot																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	RV1, RV7	2	Shaft	Pot																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	Q1, Q3, Q4	3	BC547	TO-92																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	Q2	1	BC557	TO-92																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J1, J2, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18, J19, J20, J21, J22, J23, J24, J25	24	Jack																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J3	1	Boxed																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J32, J33	2	P2.54																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J27, J30	2	Female																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J26, J31	2	Male																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J28	1																						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J29	1	Male																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	S1, S2, S3, S4, S5, S6, S7, S8, S9	9																						
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U1	1	MCP6002	DIP-8																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U2, U3, U4, U5	4	TL074	DIP-14																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U8	1	CD4069	DIP-14																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U6, U7	2	LM324	DIP-14																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U9, U10	2	CD4066	DIP-14																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U11	1	L7805	TO-220-3																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	U12	1	TL431	TO-92																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	IC1	1		DIP-20																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	IC2	1	DAC0830LJ	DIP-20																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	E1	1	IC Socket	DIP-8																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	E2, E3, E4, E5, E6, E7, E8, E9, E10	9	IC Socket	DIP-14																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	EC1, EC2	2	IC Socket	DIP-20																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	K1, K2	2	22mm	6.35mm shaft																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	K1, K2, K3, K4	4	slim	knurled shaft																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	K5, K6, K7, K8, K9, K10, K11, K12, K13	Caps	Switch	9																				
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	W1,W2	2	10 Pin																					
+luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	J34, J35, J36, J37	4	Pin																					
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R31, R32, R33, R34, R35, R36, R37, R38, R83, R83, R85, R86, R87, R88, R89, R90	16	1K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R72, R76, R77, R78, R79, R80, R81, R82	8	10K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R39, R40, R41, R42, R43, R44, R45, R46	8	LED resistors ADC ~3.3K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R49, R50, R51. R52, R53, R54, R55, R56	8	LED resistors DAC ~75K	0603 SMD														Resistors SMD						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R74	1	470R	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R68	1	680R	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R70, R13, R23, R29, R30, R69, R92, R94	8	1K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R63	1	1.8K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R5, R6, R7, R8, R9, R10, R11, R12, R16, R17, R18, R19, R20, R21, R22	15	5.1K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R24, R26, R25, R27, R28, R47, R48, R57, R58, R65, R66, R67, R71, R75, R91, R93	16	10K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R59, R62	2	20K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R73	1	22K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R2, R60, R61	3	47K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R15	1	91K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R1, R3, R95,	3	100K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R4,	1	200k	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R14	1	220K	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	R64	1	1M	THT 1/4W														Resistors THT						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C25	16	100n	Ceramic														Capacitors	100nf 50v multilayer monolithic ceramic capacitor 2 54mm vishay html					
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C21	1	22n	Film														Capacitors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C20	1	68n	Film														Capacitors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C1	1	100n	Film														Capacitors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C23	1	680n	Film														Capacitors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	C2, C3, C19, C24	4	10u	Elko														Capacitors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	D1	1	Clip LED	LED 3mm round														Diodes						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	D2, D3, D4, D5, D6, D7, D8, D9	8	LEDs ADC	LED 3mm round														Diodes						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	LEDs DAC	LED 3mm round														Diodes						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	D19	1	BAT43															Diodes						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	D18, D20	2	1N4148															Diodes						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV3	1	100K	Trim														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV6, RV9, RV12	3	2K	Trim														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV4, RV5, RV14	3	10K	Trim														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV10	1	10K Knurled Shaft	Pot														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV2, RV11, RV8	3	100K Knurled Shaft	Pot														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	RV1, RV7	2	100K Round Shaft	Pot														Variable Resistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	Q1, Q3, Q4	3	BC547	TO-92														Transistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	Q2	1	BC557	TO-92														Transistors						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J1, J2, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18, J19, J20, J21, J22, J23, J24, J25	24	Thonkiconn type Mono Jack															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J3	1	Pin Header 2x5 Male Boxed															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J32, J33	2	Pin Header 2x5 Male P2.54															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J27, J30	2	Pin Header 1x14  Female															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J26, J31	2	Pin Header 1x14 Male															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J28	1	Pin Header 1x31 Female															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J29	1	Pin Header 1x31 Male															Jacks and Connections						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	S1, S2, S3, S4, S5, S6, S7, S8, S9	9	DPDT latching switch 7x7mm															Switches						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U1	1	MCP6002	DIP-8														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U2, U3, U4, U5	4	TL074	DIP-14														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U8	1	CD4069	DIP-14														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U6, U7	2	LM324	DIP-14														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U9, U10	2	CD4066	DIP-14														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U11	1	L7805	TO-220-3														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	U12	1	TL431	TO-92														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	IC1	1	ADC0820CCN	DIP-20														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	IC2	1	DAC0830LJ	DIP-20														Integrated Circuits						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	E1	1	IC Socket	DIP-8														IC - Sockets						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	E2, E3, E4, E5, E6, E7, E8, E9, E10	9	IC Socket	DIP-14														IC - Sockets						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	EC1, EC2	2	IC Socket	DIP-20														IC - Sockets						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	K1, K2	2	Alu Pot Knobs 22mm	6.35mm shaft														External Parts						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	K1, K2, K3, K4	4	Black Pot Knobs slim	knurled shaft														External Parts						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	K5, K6, K7, K8, K9, K10, K11, K12, K13	9	Black  Switch Caps															External Parts						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	W1,W2	2	IDC Ribboncable 10 Pin															External Parts						
+luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	J34, J35, J36, J37	4	IDC Header Female 5x2 Pin															External Parts						

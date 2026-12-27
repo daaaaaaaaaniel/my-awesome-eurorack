@@ -1,0 +1,18 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	24 R1, R2, R3, R7, R8, R9, R13, R14, R15, R19, R20, R21, R25 - R37		1k									CRGP0603F1K0		279-CRGP0603F1K0					0603 1/4w Resistor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	13 R4, R5, R6, R10, R11, R12, R16, R17, R18, R22, R23, R24, R43		100k									CRGP0603F100K		279-CRGP0603F100K					0603 1/4w Resistor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 R44		4k7									CRGP0603F4K7		279-CRGP0603F4K7					0603 1/4w Resistor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	6 C1, C2, C3, C5, C7, C9		100nf									0603B104J250CT		791-0603B104J250CT					0603 50v Capacitor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 C6		330nf											C1608X5R1H334K080AB 810-C1608X5R1H334K					0603 50v Capacitor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 C10		1uf											963-TMK107BLD105KA-T 963-TMK107BLD105KA-T					0603 50v Capacitor 10%					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	24 D2 - D25		1N4001									MMDL770T1G		863-MMDL770T1G					SOD-323					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	2 L1, L2		75R									BLM21BB750SN1D		81-BLM21B750S					0805 Ferrite Bead					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	2 D26, D27		B160-13-F									B160-13-F		621-B160-F					SMA Schottky Diode					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	2 U1, U2		CD40106BM									CD40106BM96		595-CD40106BM96					Hex Inverter					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 U3		78L05									L78L05ABUTR		511-L78L05ABU					5v regulator					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 U4		TL072									TL072CDR		595-TL072CDR					Op amp					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	2 C4, C8		10uf									ECE-A1EKS100		667-ECE-A1EKS100					10uf 25v Electrolytic through hole					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 J13											10-89-7102		538-10-89-7102					2 x 5 header					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	1 U$1																		Teensy 3.2					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	13 J1 - J12											PJ301M-12							1/8" Audio Jack					
+moffenzeefmodular/1800	Hardware/MOF-BADIDEA1800-BOM-v1.0-11.13.19 - Sheet1.pdf	BOM	12 D1, D28 - D38											WP3A8ID		604-WP3A8ID					3mm LED					

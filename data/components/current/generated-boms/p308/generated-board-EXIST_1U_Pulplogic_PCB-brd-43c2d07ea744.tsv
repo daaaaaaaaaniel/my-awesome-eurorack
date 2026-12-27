@@ -1,0 +1,6 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	1	J1		2X8	panel hardware	THT			0	16	yes			bottom																	no			
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	2	R_IN, L_IN	THONKICONNNEW	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	1	POT		DUAL_9MM_SNAP-IN_POT	panel hardware	THT			0	8	yes			top																	no			
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	1	LIFT!		9450-2	unknown	THT			0	6	yes			top																	no			
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_PCB.brd	board	1	J2		1X03	panel hardware	THT			0	3	yes			bottom																	no			

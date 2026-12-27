@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p799	Wave Fold Osc CTRL V2.brd	board	10	1V/O, CV1, CV2, CV3, FOLD1, FOLD2, FOLD3, MIX, SYNC, WAVE		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	8	AMT1, AMT2, AMT3, COR, FIN, OFF1, OFF2, OFF3	100K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	5	C1, C2, R1, C3, C4		0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	IC1	TL082D	SO08	chip	SMD			8	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	JP1		2X5_NOSILK	panel hardware	THT			0	10	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	3	R10, R11, R6	200K	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	5	R12, R13, R14, R15, R16	330R	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	9	R17, R18, R19, R20, R21, R22, R23, R4, R5	100K	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	R2	150K	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	R3	2.7M	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	3	R7, R8, R9	470k	0805	other	SMD			2	0	yes			top																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	S1		M9040P	panel hardware	THT			0	3	yes			bottom																	no			
+p799	Wave Fold Osc CTRL V2.brd	board	1	C5	.001u	0805	other	SMD			2	0	yes			top																	no			

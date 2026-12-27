@@ -1,0 +1,72 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+polykit/vco-1	vco.brd	board	C9	1	1n**	C050-030X075	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C7, C2, C5, C8, C3, C13	6	100n	C050-030X075	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C11	1	10n	C050-030X075	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C10	1	100p	C050-030X075	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C6, C4, C1	3	10µ	E2,5-5	0	2	yes			top														
+polykit/vco-1	vco.brd	board	CV_IN2, CV_IN1, PWM_IN, SAW_OUT, PULSE_OUT	5	22-23-2021	22-23-2021	0	2	yes			top	MOLEX	22-23-2021					OC_FARNELL: 1462926 | OC_NEWARK: 25C3832							
+polykit/vco-1	vco.brd	board	D2, D1, D3	3	1N4148DO35-7	DO35-7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	IC1	1	TL074P	DIL14	0	14	yes			top														
+polykit/vco-1	vco.brd	board	IC2	1	TL072P	DIL08	0	8	yes			top														
+polykit/vco-1	vco.brd	board	OFFSET	1	100k	S64YW	0	4	yes			top														
+polykit/vco-1	vco.brd	board	PW_POT, TUNE_POT, SUB_OUT	3	22-23-2031	22-23-2031	0	3	yes			top	MOLEX	22-23-2031					OC_FARNELL: 1462950 | OC_NEWARK: 30C0862							
+polykit/vco-1	vco.brd	board	Q1	1	BC847BS	SOT363_PHILIPS	6	0	yes			top														
+polykit/vco-1	vco.brd	board	Q2	1	BS170	SOT54E	0	3	yes			top														
+polykit/vco-1	vco.brd	board	R5, R6, R3, R20, R2, R1, R33, R24, R38, R44, R16	11	100k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R14, R17	2	47k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R23	1	1k8	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R22, R26, R28, R34, R35, R36, R37	7	10k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R29, R10, R21, R32	4	4k7	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R15	1	1M	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R31, R30, R39, R42	4	1k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R19	1	180k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R8, R9, R7	3	10	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R18	1	270	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R12	1	2k2	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R27, R25	2	2k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	R11	1	NTC 4k7	P640	0	2	yes			top														
+polykit/vco-1	vco.brd	board	SCALE	1	100	S64YW	0	4	yes			top														
+polykit/vco-1	vco.brd	board	T1, T2, T3	3	2N3904	TO92	0	3	yes			top														
+polykit/vco-1	vco.brd	board	PWR	1		ML16	0	16	yes			top														
+polykit/vco-1	vco.brd	board	R4	1	470k	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	IC3	1	4013N	DIL14	0	14	yes			top														
+polykit/vco-1	vco.brd	board	R13	1	100*	0207/7	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C12	1	1n	C050-024X044	0	2	yes			top														
+polykit/vco-1	vco.brd	board	SAW_0-10V, SYNC_MOD	2		1X01	0	1	yes			top														
+polykit/vco-1	vco.brd	board	C16	1	47p	C050-030X075	0	2	yes			top														
+polykit/vco-1	vco.brd	board	C15, C17, C14	3	22µ	E2,5-5	0	2	yes			top														
+polykit/vco-1	vco.sch	schematic	R15	1	1M	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R12	1	2k2	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R2, R1, R3, R20, R5, R6, R33, R24, R38, R44, R16	11	100k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R11	1	NTC 4k7	P640	0	2																		
+polykit/vco-1	vco.sch	schematic	SCALE	1	100	S64YW	0	4																		
+polykit/vco-1	vco.sch	schematic	R30, R31, R39, R42	4	1k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R22, R26, R28, R34, R35, R36, R37	7	10k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R29, R10, R21, R32	4	4k7	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R19	1	180k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	C2, C5, C7, C8, C3, C13	6	100n	C050-030X075	0	2																		
+polykit/vco-1	vco.sch	schematic	C6, C4, C1	3	10µ	E2,5-5	0	2																		
+polykit/vco-1	vco.sch	schematic	R9, R8, R7	3	10	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	CV_IN2, CV_IN1, PWM_IN, SAW_OUT, PULSE_OUT	5		22-23-2021	0	2					MOLEX	22-23-2021					OC_FARNELL: 1462926 | OC_NEWARK: 25C3832							
+polykit/vco-1	vco.sch	schematic	PW_POT, TUNE_POT, SUB_OUT	3		22-23-2031	0	3					MOLEX	22-23-2031					OC_FARNELL: 1462950 | OC_NEWARK: 30C0862							
+polykit/vco-1	vco.sch	schematic	IC2	1		DIL08	0	8																		
+polykit/vco-1	vco.sch	schematic	Q1	1		SOT363_PHILIPS	6	0																		
+polykit/vco-1	vco.sch	schematic	T1, T2, T3	3		TO92	0	3																		
+polykit/vco-1	vco.sch	schematic	IC1, IC3	2		DIL14	0	14																		
+polykit/vco-1	vco.sch	schematic	OFFSET	1	100k	S64YW	0	4																		
+polykit/vco-1	vco.sch	schematic	R14, R17	2	47k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R23	1	1k8	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	D2, D1, D3	3		DO35-7	0	2																		
+polykit/vco-1	vco.sch	schematic	C9	1	1n**	C050-030X075	0	2																		
+polykit/vco-1	vco.sch	schematic	Q2	1		SOT54E	0	3																		
+polykit/vco-1	vco.sch	schematic	R18	1	270	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R27, R25	2	2k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	C11	1	10n	C050-030X075	0	2																		
+polykit/vco-1	vco.sch	schematic	C10	1	100p	C050-030X075	0	2																		
+polykit/vco-1	vco.sch	schematic	PWR	1		ML16	0	16																		
+polykit/vco-1	vco.sch	schematic	R4	1	470k	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	R13	1	100*	0207/7	0	2																		
+polykit/vco-1	vco.sch	schematic	C12	1	1n	C050-024X044	0	2																		
+polykit/vco-1	vco.sch	schematic	SAW_0-10V, SYNC_MOD	2		1X01	0	1																		
+polykit/vco-1	vco.sch	schematic	C16	1	47p	C050-030X075	0	2																		
+polykit/vco-1	vco.sch	schematic	C15, C17, C14	3	22µ	E2,5-5	0	2																		

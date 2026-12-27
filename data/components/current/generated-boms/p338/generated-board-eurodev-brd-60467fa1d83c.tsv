@@ -1,0 +1,6 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p338	eurodev/eurodev.brd	board	2	C1, C2	10uF	E2,5-6E	other	THT			0	2	yes			top	RUBYCON	35ZLG10MEFC5X7					OC_FARNELL: 1281818										no			
+p338	eurodev/eurodev.brd	board	2	C3, C4	100n	C050-025X075	other	THT			0	2	yes			top	EPCOS	B32529C0104J289					OC_FARNELL: 2797801										no			
+p338	eurodev/eurodev.brd	board	2	D1, D2	1N4001	DO41-10	other	THT			0	2	yes			top	VISHAY	1N4001-E3/54					OC_FARNELL: 2889052										no			
+p338	eurodev/eurodev.brd	board	2	PPTC1, PPTC2	100mA	R-5	unknown	THT			0	2	yes			top	LITTELFUSE	60R010XU					OC_FARNELL: 1822246										no			
+p338	eurodev/eurodev.brd	board	3	SV1, SV2, SV3		MA05-2	panel hardware	THT			0	10	yes			top	AMPHENOL ICC	67997-410HLF					OC_FARNELL: 2751378										no			

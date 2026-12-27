@@ -1,0 +1,742 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	C1	1	4.7uF	CAP20																C0G/NP0 MLCC/ Ceramic / Film (Timing Capacitor)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	C2	1	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	C3	1	470pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	C4	1	100pF	CAP20																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R1	1	14k	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R2-R3	2	4.99k	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R4	1	10K	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R5-R8,R13	5	10k	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R9	1	100R	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R10	1	2K	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R11	1	330R	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R12,R14	2	49.9K	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R15	1	49.9k	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R16	1	100K	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	R17-R18	2	470R	RES40																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	U1	1	4001	DIL14																CMOS CD4001				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	U2-U3	2	DG418	SOIC127P600X175-8																SMT SOIC8 DG418 Switches (DG418LDY recommended)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	U4	1	TL071	DIL08																LED Driver op amp, any single op amp fine here.				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	U5	1	LF347	DIL14																Quad op amp (choose something low offset / low bias / stable / fast				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	Q1-Q3	3	2N3904	TO92																Any TO-92 NPN Transistor (PCB uses EBC pinout)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	D1-D11	11	1N4148	DIODE30																Standard Small Signal Switching Diode (1N4148 or equivalent)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	BP1-BP9	9	100nF	0805																Decoupling / Bypass SMT 0805 Capacitors C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	LED1	1	LED-BIRG	CONN-SIL2																2 Lead single color LED				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD10																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	RV1-RV2	2	1M	CONN-SIL3																Panel Pots (Use Log Type)				
+DrJ3RK/DrJ3RK	BOMs/BasicAngle-3.2-BOM.pdf	BOM	SW1-SW2	2	SW-SPST	CONN-SIL2																SPDT Toggle Switch (NKK or TE/Alco Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	C1	1	1uF	CAP10																X7R Ceramic is fine here.				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	C2	1	22uF	CAP10																X7R or Audio Grade Electrolytic for AC Coupling				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	C3	1	100nF	CAP10																C0G/NP0 MLCC /				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	C4	1	10uF	CAP10																X7R or Audio Grade Electrolytic for AC Coupling				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R1,R19,R21	3	100R	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R2-R9,R14	9	3K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R10,R13,R27	3	10K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R11	1	4.99K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R12,R16-R18,R31	5	100K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R15	1	130K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R20,R28	2	499K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R22,R24-R25	3	10k	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R23	1	6.8K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R26	1	47k	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R29	1	91K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R30	1	5.6K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	R32	1	20K	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U1-U2	2	4041	DIL14																CD4041 Quad Complement				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U3	1	4094	DIL16																CD4094 Shift Register				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U4	1	LM311	DIL08																Comparator				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U5	1	OPA2134PA	DIL08																Choose Low Drift /				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U6	1	4070	DIL14																CD4070 Quad XOR				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U7	1	40106	DIL14																CD40106 Hex Schmitt				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	U8-U9	2	TL071	DIL08																Noise Output				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	Q1,Q3	2	2N3904	TO92																Any standard TO-92 NPN Transistor (EBC Pinout on				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	D1	1	1N4738A	DO41																Zener Diode between 8.2V and 10V.				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	BP1-BP13	13	100nF	0805																Decoupling /				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	CLOCKIN,COMPIN,CVOUT,	6	CONN-SIL1	CONN-																On PCB Solder Pads. (no component needed)				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	FB1-FB2	2	0R	RES30																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	LED1-LED8	8	LED-BIRG	CONN-																2 Lead BiColor LED				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	LFCMP1	1	SW-SPDT	CONN-																SPDT Toggle Switch.				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	PF1-PF2	2	100uF	ELEC-																Power Filtering Electrolytic				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	RN1	1	10k	CONN-																R/2R Resistor Network (CV Output				
+DrJ3RK/DrJ3RK	BOMs/BitStation-REV3.0-BOM.pdf	BOM	THRESH1	1	100K	CONN-																Panel Pot (Linear)				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R1-R4	4	100R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R5,R7,R9,R11	4	2.2K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R6,R8,R10,R12	4	1K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R13	1	10k	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R14	1	10K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	R15	1	100k	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	U1,U4	2	4013	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	U2	1	4001	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	U3,U6	2	40106	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	U5	1	TL074	DIL14																Any comparable Quad Op Amp to TL074				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	Q1	1	2N3904	TO92																				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	D2-D4	3	CONN-SIL1	CONN-SIL1																On PCB Solder Pads.				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	+12,-12,0V,0V-2,CK,IN	6	CONN-SIL1	CONN-SIL1																On PCB Solder Pads.				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	BP1-BP7	7	100nF	0805																				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	LED1-LED4	4	LED-YELLOW	CONN-SIL2																2-Lead Single Color LEDs				
+DrJ3RK/DrJ3RK	BOMs/Divider - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD13																				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	C1-C4	4	10nF	CAP-10N																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	C5-C8	4	4700uF	HE16X25																Large Electrolytic				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	C10-C11, C20-C21	4	100nF	CAP-10N																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	C12,C22	2	150uF	FC8X12																				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R10,R20	2	340R	RES40																1% or Better Resistor (50 PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R11,R21	2	255k	RES40																1% or Better Resistor (50 PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R12	1	2.55K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R13,R23	2	237R	RES40																1% or Better Resistor (50 PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R14,R24	2	1K	RES40																1% or Better Resistor (50 PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	R22	1	2.55k	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	U1	1	LM317T	TO-220V																Low Dropout / LDO Variable Voltage Regulator				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	U2	1	LM337T	TO-220V																Low Dropout / LDO Variable Voltage Regulator				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	D1-D4	4	1N5401	DIODE60																Rectifier Diodes.				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	D11,D21	2	1N4002	DIODE40																Rectifier Diodes.				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	D12,D22	2	LED	LED-T5																Power Indicator LEDs.				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	J1	1	MTA156-9X	MTA156-9X																MTA-156 Friction Lock Power Header.				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	J2	1	MTA156-4	MTA156-4																MTA-156 Friction Lock Power Header.				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	RV1-RV3	3	MOV	V250LA20																MOV (Littlefuse V250LA20AP or Equivalent)				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	T1	1	L01-6384	L01-50VA																				
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	VR10,	2	500R	3362P																Use REAL Bourns 3362P Trim Pots here.				the quantity is 2, but there are 1 references
+DrJ3RK/DrJ3RK	BOMs/Dual Power - Linear Power Supply - 1.2 - BOM.pdf	BOM	VR20																			unreliable, and tolerances are not good)				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	C1,C4-C5,C7, C10-C11	6	100pF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	C2-C3,C6,C8	4	1200pF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	C9	1	10nF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R1,R3,R11-R14, R26-R27	8	100K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R2,R5,R9-R10	4	220R	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R4,R6-R8	4	20K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R15-R16	2	100R	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R17-R22,R24-	8	10K	RES40																				the quantity is 8, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R25																							
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	R23	1	820R	RES40																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	U1	1	J2164	SO16																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	U2-U4	3	OPA2134UA	SO8																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	U5	1	LM4040-5	TO92																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	U6	1	TLE2062	SO8																Dual op amp.				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	BP1-BP10	10	100nF	0805																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	J1	1	SIL-156-04	SIL-156-04																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	OFFSET1-	2	100K	CONN-																Panel Pot				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	OFFSET2			SIL3																				
+DrJ3RK/DrJ3RK	BOMs/Dual-Linear-SSI2164VCA-2.0-BOM.PDF	BOM	PF1-PF2	2	10uF	ELEC-																				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	C1,C4-C5,C7,C10-C11	6	100pF	CAP10																C0G/NP0 or Film 2.5mm Lead				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	C2-C3,C6,C8	4	1200pF	CAP10																C0G/NP0 or Film 2.5mm Lead				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	C9	1	10nF	CAP10																C0G/NP0 or Film 2.5mm Lead				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	C12-C13	2	33pF	CAP10																C0G/NP0 or Film 2.5mm Lead				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R1,R3,R11-R14,R26-R27	8	100K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R2,R5,R9-R10	4	220R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R4,R6-R8	4	20K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R15-R16,R33	3	100R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R17-R22,R24-R25,R28-R32	13	10K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	R23	1	470R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	U1	1	J2164	SO16																SSI2164 Only (do not use Cool or				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	U2-U4,U7	4	OPA2134UA	SO8																Any Good Dual Op Amp (OPA2156,				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	U5	1	LM4040-5	TO92																TO92 LM4040 5V Precision				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	U6	1	TLE2062	SO8																TLE2062 or TLV9352 (stable high				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	+5,-5,0V,CV1A,CV1B,CV2A,CV2B,IN1A,IN1B,	14	CONN-SIL1	CONN-																PCB Header Pads.				the quantity is 14, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	IN2A,IN2B,OUT1-OUT2,SUM			SIL1																				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	BP1-BP12	12	100nF	0805																0805 C0G/NP0 Bypass Capacitors.				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock (Recommend				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	J2	1	CONN-SIL4	CONN-																SIL Header (aux power)				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	OFFSET1-OFFSET2	2	100K	CONN-																Panel Pot				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Caps				
+DrJ3RK/DrJ3RK	BOMs/DualVCA - 2.5 - BOM.pdf	BOM	SUM1	1	100R	CONN-																Panel Pot				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C1-C3,C12-C14	6	10nF	CAP10																C0G/NP0 or Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C4,C16	2	3.9nF	CAP20																Main VCO Rate Timing Capacitors.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C5,C28	2	100nF	CAP20																LFO Rate Timing Capacitors.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C6-C8,C17-C19	6	22pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C9,C15,C20,C24-C27,C29-	9	47pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				the quantity is 9, but there are 7 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C30																							
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C10-C11	2	330nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C21	1	10pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C22	1	1.5nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	C23	1	100pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R1	1	340R	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R2,R12,R15,R18,R29,R40, R50,R53,R56,R67,R91, R93,R102,R117,R119-R120	16	10K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R3-R4,R41-R42	4	499K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R5,R43	2	53.6K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R6,R44	2	267R	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R7,R45	2	4.32K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R8,R46	2	267K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R9,R47	2	27K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R10,R34,R36-R38,R48,R74-	16	100K	RES40																1% Resistor (50PPM Recommended)				the quantity is 16, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R75,R77-R79,R84-R88																							
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R11,R13-R14,R16-R17,R19, R49,R51-R52,R54-R55, R57,R95-R96	14	40.2K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R20-R22,R33,R58-R60, R71,R73,R89,R97,R106, R108	13	100R	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R23,R61	2	3.0K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R24,R62	2	330R	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R25,R63,R98	3	75K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R26,R30,R64,R68,R99, R103	6	2.2K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R27-R28,R65-R66,R100-	6	4.7K	RES40																1% Resistor (50PPM Recommended)				the quantity is 6, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R101																							
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R31-R32,R69-R70,R104-	6	12K	RES40																1% Resistor (50PPM Recommended)				the quantity is 6, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R105																							
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R35	1	51K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R39,R72,R113,R115	4	1M	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R76,R83,R121	3	49.9K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R80-R82	3	47K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R90	1	14K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R92	1	9.1K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R94	1	150K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R107	1	33K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R109-R112	4	100k	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R114,R116	2	2.2M	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	R118	1	20K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U1	1	LM4040-2.5	TO92																LM4040-2.5 (A, B, or C)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U2,U9	2	J2131	SO16																Sound Semiconductor SSI2131 VCO				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U3,U10	2	TL074	SO14																These scale/buffer the waveform outputs, so something a				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U4,U11,U19	3	SSM2212	SO8																Matched NPN Pairs for Sine Shaping.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U5,U12,U14,U20	4	TL071	SO8																Choose op amp for function and preference.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U6	1	7805	TO220																TO220 LM7805 Regulator				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U7	1	7905	P1																TO220 LM7905 Regulator				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U8,U15-U18,U21-U22	7	TL072	SO8																Choose op amp for function and preference.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	U13	1	AD633	SO8																Analog Devices AD633 Four Quadrant Multiplier.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	Q1	1	2N3904	TO92																2N3904 or Equivalent NPN (EBC Pinout on PCB)				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	D1	1	DIODE	DIODE30																Signal Diode / 1N4148 or Equivalent				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	4Q,HS,LF1-LF2,P1-P2,PS,	19	CONN-SIL1	CONN-																These are SIL Pads on the PCB.				the quantity is 19, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	BP1-BP32	32	100nF	0805																Decoupling / Bypass 0805 Capacitors C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	CRS1-CRS2,LFM1-LFM2,	8	100K	CONN-																Panel Pots				the quantity is 8, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	PHASE1,PMLVL1,PWM1-			SIL3																				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	PWM2																							
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	FIN1-FIN2,WCVL1,X1,Y1	5	100k	CONN-																Panel Pots				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	LED1-LED2	2	LED-	CONN-																Two Lead BiColor LED (If Anit-Vandal Illuminated				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Electrolytic Power Filter Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	RATE1-RATE2	2	SW-SPST	CONN-																SPST / SPDT Switch.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	SSNPH1,SSPH1,SW3-	4	SW-SPDT	CONN-																SPDT Phase Modulated Waveform Select Switches.				the quantity is 4, but there are 2 references
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	SW4			SIL3																Recommend NKK SPDT Toggles.				
+DrJ3RK/DrJ3RK	BOMs/Excessively Complex VCO - 1.5 - BOM.pdf	BOM	SW1-SW2	2	SW-ROT-3	CONN-																SP3T Toggles Wired as 3-Way Selector Switch.				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	C1,C4-C5,C7,C10-C11	6	100pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	C2-C3,C6,C8	4	1200pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	C9	1	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	C12-C15	4	22pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R1,R18,R20,R28-R31	7	100K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R2,R14,R21,R23-R25	6	20K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R3,R13,R16,R34-R35,R38-R39,R41-R42	9	10K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R4-R5,R10-R11	4	12K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R6	1	120K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R7,R32-R33	3	100R	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R8	1	300K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R9,R12	2	499K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R15	1	7.5K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R17	1	91K	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R19,R22,R26-R27	4	220R	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	R40	1	340R	RES40																1% Resistor (100PPM / 50PPM				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	U1-U2	2	OPA2132U	SO8																Choose good op amps (OPA2132 /				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	U3	1	J2164	SO16																Sound Semiconductor SSI2164 (SSI				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	U4-U6	3	OPA2134UA	SO8																Choose good op amps (OPA2132 /				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	U7	1	LM4040-5	TO92																5V LM4040 (A, B, or C Type)				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	U8	1	TLE2062	SO8																TLE2062 best here.				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	Q1,Q3	2	2N3906	TO92																Any typical TO-92 PNP (EBC Pinout on				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	Q2,Q4	2	2N3904	TO92																Any typical TO-92 NPN (EBC Pinout on				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	D1-D2	2	1N4733A	DO41																Zener 5.1V				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	+5,+12,-5,-12,0V,DCV,FCV,FOLDEDOUT,	12	CONN-SIL1	CONN-																SIL HEADER ON PCB - No Component				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	FOLDIN,V1OUT,V2OUT,VCA1IN			SIL1																Required				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	BP1-BP14	14	100nF	0805																Decoupling / Bypass SMT 0805				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	DRYINJECT,FOLDLEVEL,SHAPE	3	100K	CONN-																Panel Pots				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads Recommended				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/FOLDY - 1.1 - BOM.pdf	BOM	VCA-DRY	1	SW-SPDT	CONN-																SPDT Toggle Switch (NKK				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	C1	1	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	C2,C6,C10	3	1nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	C3-C4,C7-C8,C11-C12	6	330pF	CAP20																Polypropylene Film HIGHLY RECOMMENDED HERE				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	C5,C9,C13	3	10uF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R1	1	820R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R2-R3	2	10K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R4,R22,R57	3	33K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R5,R9,R23,R27,R42-R53,R58, R63,R80-R81	20	100K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R6,R24,R59	3	110K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R7,R25,R61	3	390R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R8,R26,R62	3	5.6K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R10-R11,R15,R20,R28-R29, R33,R38,R40-R41,R64-R65, R69,R74,R76	15	100k	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R12-R13,R17,R19,R30-R31, R35,R37,R66-R67,R71,R73	12	10k	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R14,R18,R32,R36,R68,R72	6	15k	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R16,R34,R54,R70,R78-R79	6	100R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R21,R39,R75	3	20K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	R55-R56,R77	3	499K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U1	1	LM4040-10	TO92																A, B, or C type ok here.				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U2	1	LF353	DIL08																TLE2062 highly recommended here. (for wide swing for				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U3,U6,U15	3	LM13700	DIL16																DIL LM13700 Dual OTA				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U4-U5,U7-U8,U11-U12,U16-U17	8	TL072	DIL08																U4, U16, and U7 should be good audio op amps				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U9-U10,U18	3	SSM2220	SO8																SSM2220 / LS358 Recommended (LS358 perform very				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	U13-U14,U19	3	TL071	DIL08																Use good audio op amps (OPA134 for example) Low				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	1OTA1,2OTA1,3OTA1	3	2K	3362P																Use REAL Bourns 3362P Trims, not knockoffs.				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	1OTA2,2OTA2,3OTA2	3	2k	3362P																Use REAL Bourns 3362P Trims, not knockoffs.				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	BP1-BP32	32	100nF	0805																Decoupling / Bypass SMT0805 Capacitors C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	FB1-FB2	2	0R	RES30																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	FML1-FML3,INIT1-INIT3,MIX1-	15	100K	CONN-																Panel Pots (Use Linear for all but RES1, RES2, and				the quantity is 15, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	MIX3,RES1-RES3,TUNE1-			SIL3																RES3, use Log for these three)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	TUNE3																							
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	INL1-INL3	3	100k	CONN-																Panel Pots (Use Lin or Log)				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	SCALE1-SCALE3	3	100R	3362P																Use REAL Bourns 3362P Trims, not knockoffs.				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	SW1	1	SW-ROT-3	CONN-																SP3T Toggle Wired as a 3-way selector.				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	TC1-TC3	3	2K	RES30																2K Tempco Resistors (not absolutely required, but help				
+DrJ3RK/DrJ3RK	BOMs/FlexFilter-1.2-BOM.pdf	BOM	ZD1-ZD6	6	1N4733A	DO41																5.1V Zener Diodes				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	C1	1	33nF	CAP20																Polypropylene Film (5mm Lead Spacing) Normal Speed (can be				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	C2	1	100nF	CAP20																Polypropylene Film (5mm Lead Spacing) Slow Speed (can be				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R1	1	200K	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R2	1	97.6K	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R3	1	4.99K	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R4	1	10K	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R5	1	1K	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R6	1	680R	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	R7	1	100R	RES40																1% (50PPM / 100PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	U1	1	TL072	DIL08																Any Dual Op Amp (TL072 / LF353 / etc.)				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	U2	1	TL071	DIL08																Any Single Op Amp (TL071 / etc.)				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	D1-D2	2	1N4148	DIODE30																Standard Small Signal Switching Diodes (1N4148 or equivalent)				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	+12,-12,0V,	4	CONN-	CONN-SIL1																				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	BP1-BP4	4	100nF	0805																SMT 0805 BYPASS/DECOUPLING CAPACITORS (C0G/NP0)				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	HILO	1	SW-SPST	CONN-SIL2																SPST/SPDT Toggle (NKK or TE/Alco recommended)				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	LED1	1	LED-BIRG	CONN-SIL2																2-Lead Bi-Color LED				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD13																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	RATE	1	100K	CONN-SIL3																Panel Pot Linear				
+DrJ3RK/DrJ3RK	BOMs/LFO - 1.1 - BOM.pdf	BOM	SKEW	1	500K	CONN-SIL3																Panel Pot Linear				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C1,C4,C7,C10	4	1nF	CAP20																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C2,C5,C8,C11	4	10uF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C3,C6,C9,C12	4	100nF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C13	1	47pF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C14	1	22pF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	C15-C18	4	22uF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R1,R11,R20,R29	4	150K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R2,R9,R12,R18,R21,R27,R30,R36	8	4.99K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R3,R13,R22,R31	4	390K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R4,R7,R14,R23,R32	5	100R	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R5-R6,R15-R16,R24-R25,R33-R34	8	100k	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R8,R17,R26,R35	4	330K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R10,R19,R28,R37	4	680	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R38-R41	4	22K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R42,R44	2	10K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	R43	1	33K	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	U1-U5	5	TL072	SO8																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	Q1-Q4	4	2N3904	TO92																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	D1-D4	4	DIODE	DIODE30																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	0V,CV1-CV4,SI1-SI4,SO1-SO4	13	CONN-SIL1	CONN-SIL1																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	BP1-BP10	10	100nF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	CVL1-CVL4	4	100k	CONN-SIL3																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	FB01-FB02	2	0R	RES40																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	LDR1-LDR4	4	LDR	CONN-SIL2																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	LED1-LED8	8	LED-YELLOW	LED																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	MO	1		CONN-SIL1																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	OFF1-OFF4	4	100K	CONN-SIL3																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD10																				
+DrJ3RK/DrJ3RK	BOMs/MIX-O-TRON-3.1-BOM.pdf	BOM	SW1-SW4	4	SW-SPST	CONN-SIL2																				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C1-C3,C12-C13	5	10nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C4	1	3.3nF	CAP20																Polypropylene Recommended				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C5	1	100nF	CAP20																Polypropylene Recommended				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C6-C8,C14-C15	5	22pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C9	1	47pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C10-C11	2	330nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C16-C19	4	100nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	C20-C21	2	4.7uF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R1	1	340R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R2,R31,R45	3	10K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R3-R4	2	499K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R5	1	56.3K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R6	1	267R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R7	1	4.32K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R8	1	267K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R9	1	27K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R10,R37,R39-R41,R44	6	100K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R11,R13-R14,R16-R17,R19	6	40K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R12,R15,R18,R25-R26,R33	6	20K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R20-R22,R36	4	100R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R23	1	3.0K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R24	1	330R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R27	1	75K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R28,R32	2	2.2K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R29-R30	2	4.7K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R34-R35	2	12K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R38	1	51K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R42-R43	2	1M	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	R46	1	2.2M	RES40																				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U1	1	LM4040-2.5	TO92																Type A, B, or C				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U2	1	J2131	SO16																SSI2131 SOIC				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U3-U4,U7	3	TL072	SO8																U3 and U4 Recommend OPA2132 /				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U5	1	TL071	SO8																LED Driver Op Amp (Any single op amp will				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U6	1	SSM2212	SO8																LS318 / LS38 / SSM2212				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U8	1	7805	TO220																TO220 (1.5A used to support extra function				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	U9	1	7905	P1																TO220 (1.5A used to support extra function				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	+12V,+2.5V,+5V,-12V,-5V,0V,HSY,LF,	14	CONN-SIL1	CONN-																On PCB Solder Pads.				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	BIAS1	1	5K	CONN-																Bourns 3362P (actual brand name)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	BP1-BP10	10	100nF	0805																Decoupling / Bypass SMT 0805 Capacitors.				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	COARSE,LINFM1,PWM1	3	100K	CONN-																Panel Pots (Linear)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	FB1-FB2	2	1R	RES40																Ferrite Beads Recommended				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	FINE,WCVL1	2	100k	CONN-																Panel Pots (Linear)				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header.				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	LED1	1	LED-	CONN-																2 Lead BiColor LED				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	RATE,UB1-UB3	4	SW-SPST	CONN-																SPST / SPDT Toggle Switch.				
+DrJ3RK/DrJ3RK	BOMs/NeoVCO-Core-Board-2.3 - BOM.pdf	BOM	VO	1	VOCT1	CONN-																On PCB Solder Pads.				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C1,C4,C11	3	1000pF	CAP10																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C2,C5	2	1uF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C3,C6-C7	3	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C8,C17-C18	3	1200pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C9	1	1500pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C10,C14	2	100pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	C12-C13,C15-C16	4	330pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R1,R12,R38-R39,R41-	6	22k	RES30																1% Resistor (100PPM / 50PPM Recommended)				the quantity is 6, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R42																							
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R2,R5,R13,R16,R28-	12	100K	RES30																1% Resistor (100PPM / 50PPM Recommended)				the quantity is 12, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R29,R31-R32,R34-R35, R53,R56																							
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R3-R4,R11,R14-R15,R22	6	1M	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R6,R17	2	91K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R7,R18,R62	3	2.2K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R8,R19,R48,R50-R51	5	100R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R9-R10,R20-R21	4	1K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R23	1	820R	RES30																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R24-R25,R37,R46	4	10K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R26-R27,R52,R55	4	68K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R30,R33,R54,R57	4	110K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R36,R47	2	5.1K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R40	1	6.8K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R43,R58-R59	3	220R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R44	1	180R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R45,R49	2	15K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R60-R61	2	20K	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	R63	1	330R	RES30																1% Resistor (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U1-U2	2	TL074	SO14																TL074 or LF347 fine here.				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U3	1	LM4040-5	TO92																A, B, or C type all fine here.				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U4	1	J2164	SO16																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U5-U7	3	TL072	SO8																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U8	1	OPA2134UA	SO8																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U9,U11	2	TL071	SO8																TL071 fine here.				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	U10	1	TLE2062	SO8																USE TLE2062 (for swing and output current)				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	D1-D8	8	1N4148	DIODE30																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	D9	1	LED-BIRG	CONN-																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	BP1-BP20	20	100nF	0805																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	FB1-FB2	2	0R	RES30																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	LPFDECAY1,	2	1M	CONN-																Panel Pots (Use Log type here)				the quantity is 2, but there are 1 references
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	VCADECAY1			SIL3																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	LPFMIX1,LPFOFFSET1,	4	50K	CONN-																Panel Pots (Use Lin type here)				the quantity is 4, but there are 2 references
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	VCAMX1,VCAOFFSET1			SIL3																				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/NoLightLPG-1.2-BOM.pdf	BOM	SW1	1	SW-SPST	CONN-																				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C1	1	10pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C2	1	1.5nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C3	1	100pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C4-C6,C13	4	47pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C7-C8	2	330nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C9-C10,C14	3	10nF	CAP10																C0G/NP0 or Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C11	1	3.9nF	CAP20																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	C12	1	22pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R1-R2,R4-R6,R11-R15	10	100K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R3,R10,R40	3	49.9K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R7-R9	3	47K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R16,R24,R33,R35	4	100R	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R17	1	14K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R18,R20,R29,R36-R39	7	10K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R19	1	9.1K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R21	1	150K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R22-R23	2	40.2K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R25	1	75K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R26,R30	2	2.2K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R27-R28	2	4.7K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R31-R32	2	12K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	R34	1	3.3K	RES40																1% Resistor (50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	U1,U7,U9	3	TL071	SO8																Choose op amp for function and preference.				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	U2-U5,U8	5	TL072	SO8																Choose op amp for function and preference.				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	U6	1	SSM2212	SO8																Matched NPN Pairs for Sine Shaping.				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	U10	1	7805	TO220																TO220 (1.5A used to support extra function sub PCBs)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	U11	1	7905	P1																TO220 (1.5A used to support extra function sub PCBs)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	Q1	1	2N3904	TO92																2N3904 or Equivalent NPN (EBC Pinout on PCB)				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	D1	1	DIODE	DIODE30																Signal Diode / 1N4148 or Equivalent				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	+5,+12,-5,-12,0V	5	CONN-	CONN-																On PCB Solder Pads.				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	BP1-BP22	22	100nF	0805																Decoupling / Bypass 0805 Capacitors C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	NPI1,P1-P2,PS1,PSM1,	8	CONN-	CONN-																These are SIL Pads on the PCB.				the quantity is 8, but there are 5 references
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	PSW1,PTRIANGLE1,VSI1		SIL1	SIL1																				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Electrolytic Power Filter Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	PHASE1,PMLVL1	2	100K	CONN-																Panel Pots				
+DrJ3RK/DrJ3RK	BOMs/Phase - 1.2 - BOM.pdf	BOM	SSPH1	1	SW-SPDT	CONN-																SPDT Phase Modulated Waveform Select Switches.				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	R1-R14	14	4.99K	RES40																1% 1/4W 50-100PPM Metal Film Resistor				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	R15-R24	10	3.3K	RES40																1% 1/4W 50-100PPM Metal Film Resistor				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	R25-R28	4	100R	RES40																1% 1/4W 50-100PPM Metal Film Resistor				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	U1-U3	3	4093	DIL14																CMOS 4000 Series DIP Package				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	U4	1	40106	DIL14																CMOS 4000 Series DIP Package				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	U5-U7	3	4041	DIL14																CMOS 4000 Series DIP Package				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	U8	1	LF347	DIL14																Quad Op Amp (most are fine, TL074 for				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	Q1-Q7	7	2N3904	TO92																NPN Transistors (2n3904 works well)				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	D1-D7	7	DIODE	DIODE30																Small Signal Switching Diodes (1n4148 or				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	+12,-12,0V,AA,AB,AO,NI,NO,OA,OB,	14	CONN-	CONN-																SIL Pad on PCB.				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	BP1-BP9	9	100nF	0805																0805 SMT C0G/NP0 Bypass/Decoupling				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Axial Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	LED1-LED10	10	LED-BIRG	CONN-																Two Lead Bi-Color LEDs				
+DrJ3RK/DrJ3RK	BOMs/Pretzel - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Electrolytic Power Filtering Capacitors				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	C1	1	330nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	C2	1	10nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	C3,C5-C6	3	100nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	C4	1	4.7uF	CAP10																X7R Ceramic / MLCC / Film (Electrolytic				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R1-R2	2	4.99K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R3-R6,R15-R16	6	220R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R7-R10	4	100R	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R11-R12	2	15K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R13	1	10K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	R14	1	100K	RES40																1/4W 50-100PPM 1% Resistor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U1,U5-U6,U9	4	40106	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U2	1	7805	TO220																TO220 (1.5A used to support extra				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U3	1	4013	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U4	1	4072	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U7	1	4041	DIL14																DIP CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	U8	1	LF347	DIL14																Any Quad Op Amp will work here.				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	D1-D2	2	DIODE	DIODE30																Small Signal Switching Diode (1N4148 or				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	+5,+12,-12,0V,B1IL,B1IM,B1L,B1M,B2IL,B2IM,	16	CONN-	CONN-																On PCB Solder Pads.				the quantity is 16, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	B2L,B2M,NOR1-NOR2,P1I,P2I		SIL1	SIL1																needed)				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	BP1-BP11	11	100nF	0805																0805 SMT C0G/NP0 MLCC				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Axial Ferrite Bead				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	LED1-LED6	6	LED-BIRG	CONN-																2-Lead BiColor LEDs (LED5 and LED6				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Electrolytic Power Filtering Capacitor				
+DrJ3RK/DrJ3RK	BOMs/PulseLatch - 1.3 - BOM.pdf	BOM	SW1-SW2	2	SW-SPST	CONN-																SPST Momentary Pushbutton (arcade				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	C1	1	100nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	C2	1	47pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	C3	1	330nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	C4	1	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	C5	1	4.7uF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R1,R13-R14	3	100K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R2-R5,R7,R9	6	10K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R6	1	10k	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R8	1	100k	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R10-R11	2	20K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	R12	1	100R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	U1,U3	2	4094	SO16																SOIC CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	U2	1	4070	SO14																SOIC CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	U4	1	40106	SO14																SOIC CMOS 4000				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	U5,U7	2	TL071	SO8																SOIC Any since op amp.				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	U6	1	7805	TO220																TO220 +5V 7805 Regulator				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	Q1	1	2N3904	TO92																Any standard TO-92 NPN Transistor (EBC Pinout on board.)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	+5,+12,-5,-12,0V,IN,	7	CONN-	CONN-SIL1																On PCB Solder Pads. (no component needed)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	BP1-BP8	8	100nF	0805																Decoupling / Bypass SMT0805 Capacitors. C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header.				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD13																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/SHIFTY-Register - 1.3 - BOM.pdf	BOM	SW1-SW2	2	SW-ROT-3	CONN-SIL4																PCB Pads for SP3T (wired as 3-way selector) switches.				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	C1	1	100nF	CAP20																Timing Capacitor - Polypropylene / Polystyrene / C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	C2,C4	2	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	C3	1	330nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	C5	1	100nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	C6	1	10uF	CAP10																X7R or Audio Grade Electrolytic for AC Coupling				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R1	1	4.7k	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R2	1	4.7R	RES30																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R3-R4,R7	3	100K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R5	1	100R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R6	1	330R	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R27	1	10K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R28	1	499K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R29	1	91K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R30	1	5.6K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	R32	1	20K	RES40																1% (100PPM / 50PPM Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U1,U7	2	OPA132U	SO8																Low Drift, Low Bias, Low Offset, High Slew (OPA132 or similar.)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U2	1	DG418	SOIC127P600X175-8																DG418LDY Recommended				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U3	1	OPA2132U	SO8																Low Drift, Low Bias, Low Offset, High Slew (OPA2132 or				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U4	1	LM8261M5	SOT95P284X122-5																Specifically to drive capacitive load.				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U5	1	40106	SO14																CD40106 Hex Schmitt inverter				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	U6	1	78L05	TO92																TO-92 Type				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	Q3	1	2N3904	TO92																Any standard TO-92 NPN Transistor (EBC Pinout on board.)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	D1-D2	2	BAT46	DIODE30																Schottky Diodes (most BAT series are fine)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	D3	1	1N4148	DIODE30																Standard Small Signal Diode (1N4148 or Equivalent)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	D4	1	LED-	CONN-SIL2																2 Lead LED				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	D5	1	1N4738A	DO41																Zener Diode between 8.2V and 10V.				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	BP1-BP12	12	100nF	0805																Decoupling / Bypass SMT0805 Capacitors. C0G/NP0 Preferred				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	CLOCK,OUT,	3	CONN-SIL1	CONN-SIL1																On PCB Solder Pads. (no component needed)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	FB1-FB2	2	0R	RES30																Ferrite Beads Recommended				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	NZ	1	CONN-SIL1	CONN-SIL1																On PCB Solder Pads. (no component needed)				
+DrJ3RK/DrJ3RK	BOMs/Sample-AndOr-Hold - 1.4 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD13																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	C1-C2	2	3.3uF	CAP10																MLCC/Ceramic/Film Additional Power Filtering and				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	C3	1	47pF	CAP10																C0G/NP0 MLCC or Film				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	C4	1	22pF	CAP10																C0G/NP0 MLCC or Film				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	R1-R6	6	20K	RES40																1% (50 or 100 PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	R7	1	33K	RES40																1% (50 or 100 PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	R8-R9	2	10K	RES40																1% (50 or 100 PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	R10-R17	8	100R	RES40																1% (50 or 100 PPM) 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	U1-U5	5	OPA2134PA	DIL08																Use Accurate /				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	+12,-12,0V,3.5-1-3.5-4,A1-A6,	29	CONN-SIL1	CONN-																SIL PAD on PCB (To Panel)				the quantity is 29, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	B-1-B-4,I1-I6,IOUT,OUT,Q-1-Q-4			SIL1																				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	BP1-BP10	10	100nF	0805																SMT 0805 C0G/NP0 Bypass/Decoupling Capacitors				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	IN1L,IN2L,IN3L,IN4L,IN5L,IN6L,	8	10K	CONN-																Panel Potentiometers				the quantity is 8, but there are 6 references
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock				
+DrJ3RK/DrJ3RK	BOMs/ScaleAndTranslate - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	C1,C3-C4	3	47pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	C2	1	1uF	CAP10																C0G/NP0 MLCC / Ceramic / Film (Value can be swapped within reason				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	C5	1	100pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	C6-C11	6	22pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R1,R11	2	10K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R2,R8,R10,R12	4	100K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R3,R13	2	330K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R4,R14,R31-R32, R35-R36	6	22K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R5,R15	2	820R	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R6,R16	2	220k	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R7,R9	2	1k	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R17-R20,R22-	9	22k	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				the quantity is 9, but there are 4 references
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R24,R26-R27																							
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R21,R25,R28	3	100R	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R29-R30	2	2K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R33-R34	2	10k	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R37	1	1M	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R38	1	390R	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	R39-OPT,R40-	2	12K	RES40																1% Resistor (Temp Coefficient NOT important for this design.)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	U1,U3	2	TL074	SO14																Standard quad op amp.				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	U2	1	LM13700	SO16																LM13700 Dual OTA				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	U4	1	TL072	SO8																Standard dual op amp.				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	Q1-Q2	2	2N3906	TO92																2N3096 or similar PNP transistor.				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	D1-D6	6	1N4148	DIODE30																Standard Small Signal Diode (1N4148 or Equivalent)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	D7-D8	2	1N4733A	DO41																5.1V Zener Diode				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	D9	1	LED-BIRG	CONN-																Two Lead BiColor LED				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	BP1-BP10	10	100nF	0805																Decoupling / Bypass 0805 Capacitors C0G/NP0 (BP6 is CAP10				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	CVDN,CVUP,IN1-	5	CONN-	CONN-														Through-Hole)		SIL Pad on PCB / No component required.				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	IN2,OUT		SIL1	SIL1														Through-Hole)						
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	DN,UP	2	100k	CONN-														Through-Hole)		Panel Pots (Linear (though Log may be better))				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	DNX,UPX	2	50K	CONN-														Through-Hole)		Panel Pots (Linear)				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	FB1-FB2	2	1R	RES40														Through-Hole)		Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04														Through-Hole)		MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Smooth It - VC Slew - 2.0 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-														Through-Hole)		Electrolytic Power Filtering Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C1	1	18pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C2	1	560pF	CAP20																Polypropylene Film (Filter Cap)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C3-C5	3	6.8nF	CAP20																Polypropylene Film (Filter Cap)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C6	1	10nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C7-C8	2	330pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C9	1	1uF	CAP20																AC Coupling Cap (1uF to 22uF)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	C10	1	33pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R1,R31	2	11.5K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R2	1	68K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R3-R5	3	33K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R6	1	20K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R7-R8	2	200R	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R9	1	13K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R10,R13-R15,R17,R32	6	100K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R11	1	1K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R12	1	160K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R16,R36	2	100R	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R18	1	499K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R19	1	820K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R20,R22-R23,R25,R28, R30	6	10K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R21	1	470R	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R24,R27	2	4.99K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R26,R29	2	47K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R33-R34	2	680R	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	R35	1	18K	RES40																1% 50PPM or 100PPM 1/4W Resistor				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U1	1	J2144	SSOP16																SSI2144 Filter IC (do not use vintage SSM2044)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U2	1	LM13700	SO16																SMT LM13700 Dual OTA				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U3,U6	2	OPA2134UA	SO8																Any Good SMT Dual Op Amp				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U4	1	LM4040-10	TO92																LM4040 5V (A, B, or C version fine.)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U5	1	TLE2062	SO8																This Buffers the Voltage References, and needs to supply				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	U7	1	OPA134UA	SO8																Any Good SMT Single Op Amp				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	Q1-Q2	2	2N3904	TO92																Any typical NPN (EBC pinout on PCB)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	Q3-Q4	2	2N3906	TO92																Any typical PNP (EBC pinout on PCB)				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	D1-D3	3	1N4148	DO35																Standard Small Signal Switching Diode				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	+10,+12,-10,-12,0V,	11	CONN-SIL1	CONN-																				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	BP1-BP12	12	100nF	0805																SMT 0805 C0G/NP0 Bypass / Decoupling				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	FM1-FM2,IN1,RES,	6	100K	CONN-																Panel Potentiometers				the quantity is 6, but there are 3 references
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	TUNE1,VOFFSET			SIL3																				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	INIT	1	100K	PRE-SQ4																				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Power Filtering Electrolytic Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Sreddal-Filter - 1.0 - BOM.pdf	BOM	V/OCT	1	50K	PRE-SQ4																				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	C1-C2,C7-C10	6	22uF	CAP10																X7R Ceramic / Film / Audio Grade				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	C3-C6	4	10pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	C11-C12	2	22pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	R1-R8	8	10k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	R9-R16	8	1k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	R17-R20	4	100K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	R21-R22	2	4.99K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	U1-U2,U7	3	OPA2132U	SO8																Use quality audio op amps.				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	U3-U6	4	BUF634U	SOIC127P600X173-8																Buffer / Driver IC.				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	BP1-BP18	18	100nF	0805																Decoupling / Bypass 0805 Capacitors				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	IN1-IN2,LINELEFT,LINERIGHT,	6	CONN-	CONN-SIL1																SIL Pads on PCB.				the quantity is 6, but there are 2 references
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	INLVL1-INLVL2,PAN1-PAN2	4	10k	CONN-SIL3																Panel Pots - Log for Input Level and Linear				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD13																Electrolytic Power Filtering Capacitors				
+DrJ3RK/DrJ3RK	BOMs/SterereO-Stereo Output Mixer - 1.1 - BOM.pdf	BOM	PHONES-DUAL-1-PHONES-	2	10K	CONN-SIL3																Dual Gang Headphone Level Pot (Log)				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	C1,C4-C5,C7,C14-C15	6	100pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	C2-C3,C6,C8	4	1200pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	C9	1	10nF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	C10-C11	2	22pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	C12-C13	2	33pF	CAP10																C0G/NP0 MLCC/ Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R1,R3,R11-R12,R14-R15,R21-R24,R33	11	100K	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R2,R5,R9-R10	4	220R	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R4,R6-R8	4	20K	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R13,R17-R18,R27-R31,R34-R40	15	10K	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R16,R41-R42	3	470R	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R19-R20,R32	3	100R	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R25-R26	2	100k	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	R13-OPT-MODE	1	680k	RES40																1% Resistor (Temp Coefficient NOTimportant for				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	U1	1	J2164	SO16																SSI2164 (SSI version only.				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	U2-U3,U6-U8	5	OPA2134UA	SO8																Use High Quality Dual Op Amps.				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	U4	1	LM4040-5	TO92																5V Precision Voltage Reference TO-92				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	U5	1	TLE2062	SO8																TLE2062 HIGHLY RECOMMENDED (for voltage				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	+5,+12,-5,-12,0V,CV1-CV2,FD,FIA1-	16	CONN-SIL1	CONN-																SIL Pad on PCB / No component required.				the quantity is 16, but there are 2 references
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	FIA2,MXI1-MXI2,MXOUT,PANIN,VO1-			SIL1																				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	VO2																							
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	BP1-BP16	16	100nF	0805																SMT Decoupling / Bypass 0805 Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	FADE1	1	10K	CONN-																Panel Pots (Linear)				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	FIB1-FIB2	2	CONN-SIL1	CONN-																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	LED1	1	LED-BIRG	CONN-																SIL Pad on PCB / No component required.				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	MXD1-MXD2	2	SW-SPST	CONN-																SPST/SPDT Toggle Switch (Recommend NKK				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	OFFSET1-OFFSET2	2	100K	CONN-																Panel Pots (Linear)				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-																Electrolytic Power Filtering Capacitors				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	SW1	1	SW-DPDT	CONN-																DPDT Toggle Switch (Recommend NKK or				
+DrJ3RK/DrJ3RK	BOMs/Transform - 2.2 - BOM.pdf	BOM	VCADETATCH1	1	SW-DPST	CONN-																DPST/DPDT or Two SPST/SPDT Toggle Switch				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C1	1	68nF	CAP20																Main Timing Capacitor (can be adjusted within reason)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C2,C10	2	10nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C3	1	47pF	CAP20																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C4,C8	2	100pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C5-C7,C9	4	1200pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C11	1	330pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C12	1	1uF	CAP20																Secondary SLOW MODE Timing Capacitor (can also be				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C13	1	470pF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	C14	1	100nF	CAP10																C0G/NP0 MLCC / Ceramic / Film				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R1	1	14k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R2-R3	2	4.99k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R4-R8,R32-R33, R40-R42,R44-R46	13	10K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R9,R47-R48	3	100R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R10,R23	2	49.9K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R11,R17	2	10k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R12-R13	2	4.7R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R14	1	470R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R15,R25	2	150K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R16,R20,R22,R24	4	220R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R18,R27,R29-R30	4	39K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R19,R21	2	390K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R26	1	49.9k	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R28	1	100K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R31	1	680R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R34	1	3.01K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R35	1	330R	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	R43	1	8.06K	RES40																1% Resistor (50PPM / 100PPM)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U1	1	4001	SO14																Any brand CD4001 is fine.				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U2-U3	2	DG418	SOIC127P600X175-8																DG418LDY SOIC8 version widely available, and works				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U4	1	LF347	SO14																Most standard quad op amps are fine here.				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U5	1	J2164	SO16																Sound Semiconductor SSI2164 Quad VCA (SSI version				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U6	1	OPA2134UA	SO8																OPA 2134 / OPA 2132 / LF412 or any decent DC				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U7	1	LM4040-5	TO92																LM4040 5V (A, B, or C version fine.)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U8	1	TLE2062	SO8																This Buffers the Voltage References, and needs to				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U9	1	TL074	SO14																Any standard quad op amp here.				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	U10	1	TLE2061	SO8																TLE2071 / TLE2081 / AD8033 / LF356 / CA3140 Highly				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	Q1-Q5	5	2N3904	TO92																2N3904 or Equivalent NPN (EBC Pinout Used on PCB)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	D1-D14	14	1N4148	DIODE30																Small Signal Diode 1N4148 or Equivalent				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	+5,+12,-5,-12,0V,	14	CONN-SIL1	CONN-SIL1																PCB PADS				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	AD AR SW,OS CY	3	SW-SPST	CONN-SIL2																SPST / SPDT Toggle Switch (NKK Recommended)				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	ALVL,ASCEND,	4	100K	CONN-SIL3																Panel Pots				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	BP1-BP15	15	100nF	0805																Decoupling / Bypass 0805 Capacitors C0G/NP0				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	FB1-FB2	2	0R	RES40																Ferrite Beads				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	J1	1	SIL-156-04	SIL-156-04																MTA-156 Friction Lock Power Header				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	LED1-LED2	2	LED-	CONN-SIL2																Any Single Color LED				
+DrJ3RK/DrJ3RK	BOMs/Voltage Controlled Angle Generator Plus - 3.1 - BOM.pdf	BOM	PF1-PF2	2	10uF	ELEC-RAD10																Electrolytic Power Filtering Capacitors				

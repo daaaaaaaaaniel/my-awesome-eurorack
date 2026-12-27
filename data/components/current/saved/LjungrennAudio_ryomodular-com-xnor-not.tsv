@@ -1,0 +1,65 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	CON1, CON2	2	10x1 pin																Pin strip	Angled 90 deg.				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R1	1	10R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R14, R21, R40, R46, R56	5	249R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R7, R9, R16, R24, R33, R35, R42, R51	8	15k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R10, R13, R26, R27, R36, R39, R52, R53	8	1.2k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R3, R8, R12, R17, R19, R23, R29, R34, R38, R43, R45, R47, R50, R55	14	220k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	R2, R4, R5, R6, R11, R15, R18, R20, R22, R25, R28, R30, R31, R32, R37, R41, R44, R48, R49, R54	20	100k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	C2, C3, C4, C5, C6, C7	6	100nF																Capacitor	X7R 2.5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	C1	1	10uF																Electroly tic	2mm pin pitch, 5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29	27	BC547B																Transistor	NPN				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	Q7, Q21	2	BC557B																Transistor	PNP				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	IN1, IN2, IN3, IN4, IN5, OUT1, OUT2, OUT3, OUT4	9	3.5mm																Jack	J301M-12 /				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	POWER	1	5x2pin boxed																Power header	Boxed header				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	D1	1	1N5818																Diode	Or SB130, power				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	L1, L2, L5, L6, L8	5	green																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_Assembly_Guide.pdf	BOM	L3, L4, L7, L9	4	orange																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	CON1, CON2	2	10x1 pin																Pin strip	Angled 90 deg.				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R1	1	10R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R14, R21, R40, R46, R56	5	249R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R7, R9, R16, R24, R33, R35, R42, R51	8	15k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R10, R13, R26, R27, R36, R39, R52, R53	8	1.2k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R3, R8, R12, R17, R19, R23, R29, R34, R38, R43, R45, R47, R50, R55	14	220k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	R2, R4, R5, R6, R11, R15, R18, R20, R22, R25, R28, R30, R31, R32, R37, R41, R44, R48, R49, R54	20	100k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	C2, C3, C4, C5, C6, C7	6	100nF																Capacitor	X7R 2.5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	C1	1	10uF																Electrolytic	2mm pin pitch, 5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29	27	BC547B																Transistor	NPN				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	Q7, Q21	2	BC557B																Transistor	PNP				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	IN1, IN2, IN3, IN4, IN5, OUT1, OUT2, OUT3, OUT4	9	3.5mm																Jack	J301M-12 /				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	POWER	1	5x2pin boxed																Power header	Boxed header				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	D1	1	1N5818																Diode	Or SB130, power				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	L1, L2, L5, L6, L8	5	green																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/RYO_X(N)OR-NOT_BOM.pdf	BOM	L3, L4, L7, L9	4	orange																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	CON1, CON2	2	10x1 pin																Pin strip	Angled 90 deg.				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R1	1	10R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R14, R21, R40, R46, R56	5	249R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R7, R9, R16, R24, R33, R35, R42, R51	8	15k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R10, R13, R26, R27, R36, R39, R52, R53	8	1.2k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R3, R8, R12, R17, R19, R23, R29, R34, R38, R43, R45, R47, R50, R55	14	220k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	R2, R4, R5, R6, R11, R15, R18, R20, R22, R25, R28, R30, R31, R32, R37, R41, R44, R48, R49, R54	20	100k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	C2, C3, C4, C5, C6, C7	6	100nF																Capacitor	X7R 2.5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	C1	1	10uF																Electrolytic	2mm pin pitch, 5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29	27	BC547B																Transistor	NPN				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	Q7, Q21	2	BC557B																Transistor	PNP				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	IN1, IN2, IN3, IN4, IN5, OUT1, OUT2, OUT3, OUT4	9	3.5mm																Jack	J301M-12 /				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	POWER	1	5x2pin boxed																Power header	Boxed header				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	D1	1	1N5818																Diode	Or SB130, power				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	L1, L2, L5, L6, L8	5	green																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/XNOR 1.0 BOM.pdf	BOM	L3, L4, L7, L9	4	orange																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	CON1, CON2	2	10x1 pin																Pin strip	Angled 90 deg.				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R1	1	10R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R14, R21, R40, R46, R56	5	249R																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R7, R9, R16, R24, R33, R35, R42, R51	8	15k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R10, R13, R26, R27, R36, R39, R52, R53	8	1.2k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R3, R8, R12, R17, R19, R23, R29, R34, R38, R43, R45, R47, R50, R55	14	220k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	R2, R4, R5, R6, R11, R15, R18, R20, R22, R25, R28, R30, R31, R32, R37, R41, R44, R48, R49, R54	20	100k																Resistor					
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	C2, C3, C4, C5, C6, C7	6	100nF																Capacitor	X7R 2.5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	C1	1	10uF																Electroly tic	2mm pin pitch, 5mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29	27	BC547B																Transistor	NPN				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	Q7, Q21	2	BC557B																Transistor	PNP				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	IN1, IN2, IN3, IN4, IN5, OUT1, OUT2, OUT3, OUT4	9	3.5mm																Jack	J301M-12 /				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	POWER	1	5x2pin boxed																Power header	Boxed header				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	D1	1	1N5818																Diode	Or SB130, power				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	L1, L2, L5, L6, L8	5	green																LED	3mm				
+LjungrennAudio/ryomodular-com-xnor-not	docs/X(N)OR/downloads/xnor assembly guide.pdf	BOM	L3, L4, L7, L9	4	orange																LED	3mm				

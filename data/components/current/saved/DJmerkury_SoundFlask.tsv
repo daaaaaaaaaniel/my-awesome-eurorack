@@ -1,0 +1,197 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Incorporated			621-1N5819HW-F					Schottky Diodes & Rectifiers Vr/40V Io/1A T/R					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	IC1, IC2, IC3, IC4	4	TL072	SOIC-8							Texas Instruments			595-TL072CDR					Op Amp					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	IC5	DNP							not fitted															
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	R2, R3, R4, R5, R6, R7, R8, R9, R10, R12, R13, R14, R15, R17, R18, R19, R20, R21, R22, R23	20	100k	0603															Resistor 1%					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	R11, R16, R24	3	1k	0603							Vishay			594-MCT06030C1001FP5					Resistor 1%					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	C2, C3, C4, C5, C6, C7, C8, C9, C10	8	100n	0603							TDK			810-CGA3E2X7R1E104K					Capacitor					the quantity is 8, but there are 9 references
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	C1, C2	2	10u	S-V							Panasonic			667-EEE-1VA100WR					Electrolytic Capacitor (Panasonic B)					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	R1	1	10kB								Alpha								Alpha 9mm Vertical Potentiometer					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM		1																	Davies Knob					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	J1, J2, J3, J4, J5	5	PJ398SM																Thonkiconn Jack (Don't forget nuts)					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	JP1	1	M05X2PTH	M20							Harwin			855-M20-9760546					5x2 2.54 Eurorack Header (No Shroud)					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	PCB	1																	Printed Circuit Board					
+DJmerkury/SoundFlask	Adder/BOM - Adder v1_0.pdf	BOM	Panel	1																	Front Panel					
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	FRAME1	1			0	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	JP1	1	M05X2PTH	OG-HEADER_AVR_ICSP	0	10																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	D1, D2	2	1N5819	DIODE_SOD123	2	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	C1, C2	2	10u	RCL_PANASONIC_B	2	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	R1	1	10kB	POT-ALPS_ALPS_POT_VERTICAL_PS	0	5																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	IC1, IC2, IC3, IC4	4	TL072	GM-ICS_SO08	8	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	J1, J2, J3, J4, J5	5		OG-PJ301_WQP_PJ_301M6	0	3																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	R2, R3, R4, R5, R6, R7, R8, R9, R10, R12, R13, R14, R15, R17, R18, R19, R20, R21, R22, R23	20	100k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	R11	1	10k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	IC5	1	LM4040 10V	TEXAS_DBZ_R-PDSO-G3	3	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	R16, R24	2	1k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Adder/Eagle/Precision Adder.sch	schematic	C3, C4, C5, C6, C7, C8, C9, C10	8	100n	RCL_C0603	2	0																		
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Inc.			621-1N5819HW-F			Part Number: 1N5819HW-7-F		Diode					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	IC1	1	LM4040 2V	SOT-23							Texas Instruments			926-LM4040AIM320NOPB			Part Number: LM4040AIM3-2.0/NOPB		Voltage Ref.		0.1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	IC2	1	OPA2171	SO-8							Texas Instruments			595-OPA2171AID			Part Number: OPA2171AID		Op Amp					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	IC3, IC4	2	OPA4171	SO-14							Texas Instruments			595-OPA4171AIDR			Part Number: OPA4171AIDR		Op Amp					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R15, R16, R17, R31, R32, R33	6	51R	0603							Yageo			603-RC0603FR-0751RL			Part Number: RC0603FR-0751RL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R4, R8, R9, R18	4	1.0k	0603							Yageo			603-RC0603FR-071KL			Part Number: RC0603FR-071KL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R98 PLACE AT C11	1	1.2k	0603							Yageo			603-RC0603FR-101K2L			Part Number: RC0603FR-101K2L		Resistor		1%			the quantity is 1, but there are 2 references
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R1	1	2.2k	0603							Yageo			603-RC0603FR-072K2L			Part Number: RC0603FR-072K2L		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R99 PLACE BETWEEN	1																						
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	IC1 AND C11		39k	0603							Yageo								Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R2, R3, R5, R6, R7, R10, R11, R12, R13, R14, R19, R20	12	100k	0603							Yageo			603-RC0603FR-07100KL			Part Number: RC0603FR-07100KL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	R22, R23	2	1M	0603							Yageo			603-AC0603FR-131ML			Part Number: AC0603FR-131ML		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	C5, C6, C7, C8, C9, C10	6	100nF	0603							AVX			581-06033C104KAT4A			Part Number: 06033C104KAT4A		Capacitor		10%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	C1, C2	3	10uF	S-V							Panasonic			667-EEE-1VA100WR			Part Number: EEE-1VA100WR		Pol. Capacitor		20%			the quantity is 3, but there are 2 references
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	JP1	1	10 Pos. 5X2								Amphenol FCI			649-1012938191001BLF			Part Number: 10129381-910001BLF		Header					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	Thonkiconn								Thonk						Part Number: PJ398SM		Jack					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM	U$1, U$2	2	5 Position	D shaft							Alps			688-SRBV151102			Part Number: SRBV151102		Rotary Switch					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM		2		D shaft							Thonk								Knob	Large Skirted Sifam | Cap Sold Separately				
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM		1									SoundFlask								PCB					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_0.pdf	BOM		1									SoundFlask								Panel					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Inc.			621-1N5819HW-F			Part Number: 1N5819HW-7-F		Diode					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	IC1	1	LM4040 2V	SOT-23							Texas Instruments			926-LM4040AIM320NOPB			Part Number: LM4040AIM3-2.0/NOPB		Voltage Ref.		0.1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	IC2	1	OPA2171	SO-8							Texas Instruments			595-OPA2171AID			Part Number: OPA2171AID		Op Amp					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	IC3, IC4	2	OPA4171	SO-14							Texas Instruments			595-OPA4171AIDR			Part Number: OPA4171AIDR		Op Amp					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R15, R16, R17, R31*,	6																						the quantity is 6, but there are 4 references
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R4, R8, R9, R18	4	1.0k	0603							Yageo			603-RC0603FR-071KL			Part Number: RC0603FR-071KL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R21	1	1.2k	0603							Yageo			603-RC0603FR-101K2L			Part Number: RC0603FR-101K2L		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R1	1	2.2k	0603							Yageo			603-RC0603FR-072K2L			Part Number: RC0603FR-072K2L		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R24	1	39k	0603							Yageo			603-RC0603FR-0739KL			Part Number: RC0603FR-0739KL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R2, R3, R5, R6, R7, R10, R11, R12, R13, R14, R19, R20	12	100k	0603							Yageo			603-RC0603FR-07100KL			Part Number: RC0603FR-07100KL		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	R22, R23	2	1M	0603							Yageo			603-AC0603FR-131ML			Part Number: AC0603FR-131ML		Resistor		1%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	C5, C6, C7, C8, C9, C10	6	100nF	0603							AVX			581-06033C104KAT4A			Part Number: 06033C104KAT4A		Capacitor		10%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	C1, C2, C11	3	10uF	S-V							Panasonic			667-EEE-1VA100WR			Part Number: EEE-1VA100WR		Pol. Capacitor		20%			
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	JP1	1	10 Pos. 5X2								Amphenol FCI			649-1012938191001BLF			Part Number: 10129381-910001BLF		Header					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	Thonkiconn								Thonk						Part Number: PJ398SM		Jack	Don't Forget Nuts				
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM	U$1, U$2	2	5 Position	D shaft							Alps			688-SRBV151102			Part Number: SRBV151102		Rotary Switch					
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM		2		D shaft							Thonk						Part Number: 3PS - Large Pointer		Knob	(D Shaft) - Rogan PT				
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM		1									SoundFlask								PCB	synthCube				
+DJmerkury/SoundFlask	Bunsen/BOM - Bunsen - Rev 1_1.pdf	BOM		1									SoundFlask								Panel	synthCube				
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	C1	1	10uF	RCL_E5-5	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	C2	1	10nF	RCL_C050-055X075	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	C3	1	22uF	RCL_E5-5	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	IC1	1	LM555N	DIL08	0	8	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	IC2	1	4026N	DIL16	0	16	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	J1	1		2X8	0	16	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	JP1	1	OG-HEADER_M05X2PTH	OG-HEADER_AVR_ICSP	0	10	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	LED1	1	S4301B	S4301B	0	10	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	R1	1	39k	RESISTOR_0309/10	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	R2	1	220k	RESISTOR_0309/10	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	R3	1	10k	RESISTOR_0309/10	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	R4	1	100k	RESISTOR_0309/10	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.brd	board	G1	1	AB9V	AB9V	0	2	yes			top														
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	FRAME1	1			0	0																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	IC1	1		DIL08	0	8																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	IC2	1		DIL16	0	16																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	LED1	1		S4301B	0	10																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	JP1	1		OG-HEADER_AVR_ICSP	0	10																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	J1	1		2X8	0	16																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	R1	1	39k	RESISTOR_0309/10	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	R2	1	220k	RESISTOR_0309/10	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	C1	1	10uF	RCL_E5-5	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	C2	1	10nF	RCL_C050-055X075	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	R3	1	10k	RESISTOR_0309/10	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	R4	1	100k	RESISTOR_0309/10	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	C3	1	22uF	RCL_E5-5	0	2																		
+DJmerkury/SoundFlask	CableTester/Eagle/Cable Tester.sch	schematic	G1	1		AB9V	0	2																		
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Inc.			621-1N5819HW-F			Part Number: 1N5819HW-7-F		Diode					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	IC1	1	LM4040 2V	SOT-23							Texas Instruments			926-LM4040AIM320NOPB			Part Number: LM4040AIM3-2.0/NOPB		Voltage Ref.		0.1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	IC2, IC3, IC4	3	OPA4171	SO-14							Texas Instruments			595-OPA4171AIDR			Part Number: OPA4171AIDR		Op Amp					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R16, R17, R30, R33	4	51R	0603							Yageo			603-RC0603FR-0751RL			Part Number: RC0603FR-0751RL		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R21	1	820R	0603							Yageo			603-RC0603FR-10820RL			Part Number: RC0603FR-10820RL		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R4, R8, R9, R18	4	1.0k	0603							Yageo			603-RC0603FR-071KL			Part Number: RC0603FR-071KL		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R1	1	2.2k	0603							Yageo			603-RC0603FR-072K2L			Part Number: RC0603FR-072K2L		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R24	1	39k	0603							Yageo			603-RC0603FR-0739KL			Part Number: RC0603FR-0739KL		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R2, R3, R5, R6, R7, R10, R11, R12, R13, R14, R15, R19, R20, R25, R26, R27, R28, R29	18	100k	0603							Yageo			603-RC0603FR-07100KL			Part Number: RC0603FR-07100KL		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	R22, R23	2	1M	0603							Yageo			603-AC0603FR-131ML			Part Number: AC0603FR-131ML		Resistor		1%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	C5, C6, C7, C8, C9, C10	6	100nF	0603							AVX			581-06033C104KAT4A			Part Number: 06033C104KAT4A		Capacitor		10%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	C1, C2, C11	3	10uF	S-V							Panasonic			667-EEE-1VA100WR			Part Number: EEE-1VA100WR		Pol. Capacitor		20%			
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	U$3	1	500R	3296							Bourns			652-3296W-1-501RLF			Part Number: 3296W-1-501RLF		Trimpot					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	JP1	1	10 Pos. 5X2								Amphenol FCI			649-1012938191001BLF			Part Number: 10129381-910001BLF		Header					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	J1, J2, J3, J4, J5, J7	6	Thonkiconn											synthCube WQP518MA			Part Number: PJ398SM		Jack					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM	U$1, U$2	2	5 Position	D shaft							Alps			688-SRBV151102			Part Number: SRBV151102		Rotary Switch					
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM		2		D shaft													Part Number: 3PS - Large Pointer		Knob	(D Shaft) - Rogan PT				
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM		1									SoundFlask								PCB	synthCube				
+DJmerkury/SoundFlask	Crucible/BOM - Crucible - Rev 1_0.pdf	BOM		1									SoundFlask								Panel	synthCube				
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	D9, D10	2	1N5819	SOD-123							Diodes Incorporated			621-1N5819HW-F					Schottky Diodes & Rectifiers Vr/40V Io/1A T/R					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	D1, D2, D3, D4, D5, D6, D7, D8	8	1N4148	SOD-123							Diodes Incorporated								Diode					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	IC1, IC2, IC3	3	TL074	SO-14							ST Microelectronics			511-TL074CDT					Op Amp					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	R1, R2, R5, R6, R14, R15, R18, R19, R27, R28, R29, R30, R31, R34, R35, R36, R37, R38	18	100k	0603							Vishay			71-CRCW0603100KFKEAC					Resistor 1%					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	R9, R10, R13, R22, R23, R26, R33, R39	8	1k	0603															Resistor 1%					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	R3, R7, R11, R12, R16, R20, R24, R25	8	56K	0603															Resistor 1%					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	C1, C2, C3, C4, C5, C6	6	100n	0603							TDK			810-CGA3E2X7R1E104K					Capacitor					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	C7, C8	2	10u	S-V							Panasonic			667-EEE-1VA100WR					Electrolytic Capacitor (Panasonic B)					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	R4, R8, R17, R21	4	100kB																Tall Vertical Trimmer Pot					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10	PJ398SM																Thonkiconn Jack (Don't forget nuts)					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	JP1	1	M05X2PTH	M20							Harwin			855-M20-9760546					5x2 2.54 Eurorack Header (No Shroud)					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	PCB	1																	Printed Circuit Board					
+DJmerkury/SoundFlask	DualRectify/BOM - Dual Rectify v1_0.pdf	BOM	Panel	1																	Front Panel					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Inc.			621-1N5819HW-F			Part Number: 1N5819HW-7-F		Diode					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	IC1, IC2, IC3	3	OPA4171	TSSOP							Texas Instruments			595-OPA4171AIPW			Part Number: OPA4171AIPW		Op Amp					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	LED1, LED2, LED3	3	WP937EGW	Bi-color							Kingbright			604-WP937EGW			Part Number: WP937EGW		LED					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	R2, R3, R4, R7, R8, R9, R12, R13, R14	9	51R	0603							Yageo			603-RC0603FR-0751RL			Part Number: RC0603FR-0751RL		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	R5, R10, R15	3	1.0k	0603							Yageo			603-RC0603FR-071KL			Part Number: RC0603FR-071KL		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	R1, R6, R11	3	10M	0603							Yageo			603-RC0603FR-1010ML			Part Number: RC0603FR-1010ML		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	C1, C2	2	10uF	S-V							Panasonic			667-EEE-1VA100WR			Part Number: EEE-1VA100WR		Pol. Capacitor		20%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	C3, C4, C5, C6, C7, C8	6	100nF	0603							AVX			581-06033C104KAT4A			Part Number: 06033C104KAT4A		Capacitor		10%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	JP1	1	10 Pos. 5X2								Amphenol FCI			649-1012938191001BLF			Part Number: 10129381-910001BLF		Header					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	Thonkiconn								Thonk						Part Number: PJ398SM		Jack					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM		1									SoundFlask								PCB					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_0.pdf	BOM		1									SoundFlask								Panel					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	D1, D2	2	1N5819	SOD-123							Diodes Inc.			621-1N5819HW-F			Part Number: 1N5819HW-7-F		Diode					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	IC1, IC2, IC3	3	OPA4171	TSSOP							Texas Instruments			595-OPA4171AIPW			Part Number: OPA4171AIPW		Op Amp					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	LED1, LED2, LED3	3	WP937EGW	Bi-color							Kingbright			604-WP937EGW			Part Number: WP937EGW		LED					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	R2, R3, R4, R7, R8, R9, R12, R13, R14	9	51R	0603							Yageo			603-RC0603FR-0751RL			Part Number: RC0603FR-0751RL		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	R5, R10, R15	3	1.0k	0603							Yageo			603-RC0603FR-071KL			Part Number: RC0603FR-071KL		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	R1, R6, R11	3	10M	0603							Yageo			603-RC0603FR-1010ML			Part Number: RC0603FR-1010ML		Resistor		1%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	C1, C2	2	10uF	S-V							Panasonic			667-EEE-1VA100WR			Part Number: EEE-1VA100WR		Pol. Capacitor		20%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	C3, C4, C5, C6, C7, C8	6	100nF	0603							AVX			581-06033C104KAT4A			Part Number: 06033C104KAT4A		Capacitor		10%			
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	JP1	1	10 Pos. 5X2								Amphenol FCI			649-1012938191001BLF			Part Number: 10129381-910001BLF		Header					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	Thonkiconn								Thonk						Part Number: PJ398SM		Jack					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM		1									SoundFlask								PCB					
+DJmerkury/SoundFlask	Pipet/BOM - Pipet - Rev 1_1.pdf	BOM		1									SoundFlask								Panel					
+DJmerkury/SoundFlask	PowerBus/BOM - PowerBus v1_2.pdf	BOM	R1	1	560	Through Hole															Carbon Film Resistors					
+DJmerkury/SoundFlask	PowerBus/BOM - PowerBus v1_2.pdf	BOM	R2, R3	2	2.2k	Through Hole															Carbon Film Resistors					
+DJmerkury/SoundFlask	PowerBus/BOM - PowerBus v1_2.pdf	BOM	LED1, LED2, LED3	3		3mm															Standard LEDs					
+DJmerkury/SoundFlask	PowerBus/BOM - PowerBus v1_2.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10		2x8							Amphenol FCI			649-54102-T08-08					Headers & Wire Housings BERG 0.100					
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	FRAME1	1			0	0																		
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	+5V, +12V, GND, -12V, +5V_2, +12V_2, GND_2, -12V_2	8		F061.200	0	2																		
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	LED1, LED2, LED3	3		LED_3MM	0	2																		
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	R1	1	560	AXIAL-0.3	0	2																		
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	R2, R3	2	2.2k	AXIAL-0.3	0	2																		
+DJmerkury/SoundFlask	PowerBus/Eagle/PowerBus v1_2.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10		2X8	0	16																		
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	D1, D2, D3, D4	4	1N4002	DO-41							Diodes Incorporated			621-1N4002-T					Ring Diodes					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	D5, D6	2	1N5819	SOD-123							Diodes Incorporated			621-1N5819HW-F					Schottky Diodes & Rectifiers Vr/40V Io/1A T/R					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	IC1, IC2	2	TL074	SO-14							ST Microelectronics			511-TL074CDT					Op Amp					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	16 R5, R6, R7, R8, R9, R10, R11, R12, R13,																							
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	R14, R15, R16, R17, R18, R19, R20		100k	0603							Vishay			71-CRCW0603100KFKEAC					Resistor 1%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	R21	1	1k	0603							Yageo								Resistor 5%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	R1, R2	2	47k	0603							KOA			660-RK73B1JTTD473J					Resistor 5%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	C3, C4, C5, C6	4	100n	0603							TDK			810-CGA3E2X7R1E104K					Capacitor					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	C1, C2	2	10u	S-V							Panasonic			667-EEE-1VA100WR					Electrolytic Capacitor (Panasonic B)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	R3, R4	2	100kB																9mm Vertical Alpha Pot					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	J1, J2, J3	3	PJ398SM																Thonkiconn Jack (Don't forget nuts)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	JP1	1	M05X2PTH	M20							Harwin			855-M20-9760546					5x2 2.54 Eurorack Header (No Shroud)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_0.pdf	BOM	PCB	1																	Printed Circuit Board					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	D1, D2, D3, D4	4	1N4002	DO-41							Diodes Incorporated			621-1N4002-T					Ring Diodes					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	D5, D6	2	1N5819	SOD-123							Diodes Incorporated			621-1N5819HW-F					Schottky Diodes & Rectifiers Vr/40V Io/1A T/R					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	IC1, IC2	2	TL074	SO-14							ST Microelectronics			511-TL074CDT					Op Amp					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20	16	100k	0603							Vishay			71-CRCW0603100KFKEAC					Resistor 1%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	R21	1	1k	0603							Yageo								Resistor 5%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	R1, R2	2	47k	0603							KOA			660-RK73B1JTTD473J					Resistor 5%					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	C3, C4, C5, C6	4	100n	0603							TDK			810-CGA3E2X7R1E104K					Capacitor					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	C1, C2	2	10u	S-V							Panasonic			667-EEE-1VA100WR					Electrolytic Capacitor (Panasonic B)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	R3, R4	2	100kB																9mm Vertical Alpha Pot (or Tall Trimmer Pot)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM		2																	Knobs	I prefer the micro knobs.				
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	J1, J2, J3	3	PJ398SM																Thonkiconn Jack (Don't forget nuts)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	JP1	1	M05X2PTH	M20							Harwin			855-M20-9760546					5x2 2.54 Eurorack Header (No Shroud)					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	PCB	1																	Printed Circuit Board					
+DJmerkury/SoundFlask	Ring/BOM - Ring v1_1.pdf	BOM	Panel	1																	Front Panel					
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	FRAME1	1			0	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	R1, R2	2	50k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	J1, J2, J3	3		OG-PJ301_WQP_PJ_301M8	0	3																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	IC1, IC2	2		SO14	14	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	R3, R4	2	100k	POT-ALPS_ALPS_POT_VERTICAL_PS2	0	5																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20	16	100k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	D1, D2, D3, D4	4	1A/50V/1.1V	DIODE-1N4001	0	2																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	R21	1	1k	RESISTOR_R0603	2	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	JP1	1	M05X2PTH	OG-HEADER_AVR_ICSP	0	10																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	D5, D6	2		DIODE_SOD123	2	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	C1, C2	2		RCL_PANASONIC_B	2	0																		
+DJmerkury/SoundFlask	Ring/Eagle/Ring v1_0.sch	schematic	C3, C4, C5, C6	4		RCL_C0603	2	0																		

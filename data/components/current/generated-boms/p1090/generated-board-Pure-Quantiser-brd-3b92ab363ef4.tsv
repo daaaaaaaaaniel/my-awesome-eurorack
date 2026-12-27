@@ -1,0 +1,32 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	12	1, 10, 11, 12, 2, 3, 4, 5, 6, 7, 8, 9	PB6149L-5	PB6149L	panel hardware	THT			0	6	yes			bottom																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	2	C1, C2	22p	C0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	9	C10, C11, C12, C13, C14, C15, C3, C7, C8	100nF	C0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	3	C26, C4, C5	10uF	153CLV-0505	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	C6	47p	C0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	C9	10nF	C0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	2	D1, D2	STTH102A	SMADIODE	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	12	D10, D11, D12, D13, D14, D3, D4, D5, D6, D7, D8, D9	1N914	DO-41	other	THT			0	2	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	3	TRIG_OUT, CV_IN, CV_OUT	PJ301M-12	PJ301M-12	panel hardware	THT			0	3	yes			bottom																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	GLIDE	100k	POTENTIOMETER_9MM	panel hardware	THT			0	5	yes			bottom																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	ISP1	HEADER2X3-6	AVRISP	panel hardware	THT			0	6	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	JP1	HEADER2X5SHD	2X5-SHROUDED	panel hardware	THT			0	10	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	JP2	HEADER1X2PTH	1X02	panel hardware	THT			0	2	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	LED1	5mm	LED5MM	panel hardware	THT			0	2	yes			bottom																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	Q1	20MHz	HC49UP	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	R1	200R	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	4	R10, R11, R14, R9	100k	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	2	R12, R13	49k9	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	6	R15, R16, R17, R18, R2, R3	10k	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	3	R19, R20, R21	100R	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	R4	0R	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	R5	1k5	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	2	R6, R7	1M	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	R8	1k	R0805	other	SMD			2	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	TR1	10k	TRIMMER_TH	panel hardware	THT			0	3	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC6	MCP4921	SOIC8	chip	SMD			8	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC5	MCP3202	SOIC--8	chip	SMD			8	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC4	ATMEGA328P	TQFP32-08	chip	SMD			32	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC1	BA178M05FP	TO252	transistor	SMD			3	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC2	TL072	SO08	chip	SMD			8	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		
+p1090	pureModular/pureQuantiser/Pure Quantiser.brd	board	1	IC3	TL074	SO14	chip	SMD			14	0	yes			top																	no	pureModular/pureQuantiser/Pure Quantiser Panel.brd		

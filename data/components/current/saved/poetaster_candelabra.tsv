@@ -1,0 +1,13 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	100Ω Resistor					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		2																	1kΩ Resistor					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	Ceramic Capacitor					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		5																	Diode					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		5																	Electrolytic Capacitor					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	Generic shrouded header - 10 pins					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		3																	NPN-Transistor					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		4															part number: PJ-301M		PJ-301M					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		3																	RGB LED (slow rotating)					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	Rotary Potentiometer (Small)					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	SPST Switch					
+poetaster/candelabra	candelabra_bom_csv.csv	BOM		1																	VTL5C1					

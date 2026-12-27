@@ -1,0 +1,374 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	D8		CJ431	SOT23									C3113											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	C5,C6,C7,C8,C11,C12,C13,C16,C18,C19,C20,C22,C28		100nf50V0603	0603CAP									C14663											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	U2,U10		MCP6002	SOIC-8/150mil									C444396											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	U4		STM32G431KBU3	QFN50P500X500X60-33N									C1341901											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R1,R3,R7,R13,R14,R16		100k1%0603	0603RES									C25803											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	J1		EUROPWR-10p	10P_euro_power									C492422											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	C14		100p0603	0603CAP									C14858											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	C3,C15,C21		10uF1206	CAP_1206									C13585											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	U15		AMS1117-3.3	SOT223-4									C6186											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	J8		2PHDR	HDR-1x2T/2.54/5x2									C234182											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R17		100k0.1%0603	0603RES									C335088											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R5,R6,R18,R19,R23,R27		1k1%0603	0603RES									C21190											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R20,R26		60.4k1%0603	0603RES									C844800											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R4,R24		33k1%0603	0603RES									C269485											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	U3		TL072	SOIC-8/150mil									C5157710											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	Q1		MMBT3904	SOT23									C7420353											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	C10,C17,C23		1n0603	0603CAP									C1588											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R8,R21,R25,R43,R44		10k1%0603	0603RES									C3152123											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	D1,D2,D10,D11		1N4148WS	SOD-323									C2128											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R15		33k0.1%0603	0603RES									C705768											
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	J2, J4, J5, J6, J7		WQP-WQP518MA	WQP-WQP518MA																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R9, R10		RV9012NO-PA25B7.0 Tall Trimmer 10k	VerticalPot																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	R11, R12		PTA2043-2015DPB103	20mmSlider																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCBOM.csv	BOM	D5		VAOL-3LAE2	3mm LED 																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCXY.csv	placement file	C3, C5, C6, C7, C8, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C28, D1, D2, D8, D10, D11, J1, J3, J8, Q1, R1, R3, R4, R5, R6, R7, R8, R13, R14, R15, R16, R17, R18, R19, R20, R21, R23, R24, R25, R26, R27, R43, R44, U2, U3, U4, U10, U15	57								Bottom														
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/2OPFM_REV5_JLCXY.csv	placement file	D5, J2, J4, J5, J6, J7, R9, R10, R11, R12	10								Top														
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	C3, C15, C21		10uF 1206	CAP_1206																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	C5, C6, C7, C8, C11, C12, C13, C16, C18, C19, C20, C22, C28		100nf 50V 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	C10, C17, C23		1n 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	C14		100p 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	D1, D2, D10, D11		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	D5		VAOL-3MAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	D8		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	J1		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	J2, J4, J5, J6, J7		WQP-PJ398SM	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	J3		C37208	HDR-1x6T/2.54/15x2																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	J8		2PHDR	HDR-1x2T/2.54/5x2																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	Q1		MMBT3904	SOT23																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R1, R3, R7, R13, R14, R16		100k 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R4, R24		33k 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R5, R6, R18, R19, R23, R27		1k 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R8, R21, R25, R43, R44		10k 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R9		RV9012NO-PA25B7.0	EVUF																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R10		RV9012NO-PA25B7.0	EVUF																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R11		PTA2043-2015DPB103	PTA2043																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R12		PTA2043-2015DPB103	PTA2043																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R15		33k 0.1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R17		100k 0.1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	R20, R26		60.4k 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	U2, U10		MCP6002	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	U3		TL072	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	U4		STM32G431KBU3	QFN50P500X500X60-33N																				
+supersynthesis/eurorack	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_REV5_JLCBOM.csv	BOM	U15		AMS1117-3.3	SOT223-4																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	C1, C2, C3, C4, C6, C7, C9, C11, C12, C13, C15, C16, C18, C19		100nF, 0603, 50V	0603 CAP																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	C5, C8, C21		10uF, 1206	CAP_1206																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	C10		510pF, 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	C14		100pF, 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	C17		1nF, 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	D1		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	D2, D6, D7		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	D3, D5		VAOL-3MAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	J3		C37208	HDR-1x6T/2.54/15x2																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	J4, J5, J6		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R1, R2, R3, R8, R25		10kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R4, R5, R10, R11, R13, R14, R16		100kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R6, R19		2kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R7, R9, R12		1kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R15, R24		33kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R17		200kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	R20, R26		52kΩ,0603,1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U1, U3, U6		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U2		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U4		STM32G431KBU3	QFN50P500X500X60-33N																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U5		CD4051	SOIC-16/150mil																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U10		MCP6002	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	U15		AMS1117-3.3	SOT223-4																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	VR1		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCBOM.csv	BOM	VR2, VR3, VR4, VR5, VR6		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C21, D1, D2, D6, D7, J3, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R19, R20, R24, R25, R26, U1, U2, U3, U4, U5, U6, U10, U15	55								Bottom														
+supersynthesis/eurorack	Production Modules/CHORUS/jlcpcb/chorus_REV1_JLCXY.csv	placement file	D3, D5, J4, J5, J6, VR1, VR2, VR3, VR4, VR5, VR6	11								Top														
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	C1, C4		1n	0603 CAP																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	C2		47n	0603 CAP																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	C3, C6, C7, C9, C10, C11, C12, C13, C14, C15, C16, C17		100n	0603 CAP																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	C5, C8		10uF	CAP_1206																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	D1, D3, D4, D6, D7		1N4148W	SOD-323																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	D5		LTL2R3KRD-EM	LEDT5																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	D2		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	D8		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	J1		CV	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	J2		OUT	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	J3		TRIG	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	J4		EOC	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	Q1, Q4		2N7002T	SOT-523																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	Q2, Q6, Q7, Q8		MMBT3904	SOT23																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	Q3, Q5		MMBT3906	SOT23																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R1		360kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R2, R3, R7, R8, R11, R13, R20, R21, R22, R23, R24, R26, R29, R30, R31, R32, R34, R41		100kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R4, R6, R14		30kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R5, R15, R17, R25, R33, R38, R40		1kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R9, R12		47kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R10		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R16		1.8kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R18		2.2MEG	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R19, R36, R39, R43, R44		10kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R27, R28, R35		220Ω,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	R37, R42		3kΩ,0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	SW1		TL1105DF250Q	6mm button																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	U1, U5, U6, U7		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	U2		10P_TH_2.54	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	U3		LM13700	SOIC-16/150mil																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	U4		CD4013	SOIC-14/150mil																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	VR1		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCBOM.csv	BOM	VR2		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, D1, D3, D4, D6, D7, D8, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, R1, R2, R3, R4, R5, R6, R7, R8, R9, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, U1, U2, U3, U4, U5, U6, U7	81								Bottom														
+supersynthesis/eurorack	Production Modules/EG/jlcpcb/EG_REV1_JLCXY.csv	placement file	D2, D5, J1, J2, J3, J4, R10, SW1, VR1, VR2	10								Top														
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	C1, C5		10uF 50v	CAP_1206																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	C2, C3, C6, C7, C9, C10, C11, C12, C14, C15, C17, C18, C19, C20		100nF 50v	0603 CAP																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	C4		10uF 50v	0603 CAP																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	C8		*RST* DNP	0603 CAP					not fitted															
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	C13, C16		1n 50v	0603 CAP																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	D1, D2, D3		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	D4, D5, D6		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	J1		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	J2		M20-9990646	HDR-1x6T/2.54/15x2																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	J3, J4, J5, J6		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	Q1		MMBT3904	SOT23																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R1		10k 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R2, R7, R12, R17		1k 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R3, R5, R6, R10, R11, R15, R16		100k 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R4, R8, R14		3.3k 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R9		P0915N-EC15BR10K	EVUF																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	R13		P0915N-EC15BR10K	EVUF																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	S1, S2, S3		D6R10F1LFS	9mm button																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	U1		AMS1117-3.3	SOT223-4																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	U2		STM32F334K8	QFP-32/9x9x0.8																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCBOM.csv	BOM	U3, U4, U5		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, D1, D2, D3, J1, J2, Q1, R1, R2, R3, R4, R5, R6, R7, R8, R10, R11, R12, R14, R15, R16, R17, U1, U2, U3, U4, U5	46								Bottom														
+supersynthesis/eurorack	Production Modules/PHRSR/jlcpcb/PHRSR_2021_V7_JLCXY.csv	placement file	D4, D5, D6, J3, J4, J5, J6, R9, R13, S1, S2, S3	12								Top														
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	C1, C2, C3		10uF 1206	CAP_1206																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	C4, C5, C6, C7, C8, C11, C12, C13, C14, C15, C16, C17		100nF 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	C9		100pF 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	C10		220pF 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	D1, D3, D4		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	D2		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	D5		VAOL-3MAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	J1		10P_TH_2.54	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	J2, J3		WQP-WQP518MA	WQP-WQP518MA																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	J4		SWD	HDR-1x6T/2.54/15x2																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R1, R2, R5, R7, R15		10kΩ 0603 1% 	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R3, R4		2kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R6, R8		62kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R9		1kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R10		150kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R11, R14		100kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R12		200kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	R13		33kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	U1		AMS1117-3.3	SOT223-4																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	U2, U3		TL072	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	U4		MCP6002	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	U5		CD4051BM96	SOIC-16/150mil																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	U6		STM32G431KBU3	QFN50P500X500X60-33N																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	VR1		PTA1543-2015CPB103	PTA1543_NARROW																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	VR2		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	VR3		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	VR4		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCBOM.csv	BOM	VR5		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, D1, D2, D3, D4, J1, J4, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, U1, U2, U3, U4, U5, U6	44								Bottom														
+supersynthesis/eurorack	Production Modules/ROOM/jlcpcb/room_REV1_JLCXY.csv	placement file	D5, J2, J3, VR1, VR2, VR3, VR4, VR5	8								Top														
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	C1, C2, C4, C6_1, C6_2, C6_3, C6_4, C7_1, C7_2, C7_3, C7_4		100nf 50v	0603 CAP																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	C3, C5		10uF 50v	CAP_1206																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	D1, D3, D5_1, D5_2, D5_3, D5_4, D6_1, D6_2, D6_3, D6_4, D7_1, D7_2, D7_3, D7_4		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	D2		LM4040 5V	SOT23																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	D4_1, D4_2, D4_3, D4_4		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	J1, J3, J4_1, J4_2, J4_3, J4_4		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	J2		EUROPWR-10p	IDC2X5M																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R1, R5		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R7, R8, R9, R10, R11, R12, R13, R14, R16_1, R16_2, R16_3, R16_4, R17_1, R17_2, R17_3, R17_4, R19_1, R19_2, R19_3, R19_4, R22_1, R22_2, R22_3, R22_4, R23_1, R23_2, R23_3, R23_4, R24_1, R24_2, R24_3, R24_4		100kΩ 0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R2, R4, R6		86.6kΩ 0603																					
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R3		6.8kΩ 0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R15_1, R15_2, R15_3, R15_4		2kΩ 0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R18_1, R18_2, R18_3, R18_4, R21_1, R21_2, R21_3, R21_4		20kΩ 0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	R20_1, R20_2, R20_3, R20_4		220Ω 0603	RES_0603																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	U1		TL072CD	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCBOM.csv	BOM	U2_1, U2_2, U2_3, U2_4		TL074PW	TSSOP-14																				
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6_1, C6_2, C6_3, C6_4, C7_1, C7_2, C7_3, C7_4, D1, D2, D3, D5_1, D5_2, D5_3, D5_4, D6_1, D6_2, D6_3, D6_4, D7_1, D7_2, D7_3, D7_4, J2, R2, R3, R4, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15_1, R15_2, R15_3, R15_4, R16_1, R16_2, R16_3, R16_4, R17_1, R17_2, R17_3, R17_4, R18_1, R18_2, R18_3, R18_4, R19_1, R19_2, R19_3, R19_4, R20_1, R20_2, R20_3, R20_4, R21_1, R21_2, R21_3, R21_4, R22_1, R22_2, R22_3, R22_4, R23_1, R23_2, R23_3, R23_4, R24_1, R24_2, R24_3, R24_4, U1, U2_1, U2_2, U2_3, U2_4	86								Bottom														
+supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCXY.csv	placement file	D4_1, D4_2, D4_3, D4_4, J1, J3, J4_1, J4_2, J4_3, J4_4, R1, R5	12								Top														
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	C1, C2		10uF 50v 0603	CAP_1206																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	C3, C4, C5, C6, C7, C8, C9, C10, C11, C12		100nF 50v 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	C13, C14, C15, C16		10pF 50v 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	C17, C18, C19, C20		220pF 50v 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	C21, C22, C23, C24		560pF 50v 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	D1, D4, D5, D6, D7, D8, D9, D10		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	D2		LM4040-10V	SOT23																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	D3		5819W	SOD-123																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	D11, D12		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	D13, D14, D15, D16		BZT52C4V7	SOD-123																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	J1		M20-9980545	IDC2X5M																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R1		150Ω 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R2, R5		30kΩ 0603 0.1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R3, R4, R6, R7, R16, R17, R18, R19, R22, R23, R24, R25, R38, R39		100kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R43, R50		51kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R8, R9, R10, R11, R12, R13, R14, R15, R46, R53		1kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R20, R21, R26, R27		30kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R28, R29, R30, R31		510Ω 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R32, R33		1M 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R34, R35, R42, R44, R49, R51		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R36, R37		10kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R40, R47		1kΩ 0603 0.1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R41, R48		150kΩ 0603 0.1%	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	R45, R52		75kΩ 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	U2		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	U3		V2164	SOIC-16/150mil																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCBOM.csv	BOM	U1, U4, U5		TL074PW	TSSOP-14																				
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D13, D14, D15, D16, J1, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R36, R37, R38, R39, R40, R41, R43, R45, R46, R47, R48, R50, R52, R53, U1, U2, U3, U4, U5	91								Bottom														
+supersynthesis/eurorack	Production Modules/SVFs/jlcpcb/SVFs_2164_2021_REV3_JLCXY.csv	placement file	D11, D12, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, R34, R35, R42, R44, R49, R51	20								Top														
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	C1, C3		10uF	CAP_1206																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	C5, C6, C9, C10, C11, C12		100nF	0603 CAP																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	D1		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	D2, D3, D4, D6		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	D5		VAOL-3MAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	J1, J2, J3, J4		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	J5		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	OTA1		LM13700	SOIC-16/150mil																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	Q1		MMBT3906	SOT23																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	R1, R3, R6, R10, R12, R14, R16		100k	0603 RES																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	R8, R15, R17		1k	0603 RES																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	R4, R7, R9, R11		10k	0603 RES																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	R18, R2		1.5k	0603 RES																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	R5, R13		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	U2, U6		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	U5		PTA2043-2015DPB103	PTA2043																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCBOM.csv	BOM	U7		PTA2043-2015DPB103	PTA2043																				
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCXY.csv	placement file	C1, C3, C5, C6, C9, C10, C11, C12, D1, D2, D3, D4, D6, J5, OTA1, Q1, R1, R2, R3, R4, R6, R7, R8, R9, R10, R11, R12, R14, R15, R16, R17, R18, U2, U6	34								Bottom														
+supersynthesis/eurorack	Production Modules/TVCA/jlcpcb/TVCA_REV3_JLCXY.csv	placement file	D5, J1, J2, J3, J4, R5, R13, U5, U7	9								Top														
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV1_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C10_1, C10_2, C11_1, C11_2, C12_1, C12_2, C13_1, C13_2, C14_1, C14_2, C15_1, C15_2, C16_1, C16_2, C17_1, C17_2, C18_1, C18_2, C19_1, C19_2, C20_1, C20_2, C7_1, C7_2, C8_1, C8_2, C9_1, C9_2, D1, D2, D3, D4, D11_1, D11_2, D12_1, D12_2, D5_1, D5_2, D7_1, D7_2, D8_1, D8_2, D9_1, D9_2, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15_1, R15_2, R16_1, R16_2, R17_1, R17_2, R18_1, R18_2, R19_1, R19_2, R20_1, R20_2, R21_1, R21_2, R22_1, R22_2, R23_1, R23_2, R24_1, R24_2, R25_1, R25_2, R26_1, R26_2, R27_1, R27_2, R28_1, R28_2, R30_1, R30_2, R31_1, R31_2, R32_1, R32_2, R33_1, R33_2, R34_1, R34_2, R35_1, R35_2, R36_1, R36_2, R37_1, R37_2, R38_1, R38_2, R39_1, R39_2, R40_1, R40_2, R41_1, R41_2, R42_1, R42_2, R43_1, R43_2, R44_1, R44_2, R46_1, R46_2, U1, U2, U3, U5_1, U5_2, U6_1, U6_2, U8_1, U8_2	133								Bottom														
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV1_JLCXY.csv	placement file	D10_1, D10_2, D6_1, D6_2, J1_1, J1_2, J2_1, J2_2, J3_1, J3_2, J4_1, J4_2, J5_1, J5_2, J6_1, J6_2, R29_1, R29_2, R45_1, R45_2, U4_1, U4_2, U7_1, U7_2	24								Top														
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	C1, C2		10uF 1206	CAP_1206																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	C3, C4, C5, C6, C7_1, C7_2, C8_1, C8_2, C10_1, C10_2, C11_1, C11_2, C15_1, C15_2, C16_1, C16_2		100nF 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	C9_1, C9_2, C13_1, C13_2, C17_1, C17_2, C19_1, C19_2		100p 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	C12_1, C12_2, C14_1, C14_2, C18_1, C18_2, C20_1, C20_2		560p 0603	0603 CAP																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	D1, D4, D7_1, D7_2, D8_1, D8_2, D11_1, D11_2, D12_1, D12_2		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	D5_1, D5_2, D9_1, D9_2		DNP	SOD-323					not fitted															
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	D2		CJ431	SOT23																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	D3		1N5819WS	SOD-323																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	D6_1, D6_2, D10_1, D10_2		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	J1_1, J1_2, J4_1, J4_2		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	J2_1, J2_2, J5_1, J5_2		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	J3_1, J3_2, J6_1, J6_2		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R2, R3, R6, R7, R8, R10, R12, R13, R15_1, R15_2, R16_1, R16_2, R17_1, R17_2, R22_1, R22_2, R23_1, R23_2, R27_1, R27_2, R30_1, R30_2, R31_1, R31_2, R32_1, R32_2, R33_1, R33_2, R38_1, R38_2, R39_1, R39_2, R43_1, R43_2, R46_1, R46_2		100kΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R4, R5		10kΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R9, R11, R14, R24_1, R24_2, R25_1, R25_2, R40_1, R40_2, R41_1, R41_2		30kΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R18_1, R18_2, R28_1, R28_2, R34_1, R34_2, R44_1, R44_2		510Ω 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R1, R19_1, R19_2, R26_1, R26_2, R35_1, R35_2, R42_1, R42_2		1kΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R20_1, R20_2, R36_1, R36_2		10MΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R21_1, R21_2, R37_1, R37_2		5.1kΩ 1% 0603	0603 RES																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	R29_1, R29_2, R45_1, R45_2		RV9012NO-PA25B7.0 Tall Trimmer 10k	9MM_POT																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	U1		TL072D	SOIC-8/150mil																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	U2		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	U3, U6_1, U6_2, U8_1, U8_2		TL074PW	TSSOP-14																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	U4_1, U4_2, U7_1, U7_2		PTA2043-2015DPB103	PTA2043																				
+supersynthesis/eurorack	Production Modules/VCAs/jlcpcb/VCAS_2022_REV2_JLCBOM.csv	BOM	U5_1, U5_2		V2164	SOIC-16/150mil																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	C1, C3		10uF	CAP_1206																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	C2, C4, C5, C6, C7, C8, C9, C10, C12, C13, C14, C15		100nF	0603 CAP																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	C11, C16		560pF	0603 CAP																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	D1, D2, D4, D5, D7, D8		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	D3		CJ431	SOT23																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	D6, D9		VAOL-3LAE2	LEDT1																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J1		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J2		B2B-ZR	B2B-ZR(LF)(SN)																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J3		B2B-ZR	B2B-ZR(LF)(SN)																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J4, J5, J6, J7, J8, J9		WQP-WQP518MA	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J5, J8		WQP-PJ301M-12	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	J6, J9		WQP-PJ301M-12	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	OTA1		LM13700	SOIC-16/150mil																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	Q1, Q2		MMBT3906	SOT23																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R1, R15, R20, R34, R39		1k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R2, R3, R8, R29		10k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R4, R23, R12, R32		P0915N-EC15BR100K	P09x5N																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R5, R6, R7, R9, R10, R11, R13, R24, R25, R26, R27, R28, R30, R33		100k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R14, R19, R31, R38		13k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R16, R35		8.2k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R17, R36		RV9012NO-PA25B7.0 Tall Trimmer 10k	EVUF																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R18, R37		51k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	R21, R22, R40, R41		1.5k	0603 RES																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	U1, U3		LM321	SOT23-5																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCBOM.csv	BOM	U2, U4		TL074PW	TSSOP-14																				
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCXY.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, D1, D2, D3, D4, D5, D7, D8, J1, J2, J3, OTA1, Q1, Q2, R1, R2, R3, R5, R6, R7, R8, R9, R10, R11, R13, R14, R15, R16, R18, R19, R20, R21, R22, R24, R25, R26, R27, R28, R29, R30, R31, R33, R34, R35, R37, R38, R39, R40, R41, U1, U2, U3, U4	68								Bottom														
+supersynthesis/eurorack	Unreleased/OTAVCAs/OTAVCAs_REV2_JLCXY.csv	placement file	D6, D9, J4, J5, J6, J7, J8, J9, R4, R12, R17, R23, R32, R36	14								Top														
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	C1, C2, C7, C8, C10, C11, C16, C17, C18	9	100nF	0603 CAP															0603C*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	C3	1	10u	0603 CAP															0603C*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	C5, C6	2	220p	0603 CAP															0603C*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	C12, C13	2	10p	0603 CAP															0603C*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	C14, C15	2	10uF	CAP_1206															1206C*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	D1, D8	2		SOT23															CJ431					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	D2, D3, D5, D6, D7, D9	6		SOD-323															1N4148WS					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	D4	1		LEDT1															LEDT1					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	IC1	1		SOIC-16/150mil															SMT_LM13700					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J1	1	PING	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J2	1	CV	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J3	1	HI	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J4	1	BAND	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J5	1	INPUT	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	J6	1	LOW	Thonkiconn Jack															Thonkiconn					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	Q1, Q3	2		SOT23															MMBT3904					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	Q2	1		SOT23															MMBT3906					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R1	1	VCF_KHZ	P09x5N															P09x5N					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R2, R4	2	75k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R3	1	VCF_CV_AMT	P09x5N															P09x5N					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R5, R6, R11, R16, R17, R20, R21, R32, R33, R36, R37	11	100k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R7, R9	2	2k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R8	1	200k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R10, R13, R19, R27, R42	5	1k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R12	1	1MEG	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R14	1	0R	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R15, R18	2	8.2k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R22, R23, R24, R25	4	220R	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R26	1	VCF_RES	P09x5N															P09x5N					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R28, R29, R30, R43, R44	5	10k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	R34, R35	2	47k	0603 RES															0603R*					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	U1	1	10P_TH_2.54	10P_euro_power															EUROPWR-10p					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	U2	1		SOIC-8/150mil															TL072					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	U5	1		TSSOP-14															TL074PW					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	Z1, Z2	2	5.1V	SOD-323															MM3Z5V1ST1G					
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	C1, C2, C7, C8, C10, C11, C16, C17, C18		100nF 0603	0603 CAP																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	C3		10uf 0603	0603 CAP																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	C5, C6		220pf 0603	0603 CAP																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	C12, C13		10pf 0603	0603 CAP																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	C14, C15		10uF 1206	CAP_1206																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	D1, D8		CJ431	SOT23																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	D2, D3, D5, D6, D7, D9		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	D4		LEDT1	LEDT1																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	IC1		SMT_LM13700	SOIC-16/150mil																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	Q1, Q3		MMBT3904	SOT23																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	Q2		MMBT3906	SOT23																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R2, R4		75kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R5, R6, R11, R16, R17, R20, R21, R32, R33, R36, R37		100kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R7, R9		2kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R8		200kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R10, R13, R19, R27, R42		1kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R12		1MEG 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R14		0R 0603	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R15, R18		8.2kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R22, R23, R24, R25		220R 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R28, R29, R30, R43, R44		10kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	R34, R35		47kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	U1		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	U2		TL072	SOIC-8/150mil																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	U5		TL074PW	TSSOP-14																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	Z1, Z2		MM3Z5V1ST1G	SOD-323																				
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCXY.csv	placement file	C1, C2, C3, C5, C6, C7, C8, C10, C11, C12, C13, C14, C15, C16, C17, C18, D1, D2, D3, D5, D6, D7, D8, D9, IC1, Q1, Q2, Q3, R2, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R27, R28, R29, R30, R32, R33, R34, R35, R36, R37, R42, R43, R44, U1, U2, U5, Z1, Z2	69								Bottom														
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCXY.csv	placement file	D4, J1, J2, J3, J4, J5, J6, R1, R3, R26	10								Top														
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_XY.csv	placement file	C1, C2, C3, C5, C6, C7, C8, C10, C11, C12, C13, C14, C15, C16, C17, C18, D1, D2, D3, D5, D6, D7, D8, D9, IC1, Q1, Q2, Q3, R2, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R27, R28, R29, R30, R32, R33, R34, R35, R36, R37, R42, R43, R44, U1, U2, U5, Z1, Z2	69								Bottom														
+supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_XY.csv	placement file	D4, J1, J2, J3, J4, J5, J6, R1, R3, R26	10								Top														
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	C2_1, C2_2, C2_3		C241J474J2SA201	C241J474J2SA201																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	C3, C4, C5, C7_1, C7_2, C7_3, C8_1, C8_2, C8_3		100nF	0603 CAP																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	C6_1, C6_2, C6_3		10n	0603 CAP																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	C14, C15		10uF	CAP_1206																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	D2_1, D2_2, D2_3, D6, D7		1N4148WS	SOD-323																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	J1_1, J1_2, J1_3		Thonkiconn	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	J2_1, J2_2, J2_3		Thonkiconn	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	J7_1, J7_2, J7_3		Thonkiconn	Thonkiconn Jack																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	Q1_1, Q1_2, Q1_3		MMBFJ112	SOT23																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	R1_1, R1_2, R1_3, R2_1, R2_2, R2_3, R3_1, R3_2, R3_3		1MΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	R4_1, R4_2, R4_3, R6_1, R6_2, R6_3		10kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	R5_1, R5_2, R5_3, R7_1, R7_2, R7_3, R8, R18		1kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	R9, R10, R11, R20, R21		100kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	R12		5.1kΩ 0603 1%	0603 RES																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	U1		EUROPWR-10p	10P_euro_power																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	U4		TL072	SOIC-8/150mil																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCBOM.csv	BOM	U7_1, U7_2, U7_3		TL074	TSSOP-14																				
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCXY.csv	placement file	C3, C4, C5, C14, C15, C2_1, C2_2, C2_3, C6_1, C6_2, C6_3, C7_1, C7_2, C7_3, C8_1, C8_2, C8_3, D6, D7, D2_1, D2_2, D2_3, Q1_1, Q1_2, Q1_3, R8, R9, R10, R11, R12, R18, R20, R21, R1_1, R1_2, R1_3, R2_1, R2_2, R2_3, R3_1, R3_2, R3_3, R4_1, R4_2, R4_3, R5_1, R5_2, R5_3, R6_1, R6_2, R6_3, R7_1, R7_2, R7_3, U1, U4, U7_1, U7_2, U7_3	59								Bottom														
+supersynthesis/eurorack	Unreleased/S&H/manufacturing/SNH_REV1_JLCXY.csv	placement file	J1_1, J1_2, J1_3, J2_1, J2_2, J2_3, J7_1, J7_2, J7_3	9								Top														

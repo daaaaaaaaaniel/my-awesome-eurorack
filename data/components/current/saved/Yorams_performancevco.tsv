@@ -1,0 +1,130 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	ARDUINO_NANO1	1		ARDUINO_NANO	0	30	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	C1, C12, C2, C5	4	100nf	C2.5-3	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	C10, C11, C16, C3	4	100NF	C2.5-3	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	C4, C6	2	1nf	C2.5-3	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	C15, C8, C9	3	10uF	E2,5-5	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	C7	1	10nF	C2.5-3	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	D1	1		7SEG-13	0	10	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	IC1	1	CEM3340	DIL16	0	16	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	J1	1	JACKS	SIP-100-10-32Y	0	10	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	J10	1	LINK	SIP-100-10-32Y	0	10	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	J13	1	OCT SEL	MA03-2	0	6	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	LED1, LED2, LED3	3		LED3MM	0	2	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	P1	1	POWER	DIL-100-2X05	0	10	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R1, R26	2	1M	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R10, R36	2	1K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R11, R12, R13, R2, R7	5	470R	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R14, R19, R22, R23, R25, R24	6	100K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R15	1	4k7	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R16, R17, R18, R21	4	P10K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R20	1	470K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R28, R29, R30, R31, R32, R33, R34, R35, R37, R38, R39	11	2K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R3	1	24k	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R4	1	1M5	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R40	1	FERRITE	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R41	1	FER	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R42	1	220R	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R5	1	5K6	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R8	1	1.8K	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R9	1	47k	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV1	1	10K TRACK	3386W	0	3	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV2	1	100K PWMLVL	EVUF	0	5	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV3	1	100K REF TRIM	3386W	0	3	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV4	1	100K PW	EVUF	0	5	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV5	1	100K CV LVL	EVUF	0	5	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV6	1	100K CENTER NOTE	3386W	0	3	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV7	1	100K FINETUNE	EVUF	0	5	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	RV8	1	20K HF TRACK	3386W	0	3	yes			bottom														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	TP1	1	4v	B2,54	1	0	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	U1	1	TL072CP	DIP254P762X508-8	0	8	yes			top	Texas Instruments								 J-FET Amplifier 2 Circuit 8-PDIP 					
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	U2	1	TL074CN	DIP254P762X508-14	0	14	yes			top	STMicroelectronics								 J-FET Amplifier 4 Circuit 14-DIP 					
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	U5	1	L7805	TO220BV	0	3	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R6	1	680R	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	U4	1	LM4040AIZ	SOT54A	0	3	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.brd	board	R27	1	100R	0207/10	0	2	yes			top														
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	IC1	1		DIL16	0	16																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	C12, C1, C2, C5	4	100nf	C2.5-3	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	C4, C6	2	1nf	C2.5-3	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	C7	1	10nF	C2.5-3	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R5	1	5K6	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R3	1	24k	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV1	1	10K TRACK	3386W	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R7, R2, R11, R12, R13	5	470R	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R4	1	1M5	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R1, R26	2	1M	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R8	1	1.8K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	U1	1		DIP254P762X508-8	0	8					Texas Instruments								 J-FET Amplifier 2 Circuit 8-PDIP 					
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R9	1	47k	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R14, R19, R24, R23, R22, R25	6	100K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R15	1	4k7	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R10, R36	2	1K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV4	1	100K PW	EVUF	0	5																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV2	1	100K PWMLVL	EVUF	0	5																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	U2	1		DIP254P762X508-14	0	14					STMicroelectronics								 J-FET Amplifier 4 Circuit 14-DIP 					
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	J13	1	OCT SEL	MA03-2	0	6																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R16, R17, R18, R21	4	P10K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV6	1	100K CENTER NOTE	3386W	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV8	1	20K HF TRACK	3386W	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R20	1	470K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	C11, C10, C3, C16	4	100NF	C2.5-3	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	P1	1	POWER	DIL-100-2X05	0	10																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R41	1	FER	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R40	1	FERRITE	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	C9, C8, C15	3	10uF	E2,5-5	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R42	1	220R	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	TP1	1	4v	B2,54	1	0																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	ARDUINO_NANO1	1		ARDUINO_NANO	0	30																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R30, R31, R32, R33, R34, R35, R29, R28, R37, R38, R39	11	2K	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	LED1, LED2, LED3	3		LED3MM	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	U5	1	L7805	TO220BV	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	D1	1		7SEG-13	0	10																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV7	1	100K FINETUNE	EVUF	0	5																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV5	1	100K CV LVL	EVUF	0	5																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	RV3	1	100K REF TRIM	3386W	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	J10	1	LINK	SIP-100-10-32Y	0	10																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	J1	1	JACKS	SIP-100-10-32Y	0	10																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R6	1	680R	0207/10	0	2																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	U4	1	LM4040AIZ	SOT54A	0	3																		
+Yorams/performancevco	LMNC VCO - v1.2.sch	schematic	R27	1	100R	0207/10	0	2																		
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	C4,C6	2	1nf														Farnell code: 9411828		Ceramic Capacitor suntan ts15001h102ksbpa0r 1nf 10 50v y5p 2 5mm ceramic disc capacitor 08 0200					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	C7	1	10nf														Farnell code: 1827843		Ceramic Capacitor suntan ts15001h102ksbpa0r 1nf 10 50v y5p 2 5mm ceramic disc capacitor 08 0200					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	C1,C2,C3,C5,C10,C11,C12,C16	8	100nf														Farnell code: 9411887		Ceramic Capacitor  suntan ts15001e104msbfbor 100nf 20 25v 5mm y5v ceramic disc capacitor 08 0235					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	C8,C9,C15	3	10uf														Farnell code: 9693548		Electrolytic Capacitor forever 10uf 20 16v 85 c 7mm micro miniature radial aluminium electrolytic 11 0825					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	D1,D2,D3	3	LED														Farnell code: 1142517		3mm LED’s 2 red 1 green, or whatever its up to you! kingbright l 424hdt 3mm 2 25v red led cylindrical 56 0300					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	DS1	1	SC56-11EWA														Farnell code: 1142441		display! SC56-11EWA  kingbright sc56 11ewa 14 2mm high efficiency red led display cathode 57 0127					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R27	1	100R														Farnell code: 9341099		Resistor (preferable metal film 0.25W) itm 1280pcs Metal Film Resistors Assortment Kit Set 64 Values 1 10M ohm 1 4W UK 372820956458 trkparms aid 3D555018 26algo 3DPL SIM 26ao 3D1 26asc 3D20131003132420 26meid 3Dc207f473dbb44466ba6705e2bdac7df9 26pid 3D100005 26rk 3D6 26rkt 3D12 26mehot 3Dpf 26sd 3D273869947253 26itm 3D372820956458 26pmt 3D1 26noa 3D0 26pg 3D2047675 trksid p2047675 c100005 m1851					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R42	1	220R														Farnell code: 9341528		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R2,R7	2	470R														Farnell code: 9341943		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R6	1	680R														Farnell code: 9342150		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R10,R36	2	1K														Farnell code: 9341102		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R8	1	1.8k														Farnell code: 9341439		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R28,R29,R30,R31,R32,R33,R34,R35,R37,R38,R39	11	2K														Farnell code: 9341480		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R15	1	4k7														Farnell code: 9341951		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R5	1	5K6														Farnell code: 9342060		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R3	1	24K														Farnell code: 9341609		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R9	1	10k/47k														Farnell code: 9341110		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R14,R19,R22,R23,R24,R25	6	100K														Farnell code: 9341129		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R11,R12,R13,R20	4	470K														Farnell code: 9341978		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R1,R26	2	1M														Farnell code: 9341137		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R4	1	1M5														Farnell code: 1186237		Resistor (preferable metal film 0.25W)					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R16,R18,R21,R17	4	10k														Farnell code: 1083362		Resistor (preferable metal film 0.25W) precision.. watch vid arcol mra0207 10kbta15 10k 0 1 15ppm precision metal film resistor 63 2305					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	RV1	1	10k Vertical Preset Pot														Farnell code: 9353186		Potentiometer_Vertical preset pot suntan tsr 3296w 103r 10k wr3296w 10 3 8 cermet trimmer pot 68 1946					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	RV3,RV6	2	100k Vertical Preset Pot														Farnell code: 9353194		Potentiometer_Vertical preset pot suntan tsr 3296w 104r 100k wr3296w 10 3 8 cermet trimmer pot 68 1949					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	RV8	1	20k Vertical Preset Pot														Farnell code: 9353240		Potentiometer_Vertical preset pot suntan tsr 3296w 203r 20k wr3296w 10 3 8 cermet trimmer pot 68 1947					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	RV2,RV4,RV5,RV7	4	Potentiometer B100k Linear														Farnell code: 1191742		Potentiometer_pcb mount style I use 6.35mm round shaft, up to you shop alpha 9mm pots					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	U1	1	TL074														Farnell code: 3005126		14 pin IC quad opamp Catalogue Search Query tl074 Size 20					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	A1	1	ARDUINO NANO																Arduino_Nano , linked is a real one, you can get away with a cheap one arduino nano a000005 board v3 73 4448					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	U2	1	TL072														Farnell code: 3117788		8 pin IC dual opamp Catalogue Search Query tl072 Size 20					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	U3	1	AS3340/CEM3340																16 pin IC VCO chip read more on my site page on this matter shop curtis cem3340 ic vco chip					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	U5	1	L7805														Farnell code: 9756078		TO-220 package 5v voltage regulator st l7805cv 5v 1a voltage regulator 47 3290					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	U4	1	LM4040AIZ 4.1														Farnell code: 3124413		TO-92_Inline_Wide precision voltage regulator itm Texas Instruments LM4040AIZ 4 1 NOPB Fixed Shunt Voltage Reference 4 1V 0 1 113344333366 hash item1a63d94636:g:OBsAAOSwxy5cXARo					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	R40,R41	2	FERRITE														Farnell code: 9526820		Ferrite cores, if you aint fussy like me just use some wire! murata bl01rn1 a62 axial ferrite bead inductor 26 4860					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	J1	1	POWER INPUT														Farnell code: 2215304		Multicomp_MC9A12-1034_2x05_P2.54mm_Vertical truconnect 10 way idc straight boxed header 2 54mm pitch 19 0033					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	J11	1	PCB INTERCONNECT MAIN																PinHeader_1x12_P2.54mm_Vertical truconnect single row header 36 way pcb plug 22 0545					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	J12	1	LINK														Farnell code: 2215304	https://www.rapidonline.com/truconnect-10-way-single-row-pcb-socket-2-54mm-pitch-19-0085	Multicomp_MC9A12-1034_2x05_P2.54mm_Vertical truconnect 10 way idc straight boxed header 2 54mm pitch 19 0033					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	J13	1	Conn_01x06_Male														Farnell code: 9731172	https://www.rapidonline.com/truconnect-10-way-single-row-pcb-socket-2-54mm-pitch-19-0085	Molex connector (I used pin headers for this) molex 22 27 2061 6 way 2 54mm kk straight header 22 0846					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	Rotary switch	1	Octave														Farnell code: 1123694	https://www.rapidonline.com/jyk-h2500-06-6-pole-crimp-housing-22-0925	12 Way Rotary Switch single pole taiwan alpha sr2611f011238f5bdnl break before make rotary switch 1 pole 12 way 79 0220					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	M3 bolt 20mm and nut	1																https://www.rapidonline.com/jyk-h2500-06-6-pole-crimp-housing-22-0925	This is to add rigidity					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM	Knobs	4															Farnell code: 3052360	https://www.rapidonline.com/jyk-h2500-06-6-pole-crimp-housing-22-0925	sci rn 117b arrow control knob 23mm 32 0250					
+Yorams/performancevco	Performance VCO BOM.xlsx	BOM		1															Farnell code: 1209771	https://www.rapidonline.com/jyk-h2500-06-6-pole-crimp-housing-22-0925						

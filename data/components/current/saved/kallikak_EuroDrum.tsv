@@ -1,0 +1,69 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	SET, ADJ	2	9077-2	9077-2	0	6	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	OUT, GATE, CLKOUT, DRIVE_MOD, DECAY_MOD, TONE_MOD	6	JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	D7	1		LED_3MM	0	2	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	LEDS	1		1X04_LONGPADS	0	4	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R6	1	500	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	TONE, DECAY, DRIVE, RATE	4	10k	POT-PTH-ALPS	0	5	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	VLED, HLED	2	ENCODER_NOSW	ENCODER_NOSW	0	5	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	U$1	1	TEENSY_3.2	TEENSY_3.0-3.2&LC_ALL_PINS	0	37	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	RESET	1	TACT	TACTILE_SWITCH_PTH_6.0MM	0	4	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	C2, C3	2	22uF	CPOL-RADIAL-2.5MM-5MM	0	2	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	C4, C8	2	10uF	CPOL-RADIAL-2.5MM-5MM	0	2	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	C5, C6, C9, C7, C12, C13, C14	7	0.1uF	C0603K	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	D1, D3	2	1N5817	SOD-323	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R7, R9	2	22	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	J1	1		2X5-SHROUDED	0	10	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	IC1	1	78L05Z	TO92	0	3	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	IC3	1	MCP6004	SO14	14	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R8, R15, R18, R1	4	100K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R10, R13, R17	3	220K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R11, R12, R16, R24	4	30K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	D15	1	1N4148	SOD-123	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	IC4	1	TL072D	SO08	8	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R19	1	100	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R20, R25	2	120K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	Q1	1	BC549C	TO92-EBC	0	3	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R3	1	1K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R4	1	10K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R14	1	5.1K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	MODE	1	TOGGLE	TL3XYO	0	7	yes			top														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	IC2	1	LM4040	DBZ_R-PDSO-G3	3	0	yes			bottom		LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R21	1	470	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	R22, R23	2	33K	R0603	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	C15, C16	2	220pF	C0603K	2	0	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.brd	board	TM1	1	100K	CA6H	0	3	yes			bottom														
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	LEDS	1		1X04_LONGPADS	0	4																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	D7	1		LED_3MM	0	2																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R6	1	500	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	CLKOUT, OUT, GATE, DRIVE_MOD, DECAY_MOD, TONE_MOD	6	JACK	WQP-PJ301M-12_JACK	0	3																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	TONE, DECAY, DRIVE, RATE	4	10k	POT-PTH-ALPS	0	5																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	SET, ADJ	2		9077-2	0	6																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	VLED, HLED	2		ENCODER_NOSW	0	5																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	U$1	1	TEENSY_3.2	TEENSY_3.0-3.2&LC_ALL_PINS	0	37																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	RESET	1	TACT	TACTILE_SWITCH_PTH_6.0MM	0	4																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	C2, C3	2	22uF	CPOL-RADIAL-2.5MM-5MM	0	2																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	C4, C8	2	10uF	CPOL-RADIAL-2.5MM-5MM	0	2																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	C5, C6, C9, C7, C12, C13, C14	7	0.1uF	C0603K	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	D1, D3	2	1N5817	SOD-323	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R7, R9	2	22	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	J1	1		2X5-SHROUDED	0	10																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	IC1	1		TO92	0	3																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	IC3	1	MCP6004	SO14	14	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R8, R15, R18, R1	4	100K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R10, R13, R17	3	220K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R11, R12, R16, R24	4	30K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	D15	1	1N4148	SOD-123	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	IC4	1		SO08	8	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R19	1	100	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R20, R25	2	120K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	Q1	1	BC549C	TO92-EBC	0	3																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R3	1	1K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R4	1	10K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R14	1	5.1K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	MODE	1	TOGGLE	TL3XYO	0	7																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	IC2	1	LM4040	DBZ_R-PDSO-G3	3	0						LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R21	1	470	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	R22, R23	2	33K	R0603	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	C15, C16	2	220pF	C0603K	2	0																		
+kallikak/EuroDrum	Hardware/EuroDrum.sch	schematic	TM1	1	100K	CA6H	0	3																		

@@ -1,0 +1,95 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C6,C10	2	22uF	CP_Elec_5x5.8																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U4	1	LM4040C50FTA	LM4040-5																$0.64 Use LM4040A for more accurate 5V normaled to the inputs				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U1,U2,U3	3	OPA1678IDR	SOIC-8_3.9x4.9mm_Pitch1.27mm																$2.49 TL072 is cheaper if you don't care about performance				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	D3,D1	2	1N5819HW-7-F	D_SOD-123																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	X1	1	Header 2 x 5, 0.1"	HEADER_2.54_2x5																$0.57 Available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6	header-2P, 0.1"	jump-2P																$0.60 Available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	IN1,IN2,IN3,MIX1,OUT1,OUT2,OUT3	7	PJ301M-12 / PJ398SM Jack	PJ301M-12_shared_ground															shop 3 5mm jacks	$3.71 must buy nuts separately. PJ398SM is upgraded part				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	ATT1,ATT2,ATT3	3	100K	POT_SONG_HUEI_9mm_tall_trimmer															shop ttpots	$3.33 Linear for CV math, Audio for audio mixer				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	MIXLVL1	1	10K	POT_SONG_HUEI_9mm_tall_trimmer															shop ttpots	$1.11 Linear for CV math, Audio for audio mixer				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C1,C2,C3,C4,C5	5	10pF	C_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C7,C8,C9,C11,C12,C13,C14	7	100nF	C_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R1,R2,R3,R5,R6,R7,R9,R10,R11,R15	10	200K, 0.1%	R_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R4,R8,R12,R16	4	330R	R_0805_DKH																$0.06 buy 10				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R13,R14	2	120K, 0.1%	R_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R17	1	43K	R_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R18	1	75K	R_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R19	1	10K	R_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6		2-pin Jumpers																$0.13 buy 25, available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	C6,C10	2	22uF	CP_Elec_5x5.8														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	U4	1	LM4040C50FTA	LM4040-5														NOTE: Prices are for rough planning only, they change on a daily basis		Use LM4040A for more accurate 5V normaled to the inputs				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	U1,U2,U3	3	OPA1678IDR	SOIC-8_3.9x4.9mm_Pitch1.27mm														NOTE: Prices are for rough planning only, they change on a daily basis		TL072 is cheaper if you don't care about performance				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	D3,D1	2	1N5819HW-7-F	D_SOD-123														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	X1	1	Header 2 x 5, 0.1"	HEADER_2.54_2x5														NOTE: Prices are for rough planning only, they change on a daily basis		Available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6	header-2P, 0.1"	jump-2P														NOTE: Prices are for rough planning only, they change on a daily basis		Available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	IN1,IN2,IN3,MIX1,OUT1,OUT2,OUT3	7	PJ301M-12 / PJ398SM Jack	PJ301M-12_shared_ground														NOTE: Prices are for rough planning only, they change on a daily basis	shop 3 5mm jacks	must buy nuts separately. PJ398SM is upgraded part				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	ATT1,ATT2,ATT3	3	100K	POT_SONG_HUEI_9mm_tall_trimmer														NOTE: Prices are for rough planning only, they change on a daily basis	shop ttpots	Linear for CV math, Audio for audio mixer				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	MIXLVL1	1	10K	POT_SONG_HUEI_9mm_tall_trimmer														NOTE: Prices are for rough planning only, they change on a daily basis	shop ttpots	Linear for CV math, Audio for audio mixer				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	C1,C2,C3,C4,C5	5	10pF	C_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	C7,C8,C9,C11,C12,C13,C14	7	100nF	C_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R1,R2,R3,R5,R6,R7,R9,R10,R11,R15	10	200K, 0.1%	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R4,R8,R12,R16	4	330R	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis		buy 10				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R13,R14	2	120K, 0.1%	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R17	1	43K	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R18	1	75K	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	R19	1	10K	R_0805_DKH														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6		2-pin Jumpers														NOTE: Prices are for rough planning only, they change on a daily basis		buy 25, available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM		1		PCB														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM		1		Panel														NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	total parts	65																NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	SMTs + filter caps	37																NOTE: Prices are for rough planning only, they change on a daily basis						
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	IN1, OUT1, IN2, OUT2, IN3, OUT3, MIX1	7	AUDIO-JACK-PJ301M-12	Daves_footprints:PJ301M-12_TAM_sharedGround_v2	0	3	yes			top														
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	G1	1	LOGO	Daves_footprints:Hamara_labs_4_tiny	0	0	no			bottom														
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	C6, C10	2	22uF	Capacitors_SMD:CP_Elec_5x5.8	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.8					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	U4	1	LM4040-5	TO_SOT_Packages_SMD:SOT-23_Handsoldering	3	0	yes	SMD		top									SOT-23, Handsoldering					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	U1, U2, U3	3	OPA1678	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	D3, D1	2	1N5819	Daves_footprints:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	JP6, JP5, JP4, JP3, JP2, JP1	6	header-2P	Daves_footprints:jump-2P	0	2	yes			bottom														
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	C1, C2, C3, C4	4	0|22|47 pF *	Daves_footprints:C_0805_DKH	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	C5	1	22|47 pF *	Daves_footprints:C_0805_DKH	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	C7, C8, C9, C11, C12, C13	6	100nF	Daves_footprints:C_0805_DKH	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	C14	1	100nF	Daves_footprints:C_0805_DKH	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	MIXLVL1	1	10K	Daves_footprints:POT_SONG_HUEI_9mm_tall_trimmer	0	5	yes			top									9 mm Square Rotary Potentiometers</b> Vertical, Snap-in<p>\nSource: Panasonic					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	ATT3, ATT2, ATT1	3	100K	Daves_footprints:POT_SONG_HUEI_9mm_tall_trimmer	0	5	yes			top									9 mm Square Rotary Potentiometers</b> Vertical, Snap-in<p>\nSource: Panasonic					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	X1	1	CONN_02X05	Daves_footprints:HEADER_2.54_2x5	0	10	yes			bottom									10 pins through hole IDC header					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R19	1	10K	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R18	1	75K	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R17	1	43K	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R16, R12, R8, R4	4	330R	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R15, R11, R10, R9, R7, R5, R3, R2, R1, R6	10	200K	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.kicad_pcb	board	R14, R13	2	120K	Daves_footprints:R_0805_DKH_hand	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	ATT1, ATT2, ATT3	3	100K	Daves_footprints:POT_SONG_HUEI_9mm_tall_trimmer																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	MIXLVL1	1	10K	Daves_footprints:POT_SONG_HUEI_9mm_tall_trimmer																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	U1, U2, U3	3	OPA1678	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	U4	1	LM4040-5	TO_SOT_Packages_SMD:SOT-23_Handsoldering																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	X1	1	CONN_02X05	Daves_footprints:HEADER_2.54_2x5																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	D1, D3	2	1N5819	Daves_footprints:D_SOD-123																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	C6, C10	2	22uF	Capacitors_SMD:CP_Elec_5x5.8																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	JP2, JP1, JP4, JP3, JP6, JP5	6	header-2P	Daves_footprints:jump-2P																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R19	1	10K	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	C14, C7, C8, C9, C11, C12, C13	7	100nF	Daves_footprints:C_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R3, R7, R11, R1, R5, R9, R2, R6, R10, R15	10	200K	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R4, R8, R12, R16	4	330R	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	C1, C2, C3, C4	4	0|22|47 pF *	Daves_footprints:C_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R13, R14	2	120K	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	C5	1	22|47 pF *	Daves_footprints:C_0805_DKH																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R17	1	43K	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	R18	1	75K	Daves_footprints:R_0805_DKH_hand																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	IN1, IN2, IN3, OUT1, OUT2, OUT3, MIX1	7	AUDIO-JACK-PJ301M-12	Daves_footprints:PJ301M-12_veils_sharedGround																				
+ishkabbible/TAM_V3	PCB/active_3attMix_v3.sch	schematic	G1	1	LOGO	Daves_footprints:Hamara_labs_4_tiny																				
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	A2, A2, A2, A2	4	arrow_12.925	Daves_footprints:arrow_12.1	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	A1, A1, A1	3	arrow_12.925	Daves_footprints:arrow_12.85	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	ATT1, ATT2, ATT3, MIXLVL1	4	100K	holes:hole_7.5mm	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	IN1, IN2, IN3, MIX1, OUT1, OUT2, OUT3	7	AUDIO-JACKERTHENVAR	holes:hole_6.5mm	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	G***	1	LOGO	Daves_footprints:Hamara_labs_small_3	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.kicad_pcb	board	M2, M1	2	HOLE	holes:HOLE_euro_mtg	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.sch	schematic	ATT1, ATT2, ATT3, MIXLVL1	4	100K	Daves_footprints:POT_9mm																				
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.sch	schematic	IN1, IN2, IN3, OUT1, OUT2, OUT3, MIX1	7	AUDIO-JACKERTHENVAR	Daves_footprints:PJ301BM-JACK																				
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2.sch	schematic	M1, M2	2	HOLE	holes:HOLE_3.2mm																				
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	M2, M1, M2, M1	4	HOLE	holes:HOLE_euro_mtg	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	A2, A2, A2, A2	4	arrow_12.925	Daves_footprints:arrow_12.1	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	A1, A1, A1	3	arrow_12.925	Daves_footprints:arrow_12.85	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	ATT1, ATT2, ATT3, MIXLVL1	4	100K	holes:hole_7.5mm	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	IN1, IN2, IN3, MIX1, OUT1, OUT2, OUT3	7	AUDIO-JACKERTHENVAR	holes:hole_6.5mm	0	0				top														
+ishkabbible/TAM_V3	Panel/active_3attMix_panel_v2_1U.kicad_pcb	board	G***	1	LOGO	Daves_footprints:Hamara_labs_small_3	0	0				top														

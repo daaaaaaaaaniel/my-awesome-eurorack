@@ -1,0 +1,200 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	L1			R_0805_2012Metric									C1017											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U4		TL074	SOIC-14_3.9x8.7mm_P1.27mm									C107644											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	Y1		8MHz	Crystal_SMD_5032-2Pin_5.0x3.2mm_Large_Pads									C115962											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	C2,C8		22uF	CP_Elec_4x5.8									C134793											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R2,R3,R4,R5,R6,R7		100k	R_0805_2012Metric									C149504											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	C4,C5		30pF	C_0603_1608Metric_Pad1.08x0.95mm_HandSolder									C1658											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R13,R14,R15		100	R_0805_2012Metric									C17408											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R11,R12		10k	R_0805_2012Metric									C17414											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R1		150	R_0805_2012Metric									C17471											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R10,R8,R9		15k	R_0805_2012Metric									C17475											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R16		220	R_0805_2012Metric									C17557											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R17		470	R_0805_2012Metric									C17710											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	C1,C11,C15,C9		4.7uF	C_0805_2012Metric									C1779											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U6		H11L1	H11L1									C20082											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	C14		1uF	C_0805_2012Metric									C28323											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	R18,R19,R20		1.5k	R_0805_2012Metric									C4310											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	C10,C12,C13,C3,C6,C7		100nF	C_0805_2012Metric									C49678											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	D4		RCLAMP0502B	SOT-416									C5370962											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U1		LT1117-3.3	SOT-223-3_TabPin2									C6186											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U3		STM32F446RETx	LQFP-64_10x10mm_P0.5mm									C69336											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U5		MCP6004	SOIC-14_3.9x8.7mm_P1.27mm									C7378											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	D3		1N4148W	D_SOD-123									C81598											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	D1,D2		1N5819	D_SOD-123									C8598											
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	SW2		Menu_Button	SW_PUSH_6mm_aligned																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	U2		ILI9341_SPI_Daughterboard	ILI9341_SPI_daughterboard_v2																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J4		ChannelA_In	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J5		ChannelB_In	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J7		ChA_Buff_Out	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J8		ChB_Buff_Out	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J6		ChC_Buff_Out	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	SW4		Right_Encoder	Encoder																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	SW3		Left_Encoder	Encoder																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J3		ChannelC_In	THONKICONN_hole																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J9		MIDI_IN	Thonkiconn_Stereo-PJ366ST																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	SW1		Reset_Button	SW_PUSH_6mm_aligned																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	BTN2		ChB_Btn	Low_Profile_LED_Button																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	BTN3		ChC_Btn	Low_Profile_LED_Button																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	BTN1		ChA_Btn	Low_Profile_LED_Button																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J11		USB_C_Receptacle	USB_C_Receptacle_Amphenol_12401951E412A																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/BOM-oscar_components.csv	BOM	J10		MIDI_THROUGH	Thonkiconn_Stereo-PJ366ST																				
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	BTN1	1	ChA_Btn	Low_Profile_LED_Button						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	BTN2	1	ChB_Btn	Low_Profile_LED_Button						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	BTN3	1	ChC_Btn	Low_Profile_LED_Button						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	C1, C9, C11, C15	4	4.7uF	C_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	C2, C8	2	22uF	CP_Elec_4x5.8						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	C3, C6, C7, C10, C12, C13	6	100nF	C_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	C4, C5	2	30pF	C_0603_1608Metric_Pad1.08x0.95mm_HandSolder						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	C14	1	1uF	C_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	D1, D2	2	1N5819	D_SOD-123						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	D3	1	1N4148W	D_SOD-123						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	D4	1	RCLAMP0502B	SOT-416						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J3	1	ChannelC_In	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J4	1	ChannelA_In	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J5	1	ChannelB_In	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J6	1	ChC_Buff_Out	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J7	1	ChA_Buff_Out	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J8	1	ChB_Buff_Out	THONKICONN_hole						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J9	1	MIDI_IN	Thonkiconn_Stereo-PJ366ST						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J10	1	MIDI_THROUGH	Thonkiconn_Stereo-PJ366ST						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	J11	1	USB_C_Receptacle	USB_C_Receptacle_Amphenol_12401951E412A						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	L1	1		R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R1	1	150	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R2, R3, R4, R5, R6, R7	6	100k	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R8, R9, R10	3	15k	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R11, R12	2	10k	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R13, R14, R15	3	100	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R16	1	220	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R17	1	470	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	R18, R19, R20	3	1.5k	R_0805_2012Metric						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	SW1	1	Reset_Button	SW_PUSH_6mm_aligned						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	SW2	1	Menu_Button	SW_PUSH_6mm_aligned						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	SW3	1	Left_Encoder	Encoder						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	SW4	1	Right_Encoder	Encoder						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U1	1	LT1117-3.3	SOT-223-3_TabPin2						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U2	1	ILI9341_SPI_Daughterboard	ILI9341_SPI_daughterboard_v2						top														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U3	1	STM32F446RETx	LQFP-64_10x10mm_P0.5mm						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U4	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U5	1	MCP6004	SOIC-14_3.9x8.7mm_P1.27mm						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	U6	1	H11L1	H11L1						bottom														
+dchwebb/Oscar	Hardware_v3/jlcpcb/production_files/CPL-oscar_components.csv	placement file	Y1	1	8MHz	Crystal_SMD_5032-2Pin_5.0x3.2mm_Large_Pads						bottom														
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_pcb	board	U1	1	ILI9341_SPI_Bare	Custom_Footprints:18x0.8mmLCDConnector	18	0	yes	THT		top									ILI9341 controller, SPI TFT LCD Display, 9-pin breakout PCB, 4-pin SD card interface, 5V/3.3V					
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_pcb	board	J5, J6	2	Conn_01x02_Pin	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_pcb	board	J3, J4	2	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_sch	schematic	U1	1	ILI9341_SPI_Bare	Custom_Footprints:18x0.8mmLCDConnector															ILI9341 controller, SPI TFT LCD Display, 9-pin breakout PCB, 4-pin SD card interface, 5V/3.3V					
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_sch	schematic	J3, J4	2	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical															Generic connector, single row, 01x03, script generated					
+dchwebb/Oscar	Hardware_v3/lcd_Daughterboard.kicad_sch	schematic	J5, J6	2	Conn_01x02_Pin	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical															Generic connector, single row, 01x02, script generated					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J4	1	ChannelA_In	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J5	1	ChannelB_In	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J7	1	ChA_Buff_Out	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J8	1	ChB_Buff_Out	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J6	1	ChC_Buff_Out	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	SW4	1	Right_Encoder	Custom_Footprints:Encoder	0	6	yes	THT		top									Rotary encoder, PEC11R-4220F-S0024					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	SW3	1	Left_Encoder	Custom_Footprints:Encoder	0	6	yes	THT		top									Rotary encoder, PEC11R-4220F-S0024					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U2	1	ILI9341_SPI_Daughterboard	Custom_Footprints:ILI9341_SPI_daughterboard_v2	0	10	yes	THT		top									ILI9341 LCD					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J3	1	ChannelC_In	Custom_Footprints:THONKICONN_hole	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J9	1	MIDI_IN	Custom_Footprints:Thonkiconn_Stereo-PJ366ST	0	3	yes	THT		top									T-R-S Vertical mounting jack AKA WQP-WQP419GR, Stereo Thonkiconn					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	SW1	1	Reset_Button	Custom_Footprints:SW_PUSH_6mm_aligned	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	BTN2	1	ChB_Btn	Custom_Footprints:Low_Profile_LED_Button	0	6	yes	THT		top									Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	BTN3	1	ChC_Btn	Custom_Footprints:Low_Profile_LED_Button	0	6	yes	THT		top									Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	TP2, TP1, TP4, TP3, TP5	5	TestPoint	Custom_Footprints:1.3mm_Test_Point	0	1	yes		not in BOM | not in placement file	top									1.3mm Test Point					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	BTN1	1	ChA_Btn	Custom_Footprints:Low_Profile_LED_Button	0	6	yes	THT		top									Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J11	1	USB_C_Receptacle	Custom_Footprints:USB_C_Receptacle_Amphenol_12401951E412A	24	1	yes	SMD		top									https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/io_waterproof_usb_type_c.pdf					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J10	1	MIDI_THROUGH	Custom_Footprints:Thonkiconn_Stereo-PJ366ST	0	3	yes	THT		top									T-R-S Vertical mounting jack AKA WQP-WQP419GR, Stereo Thonkiconn					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	SW2	1	Menu_Button	Custom_Footprints:SW_PUSH_6mm_aligned	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	C3, C10, C12, C6, C7, C13	6	100nF	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	C4, C5	2	30pF	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	C9, C11, C1, C15	4	4.7uF	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	C2, C8	2	22uF	Capacitor_SMD:CP_Elec_4x5.8	2	0	yes	SMD		bottom									SMD capacitor, aluminum electrolytic, Panasonic, 4.0x5.8mm					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	D1, D2	2	1N5819	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R2, R3, R4, R5, R6, R7	6	100k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R9, R10, R8	3	15k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R13, R15, R14	3	100	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U3	1	STM32F446RETx	Package_QFP:LQFP-64_10x10mm_P0.5mm	64	0	yes	SMD		bottom									LQFP, 64 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ad7606_7606-6_7606-4.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U5	1	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U4	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U1	1	LT1117-3.3	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	Y1	1	8MHz	Custom_Footprints:Crystal_SMD_5032-2Pin_5.0x3.2mm_Large_Pads	2	0	yes	SMD		bottom									SMD Crystal SERIES SMD2520/2 http://www.icbase.com/File/PDF/HKC/HKC00061008.pdf, 5.0x3.2mm^2 package					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J1	1	SWD_Header	Custom_Footprints:SWD_header	0	4	yes	THT	not in BOM | not in placement file	bottom									Generic connector, single row, 01x04, script generated					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	L1	1		Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J2	1	Eurorack_10_pin_power	Custom_Footprints:Eurorack_10_pin_header	0	10	yes	THT	not in BOM | not in placement file	bottom									http://www.farnell.com/datasheets/1520732.pdf					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R1	1	150	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R12, R11	2	10k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom							Part_Number: C23162		Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R20, R18, R19	3	1.5k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom							Part_Number: C23162		Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	C14	1	1uF	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	J12	1	Debug_Header	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT	not in BOM | not in placement file	bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	U6	1	H11L1	Custom_Footprints:H11L1	6	0	yes	SMD		bottom									Schmitt Trigger Output Optocoupler, High Speed, DIP-6, 1.6mA turn on threshold					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R16	1	220	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	D4	1	RCLAMP0502B	Package_TO_SOT_SMD:SOT-416	3	0	yes	SMD		bottom									SOT-416, https://www.nxp.com/docs/en/package-information/SOT416.pdf					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	R17	1	470	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_pcb	board	D3	1	1N4148W	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	C9, C11, C15, C1	4	4.7uF	Capacitor_SMD:C_0805_2012Metric															Unpolarized capacitor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J1	1	SWD_Header	Custom_Footprints:SWD_header															Generic connector, single row, 01x04, script generated					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	Y1	1	8MHz	Custom_Footprints:Crystal_SMD_5032-2Pin_5.0x3.2mm_Large_Pads															Two pin crystal, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	C4, C5	2	30pF	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder															Unpolarized capacitor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	C3, C6, C10, C12, C13, C7	6	100nF	Capacitor_SMD:C_0805_2012Metric															Unpolarized capacitor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U5	1	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R8, R9, R10	3	15k	Resistor_SMD:R_0805_2012Metric															Resistor					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R2, R3, R4, R5, R6, R7	6	100k	Resistor_SMD:R_0805_2012Metric															Resistor					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	L1	1		Resistor_SMD:R_0805_2012Metric															Inductor					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J4	1	ChannelA_In	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R13, R14, R15	3	100	Resistor_SMD:R_0805_2012Metric															Resistor					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J5	1	ChannelB_In	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J3	1	ChannelC_In	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J7	1	ChA_Buff_Out	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U4	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U3	1	STM32F446RETx	Package_QFP:LQFP-64_10x10mm_P0.5mm															STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 180 MHz, 1.8-3.6V, 50 GPIO, LQFP64					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	SW1	1	Reset_Button	Custom_Footprints:SW_PUSH_6mm_aligned															Push button switch, Alps SKHHDTA010					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J8	1	ChB_Buff_Out	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J6	1	ChC_Buff_Out	Custom_Footprints:THONKICONN_hole															Audio Jack, 2 Poles (Mono / TS), Switched Pole (Normalling)					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R1	1	150	Resistor_SMD:R_0805_2012Metric															Resistor					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U2	1	ILI9341_SPI_Daughterboard	Custom_Footprints:ILI9341_SPI_daughterboard_v2															ILI9341 breakout					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	SW3	1	Left_Encoder	Custom_Footprints:Encoder															Rotary encoder, PEC11R-4220F-S0024					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	SW4	1	Right_Encoder	Custom_Footprints:Encoder															Rotary encoder, PEC11R-4220F-S0024					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J12	1	Debug_Header	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical															Generic connector, single row, 01x03, script generated					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	D3	1	1N4148W	Diode_SMD:D_SOD-123															Diode, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R11, R12	2	10k	Resistor_SMD:R_0805_2012Metric													Part_Number: C23162		Resistor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J2	1	Eurorack_10_pin_power	Custom_Footprints:Eurorack_10_pin_header																				
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	D2, D1	2	1N5819	Diode_SMD:D_SOD-123															Schottky diode, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R18, R19, R20	3	1.5k	Resistor_SMD:R_0805_2012Metric													Part_Number: C23162							
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	D4	1	RCLAMP0502B	Package_TO_SOT_SMD:SOT-416															Low capacitance unidirectional dual ESD protection diode, SC-75					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J9	1	MIDI_IN	Custom_Footprints:Thonkiconn_Stereo-PJ366ST																				
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J11	1	USB_C_Receptacle	Custom_Footprints:USB_C_Receptacle_Amphenol_12401951E412A															USB Full-Featured Type-C Receptacle connector					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R16	1	220	Resistor_SMD:R_0805_2012Metric															Resistor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	TP3, TP5, TP4, TP1, TP2	5	TestPoint	Custom_Footprints:1.3mm_Test_Point					not in BOM										test point					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	C8, C2	2	22uF	Capacitor_SMD:CP_Elec_4x5.8															Polarized capacitor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	BTN2	1	ChB_Btn	Custom_Footprints:Low_Profile_LED_Button															Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	J10	1	MIDI_THROUGH	Custom_Footprints:Thonkiconn_Stereo-PJ366ST																				
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	C14	1	1uF	Capacitor_SMD:C_0805_2012Metric															Unpolarized capacitor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	BTN1	1	ChA_Btn	Custom_Footprints:Low_Profile_LED_Button															Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	R17	1	470	Resistor_SMD:R_0805_2012Metric															Resistor, small symbol					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U1	1	LT1117-3.3	Package_TO_SOT_SMD:SOT-223-3_TabPin2															800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223/TO-263					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	U6	1	H11L1	Custom_Footprints:H11L1															Schmitt Trigger Output Optocoupler, High Speed, DIP-6, 1.6mA turn on threshold					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	BTN3	1	ChC_Btn	Custom_Footprints:Low_Profile_LED_Button															Thonk Low Profile LED Buttons					
+dchwebb/Oscar	Hardware_v3/oscar_components.kicad_sch	schematic	SW2	1	Menu_Button	Custom_Footprints:SW_PUSH_6mm_aligned															Push button switch, Alps SKHHDTA010					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**	8	Thonkiconn_Socket_MountingHole_6mm	Custom_Footprints:Thonkiconn_Socket_MountingHole_6mm	0	0		THT		top									Mounting Hole 6mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	Ref**, Ref**	2	Alpha_9mm_pot_hole	Custom_Footprints:Alpha_9mm_pot_hole	0	0		THT		top									Mounting Hole 7mm					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**	4	Oval_Mounting_Hole	Custom_Footprints:Oval_Mounting_Hole	0	0		THT		top									Mounting Hole 6mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	Ref**, Ref**, Ref**	3	Thonkikonn_6.1mm	Custom_Footprints:MountingHole_6.3mm	0	0		THT		top									Mounting Hole 6.3mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F8D614	1	G***	kibuzzard-67F8D614	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F2B157	1	G***	kibuzzard-67F2B157	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F2B10D	1	G***	kibuzzard-67F2B10D	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F7FC29	1	G***	kibuzzard-67F7FC29	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F7FC30	1	G***	kibuzzard-67F7FC30	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	G***	1	LOGO	oscar_logo:oscar_logo2	0	0		THT		top														
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	REF**	1	USB_C_Cutout	Custom_Footprints:USB_C_Cutout	0	0		SMD		top														
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	Ref**, Ref**	2	Push_Button_Hole	Custom_Footprints:Small_Pushbutton_Hole_3.5mm	0	0		THT		top									Button Hole 3.5mm					
+dchwebb/Oscar	Hardware_v3/oscar_panel.kicad_pcb	board	kibuzzard-67F7FC1B	1	G***	kibuzzard-67F7FC1B	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**	8	Thonkiconn_Socket_MountingHole_6mm	Custom_Footprints:Thonkiconn_Socket_MountingHole_6mm	0	0		THT		top									Mounting Hole 6mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	Ref**, Ref**	2	Alpha_9mm_pot_hole	Custom_Footprints:Alpha_9mm_pot_hole	0	0		THT		top									Mounting Hole 7mm					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**	4	Oval_Mounting_Hole	Custom_Footprints:Oval_Mounting_Hole	0	0		THT		top									Mounting Hole 6mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	Ref**, Ref**, Ref**	3	Thonkikonn_6.1mm	Custom_Footprints:MountingHole_6.3mm	0	0		THT		top									Mounting Hole 6.3mm, no annular					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F8D614	1	G***	kibuzzard-67F8D614	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F2B157	1	G***	kibuzzard-67F2B157	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F2B10D	1	G***	kibuzzard-67F2B10D	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F7FC29	1	G***	kibuzzard-67F7FC29	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F7FC30	1	G***	kibuzzard-67F7FC30	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	G***	1	LOGO	oscar_logo:oscar_logo2	0	0		THT		top														
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	Ref**, Ref**	2	Push_Button_Hole	Custom_Footprints:Small_Pushbutton_Hole_3.5mm	0	0		THT		top									Button Hole 3.5mm					
+dchwebb/Oscar	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb	board	kibuzzard-67F7FC1B	1	G***	kibuzzard-67F7FC1B	0	0			board only | not in BOM | not in placement file	top									Generated with KiBuzzard					

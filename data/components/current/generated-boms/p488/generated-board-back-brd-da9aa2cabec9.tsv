@@ -1,0 +1,25 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p488	Stereo EQ/hardware/back.brd	board	2	BASS, TREBLE	20k lin	DUAL_9MM_SNAP-IN_POT	panel hardware	THT			0	8	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	C1	820p	C1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	C10, C11	100n	C1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	C12, C9	100n	C1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	C2	22p	C1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	C3, C6	12n	C1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	C4	820p	C1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	C5	22p	C1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	C7, C8	47µ	153CLV-0505	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	4	LIN, LOUT, RIN, ROUT	THONKICONN16PJ138	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	R1, R2	10k	M1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	R10, R12	13k	M1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R11	22k	M1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R13	82k	M1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R14	220	M1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	R3, R5	13k	M1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R4	22k	M1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R6	82k	M1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	R7	220	M1206	other	SMD			2	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	R8, R9	10k	M1206	other	SMD			2	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	SV1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	panel hardware	THT			0	10	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	U1	NE5532	SO08	chip	SMD			8	0	yes			top																	no			
+p488	Stereo EQ/hardware/back.brd	board	1	U2	NE5532	SO08	chip	SMD			8	0	yes			bottom																	no			
+p488	Stereo EQ/hardware/back.brd	board	2	D1, D2		SOD-323F	other	SMD			2	0	yes			bottom																	no			

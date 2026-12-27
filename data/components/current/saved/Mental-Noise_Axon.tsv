@@ -1,0 +1,30 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Mental-Noise/Axon	schematics/schematics.json	schematic	L1	1	LED-0603_R	3MM LED LABELED							EVERLIGHT(台湾亿光)	19-217/R6C-AL1M2VY/3T	C72044											
+Mental-Noise/Axon	schematics/schematics.json	schematic	J7, J6, J5, J4, J2, J3, J1	7	PJ301M	PJ301M							thonk	PJ301M					Supplier Part: PJ301M							
+Mental-Noise/Axon	schematics/schematics.json	schematic	C1	1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD							ValuePro	47uF 25V 5*11	C43350											
+Mental-Noise/Axon	schematics/schematics.json	schematic	H1	1	Female Connector	JST-XH2.54 2P																				
+Mental-Noise/Axon	schematics/schematics.json	schematic	U7	1	ARDUINO NANO V3	ARDUINO_NANO							Arduino									Arduino Nano				
+Mental-Noise/Axon	schematics/schematics.json	schematic	U6	1	L7805	TO-220-3_L10.0-W4.5-P2.54-L							Youtai Semiconductor Co., Ltd.	L7805CV	C347289											
+Mental-Noise/Axon	schematics/schematics.json	schematic	P1	1	Eurorack Power Plug	IDC-TH_16P-P2.54_C3406							BOOMELE	IDC Box 2.54mm 16P　Straight	C3406											
+Mental-Noise/Axon	schematics/schematics.json	schematic	A1	1		NONE	0	0																		
+Mental-Noise/Axon	schematics/schematics.json	schematic	R15	1	10kΩ	RES-ADJ-TH_3P-L10.0-W10.0-P2.50-L							BOCHEN(博晨)	3296W-1-103	C118954											
+Mental-Noise/Axon	schematics/schematics.json	schematic	H2, H3	2	HEADER 1X9P	HEADER 1X9P																				
+Mental-Noise/Axon	schematics/schematics.json	schematic	R1	1	100Ω	R1206							UNI-ROYAL(厚声)	1206W4F1000T5E	C17901											
+Mental-Noise/Axon	schematics/schematics.json	schematic	D2, D1	2	SS14	SMA_L4.2-W2.6-LS5.3-RD							MDD	SS14	C2480											
+Mental-Noise/Axon	schematics/schematics.json	schematic	R4	1	10kΩ	R0402							UNI-ROYAL(厚声)	0402WGF1002TCE	C25744											
+Mental-Noise/Axon	schematics/schematics.json	schematic	R7, R8, R10, R9, R11, R12, R13	7	1kΩ	R0402							UNI-ROYAL(厚声)	0402WGF1001TCE	C11702											
+Mental-Noise/Axon	schematics/schematics.json	schematic	C2, C6, C5, C3, C4	5	100nF	C0603							YAGEO(国巨)	CC0603KRX7R9BB104	C14663											
+Mental-Noise/Axon	schematics/schematics.json	schematic	R5	1	3kΩ	R0603							UNI-ROYAL(厚声)	0603WAF3001T5E	C4211											
+Mental-Noise/Axon	schematics/schematics.json	schematic	R6	1	4.7kΩ	R0603							UNI-ROYAL(厚声)	0603WAF4701T5E	C23162											
+Mental-Noise/Axon	schematics/schematics.json	schematic	U3, U4	2	MCP4822-E/SN	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL							MICROCHIP(美国微芯)	MCP4822-E/SN	C16040											
+Mental-Noise/Axon	schematics/schematics.json	schematic	SW1	1	DSWB04LHGET	SW-TH_DSWB04LHGET							YE	DSWB04LHGET	C99418											
+Mental-Noise/Axon	schematics/schematics.json	schematic	SW2	1	DSWB02LHGET	SW-TH_DSWB02LHGET							YE	DSWB02LHGET	C99421											
+Mental-Noise/Axon	schematics/schematics.json	schematic	SW3	1	MSS22D18G2	SW-TH_MSS22D18GX							SHOU HAN(首韩)	MSS22D18G2	C431542											
+Mental-Noise/Axon	schematics/schematics.json	schematic	D3	1	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD							CJ(江苏长电/长晶)	1N4148WS	C2128											
+Mental-Noise/Axon	schematics/schematics.json	schematic	R2, R3	2	220Ω	R_RADIAL_P_2.54																				
+Mental-Noise/Axon	schematics/schematics.json	schematic	R14	1	?Ω	R_RADIAL_P_2.54																				
+Mental-Noise/Axon	schematics/schematics.json	schematic	SW4	1	TS665CJ	SW-TH_4P-L6.0-W6.0-P4.50-LS6.5							SHOU HAN(首韩)	TS665CJ	C393938											
+Mental-Noise/Axon	schematics/schematics.json	schematic	U5	1	6N138SM	SMD-8_L9.7-W6.5-P2.54-LS10.3-BL							ISOCOM(英国安数光)	6N138SM	C255744											
+Mental-Noise/Axon	schematics/schematics.json	schematic	SW5	1	MHPS2273	MHPS2273																				
+Mental-Noise/Axon	schematics/schematics.json	schematic	R16	1	33kΩ	R0402							UNI-ROYAL(厚声)	0402WGF3302TCE	C25779											
+Mental-Noise/Axon	schematics/schematics.json	schematic	U1, U2	2	LM324DT	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							ST(意法半导体)	LM324DT	C71035											

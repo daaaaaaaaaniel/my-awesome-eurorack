@@ -1,0 +1,28 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	4	Q?, Q?, Q?, Q?	BC547	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Power Header		panel hardware	THT																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	D?	1N5818	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	other	THT																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	R?	10r		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	8	R?, R?, R?, R?, R?, R?, R?, D?			other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	2	R?, R?	270r		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	2	R?, R?	4k7		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	4	C?, C?, C?, C?	100nf		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	2	C?, C?	47nf		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	C?	10uf		other	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	2	RV?, RV?	10k		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Input		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger1		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger2		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger3		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger4		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger5		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger6		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger7		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Trigger8		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	7	D?, D?, D?, D?, D?, D?, D?	LED		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	6	U?, U?, U?, U?, U?, U?	TL074		chip	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	D?	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	other	THT																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Con1_PCB1		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Con1_PCB2		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Con2_PCB1		panel hardware	unknown																									no			
+p444	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	1	J?	Con2_PCB2		panel hardware	unknown																									no			

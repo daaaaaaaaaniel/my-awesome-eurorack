@@ -1,0 +1,115 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_pcb	board	H6, H14, H15, H18, H19, H7	6	MountingHole_Pad	footprints:Mount_Hole_Thonk	0	1	yes	THT		top														
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_pcb	board	Ref**	1	Val**	footprints:avatar	0	0	no	THT		top														
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_pcb	board	H1, H8	2	MountingHole	footprints:Mount_Hole_Euro_Rack	0	0	no	THT		top														
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_pcb	board	H2, H3	2	MountingHole_Pad	footprints:Mount_Hole_Song_Huei	0	0	no	THT		top														
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_sch	schematic	H6, H7, H14, H15, H18, H19	6	MountingHole_Pad	footprints:Mount_Hole_Thonk																				
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_sch	schematic	H8, H1	2	MountingHole	footprints:Mount_Hole_Euro_Rack																				
+emeb/g081_audio	Hardware/audio_panel/audio_panel.kicad_sch	schematic	H2, H3	2	MountingHole_Pad	footprints:Mount_Hole_Song_Huei																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	J5, J6, J7, J9, J10, J4	6	AudioJack2_SwitchT	footprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	RV1, RV2	2	10k	footprints:Potentiometer_TT_P0915N	0	4	yes	THT		top									http://www.ttelectronics.com/sites/default/files/download-files/Datasheet_PanelPot_P09xSeries.pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U11	1	OLED_I2C	footprints:OLED_I2C_64x32_0.95	0	4	yes	THT		top														
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C1, C5, C7, C30	4	10uf	Capacitors_SMD:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C2, C3, C4, C6, C8, C9, C10, C24, C25	9	0.1uf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C11, C12, C13, C14	4	330pf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C15, C17, C18, C29, C16	5	0.01uf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C19, C20, C28, C23	4	1uf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C21, C22	2	4.7nf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	C26, C27	2	75pf	Capacitors_SMD:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	D1, D2	2		Diodes_SMD:D_SMA	2	0	yes	SMD		bottom									Diode SMA (DO-214AC)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	FB1, FB2, FB3	3	220	Resistors_SMD:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	J1	1	Serial	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	J2	1	SWD	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm	0	5	yes	THT		bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	JP1, JP2	2	SolderJumper_3_Open	Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm	3	0	yes		not in BOM | not in placement file	bottom									SMD Solder 3-pad Jumper, 1x1.5mm rounded Pads, 0.3mm gap, open					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R1	1	1.5k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R3, R5	2	49.9k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R4, R6, R7, R8, R9, R2	6	100k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R10, R11, R12, R13	4	33k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R14, R16, R17, R24, R25, R15	6	100	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R18, R19	2	1k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R20, R21	2	16k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	R22, R23, R26, R27	4	71.5k	Resistors_SMD:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	TP1, TP2, TP4, TP5, TP6, TP7, TP8, TP9, TP3	9	TestPoint	Measurement_Points:Measurement_Point_Round-SMD-Pad_Small	1	0	yes		not in BOM | not in placement file	bottom									Mesurement Point, Round, SMD Pad, DM 1.5mm,					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U1	1	12MHz	Oscillators:Oscillator_SMD_SeikoEpson_SG210-4pin_2.5x2.0mm	4	0	yes	SMD		bottom									SMD Crystal Oscillator Seiko Epson SG-210 https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210SED, 2.5x2.0mm^2 package					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U2	1	MCP1802x-xx02xOT	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U3	1	STM32G081KB	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm	32	0	yes	SMD		bottom									LQFP32: plastic low profile quad flat package; 32 leads; body 7 x 7 x 1.4 mm (see NXP sot358-1_po.pdf and sot358-1_fr.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U5	1	PT8211	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		bottom									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U6	1	LM4040DBZ-5	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U7	1	MCP6004	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U10	1	LP2985-3.3	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U4	1	W25Q32JVSS	footprints:SOIC-8_208mil_Pitch1.27mm	8	0	yes	SMD		bottom									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U8	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	U9	1	TL072PW	Housings_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm	8	0	yes	SMD		bottom									8-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	J8	1	Conn_02x08_Odd_Even	footprints:5103308-3	0	16	yes	THT		bottom														
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_pcb	board	Ref**	1	Val**	footprints:avatar_small	0	0	no	THT		bottom														
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U4	1	W25Q32JVSS	footprints:SOIC-8_208mil_Pitch1.27mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C8, C4, C2, C6, C3, C16, C10, C15, C17, C18, C9, C24, C25	13	0.1uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U11	1	OLED_I2C	footprints:OLED_I2C_64x32_0.95																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U1	1	12MHz	Oscillators:Oscillator_SMD_SeikoEpson_SG210-4pin_2.5x2.0mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	TP1, TP2, TP5, TP7, TP9, TP8, TP6, TP4, TP3	9	TestPoint	Measurement_Points:Measurement_Point_Round-SMD-Pad_Small																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R?	1	10k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U3	1	STM32G081KB	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U2	1	MCP1802x-xx02xOT	Package_TO_SOT_SMD:SOT-23-5																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C1, C5, C7, C30	4	10uf	Capacitors_SMD:C_0805																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	J2	1	SWD	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	J1	1	Serial	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U5	1	PT8211	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	JP1, JP2	2	SolderJumper_3_Open	Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	FB1, FB2, FB3	3	220	Resistors_SMD:R_0805																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U10	1	LP2985-3.3	Package_TO_SOT_SMD:SOT-23-5																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C29	1	0.01uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C28, C19, C20, C23	4	1uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	J9, J5, J4, J7, J10, J6	6	AudioJack2_SwitchT	footprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R4, R2, R7, R9, R6, R22, R23, R8	8	100k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R11, R10	2	33k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C12, C11, C14, C13	4	330pf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R5, R3	2	49.9k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	RV2, RV1	2	10k	footprints:Potentiometer_TT_P0915N																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R13, R12	2	24.9k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U7	1	MCP6004	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U9	1	TL072PW	Housings_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	J8	1	Conn_02x08_Odd_Even	footprints:5103308-3																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	D1, D2	2		Diodes_SMD:D_SMA																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U6	1	LM4040DBZ-5	Package_TO_SOT_SMD:SOT-23																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R1	1	1.5k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R18, R20, R19, R21	4	12.5k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C21, C22	2	3.3nf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	C26, C27	2	160pf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R24, R25	2	100	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R26, R27	2	50k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	R17, R16, R14, R15	4	180	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio.kicad_sch	schematic	U8	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C1,C5,C7,C30	4	10uf	Capacitors_SMD:C_0805																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C2,C3,C4,C6,C8,C9,C10,C15,C16,C17,C18,C24,C25	13	0.1uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C11,C12,C13,C14	4	330pf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C19,C20,C23,C28	4	1uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C21,C22	2	3.3nf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C26,C27	2	160pf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	C29	1	0.01uf	Capacitors_SMD:C_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	D1,D2	2		Diodes_SMD:D_SMA																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	FB1,FB2,FB3	3	220	Resistors_SMD:R_0805																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	J1	1	Serial	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	J2	1	SWD	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	J4,J5,J6,J7,J9,J10	6	AudioJack2_SwitchT	footprints:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	J8	1	Conn_02x08_Odd_Even	footprints:5103308-3																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R1	1	1.5k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R2,R4,R6,R7,R8,R9,R22,R23	8	100k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R3,R5	2	49.9k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R10,R11	2	33k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R12,R13	2	24.9k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R14,R15,R16,R17	4	180	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R18,R19,R20,R21	4	12.5k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R24,R25	2	100	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R26,R27	2	50k	Resistors_SMD:R_0603																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	R?,RV1,RV2	3	10k	-- mixed values --																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U1	1	12MHz	Oscillators:Oscillator_SMD_SeikoEpson_SG210-4pin_2.5x2.0mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U2	1	MCP1802x-xx02xOT	Package_TO_SOT_SMD:SOT-23-5															downloads en DeviceDoc 22053C pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U3	1	STM32G081KB	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U4	1	W25Q32JVSS	footprints:SOIC-8_208mil_Pitch1.27mm															resource files w25q32jv 20revg 2003272018 20plus pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U5	1	PT8211	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U6	1	LM4040DBZ-5	Package_TO_SOT_SMD:SOT-23															lit ds symlink lm4040 n pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U7	1	MCP6004	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm															lit ds symlink tl081 pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U8	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2															lit ds symlink lm1117 pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U9	1	TL072PW	Housings_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm															lit ds symlink tl081 pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U10	1	LP2985-3.3	Package_TO_SOT_SMD:SOT-23-5															lit ds symlink lp2985 pdf					
+emeb/g081_audio	Hardware/g081_audio/g081_audio_BOM.ods	BOM	U11	1	OLED_I2C	footprints:OLED_I2C_64x32_0.95																				

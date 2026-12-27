@@ -1,0 +1,25 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p932	LMNC/safetyValve/Safety Valve.brd	board	3	C1, C6, C2	47nF	C025-024X044	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	C7	1uF	C050-024X044	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	CP1, CP2	10u	SANYO-OSCON_D	unknown	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	D1, D2	1N4001	DO-41	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	TONE	5k	POTENTIOMETER_9MM	panel hardware	THT			0	5	yes			bottom																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	IC1	TL072	DIL08	chip	THT			0	8	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	OUT, IN	SOCKET_MONO_3.5MMPJ301M-12	PJ301M-12	panel hardware	THT			0	3	yes			bottom																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	JP1	HEADER2X5SHD	2X5-SHROUDED	panel hardware	THT			0	10	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	R1	470R	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	4	R10, R11, R12, R13	100k	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	R3	1M	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	R4	27	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	R5, R6	12k	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	R8, R9	470k	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	GAIN	10k	POTENTIOMETER_9MM	panel hardware	THT			0	5	yes			bottom																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	V1	12AX7	12AX7	unknown	THT			0	9	yes			bottom																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	VOLUME	100k	POTENTIOMETER_9MM	panel hardware	THT			0	5	yes			bottom																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	2	C3, C4	100nF	C025-024X044	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	C5	100pF	C025-024X044	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	R2	47k	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	V2	VTL5C-2	VTL5C-2	other	THT			0	5	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	R7	1k	0207/10	other	THT			0	2	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	Q1		SOT23	transistor	SMD			3	0	yes			top																	no			
+p932	LMNC/safetyValve/Safety Valve.brd	board	1	GAIN_CV	SOCKET_MONO_3.5MMPJ301M-12	PJ301M-12	panel hardware	THT			0	3	yes			top																	no			

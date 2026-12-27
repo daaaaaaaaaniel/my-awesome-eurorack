@@ -1,0 +1,12 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p784	buffered multiple.brd	board	2	C1, C2	10u	EIA3216-KIT	other	SMD			2	0	yes			top																	no			
+p784	buffered multiple.brd	board	2	C3, C4	.1u	0805	other	SMD			2	0	yes			top																	no			
+p784	buffered multiple.brd	board	1	IC1	TL084D	SO14	chip	SMD			14	0	yes			top																	no			
+p784	buffered multiple.brd	board	2	R1, R2		0805	other	SMD			2	0	yes			top																	no			
+p784	buffered multiple.brd	board	10	R10, R11, R13, R14, R16, R17, R18, R7, R8, R9	330R	0805	other	SMD			2	0	yes			top																	no			
+p784	buffered multiple.brd	board	4	R3, R4, R5, R6	100K	0805	other	SMD			2	0	yes			top																	no			
+p784	buffered multiple.brd	board	8	IN2, O4A, O1A, IN4, IN3, IN1, O2A, O3A	WQP-PJ301M-12_JACKOFFSET	WQP-PJ301M-12_JACKOFFSET	panel hardware	THT			0	3	yes			bottom																	no			
+p784	buffered multiple.brd	board	6	O4B, O1B, O1C, O2B, O2C, O3B		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p784	buffered multiple.brd	board	2	JP1, JP2		1X05	panel hardware	THT			0	5	yes			top																	no			
+p784	buffered multiple.brd	board	4	D1, D2, D3, D4		LED3MM	panel hardware	THT			0	2	yes			bottom																	no			
+p784	buffered multiple.brd	board	4	R12, R15, R19, R20	1K	0805	other	SMD			2	0	yes			top																	no			

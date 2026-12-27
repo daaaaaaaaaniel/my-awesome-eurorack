@@ -1,0 +1,54 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	JP1, JP2	2		1X30	0	30	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	IC2	1	ADC0820-N_NFH_20	NFH20	0	20	yes			top		adc0820_dw_20												
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	IC1	1	555DIL	DIL08	0	8	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	SV1	1		2X05	0	10	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	7L805	1		78LXX	0	3	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	SV2	1		MA08-2	0	16	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	C9, C14	2	10nf	C1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	C10, C11	2		E5-5	0	2	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	C12	1	22pF	C1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	C13	1	1uF	C1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R1, R2, R13	3	100k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R3, R10, R12	3	2.2k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R5	1	220k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R8	1	22k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R9	1	10k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	D1, D2	2	1N4004	DO41-10	0	2	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R11	1	1k	R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	U$1, U$2	2	FB	FB	0	2	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	J1	1		1X4MTA	0	4	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	JP3	1		1X03	0	3	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	IC3	1	74HC373	DIL20	0	20	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	C1	1	10nF	C1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	R6, R7, R14, R15, R16, R17, R18, R19	8		R1206	2	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	D3, D4	2	BAS70-04	SOT23	3	0	yes			bottom														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	D5	1	BAS70-04	SOT23	3	0	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	IC5, IC6	2	LM339N	DIL14	0	14	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.brd	board	IC7	1	TL072P	DIL08	0	8	yes			top														
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	JP1, JP2	2		1X30	0	30																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	IC2	1		NFH20	0	20						adc0820_dw_20												
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	IC1	1	555DIL	DIL08	0	8																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	SV1	1		2X05	0	10																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	7L805	1		78LXX	0	3																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	SV2	1		MA08-2	0	16																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	C9, C14	2	10nf	C1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	C10, C11	2		E5-5	0	2																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	C12	1	22pF	C1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	C13	1	1uF	C1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R1, R2, R13	3	100k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R3, R10, R12	3	2.2k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R5	1	220k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R8	1	22k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R9	1	10k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	D1, D2	2		DO41-10	0	2																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R11	1	1k	R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	U$1, U$2	2		FB	0	2																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	J1	1		1X4MTA	0	4																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	JP3	1		1X03	0	3																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	IC3	1		DIL20	0	20																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	C1	1	10nF	C1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	R6, R7, R14, R15, R16, R17, R18, R19	8		R1206	2	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	D3, D4, D5	3		SOT23	3	0																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	IC5, IC6	2		DIL14	0	14																		
+mysticcircuits/Vert	Hardware/the vert annotated.sch	schematic	IC7	1		DIL08	0	8																		

@@ -1,0 +1,144 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R27, R32, R34, R30, R44, R42	6	150k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R22, R25, RX33, RX1, RX34, RX31	6	10k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J2	1	AUDIO_IN	Triglav_Modular:THONKICONN	0	3	yes			top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RX2, RX46	2	68R	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RX32, R31	2	91k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J1	1	CV_IN	Triglav_Modular:THONKICONN	0	3	yes			top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	D4, D3	2	1N5817	Triglav_Modular:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RM4	1	91k*	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R47	1	4k7	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	VR1, VR4	2	3362P 100k	Triglav_Modular:BOURNS_3362P_TRIMMER	0	3	yes		not in placement file	top	Bourns								1/4" SQUARE TRIMMER					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RX52, R26	2	100k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RX3, R19	2	3k3	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**	5	MountingHole_3.2mm_M3_DIN965	MountingHole:MountingHole_3.2mm_M3_DIN965	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3, DIN965					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R20, R45	2	33k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	C8, C5, C6, C4, C7, C9	6	0.1u	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	C2	1	15u	Triglav_Modular:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R36	1	2k2	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R24	1	130k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R37	1	30k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	RM3, RM1, RM2	3	120k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	U2, U3	2	RC4136	Triglav_Modular:DIP-14_W7.62mm_Socket	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	G***, G***	2	LOGO	LOGO	0	0	no		board only | not in BOM | not in placement file	top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	D2, D1	2	1N457	Triglav_Modular:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	QX2	1	2N2907	Triglav_Modular:TO-92	0	3	yes	THT		top									TO-92 leads molded, narrow, drill 0.75mm (see NXP sot054_po.pdf)					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R1, R41	2	68k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	CX5, C1	2	10n	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	VR2, VR3	2	50k	Triglav_Modular:RS45111	0	3	yes	THT		top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R21	1	6k8	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R35	1	18k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	C10, C11	2	15u	Triglav_Modular:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top	Panasonic	EEE-FN1A470UR		667-EEE-FN1A470UR			Arrow Part Number: EEE-FN1A470UR		CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R38	1	75k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R33	1	390k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	U1	1	TL072*	Triglav_Modular:DIP-8_W7.62mm_Socket	0	8	yes	THT		top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J4	1	30310-6002HB	Triglav_Modular:Eurorack_Power	0	10	yes	THT		top	3M	30310-6002HB		517-30310-6002			Arrow Part Number: 30310-6002HB		30310-6002HB					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	Q6	1	2N4341	Triglav_Modular:TO-18-3	0	3	yes	THT		top									TO-18-3					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R28, R39, R29, R40	4	49k9	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R23, RX35	2	1k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J3	1	AUDIO_OUT	Triglav_Modular:THONKICONN	0	3	yes			top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	Q5	1	2N3905	Triglav_Modular:TO-92	0	3	yes	THT		top									TO-92 leads molded, narrow, drill 0.75mm (see NXP sot054_po.pdf)					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	VRX1	1	3362P 200k	Triglav_Modular:BOURNS_3362P_TRIMMER	0	3	yes		not in placement file	top	Bourns								1/4" SQUARE TRIMMER					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	C3	1	47p	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	CX6	1	47n*	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R43	1	1M5	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R46	1	240k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	R18	1	680k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J6	1	Conn_01x05_Male	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical	0	5	yes	THT		bottom									Through hole straight socket strip, 1x05, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	G***, G***, G***	3	LOGO	LOGO	0	0	no		board only | not in BOM | not in placement file	bottom														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	G***, G***, G***	3	Rev2	Triglav_Modular:Rev2	0	0	no		board only | not in BOM | not in placement file	bottom														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_pcb	board	J5	1	Conn_01x05_Female	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical	0	5	yes	THT		bottom									Through hole straight socket strip, 1x05, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	D1, D2	2	1N457	Triglav_Modular:D_DO-35_SOD27_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	C5, C9, C6, C7, C4, C8	6	0.1u	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	U1	1	TL072*	Triglav_Modular:DIP-8_W7.62mm_Socket																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	U2, U3	2	RC4136	Triglav_Modular:DIP-14_W7.62mm_Socket																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	CX5, C1	2	10n	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	VR1, VR4	2	3362P 100k	Triglav_Modular:BOURNS_3362P_TRIMMER							Bourns													
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R29, R40, R39, R28	4	49k9	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	RM3, RM1, RM2	3	120k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	C10, C11	2	15u	Triglav_Modular:CP_Radial_D5.0mm_P2.00mm							Panasonic	EEE-FN1A470UR		667-EEE-FN1A470UR			Arrow Part Number: EEE-FN1A470UR		Aluminum Electrolytic Capacitors - SMD 10VDC 47uF 20% 90mA AEC-Q200					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	C3	1	47p	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R21	1	6k8	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R37	1	30k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J1	1	CV_IN	Triglav_Modular:THONKICONN																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	VR3, VR2	2	50k	Triglav_Modular:RS45111																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R27, R44, R30, R34, R42, R32	6	150k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R36	1	2k2	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R47	1	4k7	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R22, RX1, R25, RX33, RX34, RX31	6	10k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	RX3, R19	2	3k3	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J5	1	Conn_01x05_Female	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	RX2, RX46	2	68R	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R1, R41	2	68k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	RX35, R23	2	1k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R31, RX32	2	91k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R18	1	680k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R46	1	240k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J3	1	AUDIO_OUT	Triglav_Modular:THONKICONN																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R26, RX52	2	100k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R24	1	130k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	Q5	1	2N3905	Triglav_Modular:TO-92																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	Q6	1	2N4341	Triglav_Modular:TO-18-3																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J2	1	AUDIO_IN	Triglav_Modular:THONKICONN																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	C2	1	15u	Triglav_Modular:CP_Radial_D5.0mm_P2.00mm																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J6	1	Conn_01x05_Male	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R33	1	390k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	J4	1	30310-6002HB	Triglav_Modular:Eurorack_Power							3M	30310-6002HB		517-30310-6002			Arrow Part Number: 30310-6002HB		Headers & Wire Housings 10P STRT 4WALL GLDFL					
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R45, R20	2	33k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	QX2	1	2N2907	Triglav_Modular:TO-92																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R38	1	75k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	RM4	1	91k*	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	VRX1	1	3362P 200k	Triglav_Modular:BOURNS_3362P_TRIMMER							Bourns													
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	CX6	1	47n*	Triglav_Modular:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R35	1	18k	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	R43	1	1M5	Triglav_Modular:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop.kicad_sch	schematic	D3, D4	2	1N5817	Triglav_Modular:D_DO-35_SOD27_P7.62mm_Horizontal																				
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop_FrontPanel.kicad_pcb	board	G***	1	LOGO	LOGO	0	0			board only | not in BOM | not in placement file	top														
+triglav-modular/208_Timbre_Workshop	208_Timbre_Workshop_FrontPanel.kicad_pcb	board		1		clipboard:8ade9059-73ad-47e3-ba2e-b8e314514bfd	0	0				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R27, R32, R34, R30, R44, R42	6	150k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R22, R25, RX33, RX1, RX34, RX31	6	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J2	1	AUDIO_IN	THONKICONN	0	4				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RX2, RX46	2	68R	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RX32, R31	2	91k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J1	1	CV_IN	THONKICONN	0	4				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	D4, D3	2	1N5817	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RM4	1	91k*	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R47	1	4k7	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	VR1, VR4	2	3362P 100k	BOURNS_3362P_TRIMMER	0	4				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RX52, R26	2	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RX3, R19	2	3k3	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	REF**, REF**, REF**, REF**, REF**	5			0	1			not in BOM	top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R20, R45	2	33k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	C8, C5, C6, C4, C7, C9	6	0.1u	C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	C2, C10, C11	3	15u	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R36	1	2k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R24	1	130k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R37	1	30k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	RM3, RM1, RM2	3	120k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	U2, U3	2	RC4136	DIP-14_W7.62mm_Socket	0	14				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	G***, G***	2			0	0			not in BOM	top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	D2, D1	2	1N457	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	QX2	1	2N2907	TO-92	0	3				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R1, R41	2	68k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	CX5, C1	2	10n	C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	VR2, VR3	2	50k	RS45111	0	5				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R21	1	6k8	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R35	1	18k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R38	1	75k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R33	1	390k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	U1	1	TL072*	DIP-8_W7.62mm_Socket	0	8				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J4	1	30310-6002HB	Eurorack_Power	0	10				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	Q6	1	2N4341	TO-18-3	0	3				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R28, R39, R29, R40	4	49k9	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R23, RX35	2	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J3	1	AUDIO_OUT	THONKICONN	0	4				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	Q5	1	2N3905	TO-92	0	3				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	VRX1	1	3362P 200k	BOURNS_3362P_TRIMMER	0	4				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	C3	1	47p	C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	CX6	1	47n*	C_Disc_D7.0mm_W2.5mm_P5.00mm	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R43	1	1M5	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R46	1	240k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	R18	1	680k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J6	1	Conn_01x05_Male	PinSocket_1x05_P2.54mm_Vertical	0	5				bottom														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	G***, G***, G***, G***, G***, G***	6			0	0			not in BOM	bottom														
+triglav-modular/208_Timbre_Workshop	bom/ibom.html	iBOM	J5	1	Conn_01x05_Female	PinSocket_1x05_P2.54mm_Vertical	0	5				bottom														

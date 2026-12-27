@@ -1,0 +1,104 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	C1	1	0.33uF	C0805	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	C2, C3, C4	3	0.1uF	C0805	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	IC1	1	L7809	TO252	3	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	J2, W2	2		61300211121	0	2	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	U$2	1	EURO_POWER2	EURO_POWER2	0	10	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	J3, J4	2	OG-PJ301_PJ301_THONKICONN7	OG-PJ301_WQP_PJ_301M7	0	3	yes			top														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	W1	1		61300621121	0	6	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	SW2, SW3	2	SUBDPDT	SUBMINIDPDT	0	6	yes			top														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	IC2	1	TL072	SO08	8	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	R1, R3	2	4.7R	R1206	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	D2, D1	2	1N5819HW	DIODE_SOD123	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	C5, C6	2	10uF	PANASONIC_B	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	R2	1	10M	R0805	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	J1	1		61300311121	0	3	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.brd	board	R4	1	51R	R0805	2	0	yes			bottom														
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	IC1	1	L7809	TO252	3	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	U$2	1		EURO_POWER2	0	10																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	C1	1	0.33uF	C0805	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	C2, C3, C4	3	0.1uF	C0805	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	J2, W2	2		61300211121	0	2																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	J3, J4	2		OG-PJ301_WQP_PJ_301M7	0	3																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	W1	1		61300621121	0	6																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	SW2, SW3	2		SUBMINIDPDT	0	6																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	FRAME1	1	DSO150 Conversion Board		0	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	IC2	1	TL072	SO08	8	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	R1, R3	2	4.7R	R1206	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	D2, D1	2	1N5819HW	DIODE_SOD123	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	C5, C6	2	10uF	PANASONIC_B	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	R2	1	10M	R0805	2	0																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	J1	1		61300311121	0	3																		
+Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	R4	1	51R	R0805	2	0																		
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	DSO150 Eurorack																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	DSO150 Conversion																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	Original Dso150																	There’s other places to buy this				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage																	Mouser Part: 511-L78M09ABDT-TR				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	IC2	1	TL072 SMD - SOIC8																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	D1,D2	2	Diode 1N5819HW																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum																	Mouser Part: 581-TAJR334K020R				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C2,C3, Tayda	3	0.1uF – Ceramic															Capacitor (SMD 0805)						
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C4		Capacitor <25v (SMD															Capacitor (SMD 0805)						
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	10uF Electrolytic															Capacitor (SMD 0805)						
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	R1, R3	2	Resistor 4.7R (SMD																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	R4	1	Resistor 51R (SMD																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	R2	1	Resistor 10M (SMD																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	3X1 Male Pin Headers																	Cut from row of 40 pins				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	Jumper																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	10 Pin Eurorack																	Box Header Type				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	3M - 6mm Standoffs																	The Nylon/Plastic Type are				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	3M – 12mm-16mm																	To mount the panel to DSO150				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder																	Mouser Part:652-PEC11L4215FS0015				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	PJ301M-12																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW2,	2	DPDT (ON-ON) Sub																					the quantity is 2, but there are 1 references
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW3		Miniature Toggle																					
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	Encoder Knob																	Recommended - Sifam Large Soft				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		8	10cm Wrapping Wires																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	DSO150 Eurorack																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	DSO150 Conversion																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	Original Dso150																	There’s other places to buy this				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage																	Mouser Part: 511-L78M09ABDT-TR				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	IC2	1	TL072 SMD - SOIC8																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	D1,D2	2	Diode 1N5819HW																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum																	Mouser Part: 581-TAJR334K020R				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C2,C3, Tayda	3	0.1uF – Ceramic																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C4		Capacitor <25v (SMD																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	10uF Electrolytic																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C7	1	47uF Electrolytic																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	R3	1	Resistor 4.7R (SMD																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	R4	1	Resistor 51R (SMD																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	R2	1	Resistor 10M (SMD																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	3X1 Male Pin Headers																	Cut from row of 40 pins				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	Jumper																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	10 Pin Eurorack																	Box Header Type				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	3M - 6mm Standoffs																	The Nylon/Plastic Type are				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	3M – 12mm-16mm																	To mount the panel to DSO150				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder																	Mouser Part:652-PEC11L4215FS0015				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	PJ301M-12																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW2,	2	DPDT (ON-ON) Sub																					the quantity is 2, but there are 1 references
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW3		Miniature Toggle																					
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	Encoder Knob																	Recommended - Sifam Large Soft				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		8	10cm Wrapping Wires																					
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	J1	1		MA07-1	0	7	yes			bottom														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	J2, J3, J4, J5	4	OG-PJ301_PJ301_THONKICONN	OG-PJ301_WQP_PJ_301M6_NO_HOLE	0	3	yes			top														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	R1, R2, R3, R4	4	100k	R0805	2	0	yes			bottom														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	T1, T2, T3, T4	4		SOT23-BEC	3	0	yes			bottom														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	LED1	1		LED_1206	2	0	yes			top														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.brd	board	R5	1	1.0k	R0805	2	0	yes			bottom														
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	J1	1		MA07-1	0	7																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	T1, T2, T3, T4	4		SOT23-BEC	3	0																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	J2, J3, J4, J5	4		OG-PJ301_WQP_PJ_301M6_NO_HOLE	0	3																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	R1, R2, R3, R4	4	100k	R0805	2	0																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	FRAME1	1			0	0																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	LED1	1		LED_1206	2	0																		
+Shayshez/EuroScope	Expander/Eagle/DSO_Expendr1_0.sch	schematic	R5	1	1.0k	R0805	2	0																		
+Shayshez/EuroScope	Expander/README.md	BOM	Pusherman	1	Expander will work with all versions															Expander BOM	Assembled EuroScope product dso150 mk2 oscilloscope eurorack conversion kit 14hp pcb panel					
+Shayshez/EuroScope	Expander/README.md	BOM	Pusherman	1																Expander BOM	Expander PCB&Panel product plum audio dso150 mk2 oscilloscope expander 2hp pcb panel					
+Shayshez/EuroScope	Expander/README.md	BOM	R1, R2, R3, R4	4	100k															Expander BOM	Resistor 0603					
+Shayshez/EuroScope	Expander/README.md	BOM	R5 (For Led Brightness)	1	1K															Expander BOM	Resistor 0603					
+Shayshez/EuroScope	Expander/README.md	BOM	T1, T2, T3, T4	4	MMBT3904															Expander BOM	NPN Transistor					
+Shayshez/EuroScope	Expander/README.md	BOM	LED1	1	Any colour you like...															Expander BOM	LED 1206					
+Shayshez/EuroScope	Expander/README.md	BOM	J2, J3, J4, J5	4	"Thonkiconn"															Expander BOM	Jack PJ398SM					
+Shayshez/EuroScope	Expander/README.md	BOM	J1	1	1 row of 7 Pins															Expander BOM	Male Pin headers 2.54					
+Shayshez/EuroScope	Expander/README.md	BOM	**DSO150 Main Board:** J9 (For Connection with Expander)		1 row of 8 Pins															To connect between Boards	Male Pin headers 2.54					
+Shayshez/EuroScope	Expander/README.md	BOM	**DSO150 Main Board:** J3 (SWD - To Update the Firmware)		1 row of 4 Pins															To connect between Boards	Male Pin headers 2.54					

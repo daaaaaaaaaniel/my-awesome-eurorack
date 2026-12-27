@@ -1,0 +1,161 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+loglow/uPlaits_SE	uPlaits_SE_Assembly_Template.brd	board	E$1, E$2	2		HOLE-M2.5	0	9				top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	J1, J9, J2, J3, J4, J5, J6, J7, J8, J10	10	JACK-THONKICONN	THONKICONN	0	3	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	P1, P2, P3, P4, P5, P6, P7	7	B10k	POT-SONG-9MM	0	5	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	S1, S2	2	SPST-PTH	TL1105	0	4	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	D1, D2, D3, D4, D5, D6, D7, D8	8	LED-DUAL-PTH	LED-T1-3	0	3	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	HOLE1, HOLE2	2	HOLE	HOLE-M2.5	0	9	no			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	H5, H1, H2, H4, H3	5	HEADER-2X5-PTH-0.1-FLIP	PTH-0.1-2X5-FLIP	0	10	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.brd	board	U$1	1		LED-SPACER	0	0	no			top														
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8, J10, J9	10		THONKICONN	0	3																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8	8		LED-T1-3	0	3																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	P1, P2, P3, P4, P5, P6, P7	7	B10k	POT-SONG-9MM	0	5																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	S1, S2	2		TL1105	0	4																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	HOLE1, HOLE2	2		HOLE-M2.5	0	9																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	FRAME2	1			0	0																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board.sch	schematic	H5, H1, H2, H4, H3	5	HEADER-2X5-PTH-0.1-FLIP	PTH-0.1-2X5-FLIP	0	10																		
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	D1 D2 D3 D4 D5 D6 D7 D8	8									Lumex Opto/Components Inc.	SSL-LX3059IGW-CA							LED GREEN/RED DIFF T-3MM TRI T/H					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	H1 H2 H3 H4 H5	5									Amphenol ICC (FCI)	67997-210HLF							CONN HEADER VERT 10POS 2.54MM					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9 J10	10									Wenzhou QingPu	WQP-WQP518MA							3.5MM JACK VERTICAL PCB MOUNT					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	P1 P2 P3 P5	4									Song Huei	R0904N-B10K,L-25KQ/LWS							POT 9MM LINEAR B10K WHITE LINE					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	P4 P6 P7	3									Song Huei	R0904N-B10K,L-25KQ/LWS/CC							POT 9MM LINEAR B10K WHITE LINE CENTER DETENT					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_BOM.csv	BOM	S1 S2	2									E-Switch	TL1105DF160Q							SWITCH TACTILE SPST-NO 0.05A 12V					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_XYR.csv	placement file	D1, D2, D3, D4, D5, D6, D7, D8, J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, P1, P2, P3, P4, P5, P6, P7, S1, S2	27								Top									THT					
+loglow/uPlaits_SE	uPlaits_SE_Control_Board_XYR.csv	placement file	H1, H2, H3, H4, H5	5								Bottom									THT					
+loglow/uPlaits_SE	uPlaits_SE_Front_Panel.brd	board	E$1	1		NEG-OUT	0	0				top														
+loglow/uPlaits_SE	uPlaits_SE_Front_Panel.brd	board	E$2	1		NEG-AUX	0	0				top														
+loglow/uPlaits_SE	uPlaits_SE_Hardware_BOM.csv	BOM		10																	Thonkiconn Knurled Nut, Steel, M6					
+loglow/uPlaits_SE	uPlaits_SE_Hardware_BOM.csv	BOM		2																	Threaded Hex Standoff, Brass, M2.5 x 11 mm					
+loglow/uPlaits_SE	uPlaits_SE_Hardware_BOM.csv	BOM		4																	Standoff Screw, Button Head, Hex Socket, M2.5 x 6 mm					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	HOLE2, HOLE1	2	HOLE	HOLE-M2.5	0	9	no			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U4	1	STM32F373-LQFP-48	LQFP-48	48	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C21, C17, C26, C24, C48	5	1u	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C22, C28, C18, C27, C15, C11, C14, C16, C19, C13, C25, C30, C29, C5, C10, C43, C39, C41, C34, C31, C37, C47	22	0.1u	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R34, R35, R32, R26	4	100R	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C20, C23	2	20p	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	X1	1	8MHz	CRYSTAL-ABMM2	4	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	H6	1	HEADER-1X2	PTH-0.1-1X2	0	2	yes			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R33, R25, R27, R28, R29, R31, R30, R38, R41	9	10k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U3	1	TLC59281-SSOP-24	SSOP-24	24	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C12, C42, C44, C50, C46	5	10u	ELECTRO-SMD-4.3MM	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	L1, L5, L2, L3	4	FERRITE-BEAD-0603	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U1, U2	2	MCP6004-TSSOP-14	TSSOP-14	14	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	D4, D2, D1, D3, D8, D6, D5, D7	8	TVS-0603	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C4, C2, C1, C3, C9, C8, C32, C35	8	1n	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R12, R6, R1, R7, R24, R18, R13, R19	8	100k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R10, R4, R16, R21, R39, R42	6	33k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R11	1	140k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R5, R17, R14	3	200k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R3, R9, R22	3	20k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R2, R8, R23	3	120k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C7, C6, C33, C36	4	100p	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R15	1	56k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R20	1	110k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	D9	1	DIODE-DUAL-SOT-23	SOT-23-3	3	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U5	1	TL072-SO-8	SO-8	8	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U6	1	PCM5100A-TSSOP-20	TSSOP-20	20	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C40, C38	2	2.2u	0805-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R37, R40, R44	3	2.2k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	R36, R43	2	1k	0603-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C51, C53, C49	3	22u	1206-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	C52, C45	2	22u	ELECTRO-SMD-6.6MM	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	D11, D10	2	DIODE-SOD123	SOD-123	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	L4	1	33u	0805-NP	2	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U7	1	LM4040-SOT-23	SOT-23-3	3	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U9	1	REG-R-78E	R-78E	0	3	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U8	1	REG-SOT-23-5	SOT-23-5	5	0	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	H8	1	HEADER-2X5-PTH-0.1-SHROUDED	PTH-0.1-2X5-SHROUDED	0	10	yes			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	H5, H1, H2, H4, H3	5	HEADER-2X5-PTH-0.1	PTH-0.1-2X5	0	10	yes			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	H7	1	HEADER-2X5-PTH-0.05-SHROUDED	PTH-0.05-2X5-SHROUDED	0	10	yes			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$6, U$7, U$8	3		FIDUCIAL	0	0	no			top														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$9	1		LOGO-CC	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$10	1		LOGO-OSH	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$11	1		LOGO-OSHW	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$12	1		LOGO-PN	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$13	1		LOGO-QC	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$14	1		LOGO-REV	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$15	1		LOGO-SN	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.brd	board	U$1	1		LOGO-TD	0	0	no			bottom														
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	FRAME1, FRAME2, FRAME3, FRAME4	4			0	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	HOLE2, HOLE1	2		HOLE-M2.5	0	9																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U4	1		LQFP-48	48	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C21, C17, C26, C24, C48	5	1u	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C22, C28, C18, C27, C15, C11, C14, C16, C19, C13, C25, C30, C29, C5, C10, C43, C39, C41, C34, C31, C37, C47	22	0.1u	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R34, R35, R32, R26	4	100R	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C20, C23	2	20p	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	X1	1	8MHz	CRYSTAL-ABMM2	4	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	H6	1		PTH-0.1-1X2	0	2																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R33, R25, R27, R28, R29, R31, R30, R38, R41	9	10k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U3	1		SSOP-24	24	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C12, C42, C44, C50, C46	5	10u	ELECTRO-SMD-4.3MM	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	L1, L5, L2, L3	4		0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U1, U2	2		TSSOP-14	14	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	D4, D2, D1, D3, D8, D6, D5, D7	8	TVS-0603	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C4, C2, C1, C3, C9, C8, C32, C35	8	1n	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R12, R6, R1, R7, R24, R18, R13, R19	8	100k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R10, R4, R16, R21, R39, R42	6	33k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R11	1	140k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R5, R17, R14	3	200k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R3, R9, R22	3	20k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R2, R8, R23	3	120k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C7, C6, C33, C36	4	100p	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R15	1	56k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R20	1	110k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	D9, U7	2		SOT-23-3	3	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U5	1		SO-8	8	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U6	1		TSSOP-20	20	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C40, C38	2	2.2u	0805-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R37, R40, R44	3	2.2k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	R36, R43	2	1k	0603-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C51, C53, C49	3	22u	1206-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	C52, C45	2	22u	ELECTRO-SMD-6.6MM	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	D11, D10	2		SOD-123	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	L4	1	33u	0805-NP	2	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U9	1		R-78E	0	3																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	U8	1	REG-SOT-23-5	SOT-23-5	5	0																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	H8	1		PTH-0.1-2X5-SHROUDED	0	10																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	H5, H1, H2, H4, H3	5	HEADER-2X5-PTH-0.1	PTH-0.1-2X5	0	10																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board.sch	schematic	H7	1	HEADER-2X5-PTH-0.05-SHROUDED	PTH-0.05-2X5-SHROUDED	0	10																		
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C1 C2 C3 C4 C8 C9 C32 C35	8									Murata Electronics	GRM1885C1H102JA01D							CAP CER 1000PF 50V C0G/NP0 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C5 C10 C11 C13 C14 C15 C16 C18 C19 C22 C25 C27 C28 C29 C30 C31 C34 C37 C39 C41 C43 C47	22									Murata Electronics	GCM188R71E104KA57D							CAP CER 0.1UF 25V X7R 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C6 C7 C33 C36	4									Vishay Vitramon	VJ0603A101JXACW1BC							CAP CER 100PF 50V C0G/NP0 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C12 C42 C44 C46 C50	5									Würth Elektronik	865230440002							CAP ALUM 10UF 20% 25V SMD					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C17 C21 C24 C26 C48	5									YAGEO	CC0603KRX5R8BB105							CAP CER 1UF 25V X5R 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C20 C23	2									Samsung Electro-Mechanics	CL10C200JB8NNNC							CAP CER 20PF 50V C0G/NP0 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C38 C40	2									Samsung Electro-Mechanics	CL21A225KAFNNNG							CAP CER 2.2UF 25V X5R 0805					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C45 C52	2									Würth Elektronik	865230443003							CAP ALUM 22UF 20% 25V SMD					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	C49 C51 C53	3									Samsung Electro-Mechanics	CL31A226KAHNNNE							CAP CER 22UF 25V X5R 1206					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	D1 D2 D3 D4 D5 D6 D7 D8	8									EPCOS - TDK Electronics	B72500D0160H060							VARISTOR 65V 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	D9	1									onsemi	BAT54SLT1G							DIODE ARR SCHOTT 30V 200MA SOT23					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	D10 D11	2									Diodes Incorporated	1N5819HW-7-F							DIODE SCHOTTKY 40V 1A SOD123					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	H1 H2 H3 H4 H5	5									SUPERIOR TECH	FHMD-DA010G1NBON-B							FEMALE HEADER VERTICAL THROUGH H					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	H6	1							not fitted		DNP								DO NOT POPULATE					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	H7	1									CNC Tech	3220-10-0100-00							CONN HEADER VERT 10POS 1.27MM					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	H8	1									On Shore Technology Inc.	302-S101							CONN HEADER VERT 10POS 2.54MM					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	L1 L2 L3 L5	4									Würth Elektronik	742792664							FERRITE BEAD 1K OHM 0603 1LN					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	L4	1									TDK Corporation	MLZ2012M330WT000							FIXED IND 33UH 190MA 2.6 OHM SMD					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R1 R6 R7 R12 R13 R18 R19 R24	8									Panasonic Electronic Components	ERJ-3EKF1003V							RES SMD 100K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R2 R8 R23	3									Panasonic Electronic Components	ERJ-3EKF1203V							RES SMD 120K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R3 R9 R22	3									Panasonic Electronic Components	ERJ-3EKF2002V							RES SMD 20K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R4 R10 R16 R21 R39 R42	6									Panasonic Electronic Components	ERJ-3EKF3302V							RES SMD 33K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R5 R14 R17	3									Panasonic Electronic Components	ERJ-3EKF2003V							RES SMD 200K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R11	1									Panasonic Electronic Components	ERJ-3EKF1403V							RES SMD 140K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R15	1									Panasonic Electronic Components	ERJ-3EKF5602V							RES SMD 56K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R20	1									Panasonic Electronic Components	ERJ-3EKF1103V							RES SMD 110K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R25 R27 R28 R29 R30 R31 R33 R38 R41	9									Panasonic Electronic Components	ERJ-3EKF1002V							RES SMD 10K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R26 R32 R34 R35	4									Panasonic Electronic Components	ERJ-3EKF1000V							RES SMD 100 OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R36 R43	2									Rohm Semiconductor	ESR03EZPF1001							RES 1K OHM 1% 1/4W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	R37 R40 R44	3									Panasonic Electronic Components	ERJ-3EKF2201V							RES SMD 2.2K OHM 1% 1/10W 0603					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U1 U2	2									Microchip Technology	MCP6004T-I/ST							IC OPAMP GP 4 CIRCUIT 14TSSOP					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U3	1									Texas Instruments	TLC59281DBQR							IC LED DRIVER LINEAR 35MA 24SSOP					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U4	1									STMicroelectronics	STM32F373CCT6							IC MCU 32BIT 256KB FLASH 48LQFP					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U5	1									Texas Instruments	TL072CDR							IC OPAMP JFET 2 CIRCUIT 8SOIC					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U6	1									Texas Instruments	PCM5100APWR							IC DAC 16/24/32BIT 384K 20TSSOP					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U7	1									Texas Instruments	LM4040C10IDBZR							IC VREF SHUNT 0.5% SOT23-3					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U8	1									STMicroelectronics	LD2981ABM33TR							IC REG LINEAR 3.3V 100MA SOT23-5					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	U9	1									Recom Power	R-78E3.3-0.5							DC DC CONVERTER 3.3V 2W					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_BOM.csv	BOM	X1	1									Abracon LLC	ABMM2-8.000MHZ-E2-T							CRYSTAL 8.0000MHZ 18PF SMD					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_XYR.csv	placement file	FIDUCIAL, FIDUCIAL, FIDUCIAL	3								Top									MARK					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_XYR.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, L1, L2, L3, L4, L5, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, U1, U2, U3, U4, U5, U6, U7, U8, X1	122								Top									SMD					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_XYR.csv	placement file	H1, H2, H3, H4, H5, U9	6								Top									THT					
+loglow/uPlaits_SE	uPlaits_SE_Main_Board_XYR.csv	placement file	H6, H7, H8	3								Bottom									THT					

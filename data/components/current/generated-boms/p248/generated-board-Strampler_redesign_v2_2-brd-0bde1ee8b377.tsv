@@ -1,0 +1,51 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC5	ESP32-WROVER-B	ESP32-WROVER-B	chip	SMD			39	1	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC1	MIC803	SOT23	chip	SMD			3	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	14	R3, R24, R25, R26, R27, R18, R20, R22, R23, R28, R29, R31, R36, R37	10k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	3	C6, C43, C45	1uF	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	15	C1, C21, C26, C31, C32, C15, C11, C12, C13, C2, C3, C23, C24, C25, C40	10uF	R0805	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC6	CP2102N	CP2102N	chip	SMD			25	1	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	5	Q2, Q3, Q4, Q5, Q6	SS8050-G	SOT23	transistor	SMD			3	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	R21	47.5k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	R19	22.1k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	P2	USB-B	USB-B-MOLEX-1050170001	panel hardware	SMD			7	4	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	21	C22, C28, C33, C35, C37, C47, C48, C57, C58, C46, C16, C14, C17, C18, C27, C29, C30, C44, C41, C19, C20	100nF	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	P1	SD-CARD	SD-CARD-THONK	panel hardware	THT			0	10	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	P3	MSP2202_DISPLAY	MSP2202_DISPLAY	panel hardware	THT			0	22	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	SW1	ENCODER	ALPS_EC12E_SW	panel hardware	THT			0	7	yes			top		EC12E2424407					OC_NEWARK: 74M1068 | OC_FARNELL: 1520813										no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	14	J5, J6, J7, J11, J8, J12, J9, J13, J10, J14, J1, J2, J3, J4	THONKICONN	PROTOJACK	panel hardware	THT			0	3	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	10	R34, R35, R39, R51, R41, R53, R43, R55, R45, R57	100k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	SW2, SW3	C&K_TACTILE_SWITCH	C&K_TACTILE_SWITCH	panel hardware	THT			0	4	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R38, R40	180k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R46, R47	47k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	8	C49, C53, C50, C54, C51, C55, C52, C56	1nF	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	6	R50, R52, R42, R54, R44, R56	200k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R58, R59	33k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	IC10, IC11	MCP6004	TSSOP14	chip	SMD			14	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	4	R48, R60, R49, R61	66.5k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	4	POT2, POT3, POT4, POT5		ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC9	MCP3208	SOIC16	chip	SMD			16	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC4	WM8731	SSOP28	chip	SMD			28	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	Q1		HC49UP	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	4	C5, C4, C7, C8	18pF	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R4, R5	22k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R8, R9	3.3k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	6	R14, R16, R15, R17, R6, R7	5.6k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	C9, C10	220pF	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	POT1		POT_DUAL_THONK	panel hardware	THT			0	8	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	4	R1, R10, R2, R11	39k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	R12, R13	1k	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	P4	POWER_SIMPLE10	POWER_10	panel hardware	THT			0	10	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	D1, D2		SOD123	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	F1, F2	FERRITE-BEAD0805	R0805	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	3	C39, C42, C38	22uF	1206_POL	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	U1	LM4040SOT23	SOT23	chip	SMD			3	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	R33	220	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC8	WE173950378	WE78	other	THT			0	3	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	R30	10	R2512	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	C36	1000uF	PANASONIC_G	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	R32	68	RESISTOR_0603	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	L1	LED5MM	LED_5MM	panel hardware	THT			0	2	yes			top																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	IC7	ADP7118	SOT23-5L	chip	SMD			5	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	1	C34	10uF	R1210	other	SMD			2	0	yes			bottom																	no			
+p248	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	2	IC2, IC3	TL072	SOIC8	chip	SMD			8	0	yes			bottom																	no			

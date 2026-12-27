@@ -1,0 +1,92 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	C1	1	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	C2	1	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	D1,D3,D4,D5,D6,D14,D15	7	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	J15	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	J102	1	Conn_01x11_Pin	Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	Q1,Q3	2	BC857	Package_TO_SOT_SMD:SOT-23															pub Collateral BC860 D pdf					
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	Q2,Q4	2	BC847	Package_TO_SOT_SMD:SOT-23															dgdl Infineon BC847SERIES BC848SERIES BC849SERIES BC850SERIES DS v01 01 en pdf fileId db3a304314dca389011541d4630a1657					
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R1,R2,R6,R8,R14	5	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R3,R4,R5,R7,R15,R17,R24,R26,R27,R28,R29,R30	12	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R12	1	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R13	1	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R25,R35	2	27k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	R36,R37	2	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	U3	1	4001	Package_SO:SO-14_3.9x8.65mm_P1.27mm															content dam Intersil documents cd40 cd4000bms 01bms 02bms 25bms pdf					
+Fihdi/VCAR	VCAR B-Board BOM.csv	BOM	U5,U6	2	TL074	Package_SO:SO-14_3.9x8.65mm_P1.27mm															lit ds symlink tl071 pdf					
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	C1	1	10n	Capacitor_SMD:C_1206_3216Metric								C5137623						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	C2	1	100n	Capacitor_SMD:C_1206_3216Metric								C309030						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	D1,D3,D4,D5,D6,D14,D15	7	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	J15	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted									VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	J102	1	Conn_01x11_Pin	Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical					not fitted									VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	Q1,Q3	2	BC857	Package_TO_SOT_SMD:SOT-23								C148244						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	Q2,Q4	2	BC847	Package_TO_SOT_SMD:SOT-23								C3200107						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R1,R2,R6,R8,R14	5	10k	Resistor_SMD:R_1206_3216Metric								C2907423						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R3,R4,R5,R7,R15,R17,R24,R26,R27,R28,R29,R30	12	100k	Resistor_SMD:R_1206_3216Metric								C2907421						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R12	1	2k2	Resistor_SMD:R_1206_3216Metric								C2930413						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R13	1	47k	Resistor_SMD:R_1206_3216Metric								C2907507						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R25,R35	2	27k	Resistor_SMD:R_1206_3216Metric								C844427						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	R36,R37	2	1k	Resistor_SMD:R_1206_3216Metric								C131398						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	U3	1	CD4001	Package_SO:SO-14_3.9x8.65mm_P1.27mm								C49967						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board BOM.xlsx	BOM	U5,U6	2	TL074	Package_SO:SO-14_3.9x8.65mm_P1.27mm								C12594						VCAR B-Board BOM						
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	C1	1	10n	C_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	C2	1	100n	C_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	D1, D3, D4, D5, D6, D14, D15	7		D_SOD-323_HandSoldering						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	Q1, Q3	2	BC857	SOT-23						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	Q2, Q4	2	BC847	SOT-23						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R1, R2, R6, R8, R14	5	10k	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R3, R4, R5, R7, R15, R17, R24, R26, R27, R28, R29, R30	12	100k	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R12	1	2k2	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R13	1	47k	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R25, R35	2	27k	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	R36, R37	2	1k	R_1206_3216Metric						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	U3	1	4001	SO-14_3.9x8.65mm_P1.27mm						top														
+Fihdi/VCAR	VCAR B-Board all-pos.csv	placement file	U5, U6	2	TL074	SO-14_3.9x8.65mm_P1.27mm						top														
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	, , , , , , , , , , 	11			0	0	no		board only	top														
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R17, R24, R29, R28, R3, R4, R15, R30, R27, R26, R5, R7	12	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	RV1, RV4, RV2, RV5, RV3	5	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	8	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R36, R37	2	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	D4, D14, D15, D1, D5, D3, D6	7		Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		top									SOD-323					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	Q3, Q1	2	BC857	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	J4, J7, J9, J8, J5, J6	6	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R2, R1, R6, R8, R14	5	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	, 	2			0	0	no		board only | not in BOM | not in placement file	top														
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R25, R35	2	27k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	J102, J101	2	Conn_01x11_Pin	Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical	0	11	yes	THT		top									Through hole straight socket strip, 1x11, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	D7, D2	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	Q4, Q2	2	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	U3	1	4001	Package_SO:SO-14_3.9x8.65mm_P1.27mm	14	0	yes	SMD		top									SO, 14 Pin (https://www.st.com/resource/en/datasheet/l6491.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	SW2, SW1	2	SW_SPDT	Library:Switch	0	3	yes	THT		top									Switch, single pole double throw					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	C1	1	10n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R13	1	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	U6, U5	2	TL074	Package_SO:SO-14_3.9x8.65mm_P1.27mm	14	0	yes	SMD		top									SO, 14 Pin (https://www.st.com/resource/en/datasheet/l6491.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	C2	1	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R12	1	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R9, R18, R23, R34, R22, R16	6	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R31, R11	2	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R32, R33	2	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	J15	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	R20, R10	2	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/VCAR	VCARSMD.kicad_pcb	board	Q5, Q6	2	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R8, R1, R6, R32, R33, R2, R14	7	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	Q4, Q2, Q6, Q5	4	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	U6, U5	2	TL074	Package_SO:SO-14_3.9x8.65mm_P1.27mm																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R17, R7, R27, R18, R3, R28, R30, R5, R23, R34, R16, R15, R9, R4, R26, R24, R29, R22	18	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R31, R11, R12	3	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	Q1, Q3	2	BC857	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	J7, J5, J8, J9, J4, J6	6	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	SW2, SW1	2	SW_SPDT	Library:Switch															Switch, single pole double throw					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	C2	1	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	U3	1	4001	Package_SO:SO-14_3.9x8.65mm_P1.27mm																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	D2, D7	2	LED	LED_THT:LED_D3.0mm																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	D1, D6, D4, D3, D5	5		Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	RV2, RV3, RV5, RV4, RV1	5	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	D14, D15	2		Diode_SMD:D_SOD-323_HandSoldering															Diode					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R25, R35	2	27k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R20, R37, R10, R36	4	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	R13	1	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	J102, J101	2	Conn_01x11_Pin	Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical															Generic connector, single row, 01x11, script generated					
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	C1	1	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/VCAR	VCARSMD.kicad_sch	schematic	J15	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					

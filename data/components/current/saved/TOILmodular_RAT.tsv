@@ -1,0 +1,33 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+TOILmodular/RAT	BOM/BOM.md	BOM		2	47R															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	560R															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		8	1K															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		8	10K															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	75K															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		6	1M															BOM	Resistor 1/4W					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	10uF															BOM	Capacitor Electrolytic					
+TOILmodular/RAT	BOM/BOM.md	BOM		4	4.7uF															BOM	Capacitor Electrolytic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	2.2uF															BOM	Capacitor Electrolytic					
+TOILmodular/RAT	BOM/BOM.md	BOM		3	1uF															BOM	Capacitor Electrolytic					
+TOILmodular/RAT	BOM/BOM.md	BOM		6	0.1uF					SMD										BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	0.022uF															BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	3300pF															BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	1000pF															BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	100pF															BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	33pF															BOM	Capacitor Ceramic					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	1N5819															BOM	Diode					
+TOILmodular/RAT	BOM/BOM.md	BOM		4	1N4148															BOM	Diode					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	2N5457															BOM	Transistor					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	TL074															BOM	Op Amp					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	OP07N															BOM	Op Amp					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	A100K															BOM	Potentiometer					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	A50K															BOM	Potentiometer					
+TOILmodular/RAT	BOM/BOM.md	BOM		2	B10K															BOM	Potentiometer					
+TOILmodular/RAT	BOM/BOM.md	BOM		4	3.5mm															BOM	Mono Jack					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Male 1x8															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Male 1x6															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Male 1x5															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Female 1x8															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Female 1x6															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Female 1x5															BOM	Header					
+TOILmodular/RAT	BOM/BOM.md	BOM		1	2.54mm Male 2x5															BOM	Header					

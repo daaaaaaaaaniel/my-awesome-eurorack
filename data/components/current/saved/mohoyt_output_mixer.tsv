@@ -1,0 +1,192 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mohoyt/output_mixer	bom/ibom.html	iBOM	C8, C5, C13, C9, C6, C12, C7, C4	8	0.1uF	C_0603_1608Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R1, R2	2	10	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R42, R50, R45, R31, R22, R55, R54, R56, R51, R7, R57, R8	12	100k	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP1	1	A	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R26, R38	2	47R 1W	R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal	0	2				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	D6, D5, D3, D11, D1, D8, D16, D15, D10, D9, D14, D2, D13, D4, D12, D7	16	1N4148	D_SOD-123	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R27, R17, R48, R21, R16, R15, R47, R14	8	10k	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	CONN1	1	Conn_01x10	PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R35, R34, R19, R20	4	3.6k	R_0603_1608Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	U3, U2, U1	3	TL072	SOP-8_3.9x4.9mm_P1.27mm	8	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	Q3, Q5	2	BD140	TO-126-3_Vertical	0	3				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP2	1	B	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP3	1	C	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R36, R37, R24, R25	4	2R0	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	C1, C15, C23, C14	4	1uF	C_0603_1608Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R3, R32, R58, R28, R4, R39, R40, R29	8	1k	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R12, R13, R43, R46	4	200k	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R30, R59	2	470	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP6, TP5, TP8, TP7	4	GND	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	C16, C17	2	22pF	C_0603_1608Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	D18, D17	2	1N5819	D_SOD-323	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R33, R18	2	30k	R_0805_2012Metric	2	0				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	Q2, Q4	2	BD139	TO-126-3_Vertical	0	3				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	C2, C3	2	47uFx16V	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP10	1	F	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP9	1	E	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	TP4	1	D	TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1				top														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R44, R6, R5, R41	4	B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+mohoyt/output_mixer	bom/ibom.html	iBOM	J2, J4	2	IN2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/output_mixer	bom/ibom.html	iBOM	J6	1	Line out	Jack_3.5mm_Stereo_Unbranded	0	3				bottom														
+mohoyt/output_mixer	bom/ibom.html	iBOM	R52, R49, R53, R23	4	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+mohoyt/output_mixer	bom/ibom.html	iBOM	J5	1	Headphones	Jack_3.5mm_Stereo_Unbranded	0	3				bottom														
+mohoyt/output_mixer	bom/ibom.html	iBOM	J3, J1	2	IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C12,C13,C4,C5,C6,C7,C8,C9		0.1uF	C_0603_1608Metric									C14663											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R22,R31,R42,R45,R50,R51,R54,R55,R56,R57,R7,R8		100k	R_0805_2012Metric									C149504											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C1,C14,C15,C23		1uF	C_0603_1608Metric									C15849											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C16,C17		22pF	C_0603_1608Metric									C1653											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R14,R15,R16,R17,R21,R27,R47,R48		10k	R_0805_2012Metric									C17414											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R28,R29,R3,R32,R39,R4,R40,R58		1k	R_0805_2012Metric									C17513											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R12,R13,R43,R46		200k	R_0805_2012Metric									C17539											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R18,R33		30k	R_0805_2012Metric									C17621											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R30,R59		470	R_0805_2012Metric									C17710											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	D17,D18		1N5819	D_SOD-323									C191023											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R19,R20,R34,R35		3.6k	R_0603_1608Metric									C22980											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	U1,U2,U3		TL072	SOP-8_3.9x4.9mm_P1.27mm									C6961											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	D1,D10,D11,D12,D13,D14,D15,D16,D2,D3,D4,D5,D6,D7,D8,D9		1N4148	D_SOD-123									C81598											
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R1		10	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP1		A	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R26		47R 1W	R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	CONN1		Conn_01x10	PinHeader_2x05_P2.54mm_Vertical_Shroud																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	Q3		BD140	TO-126-3_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP2		B	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP3		C	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	Q5		BD140	TO-126-3_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R36		2R0	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R2		10	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP6		GND	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP5		GND	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R38		47R 1W	R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	Q2		BD139	TO-126-3_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C2		47uFx16V	CP_Radial_D5.0mm_P2.50mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP8		GND	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R37		2R0	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R24		2R0	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP7		GND	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP10		F	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	Q4		BD139	TO-126-3_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R25		2R0	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP9		E	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	TP4		D	TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C3		47uFx16V	CP_Radial_D5.0mm_P2.50mm																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R44		B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R6		B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J2		IN2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J6		Line out	Jack_3.5mm_Stereo_Unbranded																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R5		B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R41		B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R52		B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J5		Headphones	Jack_3.5mm_Stereo_Unbranded																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R49		B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J3		IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J1		IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R53		B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R23		B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	J4		IN2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C1, C14, C15, C23	4	1uF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C4, C5, C6, C7, C8, C9, C12, C13	8	0.1uF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C16, C17	2	22pF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	16	1N4148	D_SOD-123						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	D17, D18	2	1N5819	D_SOD-323						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R3, R4, R28, R29, R32, R39, R40, R58	8	1k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R7, R8, R22, R31, R42, R45, R50, R51, R54, R55, R56, R57	12	100k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R12, R13, R43, R46	4	200k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R14, R15, R16, R17, R21, R27, R47, R48	8	10k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R18, R33	2	30k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R19, R20, R34, R35	4	3.6k	R_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R26, R38	2	47R 1W	R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R30, R59	2	470	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	U1, U2, U3	3	TL072	SOP-8_3.9x4.9mm_P1.27mm						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C12,C13,C4,C5,C6,C7,C8,C9		0.1uF	C_0603_1608Metric									C14663											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R22,R31,R42,R45,R50,R51,R54,R55,R56,R57,R7,R8		100k	R_0805_2012Metric									C149504											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C1,C14,C15,C23		1uF	C_0603_1608Metric									C15849											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	C16,C17		22pF	C_0603_1608Metric									C1653											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R14,R15,R16,R17,R21,R27,R47,R48		10k	R_0805_2012Metric									C17414											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R28,R29,R3,R32,R39,R4,R40,R58		1k	R_0805_2012Metric									C17513											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R12,R13,R43,R46		200k	R_0805_2012Metric									C17539											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R18,R33		30k	R_0805_2012Metric									C17621											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R30,R59		470	R_0805_2012Metric									C17710											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	D17,D18		1N5819	D_SOD-323									C191023											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	R19,R20,R34,R35		3.6k	R_0603_1608Metric									C22980											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	U1,U2,U3		TL072	SOP-8_3.9x4.9mm_P1.27mm									C6961											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/BOM-output_mixer.csv	BOM	D1,D10,D11,D12,D13,D14,D15,D16,D2,D3,D4,D5,D6,D7,D8,D9		1N4148	D_SOD-123									C81598											
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C1, C14, C15, C23	4	1uF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C4, C5, C6, C7, C8, C9, C12, C13	8	0.1uF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	C16, C17	2	22pF	C_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	16	1N4148	D_SOD-123						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	D17, D18	2	1N5819	D_SOD-323						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R3, R4, R28, R29, R32, R39, R40, R58	8	1k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R7, R8, R22, R31, R42, R45, R50, R51, R54, R55, R56, R57	12	100k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R12, R13, R43, R46	4	200k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R14, R15, R16, R17, R21, R27, R47, R48	8	10k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R18, R33	2	30k	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R19, R20, R34, R35	4	3.6k	R_0603_1608Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	R30, R59	2	470	R_0805_2012Metric						top														
+mohoyt/output_mixer	jlcpcb v1.zip!jlcpcb/production_files/CPL-output_mixer.csv	placement file	U1, U2, U3	3	TL072	SOP-8_3.9x4.9mm_P1.27mm						top														
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	C8, C5, C13, C9, C6, C12, C7, C4	8	0.1uF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		top			C14663						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R1, R2	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT	not in placement file	top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R42, R50, R45, R31, R22, R55, R54, R56, R51, R7, R57, R8	12	100k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C149504						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP1	1	A	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R26, R38	2	47R 1W	Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0309 series, Axial, Horizontal, pin pitch=12.7mm, 0.5W = 1/2W, length*diameter=9*3.2mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	D6, D5, D3, D11, D1, D8, D16, D15, D10, D9, D14, D2, D13, D4, D12, D7	16	1N4148	Diode_SMD:D_SOD-123	2	0	yes	SMD		top			C81598						SOD-123					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R27, R17, R48, R21, R16, R15, R47, R14	8	10k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C17414						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	CONN1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10	yes	THT	not in placement file	top									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R35, R34, R19, R20	4	3.6k	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		top			C22980						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	U3, U2, U1	3	TL072	Package_SO:SOP-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top			C6961						SOP, 8 Pin (http://www.macronix.com/Lists/Datasheet/Attachments/7534/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.6.pdf#page=79), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	Q3, Q5	2	BD140	Package_TO_SOT_THT:TO-126-3_Vertical	0	3	yes	THT	not in placement file	top									TO-126-3, Vertical, RM 2.54mm, see https://www.diodes.com/assets/Package-Files/TO126.pdf					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP2	1	B	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP3	1	C	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R36, R37, R24, R25	4	2R0	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT	not in placement file	top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	C1, C15, C23, C14	4	1uF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		top			C15849						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R3, R32, R58, R28, R4, R39, R40, R29	8	1k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C17513						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R12, R13, R43, R46	4	200k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C17539						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R30, R59	2	470	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C17710						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP6, TP5, TP8, TP7	4	GND	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	C16, C17	2	22pF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		top			C1653						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	D18, D17	2	1N5819	Diode_SMD:D_SOD-323	2	0	yes	SMD		top			C191023						SOD-323					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R33, R18	2	30k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top			C17621						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	Q2, Q4	2	BD139	Package_TO_SOT_THT:TO-126-3_Vertical	0	3	yes	THT	not in placement file	top									TO-126-3, Vertical, RM 2.54mm, see https://www.diodes.com/assets/Package-Files/TO126.pdf					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	C2, C3	2	47uFx16V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes	THT	not in placement file	top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP10	1	F	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP9	1	E	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	TP4	1	D	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 2.5mm, hole diameter 1.2mm 					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R44, R6, R5, R41	4	B100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT	not in placement file	bottom									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	J2, J4	2	IN2	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT	not in placement file	bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	J6	1	Line out	AudioJacks:Jack_3.5mm_Stereo_Unbranded	0	3	yes	THT	not in placement file	bottom														
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	R52, R49, R53, R23	4	B10k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT	not in placement file	bottom									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	J5	1	Headphones	AudioJacks:Jack_3.5mm_Stereo_Unbranded	0	3	yes	THT	not in placement file	bottom														
+mohoyt/output_mixer	output_mixer.kicad_pcb	board	J3, J1	2	IN1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT	not in placement file	bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	D13, D4, D9, D11, D12, D5, D7, D16, D8, D1, D3, D14, D15, D2, D6, D10	16	1N4148	Diode_SMD:D_SOD-123									C81598											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R50, R8, R54, R56, R45, R7, R55, R51, R57, R31, R22, R42	12	100k	Resistor_SMD:R_0805_2012Metric									C149504											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	C5, C9, C13, C4, C12, C8, C7, C6	8	0.1uF	Capacitor_SMD:C_0603_1608Metric									C14663											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R44, R5, R41, R6	4	B100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP5, TP6, TP8, TP7	4	GND	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R19, R34, R35, R20	4	3.6k	Resistor_SMD:R_0603_1608Metric									C22980											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R18, R33	2	30k	Resistor_SMD:R_0805_2012Metric									C17621											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	C3, C2	2	47uFx16V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R43, R46, R12, R13	4	200k	Resistor_SMD:R_0805_2012Metric									C17539											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	C1, C23, C15, C14	4	1uF	Capacitor_SMD:C_0603_1608Metric									C15849											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R17, R27, R14, R21, R16, R15, R47, R48	8	10k	Resistor_SMD:R_0805_2012Metric									C17414											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R24, R36, R25, R37	4	2R0	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	Q3, Q5	2	BD140	Package_TO_SOT_THT:TO-126-3_Vertical																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	U1, U3, U2	3	TL072	Package_SO:SOP-8_3.9x4.9mm_P1.27mm									C6961											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	Q4, Q2	2	BD139	Package_TO_SOT_THT:TO-126-3_Vertical																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP1	1	A	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	J2, J4	2	IN2	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R40, R29, R39, R32, R28, R3, R58, R4	8	1k	Resistor_SMD:R_0805_2012Metric									C17513											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	D18, D17	2	1N5819	Diode_SMD:D_SOD-323									C191023											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	J5	1	Headphones	AudioJacks:Jack_3.5mm_Stereo_Unbranded																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R26, R38	2	47R 1W	Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R2, R1	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	C17, C16	2	22pF	Capacitor_SMD:C_0603_1608Metric									C1653											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP2	1	B	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	J3, J1	2	IN1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R30, R59	2	470	Resistor_SMD:R_0805_2012Metric									C17710											
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	R52, R49, R53, R23	4	B10k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP9	1	E	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP4	1	D	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	J6	1	Line out	AudioJacks:Jack_3.5mm_Stereo_Unbranded																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP3	1	C	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	TP10	1	F	TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm																				
+mohoyt/output_mixer	output_mixer.kicad_sch	schematic	CONN1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud																				

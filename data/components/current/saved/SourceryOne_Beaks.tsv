@@ -1,0 +1,90 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	C1,C2,C5,C6	4	4n7										C249154											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	C3,C4	2	150pF										C315664											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	C7,C11	2	100nF										C353909											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	C8,C9,C10	3	10u										C43351											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	C12	1	100nf										C353909											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	D1, BZX55C3V6	1	Zener 3.6V										C5190029											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	D2,D3	2	1N5817										C3062											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	IN1 Thonkiconn or similar	1	IN1										C381127											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	IN2 Thonkiconn or similar	1	IN2										C381127											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	J1	1	FRONT										C35445											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	J2	1	FROM LEDS										C35445											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	LED1 depending on color!	1	D1										C85161											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	LED2 depending on color!	1	D2										C85161											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	LED3 depending on color!	1	D3										C85161											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	LED4 depending on color!	1	D4										C85161											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	LED5 depending on color!	1	D5										C85161											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	OUT1,OUT2	2	Out1										C381127											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	P1 Power IDC Connector	1	HDR-IDC-2.54-2										C5665											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	P2	1	SWITCHES										C49661											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	P3	1	support										C49661											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	Q1,Q2	2	2N3904										C118538											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R1,R4,R13,R16,R17	5	1k5										C274514											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R2,R15	2	180k										C119372											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R3,R14	2	12k										C274518											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R5,R12	2	15k										C601870											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R6,R11	2	6k8										C714012											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R7,R10	2	33k										C172550											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R8,R9	2	1k																					
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R23,R24	2	10k										C119347											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R18,R19,R20,R21	4	10k POTS										B10K											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	R22,R25	2	100k																					
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM		7	2k										C58593											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	SW1	1	SW_Dual										C620311											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	SW2	1	SW_Mode										C620311											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	SW3 depending on color!	1	SW_TRIG1										C501573											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	SW4 depending on color!	1	SW_TRIG2										C501573											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	U1	1	BLUEPILL										https://s.click.aliexpress.com/e/_DFDps31						e DFDps31					
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	U4	1	78L05T/B										C154637											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	U2	1	TL074CN										C133542											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM		2	1x20 female hea										C50984											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	1x2 Female header	2	1x2 female head										C49661											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	1x10 Female header	2	1x10 female hea										C35445											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	1x40 male heade1x40 male header	2											C2337											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM		1											C2325											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM	10mm Spacer (optional)	1	Spacer										C130896											
+SourceryOne/Beaks	Beaks BOM-2025-01-26.pdf	BOM		1	Screw																					
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	D1	1	BZX55C3V6	DO-41_BD2.4-L4.7-P8.70-D0.9-RD	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	D2, D3	2	1N5817	DO-41_BD2.4-L4.7-P8.70-D0.9-FD	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	H1	1	SWITCHES	HDR-TH_2P-P2.54-V	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	H2	1	support	HDR-TH_2P-P2.54-V	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	H3	1	TO FRONT	HDR-TH_10P-P2.54-V	0	10	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	H4	1	TO LEDS	HDR-TH_10P-P2.54-V	0	10	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	Q1, Q2	2	2N3904	TO-92-3_L5.1-W4.1-P1.27-L	0	3	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R17, R1, R4, R13, R16	5	1k5	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	U4	1	78L05T/B	TO-92-3_L4.8-W3.7-P2.54-L	0	3	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	P1	1	HDR-IDC-2.54-2X5P	IDC-TH_10P-P2.54_C5665	0	10	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	U1	1	BLUEPILL	BLUEPILL	0	40	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	C1, C2, C5, C6	4	4n7	RAD-0.2	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	C3, C4	2	150pF	RAD-0.1	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	C11, C7	2	100nF	RAD-0.1	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	C12	1	100nf	RAD-0.1	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	C8, C9, C10	3	10u	CAP-D4.0×F1.5	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R2, R15	2	180k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R3, R14	2	12k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R5, R12	2	15k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R6, R11	2	6k8	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R7, R10	2	33k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R8, R9	2	1k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R22, R25	2	100k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	R23, R24	2	10k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Back_PCB.html	iBOM	U2	1	TL074CN	DIP-14_L20.0-W7.6-P2.54-LS8.0-BL	0	14	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	J1	1	FRONT	HDR-TH_10P-P2.54-V-F	0	10	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	J2	1	FROM LEDS	HDR-TH_10P-P2.54-V-F	0	10	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	P2	1	SWITCHES	HDR-TH_2P-P2.54-V-F	0	2	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	P3	1	support	HDR-TH_2P-P2.54-V-F	0	2	yes			bottom														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	R18, R19, R20, R21	4	10k	R09-5KΩ	0	5	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	SW1	1	SW_Dual	KEY-TH_4P-L6.0-W6.0-P4.50-LS6.50	0	4	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	SW2	1	SW_Mode	KEY-TH_4P-L6.0-W6.0-P4.50-LS6.50	0	4	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	LED1	1	D1	LED-TH_BD3.0_GREEN	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	LED2	1	D2	LED-TH_BD3.0_GREEN	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	LED3	1	D3	LED-TH_BD3.0_GREEN	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	LED4	1	D4	LED-TH_BD3.0_GREEN	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	LED5	1	D5	LED-TH_BD3.0_GREEN	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	R26, R27, R28, R29, R30, R31, R32	7	2k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	SW3	1	SW_TRIG1	SW-TH_ML6-H2XX	0	7	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	SW4	1	SW_TRIG2	SW-TH_ML6-H2XX	0	7	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	IN1	1	IN1	"THONKICONN" LCSC FLAT CONNECTOR STEREO 3.5MM JACK	0	3	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	IN2	1	IN2	"THONKICONN" LCSC FLAT CONNECTOR STEREO 3.5MM JACK	0	3	yes			top														
+SourceryOne/Beaks	iBOM_Beaks_Front_PCB.html	iBOM	OUT1, OUT2	2	Out1	"THONKICONN" LCSC FLAT CONNECTOR STEREO 3.5MM JACK	0	3	yes			top														

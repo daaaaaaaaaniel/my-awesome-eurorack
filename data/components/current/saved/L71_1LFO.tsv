@@ -1,0 +1,71 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/1LFO	1LFO.brd	board	C1, C4, C5	3	10u	C1206K	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	C10	1	100p	C0603K	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	C2, C3	2	100n	C0603K	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	C6	1	10u	C0603K	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	D1, D2	2	DIODE	DO214AA	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	IC1	1	LM324D	SO14	14	0	yes			top														
+L71/1LFO	1LFO.brd	board	PSU	1		2X05	0	10	yes			top														
+L71/1LFO	1LFO.brd	board	R1	1	33k	R0603	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	R10, R11	2	1k	R0603	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	R2	1	2k2	R0603	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	R3, R5, R6	3	100k	R0603	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	RATE	1	1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/1LFO	1LFO.brd	board	AM., INV.AM.	2	100k	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/1LFO	1LFO.brd	board	OUT, INV_OUT	2	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/1LFO	1LFO.brd	board	R7	1	10k	R0603	2	0	yes			top														
+L71/1LFO	1LFO.brd	board	LED1	1		LED3MM	0	2	yes			bottom														
+L71/1LFO	1LFO.sch	schematic	FRAME1	1			0	0																		
+L71/1LFO	1LFO.sch	schematic	IC1	1		SO14	14	0																		
+L71/1LFO	1LFO.sch	schematic	C1, C4, C5	3	10u	C1206K	2	0																		
+L71/1LFO	1LFO.sch	schematic	C2, C3	2	100n	C0603K	2	0																		
+L71/1LFO	1LFO.sch	schematic	R1	1	33k	R0603	2	0																		
+L71/1LFO	1LFO.sch	schematic	R2	1	2k2	R0603	2	0																		
+L71/1LFO	1LFO.sch	schematic	R3, R5, R6	3	100k	R0603	2	0																		
+L71/1LFO	1LFO.sch	schematic	RATE	1	1M	ALPS_POT_VERTICAL	0	5																		
+L71/1LFO	1LFO.sch	schematic	AM., INV.AM.	2	100k	ALPS_POT_VERTICAL	0	5																		
+L71/1LFO	1LFO.sch	schematic	PSU	1		2X05	0	10																		
+L71/1LFO	1LFO.sch	schematic	C6	1	10u	C0603K	2	0																		
+L71/1LFO	1LFO.sch	schematic	R10, R11	2	1k	R0603	2	0																		
+L71/1LFO	1LFO.sch	schematic	C10	1	100p	C0603K	2	0																		
+L71/1LFO	1LFO.sch	schematic	OUT, INV_OUT	2		WQP-PJ301M-12_JACK	0	3																		
+L71/1LFO	1LFO.sch	schematic	D1, D2	2	DIODE	DO214AA	2	0																		
+L71/1LFO	1LFO.sch	schematic	R7	1	10k	R0603	2	0																		
+L71/1LFO	1LFO.sch	schematic	LED1	1		LED3MM	0	2																		
+L71/1LFO	1LFO_v2.brd	board	C1	1	1u	C1206K	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	C2, C3	2	100n	C0603K	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	C4, C5, C6	3	10u	C1206K	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	D1, D2	2	DIODE	DO214AA	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	IC1	1	LM324D	SO14	14	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	PSU	1		2X05	0	10	yes			top														
+L71/1LFO	1LFO_v2.brd	board	R1	1	33k	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	R10, R11	2	1k	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	R2	1	2k2	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	R3	1	100k	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	RATE	1	1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/1LFO	1LFO_v2.brd	board	TRI.AM., SQR.AM.	2	100k	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/1LFO	1LFO_v2.brd	board	TRI_OUT, SQR_OUT	2	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/1LFO	1LFO_v2.brd	board	R7	1	10k	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	LED1	1		LED5MM	0	2	yes			bottom														
+L71/1LFO	1LFO_v2.brd	board	R4, R5	2	220k	R0603	2	0	yes			top														
+L71/1LFO	1LFO_v2.brd	board	SW1	1	TL2285	TL2285_PCB	0	6	yes			bottom														
+L71/1LFO	1LFO_v2.brd	board	C7	1	1u	C0603K	2	0	yes			top														
+L71/1LFO	1LFO_v2.sch	schematic	FRAME1	1			0	0																		
+L71/1LFO	1LFO_v2.sch	schematic	IC1	1		SO14	14	0																		
+L71/1LFO	1LFO_v2.sch	schematic	C1	1	1u	C1206K	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	C2, C3	2	100n	C0603K	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	R1	1	33k	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	R2	1	2k2	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	R3	1	100k	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	RATE	1	1M	ALPS_POT_VERTICAL	0	5																		
+L71/1LFO	1LFO_v2.sch	schematic	TRI.AM., SQR.AM.	2	100k	ALPS_POT_VERTICAL	0	5																		
+L71/1LFO	1LFO_v2.sch	schematic	PSU	1		2X05	0	10																		
+L71/1LFO	1LFO_v2.sch	schematic	C4, C5, C6	3	10u	C1206K	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	R10, R11	2	1k	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	TRI_OUT, SQR_OUT	2		WQP-PJ301M-12_JACK	0	3																		
+L71/1LFO	1LFO_v2.sch	schematic	D1, D2	2	DIODE	DO214AA	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	R7	1	10k	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	LED1	1		LED5MM	0	2																		
+L71/1LFO	1LFO_v2.sch	schematic	R4, R5	2	220k	R0603	2	0																		
+L71/1LFO	1LFO_v2.sch	schematic	SW1	1		TL2285_PCB	0	6																		
+L71/1LFO	1LFO_v2.sch	schematic	C7	1	1u	C0603K	2	0																		

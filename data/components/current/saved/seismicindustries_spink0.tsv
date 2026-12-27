@@ -1,0 +1,351 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	AFF2, AFF1, AFF3, AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment	10	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD	8	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm	3	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	P3, P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	R1, R2, R3, R4, R13, R14, R15, R16, R17, R18, R19, R20	12		raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	LENGTH1, PPQN1, RUN1, TEMPO1	4	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	REF**, REF**	2	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb	board	REF**	1	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	AFF2, AFF1, AFF3, AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment	10	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD	8	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm	3	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	P3, P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	R1, R2, R3, R4, R13, R14, R15, R16, R17, R18, R19, R20	12		raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	LENGTH1, PPQN1, RUN1, TEMPO1	4	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	REF**, REF**	2	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.kicad_pcb-bak	board	REF**	1	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	AFF1, AFF2, AFF3, AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	P3, P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	RUN1, TEMPO1, LENGTH1, PPQN1	4	LED	LEDs:LED_0805							Kingbright	APHCM2012CGCK-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0.sch	schematic	R1, R2, R3, R4, R13, R14, R15, R16, R17, R18, R19, R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41YWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	C1;C2;C3	3	CP	raffilibkicad:CP_Elec_5x5.3																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	C4;C5	2		raffilibkicad:C_0805																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	L1;L2	2	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	P2;P3	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	J5;J6;J7;J8	4	CONN_02X03	raffilibkicad:PINHEAD_6_pin_minitek_2row_1_27mm																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	J1	1	PI_ZERO	raffilibkicad:PI_ZERO																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	R21	1	10k	raffilibkicad:R_0805																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	R22	1	220	raffilibkicad:R_0805																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	R1;R2;R3;R4;R10;R7;R9;R8;R12;R11;R5;R6;R13;R14;R15;R16;R17;R18;R19;R20	20		raffilibkicad:R_0805																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	U1	1	LM1117-5.0	raffilibkicad:SOT-223							Texas Instruments	LM1117MPX-5.0/NOPB												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	Q1;Q2;Q3	3	BC849	raffilibkicad:SOT-23																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_BOM_old.csv	BOM	J2;J3;J4	3	JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805							Avago / Broadcom	HSMH-C170												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41YWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	P3;P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_BOM.csv	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805							Kingbright	APHCM2012CGCK-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	P3;P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/pink0_DB_MK2_BOM.csv	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805							Kingbright	APHCM2012CGCK-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	P3;P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB/spink0_DB_BOM.csv	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**	5	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb	board	svg2mod	1	G***	raffilibkicad:seismic_industries_logo_small	0	0		SMD		top									Imported from input/Seismic_industries_Logo_small.svg					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb	board	REF**, REF**	2	FP_mounting_hole	raffilibkicad:FP_mounting_hole	0	0				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**	5	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb-bak	board	svg2mod	1	G***	raffilibkicad:seismic_industries_logo_small	0	0		SMD		top									Imported from input/Seismic_industries_Logo_small.svg					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb-bak	board	REF**, REF**	2	FP_mounting_hole	raffilibkicad:FP_mounting_hole	0	0				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	10	break_tab	raffilibkicad:break_tab	0	0	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**	7	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	svg2mod	1	G***	raffilibkicad:seismic_industries_logo_small	0	0	no	SMD		top									Imported from input/Seismic_industries_Logo_small.svg					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	REF**, REF**	2	FP_mounting_hole	raffilibkicad:FP_mounting_hole	0	0	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	C3	1	1u	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	C1	1	22u	raffilibkicad:CP_Elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	P2, P4, P3, P5	4	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	C4, C5	2	33n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	Q1, Q2, Q3, Q4	4	BC849	raffilibkicad:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R5, R6, R21, R23, R24	5	10k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R7, R8, R9, R10, R11, R12, R4, R13, R14, R15, R17, R18	12	1k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	J5, J6, J7, J8, J2, J3	6	GS3	raffilibkicad:solderbridge	3	0	yes			bottom														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R22	1	220	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	J1	1	PI_ZERO	raffilibkicad:PI_ZERO	0	41	yes			top									PI_ZERO					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		bottom									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R1	1	75k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R2	1	40k2	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R3	1	7k68	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	U1	1	MP1469	raffilibkicad:SOT-23-6	6	0	yes	SMD		bottom									6-pin SOT-23 package, Handsoldering					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	C7	1	100n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R16	1	100k	raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	D1, D2	2	LED	raffilibkicad:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	RST_OUT1, MIDI_OUT1, CLK_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	AFF2, AFF1, AFF3, AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment	10	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD	8	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm	3	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	R1, R2, R3, R4, R13, R14, R15, R16, R17, R18, R19, R20	12		raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	LENGTH1, PPQN1, RUN1, TEMPO1	4	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb	board	REF**	1	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	10	break_tab	raffilibkicad:break_tab	0	0	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**	7	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	svg2mod	1	G***	raffilibkicad:seismic_industries_logo_small	0	0	no	SMD		top									Imported from input/Seismic_industries_Logo_small.svg					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	REF**, REF**	2	FP_mounting_hole	raffilibkicad:FP_mounting_hole	0	0	no			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	C1	1	22u	raffilibkicad:CP_Elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	P2, P4, P3, P5	4	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	C4, C5	2	33n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	Q1, Q2, Q3, Q4	4	BC849	raffilibkicad:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R5, R6, R21, R23, R24	5	10k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R7, R8	2	100k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R9, R10, R11, R12, R13, R15, R17, R18	8	1k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	J5, J6, J7, J8, J2, J3	6	GS3	raffilibkicad:solderbridge	3	0	yes			bottom														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R22	1	220	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	J1	1	PI_ZERO	raffilibkicad:PI_ZERO	0	41	yes			top									PI_ZERO					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	C3	1	1u	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		bottom									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R1	1	75k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R2	1	40k2	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R3	1	7k68	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	U1	1	MP1469	raffilibkicad:SOT-23-6	6	0	yes	SMD		bottom									6-pin SOT-23 package, Handsoldering					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R4, R14	2	2k2	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	C7	1	100n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	CLK_OUT1, MIDI_OUT1, RST_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R16	1	100k	raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	C6	1	100u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	D1, D2	2	LED	raffilibkicad:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	AFF2, AFF1, AFF3, AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment	10	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD	8	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm	3	0	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	R1, R2, R3, R4, R13, R14, R15, R16, R17, R18, R19, R20	12		raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	LENGTH1, PPQN1, RUN1, TEMPO1	4	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/merge/pink0_mergeMK1.kicad_pcb-bak	board	REF**	1	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	C3	1	1u	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	C1	1	22u	raffilibkicad:CP_Elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	P2, P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	C4, C5	2	33n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	Q1, Q2, Q3, Q4	4	BC849	raffilibkicad:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R5, R6, R21, R23, R24	5	10k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R7, R8, R9, R10, R11, R12, R4, R13, R14, R15, R17, R18	12	1k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	J5, J6, J7, J8, J2, J3	6	GS3	raffilibkicad:solderbridge	3	0	yes			bottom														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R22	1	220	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	J1	1	PI_ZERO	raffilibkicad:PI_ZERO	0	41	yes			top									PI_ZERO					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		bottom									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R1	1	75k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R2	1	40k2	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R3	1	7k68	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	U1	1	MP1469	raffilibkicad:SOT-23-6	6	0	yes	SMD		bottom									6-pin SOT-23 package, Handsoldering					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	C7	1	100n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	R16	1	100k	raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	D1, D2	2	LED	raffilibkicad:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb	board	RST_OUT1, MIDI_OUT1, CLK_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	C3	1	1u	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	C1	1	22u	raffilibkicad:CP_Elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	P2, P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector	0	10	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	C4, C5	2	33n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	Q1, Q2, Q3, Q4	4	BC849	raffilibkicad:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R5, R6, R21, R23, R24	5	10k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R7, R8, R9, R10, R11, R12, R4, R13, R14, R15, R17, R18	12	1k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	J5, J6, J7, J8, J2, J3	6	GS3	raffilibkicad:solderbridge	3	0	yes			bottom														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R22	1	220	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	J1	1	PI_ZERO	raffilibkicad:PI_ZERO	0	41	yes			top									PI_ZERO					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		bottom									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R1	1	75k	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R2	1	40k2	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R3	1	7k68	raffilibkicad:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	U1	1	MP1469	raffilibkicad:SOT-23-6	6	0	yes	SMD		bottom									6-pin SOT-23 package, Handsoldering					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	C7	1	100n	raffilibkicad:C_0805	2	0	yes	SMD		bottom									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	R16	1	100k	raffilibkicad:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	D1, D2	2	LED	raffilibkicad:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.kicad_pcb-bak	board	RST_OUT1, MIDI_OUT1, CLK_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	J1	1	PI_ZERO	raffilibkicad:PI_ZERO																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Amphenol FCI	649-68020-110HLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T							TDK	NLCV32T-R10M-PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	C1	1	22u	raffilibkicad:CP_Elec_5x5.3							Panasonic	EEE-FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	CLK_OUT1, RST_OUT1, MIDI_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	P2, P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	Q1, Q2, Q3, Q4	4	BC849	raffilibkicad:SOT-23																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R10, R9, R12, R11, R13, R15, R17, R18	8	1k	raffilibkicad:R_0805							Vishay	CRCW08051K00FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R7, R8	2	1k	raffilibkicad:R_0805							Yageo	RC0805FR-07100KL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	C4, C5	2	33n	raffilibkicad:C_0805							Kemet	C0805C333K5RACTU												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R5, R6, R21, R24, R23	5	10k	raffilibkicad:R_0805							Vishay	CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R22	1	220	raffilibkicad:R_0805							Bourns	CR0805-FX-2200GLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	J6, J5, J8, J7, J2, J3	6	GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3							Panasonic	EEF-HX1D220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	C3	1	1u	raffilibkicad:C_0805							Taiyo Yuden	UMK212B7105KG-T												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R2	1	40k2	raffilibkicad:R_0805							Yageo	RC0805FR-0740K2L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R3	1	7k68	raffilibkicad:R_0805							Yageo	RC0805FR-077K68L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R1	1	75k	raffilibkicad:R_0805							Vishay	CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm							Microchip Techology	MCP6004-I/ST												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R4, R14	2	1k	raffilibkicad:R_0805							Yageo	RC0805FR-072K2L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	C7	1	100n	raffilibkicad:C_0805							AVX	08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	R16	1	100k	raffilibkicad:R_0805							Yageo	RC0805FR-07100KL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	D2, D1	2	LED	raffilibkicad:LED_D3.0mm							Lite-On	LTL-4231N												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0.sch	schematic	U1	1	MP1469	raffilibkicad:SOT-23-6							MPS	MP1469GJ-Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_FrontPanel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**	5	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_FrontPanel.kicad_pcb	board	svg2mod	1	G***	raffilibkicad:seismic_industries_logo_small	0	0		SMD		top									Imported from input/Seismic_industries_Logo_small.svg					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_FrontPanel.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**	5	VIA_0.6mm	raffilibkicad:VIA_0.6mm	0	1				top														
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	C1		22u	raffilibkicad:CP_Elec_5x5.3								EEE--FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	C6		100u	raffilibkicad:CP_Elec_7.3x4.3								TCJY107M010R0055												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	C7		100n	raffilibkicad:C_0805								08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	C3		1u	raffilibkicad:C_0805								UMK212B7105KG--T												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	C4;C5		33n	raffilibkicad:C_0805								08055C333KAT4A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	L1		INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T								NLCV32T--R10M--PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	L3		6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns								SRN4018TA--6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	D2;D1		LED	raffilibkicad:LED_D3.0mm								WP710A10CGCK												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	P2;P4		CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector								20021111--00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	J1		PI_ZERO_W	raffilibkicad:PI_ZERO								ZeroW\t\r  with\t\r  sd\t\r  card\t\r  16gigfrom\t\r  your\t\r  desired\t\r  dealer												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	P1		CONN_02X05																					
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R7;R8;R16		100k	raffilibkicad:R_0805								CRCW0805100KFKEB												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R5;R6;R21;R24;R23		10k	raffilibkicad:R_0805								CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R10;R9;R12;R11;R13;R15;R17;R18		1k	raffilibkicad:R_0805								CRCW08051K00FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R22		220	raffilibkicad:R_0805								CRCW0805220RFKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R4;R14		2k2	raffilibkicad:R_0805								CRCW08052K20FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R2		40k2	raffilibkicad:R_0805								71--RCA080540K2FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R1		75k	raffilibkicad:R_0805								CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R3		7k68	raffilibkicad:R_0805								CRCW08057K68FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	Q1;Q2;Q3;Q4		BC849	raffilibkicad:SOT--23								BC849C,215												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	U1		MP1469	raffilibkicad:SOT--23--6								MP1469GJ--Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	U2		MCP6004	raffilibkicad:TSSOP--14_4.4x5mm_Pitch0.65mm																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	CLK_OUT1;RST_OUT1;MIDI_OUT1		JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	J6;J5;J8;J7;J2;J3		GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	spink0\t\r  displayboard																							
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	RUN1;TEMPO1;LENGTH1;PPQN1		LED	LEDs:LED_0805								APT2012SGC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	AFF1;AFF2;AFF3;AFF4		7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment								ACSA02--41SGWA--F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	SW1		SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm								ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	SW2		Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD								PEC11S--929K--S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	P3;P5		CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector								20021111--00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.pdf	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20		100	raffilibkicad:R_0805								RC0805FR--07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	C1	1	22u	raffilibkicad:CP_Elec_5x5.3							Panasonic	EEE-FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	C6	1	100u	raffilibkicad:CP_Elec_7.3x4.3							AVX Kyocera	TCJY107M010R0055												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	C7	1	100n	raffilibkicad:C_0805							AVX	08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	C3	1	1u	raffilibkicad:C_0805							Taiyo Yuden	UMK212B7105KG-T												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	C4;C5	2	33n	raffilibkicad:C_0805							AVX	08055C333KAT4A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T							TDK	NLCV32T-R10M-PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	D2;D1	2	LED	raffilibkicad:LED_D3.0mm							Kingbright	WP710A10CGCK												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	P2;P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	J1	1	PI_ZERO_W	raffilibkicad:PI_ZERO								ZeroW with sd card 16gig												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Molex	71764-0010 / MC34769												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R7;R8;R16	3	100k	raffilibkicad:R_0805							Vishay	CRCW0805100KFKEB												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R5;R6;R21;R24;R23	5	10k	raffilibkicad:R_0805							Vishay	CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R10;R9;R12;R11;R13;R15;R17;R18	8	1k	raffilibkicad:R_0805							Vishay	CRCW08051K00FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R22	1	220	raffilibkicad:R_0805							Vishay	CRCW0805220RFKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R4;R14	2	2k2	raffilibkicad:R_0805							Vishay	CRCW08052K20FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R2	1	40k2	raffilibkicad:R_0805							Vishay	71-RCA080540K2FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R1	1	75k	raffilibkicad:R_0805							Vishay	CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R3	1	7k68	raffilibkicad:R_0805							Vishay	CRCW08057K68FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	Q1;Q2;Q3;Q4	4	BC849	raffilibkicad:SOT-23							Nexperia	BC849C,215												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	U1	1	MP1469	raffilibkicad:SOT-23-6							MPS	MP1469GJ-Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm							Microchip Techology	MCP6004-I/ST												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	CLK_OUT1;RST_OUT1;MIDI_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	J6;J5;J8;J7;J2;J3	6	GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	spink0 displayboard																							
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805							Kingbright	APT2012SGC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	P3;P5	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/pink0_MB_and_DB_BOM.xlsx	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	C1	1	22u	raffilibkicad:CP_Elec_5x5.3							Panasonic	EEE-FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3							Panasonic	EEF-HX1D220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	C7	1	100n	raffilibkicad:C_0805							AVX	08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	C3	1	1u	raffilibkicad:C_0805							Taiyo Yuden	UMK212B7105KG-T												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	C4;C5	2	33n	raffilibkicad:C_0805							Kemet	C0805C333K5RACTU												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T							TDK	NLCV32T-R10M-PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	D2;D1	2	LED	raffilibkicad:LED_D3.0mm							Lite-On	LTL-4231N												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	P2;P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	J1	1	PI_ZERO	raffilibkicad:PI_ZERO																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Amphenol FCI	649-68020-110HLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R16	1	100k	raffilibkicad:R_0805							Yageo	RC0805FR-07100KL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R5;R6;R21;R24;R23	5	10k	raffilibkicad:R_0805							Vishay	CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R10;R7;R9;R8;R12;R11;R13;R4;R14;R15;R17;R18	12	1k	raffilibkicad:R_0805							Vishay	CRCW08051K00FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R22	1	220	raffilibkicad:R_0805							Bourns	CR0805-FX-2200GLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R2	1	40k2	raffilibkicad:R_0805							Yageo	RC0805FR-0740K2L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R1	1	75k	raffilibkicad:R_0805							Vishay	CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	R3	1	7k68	raffilibkicad:R_0805							Yageo	RC0805FR-077K68L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	Q1;Q2;Q3;Q4	4	BC849	raffilibkicad:SOT-23																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	U1	1	MP1469	raffilibkicad:SOT-23-6							MPS	MP1469GJ-Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm							Microchip Techology	MCP6004-I/ST												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	CLK_OUT1;RST_OUT1;MIDI_OUT1	3	JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_BOM.csv	BOM	J6;J5;J8;J7	4	GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	C1		22u	raffilibkicad:CP_Elec_5x5.3							1 Panasonic	EEE-FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	C6		22u	raffilibkicad:CP_Elec_7.3x4.3							1 Panasonic	EEF-CX1D220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	C7		100n	raffilibkicad:C_0805							1 AVX	08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	C3		1u	raffilibkicad:C_0805							1 Yageo	CC0805MKY5V9BB105												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	C4;C5		33n	raffilibkicad:C_0805							2 Kemet	C0805C333K5RACTU												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	L1		INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T							1 TDK	NLCV32T-R10M-PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	L3		6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns							1 Bourns	SRN4018TA-6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	D2;D1		LED	raffilibkicad:LED_D3.0mm							2 Lite-On	LTL-4231N												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	P2;P4		CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							2 Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	J1	1	PI_ZERO	raffilibkicad:PI_ZERO																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	P1		CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con1AmphenolFCI649-68020-110HLF																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R16		100k	raffilibkicad:R_0805							1 Yageo	RC0805FR-07100KL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R5;R6;R21;R24;R23		10k	raffilibkicad:R_0805							5 Vishay	CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R10;R7;R9;R8;R12;R11;R13;R4;R14;R15;R17;R18		1k	raffilibkicad:R_0805							12 Vishay	CRCW08051K00FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R22		220	raffilibkicad:R_0805							1 Bourns	CR0805-FX-2200GLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R2		40k2	raffilibkicad:R_0805							1 Yageo	RC0805FR-0740K2L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R1		75k	raffilibkicad:R_0805							1 Vishay	CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R3		7k68	raffilibkicad:R_0805							1 Yageo	RC0805FR-077K68L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	Q1;Q2;Q3;Q4	4	BC849	raffilibkicad:SOT-23																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	U1		MP1469	raffilibkicad:SOT-23-6							1 MPS	MP1469GJ-Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	U2		MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm							1 Microchip Techology	MCP6004-I/ST												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	CLK_OUT1;RST_OUT1	2	JACK_QINGPU	raffilibkicad:jack_qingpu																a.k.a. thonkicon				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	MIDI_OUT1		TRS stereojack	raffilibkicad:jack_qingpu								1 maybe green thonkicon or ->												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	J6;J5;J8;J7	4	GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	spink0 Displayboard																							
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	RUN1;TEMPO1;LENGTH1;PPQN1		LED	LEDs:LED_0805							4 Kingbright	APHCM2012CGCK-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	AFF1;AFF2;AFF3;AFF4		7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							4 Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	SW1		SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							1 APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	SW2		Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							1 Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.pdf	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20		100	raffilibkicad:R_0805							12 Yageo	RC0805FR-07100RL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	C1	1	22u	raffilibkicad:CP_Elec_5x5.3							Panasonic	EEE-FK1C220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	C6	1	22u	raffilibkicad:CP_Elec_7.3x4.3							Panasonic	EEF-CX1D220R												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	C7	1	100n	raffilibkicad:C_0805							AVX	08055C104KAT2A												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	C3	1	1u	raffilibkicad:C_0805							Yageo	CC0805MKY5V9BB105												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	C4;C5	2	33n	raffilibkicad:C_0805							Kemet	C0805C333K5RACTU												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	L1	1	INDUCTOR	raffilibkicad:Inductor_PSU_NLCV32T							TDK	NLCV32T-R10M-PFR												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	L3	1	6.8uH	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-6R8M												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	D2;D1	2	LED	raffilibkicad:LED_D3.0mm							Lite-On	LTL-4231N												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	P2;P4	2	CONN_02X05	raffilibkicad:PINHEAD_10_pin_jtag_connector							Amphenol FCI	20021111-00010T4LF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	J1	1	PI_ZERO	raffilibkicad:PI_ZERO																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Amphenol FCI	649-68020-110HLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R16	1	100k	raffilibkicad:R_0805							Yageo	RC0805FR-07100KL												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R5;R6;R21;R24;R23	5	10k	raffilibkicad:R_0805							Vishay	CRCW080510K0FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R10;R7;R9;R8;R12;R11;R13;R4;R14;R15;R17;R18	12	1k	raffilibkicad:R_0805							Vishay	CRCW08051K00FKEAC												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R22	1	220	raffilibkicad:R_0805							Bourns	CR0805-FX-2200GLF												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R2	1	40k2	raffilibkicad:R_0805							Yageo	RC0805FR-0740K2L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R1	1	75k	raffilibkicad:R_0805							Vishay	CRCW080575K0FKEA												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R3	1	7k68	raffilibkicad:R_0805							Yageo	RC0805FR-077K68L												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	Q1;Q2;Q3;Q4	4	BC849	raffilibkicad:SOT-23																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	U1	1	MP1469	raffilibkicad:SOT-23-6							MPS	MP1469GJ-Z												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	U2	1	MCP6004	raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm							Microchip Techology	MCP6004-I/ST												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	CLK_OUT1;RST_OUT1	2	JACK_QINGPU	raffilibkicad:jack_qingpu																a.k.a. thonkicon				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	MIDI_OUT1	1	TRS stereojack	raffilibkicad:jack_qingpu							maybe green thonkicon or -> 													
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	J6;J5;J8;J7	4	GS3	raffilibkicad:solderbridge																				
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	spink0 Displayboard																							
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	RUN1;TEMPO1;LENGTH1;PPQN1	4	LED	LEDs:LED_0805							Kingbright	APHCM2012CGCK-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	AFF1;AFF2;AFF3;AFF4	4	7SEGMENTS	raffilibkicad:ACSA02_KCSA02_7segment							Kingbright	ACSA02-41SGWA-F01												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	SW1	1	SW_PUSH_SMALL_H	raffilibkicad:APEM_tactile_SMD_switch_6mm							APEM	ADTSM66NV												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	SW2	1	Rotary_Encoder_Switch	raffilibkicad:ENCODER_PEC11_SMD							Bourns	PEC11S-929K-S0015												
+seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB/spink0_MB_and_DB_BOM.xlsx	BOM	R1;R2;R3;R4;R13;R14;R15;R16;R17;R18;R19;R20	12	100	raffilibkicad:R_0805							Yageo	RC0805FR-07100RL												

@@ -1,0 +1,88 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J3	1	OUT A1	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J4	1	OUT A2	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J5	1	OUT A3	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J8	1	OUT B1	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J9	1	OUT B2	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J10	1	OUT B3	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J2	1	IN A	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J7	1	IN B	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	D3, D7, D9, D5	4	POS	winterbloom:LED_0805_Kingbright_APT2012	2	0	yes	SMD		top		APT2012VBC/D	C5879386	604-APT2012VBC/D	754-1794-1-ND				LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	D6, D8, D10, D4	4	NEG	winterbloom:LED_0805_Kingbright_APT2012	2	0	yes	SMD		top		APT2012SURCK	C5875730	604-APT2012SURCK	754-1133-1-ND				LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J12	1	IN C	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J13	1	OUT C1	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J14	1	OUT C2	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J15	1	OUT C3	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J19	1	IN D2	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J18	1	IN D1	winterbloom:AudioJack_WQP518MA_Compact_S	0	3	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J17	1	OUT D	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J20	1	IN D3	winterbloom:AudioJack_WQP518MA_No_S	0	2	yes	THT		top		WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	C1, C2	2	10u	winterbloom:C_0805_HandSolder	2	0	yes	SMD		bottom		GRM21BR61E106KA73K	C3909351	81-GRM21BR61E106KA3K	490-16824-1-ND				Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	C3, C4, C5, C6, C7, C8, C9, C10	8	100n	winterbloom:C_0603_HandSolder	2	0	yes	SMD		bottom		CL10B104KB8NNNC	C1591	187-CL10B104KB8NNNC	1276-1000-2-ND				Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	D1, D2	2	30V	winterbloom:D_SOD-123+SOD-123F	2	0	yes	SMD		bottom		PMEG2005EGWX	C133636	841-PMEG2005EGWX	1727-7329-1-ND				SOD-123					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	FB1, FB2	2	1k @ 100MHz	winterbloom:L_0603_HandSolder	2	0	yes	SMD		bottom		BLM18AG102SN1D	C85824	81-BLM11A102S	490-1015-1-ND				Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	R1, R2, R3, R5, R6, R7, R12, R13, R14, R17	10	51R	winterbloom:R_0603_HandSolder	2	0	yes	SMD		bottom		RT0603FRE0751RL	C849799	603-RT0603FRE0751RL	13-RT0603FRE0751RLCT-ND				Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	U1, U2, U4, U6	4	OPA4991	Package_SO:TSSOP-14_4.4x5mm_P0.65mm	14	0	yes	SMD		bottom		OPA4991IPWR	C2873620	595-OPA4991IPWR	296-OPA4991IPWRCT-ND				TSSOP, 14 Pin (JEDEC MO-153 Var AB-1 https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	R9, R10, R11, R16	4	1k5	winterbloom:R_0603_HandSolder	2	0	yes	SMD		bottom		RC0603JR-071K5L	C114680	603-RC0603JR-071K5L	311-1.5KGRCT-ND				Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	J1	1	Power	winterbloom:Eurorack_Power_2x5_Shrouded_Lock	0	10	yes		not in placement file	bottom		302-S101	C429962	710-61201021621	ED1543-ND									
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	R8, R4, R15, R18, R19, R20	6	100k	winterbloom:R_0603_HandSolder	2	0	yes	SMD		bottom		RG1608N-104-W-T1	C1722256	754-RG1608N-104-W-T1	RG16N100KWCT-ND				Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	C11	1	12p	winterbloom:C_0603_HandSolder	2	0	yes	SMD		bottom		CC0603JPNPO9BN120	C1853092	603-CC603JPNPO9BN120	13-CC0603JPNPO9BN120CT-ND				Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	G***	1	LOGO	winterbloom:Extra_Long_Wiggly_Boi_25mm	0	0	no	THT	board only | not in BOM | not in placement file	bottom														
+wntrblm/Helium	hardware/board/board.kicad_pcb	board	REF**	1	OSHW-Logo2_7.3x6mm_SilkScreen	Symbol:OSHW-Logo2_7.3x6mm_SilkScreen	0	0	no		board only | not in BOM | not in placement file	bottom									Open Source Hardware Symbol					
+wntrblm/Helium	hardware/board/board.kicad_pcb	board		1		Graphics	0	0	no		board only | not in BOM | not in placement file	bottom														
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J15	1	OUT C3	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	R6, R7, R5, R2, R13, R1, R3, R12, R14, R17	10	51R	winterbloom:R_0603_HandSolder								RT0603FRE0751RL	C849799	603-RT0603FRE0751RL	13-RT0603FRE0751RLCT-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	R11, R10, R9, R16	4	1k5	winterbloom:R_0603_HandSolder								RC0603JR-071K5L	C114680	603-RC0603JR-071K5L	311-1.5KGRCT-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	D8, D6, D4, D10	4	NEG	winterbloom:LED_0805_Kingbright_APT2012								APT2012SURCK	C5875730	604-APT2012SURCK	754-1133-1-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J9	1	OUT B2	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J4	1	OUT A2	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J12	1	IN C	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	U1, U4, U2, U6, U1, U4, U6, U2	8	OPA4991	Package_SO:TSSOP-14_4.4x5mm_P0.65mm								OPA4991IPWR	C2873620	595-OPA4991IPWR	296-OPA4991IPWRCT-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J3	1	OUT A1	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J13	1	OUT C1	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J14	1	OUT C2	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J7	1	IN B	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J8	1	OUT B1	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	D5, D7, D3, D9	4	POS	winterbloom:LED_0805_Kingbright_APT2012								APT2012VBC/D	C5879386	604-APT2012VBC/D	754-1794-1-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J10	1	OUT B3	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J5	1	OUT A3	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J2	1	IN A	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	R15, R20, R19, R8, R4, R18	6	100k	winterbloom:R_0603_HandSolder								RG1608N-104-W-T1	C1722256	754-RG1608N-104-W-T1	RG16N100KWCT-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	C11	1	12p	winterbloom:C_0603_HandSolder								CC0603JPNPO9BN120	C1853092	603-CC603JPNPO9BN120	13-CC0603JPNPO9BN120CT-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J20	1	IN D3	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J19	1	IN D2	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J18	1	IN D1	winterbloom:AudioJack_WQP518MA_Compact_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J17	1	OUT D	winterbloom:AudioJack_WQP518MA_No_S								WQP-WQP518MA												
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	C8, C3, C9, C4, C5, C7, C6, C10	8	100n	winterbloom:C_0603_HandSolder								CL10B104KB8NNNC	C1591	187-CL10B104KB8NNNC	1276-1000-2-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	D2, D1	2	30V	winterbloom:D_SOD-123+SOD-123F								PMEG2005EGWX	C133636	841-PMEG2005EGWX	1727-7329-1-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	J1	1	Power	winterbloom:Eurorack_Power_2x5_Shrouded_Lock								302-S101	C429962	710-61201021621	ED1543-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	C2, C1	2	10u	winterbloom:C_0805_HandSolder								GRM21BR61E106KA73K	C3909351	81-GRM21BR61E106KA3K	490-16824-1-ND									
+wntrblm/Helium	hardware/board/board.kicad_sch	schematic	FB1, FB2	2	1k @ 100MHz	winterbloom:L_0603_HandSolder								BLM18AG102SN1D	C85824	81-BLM11A102S	490-1015-1-ND									
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	C1, C2	2	10u	C_0805_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	C3, C4, C5, C6, C7, C8, C9, C10	8	100n	C_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	C11	1	12p	C_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	D1, D2	2	30V	D_SOD-123+SOD-123F						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	FB1, FB2	2	1k @ 100MHz	L_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	R1, R2, R3, R5, R6, R7, R12, R13, R14, R17	10	51R	R_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	R4, R8, R15, R18, R19, R20	6	100k	R_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	R9, R10, R11, R16	4	1k5	R_0603_HandSolder						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	U1, U2, U4, U6	4	OPA4991	TSSOP-14_4.4x5mm_P0.65mm						bottom														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	D3, D5, D7, D9	4	POS	LED_0805_Kingbright_APT2012						top														
+wntrblm/Helium	hardware/board/gerbers.zip!board-all-pos.csv	placement file	D4, D6, D8, D10	4	NEG	LED_0805_Kingbright_APT2012						top														
+wntrblm/Helium	hardware/faceplate/faceplate.kicad_pcb	board	, , , , , 	6		Graphics	0	0			board only | not in BOM | not in placement file	top														
+wntrblm/Helium	hardware/faceplate/faceplate.kicad_pcb	board	, , , , , , , , , , , , , , , 	16		DrillHole	0	0			board only | not in BOM | not in placement file	top														
+wntrblm/Helium	hardware/faceplate/faceplate.kicad_pcb	board	, 	2		DrillSlottedHole	0	0			board only | not in BOM | not in placement file	top														
+wntrblm/Helium	hardware/faceplate/faceplate.kicad_pcb	board		1		Graphics	0	0			board only | not in BOM | not in placement file	bottom														
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	C1, C2	2		0805									C3909351	81-GRM21BR61E106KA3K	490-16824-1-ND		Part no: Murata GRM21BR61E106KA73K			5				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	C3-C10	8		0603									C1591	187-CL10B104KB8NNNC	1276-1000-2-ND		Part no: Samsung CL10B104KB8NNNC			5				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	C11	1		0603									C1853092	603-CC603JPNPO9BN120	13-CC0603JPNPO9BN120CT-ND		Part no: Yageo CC0603JPNPO9BN120			5				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	R1-R3, R5-R7, R12-R14, R17	10		0603									C849799	603-RT0603FRE0751RL	13-RT0603FRE0751RLCT-ND		Part no: Yageo RT0603FRE0751RL			5				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	R4, R8, R15, R18-R20	6		0603									C1722256	754-RG1608N-104-W-T1	RG16N100KWCT-ND		Part no: Susumu RG1608N-104-W-T1			1				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	R9-R11, R16	4		0603									C114680	603-RC0603JR-071K5L	311-1.5KGRCT-ND		Part no: Yageo RC0603JR-071K5L			5				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	FB1, FB2	2		0603									C85824	81-BLM11A102S	490-1015-1-ND		Part no: Murata BLM18AG102SN1D			6				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	D1, D2	2		SOD-123									C133636	841-PMEG2005EGWX	1727-7329-1-ND		Part no: Nexperia PMEG2005EGWX			4				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	D3, D5, D7, D9	4		0805									C5879386	604-APT2012VBC/D	754-1794-1-ND		Part no: Kingbright APT2012VBC/D			2				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	D4, D6, D8, D10	4		0805									C5875730	604-APT2012SURCK	754-1133-1-ND		Part no: Kingbright APT2012SURCK			2				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	U1, U2, U4, U6	4		TSSOP-14									C2873620	595-OPA4991IPWR	296-OPA4991IPWRCT-ND		Part no: TI OPA4991IPWR			2				
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	J1	1											C429962	710-61201021621	ED1543-ND		Part no: On-shore 302-S101							
+wntrblm/Helium	user_guide/docs/self-source-build.md	BOM	J2-J5, J7-J10, J12-J15, J17-J20	16															Part no: WQP-WQP518MA			Available from Winterbloom or Thonk				

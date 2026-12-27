@@ -1,0 +1,79 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	C1,C14	2	10uF	CAP-SMD_BD4.0-L4.3-W4.3-LS5.0-FD							HONOR(荣誉)	RVT1C100M0405	C3357											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	C2,C7	2	100nF	C0603							Walsin(华新科)	0603B104K250CT	C83054											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	C3,C4,C5,C6,C8,C10,C11	7	180nF	C0805							FH(风华)	0805B184K250NT	C67952											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	C9,C12	2	270pF	C0805							YAGEO(国巨)	CC0805JRNPO9BN271	C113828											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	C13	1	330pF	C0805							YAGEO(国巨)	CC0805JRNPO9BN331	C107116											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	D1	1		SOD-323_L1.8-W1.3-LS2.5-RD							DIODES(美台)	1N4148WS-7-F	C60580											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	D2,D3	2		SOD-323_L1.7-W1.3-LS2.6-RD-1							宏迦橙	BAT43WS	C7502693											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	ENCODER-A1,ENCODER-A2	2		SW-TH_EC11XXXXXXXX							Bourns	PEC11R-4220F-S0024	PEC11R-4220F-S0024											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	J1,J2,J4,J5	4	PJ398SM-12	THONK_PJ398SM-12																				
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	P2	1		IDC-TH_16P-P2.54_C3406							BOOMELE(博穆精密)	2.54-2*8P简牛	C3406											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	Q1,Q2	2		SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR							Nexperia(安世)	BC817-40,215	C52801											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R1	1	220Ω	R0805							YAGEO(国巨)	RC0805FR-07220RL	C114519											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R2	1	470Ω	R0805							YAGEO(国巨)	RC0805FR-07470RL	C114564											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R3	1	4.7kΩ	R0805							YAGEO(国巨)	RC0805FR-074K7L	C60816											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R4	1	1.2kΩ	R0805							YAGEO(国巨)	RC0805FR-071K2L	C114526											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R5	1	2.7kΩ	R0805							YAGEO(国巨)	RC0805FR-072K7L	C114520											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R6,R7,R8,R9	4	1.8kΩ	R0805							YAGEO(国巨)	RC0805FR-071K8L	C137579											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R10,R11	2	120kΩ	R0805							YAGEO(国巨)	RC0805FR-07120KL	C114524											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R12,R13,R14,R15,R16,R17,R20,R21,R22	9	10kΩ	R0805							YAGEO(国巨)	RC0805FR-0710KL	C84376											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R18,R19	2	33Ω	R0805							YAGEO(国巨)	RC0805FR-0733RL	C126353											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R23,R24,R43,R44	4	820Ω	R0805							YAGEO(国巨)	RC0805FR-07820RL	C114544											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R25,R36	2	47kΩ	R0805							YAGEO(国巨)	RC0805FR-0747KL	C126351											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R26,R27,R31,R39,R45,R46,R47	7	1kΩ	R0805							YAGEO(国巨)	RC0805FR-071KL	C95781											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R28,R29,R30,R37,R40	5	27kΩ	R0805							YAGEO(国巨)	RC0805FR-0727KL	C114533											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R32,R38,R41	3	10kΩ	RES-ADJ-TH_RK09D1130C3C							ALPSALPINE(阿尔卑斯阿尔派)	RK09D1130C1B	C470304											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R33	1	330kΩ	R0805							YAGEO(国巨)		C114528							c				
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R34	1	2.2kΩ	R0805							YAGEO(国巨)	RC0805FR-072K2L	C114561											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R35	1	22kΩ	R0805							YAGEO(国巨)	RC0805FR-0722KL	C114565											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	R42	1	680kΩ	R0805							YAGEO(国巨)	RC0805FR-07680KL	C137499											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	STEREOJACK1,STEREOJACK2	2		THONKICONN_JACK_GREEN_HOLE																Thonk				
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	SW1,SW2,SW3	3		SW-TH_2MS1T2B2VS2QES							Dailywell(德利威)	2MS1T2B2VS2QES	C545202											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	SW4	1		SW-SMD_8P-L6.7-W5.4-P1.27-LS8.5							XKB Connectivity(中国星坤)	DSHP04TS-S	C319050											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U5	1		COMM-TH_TPSM84205EAB							TI(德州仪器)	TPSM84205EAB	C2870509											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U6	1		Teensy 4.0																				
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U7	1		SMD-8_L9.8-W6.6-P2.54-LS10.3-BL							EVERLIGHT(亿光)	6N137S(TA)	C16496											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U8,U9	2		SOD-323_L1.6-W1.3-LS2.6-RD-1							GOODWORK(固得沃克)	BZT52C3V3S	C2932762											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U10,U11	2		LED-TH_BD5.8-P2.54-FD							VISHAY(威世)	TSAL6100	C111836											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U12	1		TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL							TI(德州仪器)	SN74HC4066PWR	C2651899											
+ErikOostveen/Fronttalk	PCB_MAIN/BOM/BOM_Board1_PCB1_2025-08-04.xlsx	BOM	U13	1		SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	LM13700MX/NOPB	C174050											
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	C1, C14	2	10uF	CAP-SMD_BD4.0-L4.3-W4.3-LS5.0-FD						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	P2	1	2.54-2*8P简牛	IDC-TH_16P-P2.54_C3406						B														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U5	1	TPSM84205EAB	COMM-TH_TPSM84205EAB						B														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U6	1	Teensy 4.0	Teensy 4.0						B														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	C2, C7	2	100nF	C0603						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	D1	1	1N4148WS-7-F	SOD-323_L1.8-W1.3-LS2.5-RD						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R1	1	220Ω	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R2	1	470Ω	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R3	1	4.7kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R4	1	1.2kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R5	1	2.7kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	STEREOJACK1, STEREOJACK2	2	THONKICONN_JACK_GREEN HOLE	THONKICONN_JACK_GREEN_HOLE						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U7	1	6N137S(TA)	SMD-8_L9.8-W6.6-P2.54-LS10.3-BL						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	J1, J2, J4, J5	4	PJ398SM-12	THONK_PJ398SM-12						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R6, R7, R8, R9	4	1.8kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	C3, C4, C5, C6, C8, C10, C11	7	180nF	C0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	D2, D3	2	BAT43WS	SOD-323_L1.7-W1.3-LS2.6-RD-1						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	ENCODER-A1, ENCODER-A2	2	EC11E15244B2	SW-TH_EC11XXXXXXXX						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R10, R11	2	120kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R12, R13, R14, R15, R16, R17, R20, R21, R22	9	10kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R18, R19	2	33Ω	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	SW1, SW2, SW3	3	2MS1T2B2VS2QES	SW-TH_2MS1T2B2VS2QES						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U8, U9	2	BZT52C3V3S	SOD-323_L1.6-W1.3-LS2.6-RD-1						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U10, U11	2	TSAL6100	LED-TH_BD5.8-P2.54-FD						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	Q1, Q2	2	BC817-40,215	SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R23, R24, R43, R44	4	820Ω	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U12	1	SN74HC4066PWR	TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	U13	1	LM13700MX/NOPB	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	C9, C12	2	270pF	C0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	C13	1	330pF	C0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R25, R36	2	47kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R26, R27, R31, R39, R45, R46, R47	7	1kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R28, R29, R30, R37, R40	5	27kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R32, R38, R41	3	10kΩ	RES-ADJ-TH_RK09D1130C3C						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R33	1	330kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R34	1	2.2kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R35	1	22kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	R42	1	680kΩ	R0805						T														
+ErikOostveen/Fronttalk	PCB_MAIN/PCB_Pick_and_Place/PickAndPlace_PCB1_2025-08-04.xlsx	placement file	SW4	1	DSHP04TS-S	SW-SMD_8P-L6.7-W5.4-P1.27-LS8.5						T														

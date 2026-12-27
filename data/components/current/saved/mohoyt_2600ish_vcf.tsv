@@ -1,0 +1,100 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mohoyt/2600ish_vcf	2600ish Panel/2600ish Panel.kicad_pcb	board	G***	1	LOGO	LOGO	0	0			board only | not in BOM | not in placement file	top														
+mohoyt/2600ish_vcf	2600ish Panel/2600ish Panel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**	5	MountingHole_6mm	MountingHole:MountingHole_6mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6mm, no annular					
+mohoyt/2600ish_vcf	2600ish Panel/2600ish Panel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**	5	MountingHole_7mm	MountingHole:MountingHole_7mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6mm, no annular					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	C11, C13, C7, C12, C8	5	0.1uF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	C3, C4, C6, C5	4	470pF	Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P10.00mm_Horizontal	0	2	yes	THT		top									C, Axial series, Axial, Horizontal, pin pitch=10mm, , length*diameter=5.1*3.1mm^2, http://www.vishay.com/docs/45231/arseries.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	Q7, Q8, Q10, Q5, Q9, Q3, Q11, Q6, Q12, Q4, Q2, Q1	12	2N3906	Package_TO_SOT_THT:TO-92_Wide	0	3	yes	THT		top									TO-92 leads molded, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R46, R7, R19, R42, R9, R24, R14	7	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R15, R10, R21, R8, R25, R16, R11, R20	8	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	C9, C10	2	22uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R37, R22, R28, R29, R18, R17, R36, R23, R12, R38, R27, R13	12	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R45	1	33k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R41, R6, R34, R3, R5, R39, R4, R31, R32	9	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R26	1	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	TP3, TP5, TP4, TP8, TP1, TP7, TP6, TP2	8	TestPoint	TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm	0	1	yes		not in placement file	top									THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	CONN1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10	yes	THT		top									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R33	1	150k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R2, R1	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R35	1	10k or 18k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	T2	1	2k trimmer	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R40	1	56k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R43	1	22k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	T1	1	50K trimmer	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	C2, C1	2	47uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	D2, D1	2	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	R44	1	15k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	U1	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket_LongPads	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	U2	1	LM3900N	Package_DIP:DIP-14_W7.62mm_Socket_LongPads	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	J4	1	V/OCT IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	P5, P3	2	50K lin	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		bottom									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	P4	1	100k	Potentiometer_THT:Potentiometer_Double_Vertical_Befaco	0	7	yes	THT		bottom									1240015 1240019 12D0A1W 12D0A1T Potentiometer, vertical, Alps RK09L Double, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	J3	1	OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	J2	1	AUDIO IN 2	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	J1	1	AUDIO IN 1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	P1, P2	2	50K log	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		bottom									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_pcb	board	J5	1	CV 1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R26	1	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	U1	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket_LongPads																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R22, R18, R23, R38, R27, R28, R12, R36, R17, R29, R13, R37	12	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	TP6, TP2, TP3, TP8, TP4, TP1, TP7, TP5	8	TestPoint	TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	T1	1	50K trimmer	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R4, R6, R39, R31, R34, R3, R5, R32, R41	9	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R10, R15, R20, R21, R16, R8, R11, R25	8	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	Q6, Q10, Q2, Q3, Q8, Q1, Q11, Q9, Q12, Q5, Q4, Q7	12	2N3906	Package_TO_SOT_THT:TO-92_Wide																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	U2	1	LM3900N	Package_DIP:DIP-14_W7.62mm_Socket_LongPads																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	C13, C7, C11, C8, C12	5	0.1uF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	J2	1	AUDIO IN 2	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	C6, C4, C5, C3	4	470pF	Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P10.00mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R40	1	56k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	J3	1	OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R35	1	10k or 18k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	P1, P2	2	50K log	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	J5	1	CV 1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	C1, C2	2	47uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	C10, C9	2	22uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R2, R1	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R42, R19, R24, R9, R14, R7, R46	7	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	T2	1	2k trimmer	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	P4	1	100k	Potentiometer_THT:Potentiometer_Double_Vertical_Befaco																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R43	1	22k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	D2, D1	2	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R44	1	15k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	P5, P3	2	50K lin	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	J4	1	V/OCT IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	CONN1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	J1	1	AUDIO IN 1	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R33	1	150k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	2600ish_vcf.kicad_sch	schematic	R45	1	33k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	C11, C13, C7, C12, C8	5	0.1uF	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	C3, C4, C6, C5	4	470pF	C_Axial_L5.1mm_D3.1mm_P10.00mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	Q7, Q8, Q10, Q5, Q9, Q3, Q11, Q6, Q12, Q4, Q2, Q1	12	2N3906	TO-92_Wide	0	3				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R46, R7, R19, R42, R9, R24, R14	7	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R15, R10, R21, R8, R25, R16, R11, R20	8	220R	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	C9, C10	2	22uF	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R37, R22, R28, R29, R18, R17, R36, R23, R12, R38, R27, R13	12	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R45	1	33k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R41, R6, R34, R3, R5, R39, R4, R31, R32	9	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R26	1	220R	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	TP3, TP5, TP4, TP8, TP1, TP7, TP6, TP2	8	TestPoint	TestPoint_THTPad_D1.5mm_Drill0.7mm	0	1				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	CONN1	1	Conn_01x10	PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R33	1	150k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R2, R1	2	10	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R35	1	10k or 18k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	T2	1	2k trimmer	Potentiometer_Bourns_3296W_Vertical	0	3				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R40	1	56k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R43	1	22k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	T1	1	50K trimmer	Potentiometer_Bourns_3296W_Vertical	0	3				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	C2, C1	2	47uF	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	D2, D1	2	1N5819	D_DO-41_SOD81_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	R44	1	15k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	U1	1	TL074	DIP-14_W7.62mm_Socket_LongPads	0	14				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	U2	1	LM3900N	DIP-14_W7.62mm_Socket_LongPads	0	14				top														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	J4	1	V/OCT IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	P5, P3	2	50K lin	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	P4	1	100k	Potentiometer_Double_Vertical_Befaco	0	8				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	J2	1	AUDIO IN 2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	J1	1	AUDIO IN 1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	P1, P2	2	50K log	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+mohoyt/2600ish_vcf	bom/ibom.html	iBOM	J5	1	CV 1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														

@@ -1,0 +1,144 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	C3	1	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	C4,C5,C101,C102	4	10u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	C7	1	1u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	C103,C104	2	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	D2,D3,D4,D5,D12,D13	6	4148	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	J16	1	Conn_01x05_Pin	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	J103	1	Conn_01x04_Pin	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	J104	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23															dgdl Infineon BC847SERIES BC848SERIES BC849SERIES BC850SERIES DS v01 01 en pdf fileId db3a304314dca389011541d4630a1657					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	Q2,Q3	2	BC857	Package_TO_SOT_SMD:SOT-23															pub Collateral BC860 D pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R2,R3,R4,R11,R14,R18,R20,R23,R24,R27,R28,R32,R34	13	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R6,R9,R12,R22,R31,R33,R101,R104	8	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R10	1	100R	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R13	1	56k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R17,R19,R21,R25,R50	5	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R29,R30,R35,R48	4	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	R102,R103	2	6k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	RV2,RV3	2	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U3	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															lit ds symlink lm13700 pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U4,U5	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															lit ds symlink tl071 pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U7	1	4040	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															content dam Intersil documents cd40 cd4020bms 24bms 40bms pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															lit ds symlink lm317 pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															lit ds symlink lm337 n pdf					
+Fihdi/UNO	UNO-B-Board-BOM.csv	BOM	U103	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															lit ds symlink tl071 pdf					
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	C3	1	10n	Capacitor_SMD:C_1206_3216Metric								C5137623						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	C4,C5,C101,C102	4	10u	Capacitor_SMD:C_1206_3216Metric								C9807						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	C7	1	1u	Capacitor_SMD:C_1206_3216Metric								C377070						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	C103,C104	2	100n	Capacitor_SMD:C_1206_3216Metric								C309030						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	D2,D3,D4,D5,D12,D13	6	4148	Diode_SMD:D_SOD-323_HandSoldering								C917117						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted									UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	J16	1	Conn_01x05_Pin	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical					not fitted									UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	J103	1	Conn_01x04_Pin	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical					not fitted									UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	J104	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical					not fitted									UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23								C475630						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	Q2,Q3	2	BC857	Package_TO_SOT_SMD:SOT-23								C148244						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R2,R3,R4,R11,R14,R18,R20,R23,R24,R27,R28,R32,R34	13	100k	Resistor_SMD:R_1206_3216Metric								C2907421						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R6,R9,R12,R22,R31,R33,R101,R104	8	1k	Resistor_SMD:R_1206_3216Metric								C131398						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R10	1	100R	Resistor_SMD:R_1206_3216Metric								C2907369						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R13	1	56k	Resistor_SMD:R_1206_3216Metric								C4046839						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R17,R19,R21,R25,R50	5	10k	Resistor_SMD:R_1206_3216Metric								C2907423						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R29,R30,R35,R48	4	47k	Resistor_SMD:R_1206_3216Metric								C2907507						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	R102,R103	2	6k2	Resistor_SMD:R_1206_3216Metric								C4299795						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	RV2,RV3	2	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical					not fitted									UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U3	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C174050						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U4,U5	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm								C12594						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U7	1	4040	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C353974						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C51466						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C19267471						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-BOM.xlsx	BOM	U103	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm								C67473						UNO B-Board BOM						
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	C3	1	10n	C_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	C4, C5, C101, C102	4	10u	C_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	C7	1	1u	C_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	C103, C104	2	100n	C_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	D2, D3, D4, D5	4	4148	D_SOD-323_HandSoldering						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	D12, D13	2	D_Schottky	D_SOD-323_HandSoldering						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	Q1	1	BC847	SOT-23						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	Q2, Q3	2	BC857	SOT-23						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R2, R3, R4, R11, R14, R18, R20, R23, R24, R27, R28, R32, R34	13	100k	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R6, R9, R12, R22, R31, R33, R101, R104	8	1k	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R10	1	100R	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R13	1	56k	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R17, R19, R21, R25, R50	5	10k	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R29, R30, R35, R48	4	47k	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	R102, R103	2	6k2	R_1206_3216Metric						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U3	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U4, U5	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U7	1	4040	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U101	1	LM317_SOT-223	SOT-223-3_TabPin2						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U102	1	LM337_SOT223	SOT-223-3_TabPin2						top														
+Fihdi/UNO	UNO-B-Board-all-pos.csv	placement file	U103	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm						top														
+Fihdi/UNO	UNO.kicad_pcb	board	C102, C4, C101, C5	4	10u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	C3	1	10n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	, , , , , , , , , , , 	12			0	0	no		board only	top														
+Fihdi/UNO	UNO.kicad_pcb	board	R19, R17, R50, R25, R21	5	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	J2, J4, J11, J8, J12, J9, J3, J6, J5, J7, J1	11	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/UNO	UNO.kicad_pcb	board	R6, R12, R31, R22, R33, R104, R9, R101	8	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	D11, D15, D14	3	LED_Dual_Bidirectional	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	Q3, Q2	2	BC857	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	, , , , , , , , , , , 	12		clipboard:8b81b61c-c021-4eda-8441-9e06cffa12e7	0	0	no		board only	top														
+Fihdi/UNO	UNO.kicad_pcb	board	D4, D13, D5, D12, D2, D3	6	4148	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		top									SOD-323					
+Fihdi/UNO	UNO.kicad_pcb	board	U5, U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	R23, R11, R14, R34, R27, R20, R4, R24, R28, R18, R2, R32, R3	13	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	U103	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	SW1	1	SW_SPDT	Library:Switch	0	3	yes	THT		top									Switch, single pole double throw					
+Fihdi/UNO	UNO.kicad_pcb	board	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+Fihdi/UNO	UNO.kicad_pcb	board	R10	1	100R	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	J102, J103	2	Conn_01x04_Pin	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+Fihdi/UNO	UNO.kicad_pcb	board	U7	1	4040	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/UNO	UNO.kicad_pcb	board	C7	1	1u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	R35, R29, R30, R48	4	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	RV4, RV1	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/UNO	UNO.kicad_pcb	board	C103, C104	2	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+Fihdi/UNO	UNO.kicad_pcb	board	J16, J101	2	Conn_01x05_Pin	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical	0	5	yes	THT		top									Through hole straight socket strip, 1x05, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Fihdi/UNO	UNO.kicad_pcb	board	R103, R102	2	6k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	J105, J104	2	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical	0	8	yes	THT		top									Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Fihdi/UNO	UNO.kicad_pcb	board	R13	1	56k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	D1	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	U3	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/UNO	UNO.kicad_pcb	board	R47, R8, R46, R45	4	4k7	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	RV2, RV3	2	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		bottom									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+Fihdi/UNO	UNO.kicad_pcb	board	R49, R26, R16	3	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	R15	1	22k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	R5, R7	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/UNO	UNO.kicad_pcb	board	C6	1	470n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		bottom									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_pcb	board	R1	1	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/UNO	UNO.kicad_sch	schematic	U5, U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+Fihdi/UNO	UNO.kicad_sch	schematic	RV1, RV4	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+Fihdi/UNO	UNO.kicad_sch	schematic	R10	1	100R	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	C104, C103	2	100n	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/UNO	UNO.kicad_sch	schematic	U103	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+Fihdi/UNO	UNO.kicad_sch	schematic	J7, J3, J12, J5, J11, J6, J2, J4, J8, J1, J9	11	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/UNO	UNO.kicad_sch	schematic	R11, R3, R18, R32, R24, R4, R28, R7, R23, R14, R20, R2, R27, R5, R34	15	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	R12, R16, R6, R26, R31, R22, R104, R49, R33, R9, R101	11	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	U3	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															Dual Operational Transconductance Amplifiers with Linearizing Diodes and Buffers, DIP-16/SOIC-16					
+Fihdi/UNO	UNO.kicad_sch	schematic	D3, D4, D2, D13, D12, D5	6	4148	Diode_SMD:D_SOD-323_HandSoldering															Diode					
+Fihdi/UNO	UNO.kicad_sch	schematic	R13	1	56k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	R47, R46, R8, R45	4	4k7	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	R15	1	22k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	J103, J102	2	Conn_01x04_Pin	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															Generic connector, single row, 01x04, script generated					
+Fihdi/UNO	UNO.kicad_sch	schematic	U7	1	4040	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															Binary Counter 12 stages (Asynchronous)					
+Fihdi/UNO	UNO.kicad_sch	schematic	R29, R35, R1, R30, R48	5	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	SW1	1	SW_SPDT	Library:Switch															Switch, single pole double throw					
+Fihdi/UNO	UNO.kicad_sch	schematic	R21, R50, R17, R25, R19	5	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	RV3, RV2	2	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical															Trim-potentiometer					
+Fihdi/UNO	UNO.kicad_sch	schematic	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															1.5A 35V Adjustable Linear Regulator, SOT-223					
+Fihdi/UNO	UNO.kicad_sch	schematic	D15, D11, D14	3	LED_Dual_Bidirectional	LED_THT:LED_D5.0mm															Dual LED, bidirectional					
+Fihdi/UNO	UNO.kicad_sch	schematic	C7	1	1u	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/UNO	UNO.kicad_sch	schematic	J104, J105	2	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical															Generic connector, single row, 01x08, script generated					
+Fihdi/UNO	UNO.kicad_sch	schematic	R102, R103	2	6k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/UNO	UNO.kicad_sch	schematic	C102, C101, C4, C5	4	10u	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/UNO	UNO.kicad_sch	schematic	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															Negative 1A 35V Adjustable Linear Regulator, SOT-223					
+Fihdi/UNO	UNO.kicad_sch	schematic	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+Fihdi/UNO	UNO.kicad_sch	schematic	Q2, Q3	2	BC857	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					
+Fihdi/UNO	UNO.kicad_sch	schematic	J16, J101	2	Conn_01x05_Pin	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical															Generic connector, single row, 01x05, script generated					
+Fihdi/UNO	UNO.kicad_sch	schematic	D1	1	LED	LED_THT:LED_D3.0mm															Light emitting diode					
+Fihdi/UNO	UNO.kicad_sch	schematic	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+Fihdi/UNO	UNO.kicad_sch	schematic	C3	1	10n	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/UNO	UNO.kicad_sch	schematic	C6	1	470n	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					

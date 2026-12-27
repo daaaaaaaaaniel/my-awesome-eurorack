@@ -1,0 +1,18 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	1k															SMD resistors (all 0603)	mouser # 71-CRCW06031K00FKEB		1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	5k6															SMD resistors (all 0603)	mouser # 603-RC0603FR-075K6L		1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		10x	100k															SMD resistors (all 0603)	mouser # 667-ERJ-3EKF1003V		1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	100n															SMD caps	mouser # 81-GRM39X104K50D	0603, > 25v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	1uF															SMD caps	mouser # 810-CGA3E1X7R1C105AC	0603, > 10v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	22uF															SMD caps	mouser # 667-EEE-FP1V220AR	electrolytic, > 25v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	TL074	SOIC														semi-conductors						
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	LM4040	5V / SOT-23, grade not important														semi-conductors	mouser # 926-LM4040DIM350NOPB					
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL														semi-conductors	mouser # 833-SM5817PL-TP					
+mxmxmx/3HP_dual_OA	BOM.md	BOM		3x	breakable pin header															mechanical	3 pin, 2.54mm	**right angle / 90 degrees**				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	2x5 pin header															mechanical		eurorack power connector				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		4x	jacks															mechanical	thonkiconn					
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	9mm potentiometer															mechanical	10k	knurled w/ threaded part				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	9mm potentiometer															mechanical	100k	tall trimmer type				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	knobs															mechanical		should be small enough, eg. cliff K88				
+mxmxmx/3HP_dual_OA	panel.zip!panel/2xoffset_panel_pnp.txt	placement file	IMG3, Hole6, Hole8, Copper Fill5, Hole4, IMG2, Hole2, Copper Fill3, IMG1, Hole9, Hole1, Hole10, Hole3, Copper Fill2, Copper Fill6, Copper Fill1, Hole7, Hole5, Copper Fill4	19								Bottom														
+mxmxmx/3HP_dual_OA	panel.zip!panel/2xoffset_panel_pnp.txt	placement file	Pad3, Pad1, Pad4, Pad2, Pad5, Pad6	6								Top														

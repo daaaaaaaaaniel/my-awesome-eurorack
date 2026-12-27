@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p475	attenuverter/attenuverter.kicad_sch	schematic	1	U1	TL074		chip	unknown																	Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	1	R8	10K		other	unknown																	Resistor, US symbol								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	4	R4, R6, R3, R2	51K		other	unknown																	Resistor, US symbol								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	3	RV3, RV1, RV2	100K		panel hardware	THT																	Trim-potentiometer, US symbol								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	3	R1, R5, R7	100K		other	unknown																	Resistor, US symbol								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	1	C1	10uF		other	unknown																	Unpolarized capacitor, small symbol								no			
+p475	attenuverter/attenuverter.kicad_sch	schematic	1	SW1	Coupling Capacitor Switch	Button_Switch_SMD:Nidec_Copal_CAS-120A	panel hardware	SMD																	Switch, single pole double throw								no			

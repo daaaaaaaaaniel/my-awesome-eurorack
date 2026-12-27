@@ -1,0 +1,69 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	C1,C2,C3	3	22p	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	C4,C5,C6,C7,C8,C9,C10,C11	8	100n	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	C12,C13	2	10u	Radial D5.0mm P2.00mm																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	C14,C15	2	1u	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	D1,D2	2	B140-E3	SMA																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	FB1,FB2	2	470	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	J1,J2,J3,J4,J5,J6	6	Mono Jack	WQP-PJ301M-12																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	J7	1	02x05	IDC Header 02x05 P2.54mm Vertical																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	R1,R2,R3,R4,R5,R7,R9,R10,R12,R13,R14,R16,R17,R18,R19,R20,R22,R23,R24,R25	20	100k	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	R6,R11,R15	3	49k9	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	R8,R21,R26	3	1k	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	RV1,RV2,RV3	3	100k	PTV09A-1 Vertical																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	U1,U2,U3	3	TL072	SOIC-8																				
+xdylanm/shiftscaleinvert	docs/assets/bom.csv	BOM	U5	1	LDK320M5R	SOT-23-5																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	C1,C2,C3	3	22p	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	C4,C5,C6,C7,C8,C9,C10,C11	8	100n	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	C12,C13	2	10u	Radial D5.0mm P2.00mm																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	C14,C15	2	1u	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	D1,D2	2	B140-E3	SMA																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	FB1,FB2	2	470	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	J1,J2,J3,J4,J5,J6	6	Mono Jack	WQP-PJ301M-12																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	J7	1	02x05	IDC Header 02x05 P2.54mm Vertical																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	R1,R2,R3,R4,R5,R7,R9,R10,R12,R13,R14,R16,R17,R18,R19,R20,R22,R23,R24,R25	20	100k	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	R6,R11,R15	3	49k9	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	R8,R21,R26	3	1k	0805																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	RV1,RV2,RV3	3	100k	PTV09A-1 Vertical																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	U1,U2,U3	3	TL072	SOIC-8																				
+xdylanm/shiftscaleinvert	docs/assets/bom.md	BOM	U5	1	LDK320M5R	SOT-23-5																				
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J6	1	CO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J1	1	A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	C12, C13	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	RV1, RV3, RV2	3	100k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical_thin	0	4	yes	THT		top									Potentiometer, vertical, Bourns PTV09A-1 Single, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J5	1	C	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J2	1	AO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J3	1	B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J4	1	BO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	R7, R12, R2, R22, R25, R1, R19, R16, R24, R17, R4, R13, R20, R10, R14, R3, R18, R5, R23, R9	20	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	R15, R6, R11	3	49k9	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	D2, D1	2	B140-E3	Diode_SMD:D_SMA	2	0	yes	SMD		bottom									Diode SMA (DO-214AC)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	R8, R21, R26	3	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	U5	1	LDK320M5R	Package_TO_SOT_SMD:SOT-23-5_HandSoldering	5	0	yes	SMD		bottom									5-pin SOT23 package					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	U1, U2, U3	3	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	C9, C6, C10, C11, C5, C7, C4, C8	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	J7	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	C14, C15	2	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	C3, C1, C2	3	22p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	board	FB2, FB1	2	FerriteBead_Small	Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder	2	0	yes	SMD		bottom									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	R6, R11, R15	3	49k9	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J3	1	B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	R13, R9, R1, R3, R18, R4, R2, R17, R19, R16, R20, R12, R25, R10, R5, R24, R22, R14, R23, R7	20	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	C12, C13	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor, US symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	V1, V2	2	12																Voltage source, DC					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	R21, R8, R26	3	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	C8, C11, C7, C4, C10, C9, C6, C5	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	C1, C2, C3	3	22p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	U1, U2, U3	3	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	RV2, RV1, RV3	3	100k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical_thin															Potentiometer, US symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J7	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	C14, C15	2	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J5	1	C	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	D1, D2	2	B140-E3	Diode_SMD:D_SMA															40V 1A Schottky Barrier Rectifier Diode, SMA(DO-214AC)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J6	1	CO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	U5	1	LDK320M5R	Package_TO_SOT_SMD:SOT-23-5_HandSoldering															200mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J4	1	BO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J2	1	AO	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	FB2, FB1	2	FerriteBead_Small	Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder															Ferrite bead, small symbol					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	V3	1	5																Voltage source, DC					
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_sch	schematic	J1	1	A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					

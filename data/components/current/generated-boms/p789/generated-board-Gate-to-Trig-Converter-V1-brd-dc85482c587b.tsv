@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p789	Gate to Trig Converter V1.brd	board	2	C1, C2	10u	1206	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	2	C3, C4	.1u	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	2	C5, C6	.01u	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	4	D1, D3, D5, D7		SOD-123	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	4	D2, D4, D6, D8		LED3MM	panel hardware	THT			0	2	yes			bottom																	no			
+p789	Gate to Trig Converter V1.brd	board	6	FOUT1, FOUT2, IN1, IN2, ROUT1, ROUT2		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p789	Gate to Trig Converter V1.brd	board	1	JP1		AVR_ICSP	panel hardware	THT			0	10	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	2	R1, R2		0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	4	R10, R13, R4, R7	2.7K	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	4	R11, R14, R5, R8	2.2K	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	6	R12, R15, R18, R20, R6, R9	1K	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	4	R16, R17, R19, R3	100K	0805	other	SMD			2	0	yes			top																	no			
+p789	Gate to Trig Converter V1.brd	board	1	IC1	TL084D	SO14	chip	SMD			14	0	yes			top																	no			

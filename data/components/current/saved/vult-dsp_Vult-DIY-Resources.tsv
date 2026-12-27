@@ -1,0 +1,135 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	C1, C2	2	47uF									ESS476M025AE2EA		80-ESS476M025AE2EA				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	C3, C4, C5, C6	4	100nF									RDE5C1H104J2K1H03B 		81-RDE5C1H104J2K1H3B 				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	C7, C8, C9, C10, C11, C12	6	330pF									RCE5C2A331J0M1H03A		81-RCE5C2A331J0M1H3A				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	D1, D2	2	1N4148									1N4148 		512-1N4148				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	P1	1	Power									61201021621		710-61201021621 				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	R1, R2	2	100									MFR-25FTE52-100R		603-MFR-25FTE52-100R				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R17, R18, R19, R20, R21	17	10k									MFR25SFTF52-10K		603-MFR25SFTF52-10K 				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	R15, R16, R22	3	1k									MFR-25FTE52-1K		603-MFR-25FTE52-1K				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	U1	1	TL074									TL074CN		595-TL074CN				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	U2	1	TL072									TL072IP 		595-TL072IP 				Vult Fuser						
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	Jacks	9	Thonkicon									PJ398SM						Vult Fuser	shop thonkiconn					
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	Potentiometers	6	B10k									B10K - T18 shaft - Alpha Vertical 9mm Potentiometer						Vult Fuser	shop alpha 9mm pots vertical t18					
+vult-dsp/Vult-DIY-Resources	Fuser/Vult Fuser BOM.xlsx	BOM	Knobs	6										Black - Mini (T18 Shaft) - Synth Pointer Plastic Knob						Vult Fuser	shop synth pointer knobs					
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	K1, K5, K4, K6, K2, K3	6	B10k		0	5				top														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	EVEN1, J3, J1, J5, ODD1, MAIN1, J4, J6, J2	9	Thonkicon		0	4				top														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	R6, R13, R20, R7, R3, R18, R14, R4, R9, R8, R5, R12, R17, R11, R19, R10, R21	17	10k		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	U2	1	TL072		0	8				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	R16, R22, R15	3	1k		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	C7, C12, C9, C11, C8, C10	6	330p		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	R2, R1	2	100		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	C2, C1	2	47u		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	C3, C5, C6, C4	4	100n		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	U1	1	TL074		0	14				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	D1, D2	2	1N4148		0	2				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	P1	1	Power		0	10				bottom														
+vult-dsp/Vult-DIY-Resources	Fuser/fuser.html	iBOM	G1	1			0	0			not in BOM	bottom														
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	C1	1	4.7n									FA18X7R2A472KNU00		810-FA18X7R2A47200				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	C2,C3	2	10u									ESS106M063AE2EA		80-ESS106M063AE2EA				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	C4,C5	2	1n									C315C102F3G5TA		80-C315C102F3G5TA				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	C6,C15	2	47u									ESS476M025AE2EA		80-ESS476M025AE2EA				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	C7,C8,C9,C10,C11,C12,C13,C14	8	100n									FG18X7R1H104KNT00		810-FG18X7R1H104KNT0				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	D1,D2	2	1N4148									1N4148		512-1N4148				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	J1,J2	2	Pins 1x10									10129378-910001BLF		649-1012937891001BLF				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	L1,L2	2	GREEN-LED									“LTL-4232”		859-LTL-4232				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	P1	1	Power									61201021621		710-61201021621				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Q1	1	BCM857DS,115									BCM857DS,115		771-BCM857DS-T/R				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R2	1	4.7k									MFR-25FTE52-4K7		603-MFR-25FTE52-4K7				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R3,R6,R8	3	100k									MFR-25FTE52-100K		603-MFR-25FTE52-100K				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R1,R4,R7,R11,R12,R13,R14,R15,R16,R18,R19,R22,R23,R26,R28	15	10k									MFR-25FTE52-10K 		603-MFR-25FTE52-10K				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R5,R9	2	1.8k									MFR-25FTE52-1K8 		603-MFR-25FTE52-1K8				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R10	1	470k									MFR-25FTE52-470K 		603-MFR-25FTE52-470K				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R17,R27,R29	3	1k									 MFR-25FTE52-1K 		 603-MFR-25FTE52-1K				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	R20,R21,R24,R25	4	220									MFR-25FTE52-220R 		603-MFR-25FTE52-220R				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	U2	1	DG403DJ-E3									DG403DJ-E3 		 781-DG403DJ-E3				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	U4	1	LP2950-50LPRE3									LP2950-50LPRE3 		595-LP2950-50LPRE3				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	U5	1	ATTINY85-20P									ATTINY85-20PU		556-ATTINY85-20PU				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	U1	1	TL074CNE4									TL074CNE4		595-TL074CNE4				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	U3	1	LM13700N									LM13700N/NOPB 		926-LM13700N/NOPB				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Socket DIP8	1										4808-3000-CP 		517-4808-3000-CP				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Socket DIP14	1										4814-3000-CP		517-4814-3000-CP				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Socket DIP16	2										4816-3000-CP 		517-4816-3000-CP				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Header	2	Header 1x10									61301011821		710-61301011821				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Red LED	2										“LTL-4211”		859-LTL-4211				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Push Button	1										TL1105SPF160Q 		 612-TL1105SP				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Push Button Cap	1										1RBLK		612-1R-BK				Vult Vorg						
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Potentiometer	1	B50k									B50K - T18 shaft - Alpha Vertical 9mm Potentiometer		https://www.thonk.co.uk/shop/alpha-9mm-pots-vertical-t18/				Vult Vorg	shop alpha 9mm pots vertical t18					
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Potentiometer	4	B50k									B50K - Song Huei Short Trimmer Potentiometer						Vult Vorg	shop short trimmer pots	https://www.thonk.co.uk/shop/short-trimmer-pots/				
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Knob	1										Black - Small (T18 Shaft) - Synth Pointer Plastic Knob						Vult Vorg	shop synth pointer knobs	https://www.thonk.co.uk/shop/synth-pointer-knobs/				
+vult-dsp/Vult-DIY-Resources	Vorg/Vult Vorg BOM.xlsx	BOM	Jacks	4	PJ398SM									Thonkiconn Mono 3.5mm Audio Jacks						Vult Vorg	shop thonkiconn	https://www.thonk.co.uk/shop/thonkiconn/				
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R28, R4, R16, R14, R12, R26, R13, R19, R15, R1, R18, R23, R11, R22	14	10k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	C6, C15	2	47u		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	U3	1	LM13700N		0	16				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	U4	1	LP2950-50LPRE3		0	3				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	C3, C2	2	10u		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	C14, C11, C9, C10, C7, C13, C8, C12	8	100n		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	Q1	1	BCM857DS,115		6	0				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R8, R6, R3	3	100k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R7	1	10k(22k)		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	U5	1	ATTINY85-20P		0	8				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	P1	1	Power		0	10				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	J1, J2	2	HDR-M-2.54_1x10		0	10				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	C1	1	4.7n		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	C4, C5	2	1n		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	L2, L1	2	GREEN-LED		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	Q2, Q3	2	BC556BTA		0	3				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R9, R5	2	1.8k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R29, R17, R27	3	1k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R24, R20, R21, R25	4	220		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	D2, D1	2	1N4148-TP		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	U1	1	TL074CNE4		0	14				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R10	1	470k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	R2	1	4.7k		0	2				top														
+vult-dsp/Vult-DIY-Resources	Vorg/vorg.html	iBOM	U2	1	DG403DJ-E3		0	16				top														
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R3	1	270k									MFR-25FRF52-270K		603-MFR-25FRF52-270K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R47 R44 R45	3	1k									MFR-25FTF52-1K		603-MFR-25FTF52-1K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R18 R20 R21 R24 R17 R19 R22 R23	8	4.7k									MFR-25FTE52-4K7		603-MFR-25FTE52-4K7				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	C3 C4	2	47uF									860160573007		710-860160573007				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	D1 D2	2	1N5230B-TR									1N5230B-TR		78-1N5230B				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	C10 C12 C11 C7 C6 C5 C8 C9	8	100nF									FG28X7R1H104KNT06		810-FG28X7R1H104KNT6				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R2	1	560k									MFR-25FRF52-560K		603-MFR-25FRF52-560K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	U1 U3 U2	3	TL074									TL074CN		595-TL074ACNE4				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R46	1	3.3M									MFR-25FTE52-3M3		603-MFR-25FTE52-3M3				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	D3 D13 D9 D4 D7 D12 D11 D5 D10 D6 D8	11	1N4148									1N4148TR		512-1N4148TR				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	U4	1	TL072									TL072IP		595-TL072IP				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R15	1	15k									MFR-25FRF52-15K		603-MFR-25FRF5215K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	C1 C2	2	33pF									FG28C0G1H330JNT06		810-FG28C0G1H330JNT6				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R4	1	220k									MFR-25FTF52-220K		603-MFR-25FTF52-220K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R28 R13 R29 R12 R6 R26 R10 R32 R33 R27 R5 R35 R16 R38 R34 R7 R30 R31 R9 R25 R14 R36 R37 R41 R11 R48 R39 R1	28	100k									MFR-25FRF52-100K		603-MFR-25FRF52100K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Q1	1	2N5457									2N5457 BK PBFREE		 610-2N5457				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R40	1	47k									MFR-25FRF52-47K		603-MFR-25FRF52-47K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R8	1	100									MFR-25FTF52-100R		603-MFR-25FTF52-100R				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	P1	1	EuroPower									61201021621		710-61201021621				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	R43 R42	2	22k									MFR-25FTE52-22K		603-MFR-25FTE52-22K				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Pins	4										10129378-910001BLF		649-1012937891001BLF				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Headers	4										61301011821		710-61301011821				Vult Wolv						
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Jacks	5	Thonkicon									PJ398SM						Vult Wolv	shop thonkiconn					
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Potentiometers	4	B10k									B10K - T18 shaft - Alpha Vertical 9mm Potentiometer						Vult Wolv	shop alpha 9mm pots vertical t18					
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Potentiometers	2	B50k									B50K - Song Huei Short Trimmer Potentiometer						Vult Wolv	shop short trimmer pots					
+vult-dsp/Vult-DIY-Resources	Wolv/Vult Wolv BOM.xlsx	BOM	Knobs	4										Black - Small (T18 Shaft) - Synth Pointer Plastic Knob						Vult Wolv	shop synth pointer knobs					
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	D1, D2	2	1N5230B-TR		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13	11	1N4148		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	FLDOUT1, OFFIN1, WDTIN1, FLDMIX1, OFF1, OFFMOD1, P2AMP1, WDT1, WDTMOD1, INPUT1, OUT1	11			0	3			not in BOM	top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	P1	1	EuroPower		0	10				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	Q1	1	2N5457		0	3				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R1, R5, R7, R9, R10, R11, R12, R13, R14, R16, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R41, R6, R48	28	100k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R2	1	560k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R3	1	270k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R4	1	220k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R8	1	100-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R15	1	15k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R17, R18, R19, R20, R21, R22, R23, R24	8	4.7k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R40	1	47k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R42, R43	2	22k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R44, R47, R45	3	1k-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	R46	1	3.3M-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	U1, U2, U3	3	TL074		0	14				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	U4	1	TL072		0	8				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	C5, C6, C8, C9, C11, C12, C7, C10	8	100nF-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	C1, C2	2	33pF-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	C3, C4	2	47uF-T		0	2				top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	H1, H2, H4, H3	4			0	1			not in BOM	top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	G***	1			0	0			not in BOM	top														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	J2, J3, J1	3	Conn_01x01		0	1				bottom														
+vult-dsp/Vult-DIY-Resources	Wolv/wolv.html	iBOM	J4	1	Conn_01x04		0	4				bottom														

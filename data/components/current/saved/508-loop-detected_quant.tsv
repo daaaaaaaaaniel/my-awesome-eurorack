@@ -1,0 +1,116 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R2	1	316kΩ	R0805							UNI-ROYAL(厚声)	0805W8F3163T5E	C407398						142685 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK							BOOMELE	IDC Box 2.54mm 2X5P	C5665											
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	CAL	1	HDR-M-2.54_1x2	HDR-M-2.54_1X2									C124375											
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	VR2	1	2k	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	5.3V,GND	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1									C81276											
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	MC1	1	ADAFRUIT QTPY RP2040	ADAFRUIT QT PY															Seeeduino XIAO					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	Q1,Q2	2	BSS138-7-F	SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR							DIODES(美台)	BSS138-7-F	C40912						14454 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R5,R6,R1,R4	4	10k	R0805							UNI-ROYAL(厚声)	0805W8F1002T5E	C17414						142685 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C5	1	100pF	C0805							SAMSUNG(三星)	CL21C101JBANNNC	C1790						eda search q C1790 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C6,C15,C16,C17	4	10uF	C0805							SAMSUNG(三星)	CL21A106KAYNNNE	C15850						eda search q C15850 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	D2,D1	2	1N5819WS	SOD-323_L1.8-W1.3-LS2.5-RD							Hottech(合科泰)	1N5819WS	C191023						eda search q C191023 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	L1	1	600Ω	L0805							Sunlord(顺络)	GZ2012D601TF	C1017						eda search q C1017 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U4	1	MCP23017-E/SO	SOIC-28_L18.0-W7.5-P1.27-LS10.3-BL							MICROCHIP(美国微芯)	MCP23017-E/SO	C47023						eda search q C47023 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C2	1	1uF	C0805							SAMSUNG(三星)	CL21B105KBFNNNE	C28323						373011 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C4	1	10nF	C0805							SAMSUNG(三星)	CL21B103KBANNNC	C1710						373011 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C12,C13,C1,C3	4	0.1uF	C0805							YAGEO(国巨)	CC0805KRX7R9BB104	C49678						373011 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	H1,H4,H5,H3	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R17	1	120R	R0805							UNI-ROYAL(厚声)	0805W8F1200T5E	C17437						142685 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U1	1	ADS1115IDGSR	MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL							TI(德州仪器)	ADS1115IDGSR	C37593						eda search q C37593 26type 1 ref editor					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U9	1	LD1117SC-R	SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR							ST(意法半导体)	LD1117SC-R	C970562						410724 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R3	1	100k	R0805							UNI-ROYAL(厚声)	0805W8F1003T5E	C149504						142685 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U6	1	OPA2376AID	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	OPA2376AIDR	C46316						szlcsc C46316 jpg global html c k C9843					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U2	1	MCP4725A0T-E/CH	SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL							MICROCHIP(美国微芯)	MCP4725A0T-E/CH	C144198						169042 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U7	1	LP2951ACDR2G	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL							onsemi(安森美)	LP2951ACDR2G	C232432						417287 html					
+508-loop-detected/quant	BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R18	1	402R	R0805							UNI-ROYAL(厚声)	0805W8F4020T5E	C17681						142685 html					
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	H1,H3,H4,H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	IN1,OUT1	2	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12	12	LTST-C235KGKRKT	LED-SMD_LTST-C235KGKRKT							LITEON(光宝)	LTST-C235KGKRKT	C125110						eda search q C125110 26type 1 ref editor					
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12	12	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR							KEC	2n3904S-RTK/PS	C18536											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R1,R3,R5,R7,R9,R11,R17,R19,R21,R23,R25,R27,R29	13	10k	R0805							UNI-ROYAL(厚声)	0805W8F1002T5E	C17414											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R2,R4,R6,R8,R10,R12,R16,R18,R20,R22,R24,R26	12	6.8kΩ	R0805							UNI-ROYAL(厚声)	0805W8F6801T5E	C17772											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R13,R14,R15,R28	4	1k	R0805							UNI-ROYAL(厚声)	0805W8F1001T5E	C17513											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	SP1,SP2,SP3,SP4,SP5,SP6,SP7,SP8,SP9,SP10,SP11,SP12	12	SUBMINI_SPDT	SUBMINI_TOGGLE																				
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	H1,H3,H4,H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	IN1,OUT1	2	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12	12	LTST-C235KGKRKT	LED-SMD_LTST-C235KGKRKT							LITEON	LTST-C235KGKRKT	C125110						eda search q C125110 26type 1 ref editor					
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12	12	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR							KEC	2n3904S-RTK/PS	C18536											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	R1,R3,R5,R7,R9,R11,R17,R19,R21,R23,R25,R27,R29	13	10k	R0805							UNI-ROYAL	0805W8F1002T5E	C17414											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	R2,R4,R6,R8,R10,R12,R16,R18,R20,R22,R24,R26	12	4.7kΩ	R0805							UNI-ROYAL	0805W8F4701T5E	C17673											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	R13,R14,R15,R28	4	1k	R0805							UNI-ROYAL	0805W8F1001T5E	C17513											
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM	SP1,SP2,SP3,SP4,SP5,SP6,SP7,SP8,SP9,SP10,SP11,SP12	12	SUBMINI_SPDT	SUBMINI_TOGGLE																				
+508-loop-detected/quant	BOM_circuitpython-quantizer-io-v2_2024-01-11.csv	BOM		12	PLPC2-500 								Bivar	PLPC2-500 		748-PLPC2500					ProductDetail Bivar PLPC2 500 qs bY1dm4K8r4Vcd2dIUCO 252BYQ 3D 3D					
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	H1, H3, H4, H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	IN1, OUT1	2	THONKICONNNEW	THONKICONN-TIGHT						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12	12	LTST-C235KGKRKT	LED-SMD_LTST-C235KGKRKT						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12	12	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	R1, R3, R5, R7, R9, R11, R17, R19, R21, R23, R25, R27, R29	13	10k	R0805						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	R2, R4, R6, R8, R10, R12, R16, R18, R20, R22, R24, R26	12	680R	R0805						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	R13, R14, R15, R28	4	1k	R0805						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-io-v1_2023-12-30.csv	placement file	SP1, SP2, SP3, SP4, SP5, SP6, SP7, SP8, SP9, SP10, SP11, SP12	12	SUBMINI_SPDT	SUBMINI_TOGGLE						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	5.3V, GND	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	C1, C3, C12, C13	4	0.1uF	C0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	C2	1	1uF	C0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	C4	1	10nF	C0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	C5	1	100pF	C0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	C6, C15, C16, C17	4	10uF	C0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	CAL	1	HDR-M-2.54_1x2	HDR-M-2.54_1X2						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	D1, D2	2	1N5819WS	SOD-323_L1.8-W1.3-LS2.5-RD						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	H1, H3, H4, H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	L1	1	600Ω	L0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	MC1	1	ADAFRUIT QTPY RP2040	ADAFRUIT QT PY						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK						B														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	Q1, Q2	2	BSS138-7-F	SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	R1, R4, R5, R6	4	10k	R0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	R2	1	316kΩ	R0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	R3	1	100k	R0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	R17	1	120R	R0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	R18	1	402R	R0805						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U1	1	ADS1115IDGSR	MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U2	1	MCP4725A0T-E/CH	SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U4	1	MCP23017-E/SO	SOIC-28_L18.0-W7.5-P1.27-LS10.3-BL						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U6	1	OPA2376AID	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U7	1	LP2951ACDR2G	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	U9	1	LD1117SC-R	SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR						T														
+508-loop-detected/quant	PickAndPlace_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	placement file	VR2	1	2k	PV36W-MULTITURN-TRIMMER						B														
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R2	1	316kΩ	R0805							UNI-ROYAL(厚声)	0805W8F3163T5E	C407398						142685 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK							BOOMELE	IDC Box 2.54mm 2X5P	C5665											
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	CAL	1	HDR-M-2.54_1x2	HDR-M-2.54_1X2									C124375											
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	VR2	1	2k	PV36W-MULTITURN-TRIMMER							Bourns	PV36W102C01B00		81-PV36W102C01B00										
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	GND, 5.3V	2	HDR-M-2.54_1x1	HDR-M-2.54_1X1									C81276											
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	MC1	1	ADAFRUIT QTPY RP2040	ADAFRUIT QT PY															Seeeduino XIAO					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	Q1, Q2	2	BSS138-7-F	SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR							DIODES(美台)	BSS138-7-F	C40912						14454 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R1, R4, R5, R6	4	10k	R0805							UNI-ROYAL(厚声)	0805W8F1002T5E	C17414						142685 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C5	1	100pF	C0805							SAMSUNG(三星)	CL21C101JBANNNC	C1790						eda search q C1790 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C6, C15, C16, C17	4	10uF	C0805							SAMSUNG(三星)	CL21A106KAYNNNE	C15850						eda search q C15850 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	D1, D2	2	1N5819WS	SOD-323_L1.8-W1.3-LS2.5-RD							Hottech(合科泰)	1N5819WS	C191023						eda search q C191023 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	L1	1	600Ω	L0805							Sunlord(顺络)	GZ2012D601TF	C1017						eda search q C1017 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U4	1	MCP23017-E/SO	SOIC-28_L18.0-W7.5-P1.27-LS10.3-BL							MICROCHIP(美国微芯)	MCP23017-E/SO	C47023						eda search q C47023 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C2	1	1uF	C0805							SAMSUNG(三星)	CL21B105KBFNNNE	C28323						373011 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C4	1	10nF	C0805							SAMSUNG(三星)	CL21B103KBANNNC	C1710						373011 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	C1, C3, C12, C13	4	0.1uF	C0805							YAGEO(国巨)	CC0805KRX7R9BB104	C49678						373011 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	H1, H3, H4, H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994						upload public pdf source 20200518 C541858 7610F54454E936EFCDE06B655DF7C837 pdf					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995						562479 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R17	1	120R	R0805							UNI-ROYAL(厚声)	0805W8F1200T5E	C17437						142685 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U1	1	ADS1115IDGSR	MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL							TI(德州仪器)	ADS1115IDGSR	C37593						eda search q C37593 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U9	1	LD1117SC-R	SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR							ST(意法半导体)	LD1117SC-R	C970562						410724 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R3	1	100k	R0805							UNI-ROYAL(厚声)	0805W8F1003T5E	C149504						142685 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U6	1	OPA2376AID	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	OPA2376AIDR	C46316						szlcsc C46316 jpg global html c k C9843					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U2	1	MCP4725A0T-E/CH	SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL							MICROCHIP(美国微芯)	MCP4725A0T-E/CH	C144198						169042 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	U7	1	LP2951ACDR2G	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL							onsemi(安森美)	LP2951ACDR2G	C232432						417287 html					
+508-loop-detected/quant	fixed-BOM_PCB_circuitpython-quantizer-main-new-w-rp2040-v2_2024-01-04.csv	BOM	R18	1	402R	R0805							UNI-ROYAL(厚声)	0805W8F4020T5E	C17681						142685 html					
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	H1, H3, H4, H5	4	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M							XKB Connectivity	X4611WV-05I-C28D40	C706994											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	H2	1	X4611WV-04I-C28D40	HDR-TH_4P-P2.00-V-M							XKB Connectivity	X4611WV-04I-C28D40	C706995											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	IN1, OUT1	2	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12	12	LTST-C235KGKRKT	LED-SMD_LTST-C235KGKRKT							LITEON(光宝)	LTST-C235KGKRKT	C125110						eda search q C125110 26type 1 ref editor					
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12	12	BC847	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TR							KEC	2n3904S-RTK/PS	C18536											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R1, R3, R5, R7, R9, R11, R17, R19, R21, R23, R25, R27, R29	13	10k	R0805							UNI-ROYAL(厚声)	0805W8F1002T5E	C17414											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R2, R4, R6, R8, R10, R12, R16, R18, R20, R22, R24, R26	12	6.8kΩ	R0805							UNI-ROYAL(厚声)	0805W8F6801T5E	C17772											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	R13, R14, R15, R28	4	1k	R0805							UNI-ROYAL(厚声)	0805W8F1001T5E	C17513											
+508-loop-detected/quant	fixed-BOM_circuitpython-quantizer-io-v2.1_2024-02-04.csv	BOM	SP1, SP2, SP3, SP4, SP5, SP6, SP7, SP8, SP9, SP10, SP11, SP12	12	SUBMINI_SPDT	SUBMINI_TOGGLE																				

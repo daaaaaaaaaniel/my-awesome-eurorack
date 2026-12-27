@@ -1,0 +1,267 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+catrax/kilter	board/bom/ibom.html	iBOM	D1	1	HP	LED_D3.0mm_Clear	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J2	1	HP	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J1	1	IN1	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	D2	1	LP	LED_D3.0mm_Clear	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	D3	1	BP	LED_D3.0mm_Clear	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	D4	1	NOTCH	LED_D3.0mm_Clear	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	D5	1	GREEN	LED_D3.0mm	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J3	1	IN2	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J4	1	LP	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J5	1	BP	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J7	1	NOTCH	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J8	1	QCV	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J9	1	CV1	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	J10	1	CV2	PJ301M	0	3				top														
+catrax/kilter	board/bom/ibom.html	iBOM	RV2	1	B10K MIX IN	Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical	0	5				top														
+catrax/kilter	board/bom/ibom.html	iBOM	RV9	1	B10K CV1LVL	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+catrax/kilter	board/bom/ibom.html	iBOM	RV6	1	B10K CUTOFF	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+catrax/kilter	board/bom/ibom.html	iBOM	RV4	1	B50K QDRIVE	Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical	0	5				top														
+catrax/kilter	board/bom/ibom.html	iBOM	RV7	1	B10K Q	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+catrax/kilter	board/bom/ibom.html	iBOM	D7	1	CV	LED_D3.0mm_Clear	0	2				top														
+catrax/kilter	board/bom/ibom.html	iBOM	C8, C9, C10, C11, C2, C5, C6, C7, C15, C20, C28, C16, C21, C29, C24, C25, C3, C18, C19, C22, C23	21	100nF	C_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	C1, C4	2	10uF	CP_Elec_5x5.3	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	FB1, FB2	2	220	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	J6	1	POWER	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R1, R4, R10, R12, R16, R5, R11, R14, R48, R46, R55	11	1K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	C14, C12, C13	3	1nF	C_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	C26	1	4.7nF	C_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	C27	1	680pF	C_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	D6	1	GREEN	LED_D3.0mm	0	2				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	Q1	1	BC858	SOT-363_SC-70-6	6	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	Q3	1	BC858	SOT-23	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R6, R7, R9, R3, R56, R53, R51, R44, R49, R2, R8, R60	12	100K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R22, R20, R37, R38, R26, R25, R27, R35, R39, R45, R23, R40, R17, R19, R21, R24, R28, R15, R18	19	10K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R52, R59, R61	3	47K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R47	1	220K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R33, R34, R30, R29, R42, R41, R31, R32	8	220R	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R50	1	470K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R43, R13	2	4.7K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R36	1	1.8K	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	RV1	1	100K BALANCE	Potentiometer_Bourns_TC33X_Vertical	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	RV8	1	1K TUNE	Potentiometer_Bourns_TC33X_Vertical	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	U1, U3, U5	3	TL074	TSSOP-14_4.4x5mm_P0.65mm	14	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	U8, U10, U2, U9	4	TL072	TSSOP-8_4.4x3mm_P0.65mm	8	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	U6, U7	2	LM13700	SOIC-16_3.9x9.9mm_P1.27mm	16	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	U4	1	LM4040C5	SOT-23	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	RV3	1	100K NOTCH DEPTH	Potentiometer_Bourns_TC33X_Vertical	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	R54, R57, R58	3	1M	R_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	RV5	1	100K QFR	Potentiometer_Bourns_TC33X_Vertical	3	0				bottom														
+catrax/kilter	board/bom/ibom.html	iBOM	C17	1	0.47uF	C_0603_1608Metric	2	0				bottom														
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	Q2		BC857	SOT-363_SC-70-6									C105887											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	C10,C11,C13,C14,C15,C16,C18,C20,C22,C23,C24,C25,C26,C27,C28,C29,C3,C4,C5,C6,C8		100nF	C_0603_1608Metric									C14663											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	U3		LM4040C5	SOT-23									C156291											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	C12,C17,C19,C9		1nF	C_0603_1608Metric									C1588											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	C7		0.47uF	C_0603_1608Metric									C1623											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	U2,U6		LM13700	SOIC-16_3.9x9.9mm_P1.27mm									C174050											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	C1,C2		10uF	CP_Elec_5x5.3									C178621											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R10,R21,R36,R46,R48,R49,R50,R59,R60,R63,R64		1K	R_0603_1608Metric									C21190											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R1		15K	R_0603_1608Metric									C22809											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R22,R23,R26		1M	R_0603_1608Metric									C22935											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R14,R31		220K	R_0603_1608Metric									C22961											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R12,R13,R24,R29,R3,R33,R34,R4		220R	R_0603_1608Metric									C22962											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R19,R37,R7		4.7K	R_0603_1608Metric									C23162											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R42		470K	R_0603_1608Metric									C23178											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R15,R30,R38,R40,R43,R45,R47,R51,R54,R55,R57,R58		100K	R_0603_1608Metric									C25803											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R11,R16,R17,R18,R20,R25,R27,R28,R32,R35,R39,R5,R52,R53,R56,R6,R61,R62,R8,R9		10K	R_0603_1608Metric									C25804											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R41,R44		47K	R_0603_1608Metric									C25819											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	C21		4.7nF	C_0603_1608Metric									C338071											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	R2		1.8K	R_0603_1608Metric									C4177											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	Q1		BC858	SOT-23									C596216											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV6,RV7,RV8		5K BALANCE	Potentiometer_Bourns_TC33X_Vertical									C719177											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	FB1,FB2		220	R_0603_1608Metric									C88988											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	U1,U4,U7,U9		TL072	TSSOP-8_4.4x3mm_P0.65mm									C90748											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	U10,U5,U8		TL074	TSSOP-14_4.4x5mm_P0.65mm									C96507											
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV2		B10K QDRIVE	Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV4		B10K CV1LVL	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D1		GREEN	LED_D3.0mm																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J2		CV2	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J1		QCV	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D2		CV	LED_D3.0mm_Clear																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D3		HP	LED_D3.0mm_Clear																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D4		LP	LED_D3.0mm_Clear																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D5		BP	LED_D3.0mm_Clear																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J3		CV1	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J4		HP	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J5		LP	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J7		BP	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J8		IN1	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J9		NOTCH	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J10		POWER	IDC-Header_2x05_P2.54mm_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D7		GREEN	LED_D3.0mm																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	J6		IN2	PJ301M																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	D6		NOTCH	LED_D3.0mm_Clear																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV1		B10K CUTOFF	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV3		B10K Q	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/BOM-kilter.csv	BOM	RV5		B10K MIX IN	Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	C1, C2	2	10uF	CP_Elec_5x5.3						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	C3, C4, C5, C6, C8, C10, C11, C13, C14, C15, C16, C18, C20, C22, C23, C24, C25, C26, C27, C28, C29	21	100nF	C_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	C7	1	0.47uF	C_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	C9, C12, C17, C19	4	1nF	C_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	C21	1	4.7nF	C_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	FB1, FB2	2	220	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	Q1	1	BC858	SOT-23						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	Q2	1	BC857	SOT-363_SC-70-6						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R1	1	15K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R2	1	1.8K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R3, R4, R12, R13, R24, R29, R33, R34	8	220R	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R5, R6, R8, R9, R11, R16, R17, R18, R20, R25, R27, R28, R32, R35, R39, R52, R53, R56, R61, R62	20	10K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R7, R19, R37	3	4.7K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R10, R21, R36, R46, R48, R49, R50, R59, R60, R63, R64	11	1K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R14, R31	2	220K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R15, R30, R38, R40, R43, R45, R47, R51, R54, R55, R57, R58	12	100K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R22, R23, R26	3	1M	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R41, R44	2	47K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	R42	1	470K	R_0603_1608Metric						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	RV6	1	5K BALANCE	Potentiometer_Bourns_TC33X_Vertical						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	RV7	1	5K TUNE	Potentiometer_Bourns_TC33X_Vertical						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	RV8	1	5K NOTCH	Potentiometer_Bourns_TC33X_Vertical						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	U1, U4, U7, U9	4	TL072	TSSOP-8_4.4x3mm_P0.65mm						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	U2, U6	2	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	U3	1	LM4040C5	SOT-23						bottom														
+catrax/kilter	board/jlcpcb/production_files/CPL-kilter.csv	placement file	U5, U8, U10	3	TL074	TSSOP-14_4.4x5mm_P0.65mm						bottom														
+catrax/kilter	board/kilter.csv	BOM	C1, C4, 	2	10uF	Capacitor_SMD:CP_Elec_5x5.3															Polarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	C2, C3, C5, C6, C7, C8, C9, C10, C11, C15, C16, C18, C19, C20, C21, C22, C23, C24, C25, C28, C29, 	21	100nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	C12, C13, C14, 	3	1nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	C17, 	1	0.47uF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	C26, 	1	4.7nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	C27, 	1	680pF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	D1, 	1	HP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.csv	BOM	D2, 	1	LP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.csv	BOM	D3, 	1	BP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.csv	BOM	D4, 	1	NOTCH	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.csv	BOM	D5, D6, 	2	GREEN	LED_THT:LED_D3.0mm															Light emitting diode, small symbol					
+catrax/kilter	board/kilter.csv	BOM	D7, 	1	CV	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.csv	BOM	FB1, FB2, 	2	220	Resistor_SMD:R_0603_1608Metric															Ferrite bead, small symbol					
+catrax/kilter	board/kilter.csv	BOM	J1, 	1	IN1	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J2, 	1	HP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J3, 	1	IN2	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J4, 	1	LP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J5, 	1	BP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J6, 	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+catrax/kilter	board/kilter.csv	BOM	J7, 	1	NOTCH	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J8, 	1	QCV	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J9, 	1	CV1	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	J10, 	1	CV2	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.csv	BOM	Q1, 	1	BC858	Package_TO_SOT_SMD:SOT-363_SC-70-6															100mA IC, 45V Vce, Dual PNP/PNP Transistors, SOT-363					
+catrax/kilter	board/kilter.csv	BOM	Q3, 	1	BC858	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 30V Vce, PNP Transistor, SOT-23					
+catrax/kilter	board/kilter.csv	BOM	R1, R4, R5, R10, R11, R12, R14, R16, R46, R48, R55, 	11	1K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R2, R3, R6, R7, R8, R9, R44, R49, R51, R53, R56, R60, 	12	100K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R13, R43, 	2	4.7K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R15, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R35, R37, R38, R39, R40, R45, 	19	10K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R29, R30, R31, R32, R33, R34, R41, R42, 	8	220R	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R36, 	1	1.8K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R47, 	1	220K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R50, 	1	470K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R52, R59, R61, 	3	47K	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	R54, R57, R58, 	3	1M	Resistor_SMD:R_0603_1608Metric															Resistor, small symbol					
+catrax/kilter	board/kilter.csv	BOM	RV1, 	1	100K BALANCE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV2, 	1	B10K MIX IN	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV3, 	1	100K NOTCH DEPTH	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV4, 	1	B50K QDRIVE	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV5, 	1	100K QFR	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV6, 	1	B10K CUTOFF	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV7, 	1	B10K Q	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV8, 	1	1K TUNE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	RV9, 	1	B10K CV1LVL	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.csv	BOM	U1, U3, U5, 	3	TL074	Package_SO:TSSOP-14_4.4x5mm_P0.65mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+catrax/kilter	board/kilter.csv	BOM	U2, U8, U9, U10, 	4	TL072	Package_SO:TSSOP-8_4.4x3mm_P0.65mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+catrax/kilter	board/kilter.csv	BOM	U4, 	1	LM4040C5	Package_TO_SOT_SMD:SOT-23															5.000V Precision Micropower Shunt Voltage Reference, SOT-23					
+catrax/kilter	board/kilter.csv	BOM	U6, U7, 	2	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+catrax/kilter	board/kilter.kicad_pcb	board	D3	1	HP	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT	not in placement file	top									IR-LED, diameter 3.0mm, 2 pins, color: clear					
+catrax/kilter	board/kilter.kicad_pcb	board	J4	1	HP	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J8	1	IN1	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	D4	1	LP	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT	not in placement file	top									IR-LED, diameter 3.0mm, 2 pins, color: clear					
+catrax/kilter	board/kilter.kicad_pcb	board	D5	1	BP	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT	not in placement file	top									IR-LED, diameter 3.0mm, 2 pins, color: clear					
+catrax/kilter	board/kilter.kicad_pcb	board	D6	1	NOTCH	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT	not in placement file	top									IR-LED, diameter 3.0mm, 2 pins, color: clear					
+catrax/kilter	board/kilter.kicad_pcb	board	D1	1	GREEN	LED_THT:LED_D3.0mm	0	2	yes	THT	not in placement file	top									LED, diameter 3.0mm, 2 pins					
+catrax/kilter	board/kilter.kicad_pcb	board	J6	1	IN2	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J5	1	LP	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J7	1	BP	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J9	1	NOTCH	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J1	1	QCV	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J3	1	CV1	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	J2	1	CV2	covertneko_Audio:PJ301M	0	3	yes	THT	not in placement file	top									PJ-301M-3					
+catrax/kilter	board/kilter.kicad_pcb	board	RV5	1	B10K MIX IN	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical	0	4	yes	THT	not in placement file	top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+catrax/kilter	board/kilter.kicad_pcb	board	RV4	1	B10K CV1LVL	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT	not in placement file	top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+catrax/kilter	board/kilter.kicad_pcb	board	RV1	1	B10K CUTOFF	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT	not in placement file	top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+catrax/kilter	board/kilter.kicad_pcb	board	RV2	1	B10K QDRIVE	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical	0	4	yes	THT	not in placement file	top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+catrax/kilter	board/kilter.kicad_pcb	board	RV3	1	B10K Q	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT	not in placement file	top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+catrax/kilter	board/kilter.kicad_pcb	board	D2	1	CV	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT	not in placement file	top									IR-LED, diameter 3.0mm, 2 pins, color: clear					
+catrax/kilter	board/kilter.kicad_pcb	board	C25, C26, C29, C28, C3, C4, C27, C24, C16, C5, C20, C15, C6, C18, C22, C23, C13, C10, C8, C11, C14	21	100nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	C1, C2	2	10uF	Capacitor_SMD:CP_Elec_5x5.3	2	0	yes	SMD		bottom									SMD capacitor, aluminum electrolytic, Nichicon, 5.0x5.3mm					
+catrax/kilter	board/kilter.kicad_pcb	board	FB1, FB2	2	220	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	J10	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT	not in placement file	bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+catrax/kilter	board/kilter.kicad_pcb	board	R48, R46, R49, R59, R63, R50, R60, R64, R36, R10, R21	11	1K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	C19, C17, C12, C9	4	1nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	C21	1	4.7nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	D7	1	GREEN	LED_THT:LED_D3.0mm	0	2	yes	THT	not in placement file	bottom									LED, diameter 3.0mm, 2 pins					
+catrax/kilter	board/kilter.kicad_pcb	board	Q2	1	BC857	Package_TO_SOT_SMD:SOT-363_SC-70-6	6	0	yes	SMD		bottom									SOT-363, SC-70-6					
+catrax/kilter	board/kilter.kicad_pcb	board	Q1	1	BC858	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT, 3 Pin (https://www.jedec.org/system/files/docs/to-236h.pdf variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+catrax/kilter	board/kilter.kicad_pcb	board	R55, R57, R45, R47, R30, R40, R38, R15, R51, R58, R54, R43	12	100K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R35, R25, R20, R18, R39, R32, R28, R17, R6, R9, R27, R5, R53, R52, R11, R8, R16, R61, R62, R56	20	10K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R41, R44	2	47K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R31, R14	2	220K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R34, R33, R29, R24, R3, R4, R13, R12	8	220R	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R42	1	470K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R37, R19, R7	3	4.7K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	R2	1	1.8K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	RV7	1	5K TUNE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical	3	0	yes	SMD		bottom									Potentiometer, Bourns, TC33X, Vertical, https://www.bourns.com/pdfs/TC33.pdf					
+catrax/kilter	board/kilter.kicad_pcb	board	U8, U10, U5	3	TL074	Package_SO:TSSOP-14_4.4x5mm_P0.65mm	14	0	yes	SMD		bottom									TSSOP, 14 Pin (JEDEC MO-153 Var AB-1 https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+catrax/kilter	board/kilter.kicad_pcb	board	U1, U7, U9, U4	4	TL072	Package_SO:TSSOP-8_4.4x3mm_P0.65mm	8	0	yes	SMD		bottom									TSSOP, 8 Pin (JEDEC MO-153 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+catrax/kilter	board/kilter.kicad_pcb	board	U6, U2	2	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		bottom									SOIC, 16 Pin (JEDEC MS-012AC, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+catrax/kilter	board/kilter.kicad_pcb	board	U3	1	LM4040C5	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT, 3 Pin (https://www.jedec.org/system/files/docs/to-236h.pdf variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+catrax/kilter	board/kilter.kicad_pcb	board	RV8	1	5K NOTCH	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical	3	0	yes	SMD		bottom									Potentiometer, Bourns, TC33X, Vertical, https://www.bourns.com/pdfs/TC33.pdf					
+catrax/kilter	board/kilter.kicad_pcb	board	R26, R22, R23	3	1M	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	C7	1	0.47uF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_pcb	board	RV6	1	5K BALANCE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical	3	0	yes	SMD		bottom									Potentiometer, Bourns, TC33X, Vertical, https://www.bourns.com/pdfs/TC33.pdf					
+catrax/kilter	board/kilter.kicad_pcb	board	R1	1	15K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+catrax/kilter	board/kilter.kicad_sch	schematic	J8	1	IN1	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	J4	1	HP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	D3	1	HP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.kicad_sch	schematic	U8, U10, U5	3	TL074	Package_SO:TSSOP-14_4.4x5mm_P0.65mm									C96507											
+catrax/kilter	board/kilter.kicad_sch	schematic	R48, R50, R49, R60, R59, R63, R64, R46, R10, R21, R36	11	1K	Resistor_SMD:R_0603_1608Metric									C21190											
+catrax/kilter	board/kilter.kicad_sch	schematic	J10	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	FB1, FB2	2	220	Resistor_SMD:R_0603_1608Metric									C88988											
+catrax/kilter	board/kilter.kicad_sch	schematic	C1, C2	2	10uF	Capacitor_SMD:CP_Elec_5x5.3									C178621											
+catrax/kilter	board/kilter.kicad_sch	schematic	C28, C29, C4, C3, C26, C25, C24, C27, C13, C6, C5, C15, C16, C18, C20, C23, C22, C14, C11, C8, C10	21	100nF	Capacitor_SMD:C_0603_1608Metric									C14663											
+catrax/kilter	board/kilter.kicad_sch	schematic	J6	1	IN2	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	U9, U4, U1, U7	4	TL072	Package_SO:TSSOP-8_4.4x3mm_P0.65mm									C90748											
+catrax/kilter	board/kilter.kicad_sch	schematic	U3	1	LM4040C5	Package_TO_SOT_SMD:SOT-23									C156291											
+catrax/kilter	board/kilter.kicad_sch	schematic	D4	1	LP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.kicad_sch	schematic	J5	1	LP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	D5	1	BP	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.kicad_sch	schematic	J7	1	BP	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R51, R47, R58, R57, R45, R55, R54, R15, R38, R30, R40, R43	12	100K	Resistor_SMD:R_0603_1608Metric									C25803											
+catrax/kilter	board/kilter.kicad_sch	schematic	J9	1	NOTCH	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	D6	1	NOTCH	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R19, R37, R7	3	4.7K	Resistor_SMD:R_0603_1608Metric									C23162											
+catrax/kilter	board/kilter.kicad_sch	schematic	R52, R61, R53, R62, R56, R25, R20, R32, R39, R27, R28, R9, R5, R18, R17, R6, R16, R8, R11, R35	20	10K	Resistor_SMD:R_0603_1608Metric									C25804											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV8	1	5K NOTCH	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical									C719177											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV5	1	B10K MIX IN	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	RV6	1	5K BALANCE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical									C719177											
+catrax/kilter	board/kilter.kicad_sch	schematic	U6, U2, U6, U2	4	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm									C174050											
+catrax/kilter	board/kilter.kicad_sch	schematic	R33, R34, R24, R29, R3, R4, R12, R13	8	220R	Resistor_SMD:R_0603_1608Metric									C22962											
+catrax/kilter	board/kilter.kicad_sch	schematic	C19, C17, C12, C9	4	1nF	Capacitor_SMD:C_0603_1608Metric									C1588											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV3	1	B10K Q	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	Q1	1	BC858	Package_TO_SOT_SMD:SOT-23									C596216											
+catrax/kilter	board/kilter.kicad_sch	schematic	J1	1	QCV	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R14, R31	2	220K	Resistor_SMD:R_0603_1608Metric									C22961											
+catrax/kilter	board/kilter.kicad_sch	schematic	C7	1	0.47uF	Capacitor_SMD:C_0603_1608Metric									C1623											
+catrax/kilter	board/kilter.kicad_sch	schematic	D2	1	CV	LED_THT:LED_D3.0mm_Clear																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R22, R23, R26	3	1M	Resistor_SMD:R_0603_1608Metric									C22935											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV1	1	B10K CUTOFF	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	J3	1	CV1	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	J2	1	CV2	covertneko_Audio:PJ301M																				
+catrax/kilter	board/kilter.kicad_sch	schematic	RV4	1	B10K CV1LVL	covertneko_General:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	C21	1	4.7nF	Capacitor_SMD:C_0603_1608Metric									C338071											
+catrax/kilter	board/kilter.kicad_sch	schematic	R42	1	470K	Resistor_SMD:R_0603_1608Metric									C23178											
+catrax/kilter	board/kilter.kicad_sch	schematic	Q2	1	BC857	Package_TO_SOT_SMD:SOT-363_SC-70-6									C105887											
+catrax/kilter	board/kilter.kicad_sch	schematic	R41, R44	2	47K	Resistor_SMD:R_0603_1608Metric									C25819											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV7	1	5K TUNE	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical									C719177											
+catrax/kilter	board/kilter.kicad_sch	schematic	D1, D7	2	GREEN	LED_THT:LED_D3.0mm																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R2	1	1.8K	Resistor_SMD:R_0603_1608Metric									C4177											
+catrax/kilter	board/kilter.kicad_sch	schematic	RV2	1	B10K QDRIVE	covertneko_General:Potentiometer_SongHuei_RD0904N-L25-KQ_Single_Vertical																				
+catrax/kilter	board/kilter.kicad_sch	schematic	R1	1	15K	Resistor_SMD:R_0603_1608Metric									C22809											
+catrax/kilter	panel/pcb/panel_pcb.kicad_pcb	board	, , , , , , , , , , , , , , , , , , , 	20		Wire_Pads:SolderWirePad_single_0-8mmDrill	0	0		THT		top														
+catrax/kilter	panel/pcb/panel_pcb.kicad_pcb	board	G***, G***, G***	3	LOGO	LOGO	0	0		THT		top														

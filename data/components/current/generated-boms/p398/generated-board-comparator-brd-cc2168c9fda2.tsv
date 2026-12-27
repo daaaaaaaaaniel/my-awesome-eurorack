@@ -1,0 +1,19 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p398	dual comparator/Eagle/comparator.brd	board	1	IC1	TL074P	DIL14	chip	THT			0	14	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	1	IC2	TL072P	DIL08	chip	THT			0	8	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	1	IC3	LT1213	DIL08	chip	THT			0	8	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	3	VR1, VR2, VR3	100k	BI_9MM_SIDE	panel hardware	THT			0	3	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R1, R3	47k	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R2, R4	49k9	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R5, R6	5k	RTRIM3296W	panel hardware	THT			0	3	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	4	R7, R9, R12, R13	10k	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R8, R16	1M	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R10, R14	15k	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	R11, R15	47R	02.5-06.8/10	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	7	C1, C2, C3, C4, C5, C6, C11	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	C9, C10	22u	E2,5-5	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	1	SV1	 	MA05-2	panel hardware	THT			0	10	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	1	U1	REF195GPZ	DIP254P762X533-8	chip	THT			0	8	yes			top		REF195GPZ					Analog Devices: 19M9001 | Analog Devices: 1438681										no			
+p398	dual comparator/Eagle/comparator.brd	board	1	C12	1u	C050-025X075	other	THT			0	2	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	1	ULTRAFINE		1X03_LOCK	panel hardware	THT			0	3	yes			top																	no			
+p398	dual comparator/Eagle/comparator.brd	board	2	D1, D2	1N5817-B	DO41-7.6	other	THT			0	2	yes			top																	no			

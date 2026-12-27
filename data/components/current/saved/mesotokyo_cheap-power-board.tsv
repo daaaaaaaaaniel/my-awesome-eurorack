@@ -1,0 +1,79 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mesotokyo/cheap-power-board	BOM.txt	BOM	C1		47u	Capacitors_ThroughHole:CP_Radial_D6.3mm_P2.50mm																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C2		10u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C3		1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C4		1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C5		10u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C6		1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C7		0.33u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C8		22u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C9		10u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C10		1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C11		0.33u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	C12		0.1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D1		Schottky	Diodes_ThroughHole:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D2		Schottky	Diodes_ThroughHole:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D3		Schottky	Diodes_ThroughHole:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D4		LED	LEDs:LED_D3.0mm																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D5		LED	LEDs:LED_D3.0mm																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	D6		LED	LEDs:LED_D3.0mm																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	F1		PTC(Fuse), 0.9A	Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Vertical																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	L1		10u	INDUCTOR:TAIYO_YUDEN_NR10050																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	L2		10u	INDUCTOR:TAIYO_YUDEN_NR10050																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	L3		10u	INDUCTOR:TAIYO_YUDEN_NR10050																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	P1		MJ-40	BOX-HEADER:MJ-40																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	P2		MJ-40	BOX-HEADER:MJ-40																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	P3		5V_ON	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	P4		CONN_02X08	BOX-HEADER:BOXHEADER-8x2																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	P5		CONN_02X08	BOX-HEADER:BOXHEADER-8x2																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	R1		4.7k	Resistors_SMD:R_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	R2		2k	Resistors_SMD:R_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	R3		4.7k	Resistors_SMD:R_0805_HandSoldering																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	SW1		SWITCH_INV	TOGGLE_SW:SW-1MS1																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	U1		CC10-1212SF-E	TDK-Lambda-CCx:CC6-1212SF-E																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	U2		NJM2396F12	TO_SOT_Packages_THT:TO-220-4_Vertical																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	U3		LM7805CT	TDK-Lambda-CCx:ROHM-BP5293																				
+mesotokyo/cheap-power-board	BOM.txt	BOM	Note 3: It is recommendedto use shottky diode with a rated voltage of 25V or higher for D2 and D3. 																	Note 2: Please use a diode with a rated voltage of 16V or higher and a rated current of 1A or higher. Also you can use normal diode instead of schottky diode D1.						
+mesotokyo/cheap-power-board	BOM.txt	BOM	Note 4: If you want to change the brightness of the LEDs, please change the value of the resistors R1, R2, R3.																	Note 2: Please use a diode with a rated voltage of 16V or higher and a rated current of 1A or higher. Also you can use normal diode instead of schottky diode D1.						
+mesotokyo/cheap-power-board	BOM.txt	BOM	Note 5: You can also use generic voltage regulator (5V), but through holes of the U3 are small, so it's better to check the pin size in advance.																	Note 2: Please use a diode with a rated voltage of 16V or higher and a rated current of 1A or higher. Also you can use normal diode instead of schottky diode D1.						
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	P1, P2	2	MJ-40	BOX-HEADER:MJ-40	0	3	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	SW1	1	SWITCH_INV	BOX-HEADER:SW-1MS1	0	3	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	P4, P5	2	CONN_02X08	BOX-HEADER:BOXHEADER-8x2	0	16	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	U3	1	LM7805CT	TDK-Lambda-CCx:ROHM-BP5293	0	3	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	D1, D2, D3	3	Schottky	Diodes_ThroughHole:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes			top									D, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	D4, D5, D6	3	LED	LEDs:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	P3	1	5V_ON	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	U1	1	CC10-xxxxxF-E	TDK-Lambda-CCx:CC6-xxxxxF-E	0	8	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	U2	1	NJM2396	TO_SOT_Packages_THT:TO-220-4_Vertical	0	4	yes			top									TO-220-4, Vertical, RM 2.54mm					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	F1	1	PTC0.9A	Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=5.08mm, 0.16666666666666666W = 1/6W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	L1, L2, L3	3	10u	INDUCTOR:TAIYO_YUDEN_NR10050	2	0	yes			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C1	1	47u	Capacitors_ThroughHole:CP_Radial_D6.3mm_P2.50mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	REF**	1	HEATSINK-11PB015	BOX-HEADER:HEATSINK-11PB015	0	0	no			top														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C2, C5, C9	3	10u	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C3, C4, C6, C10	4	1u	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C7, C11	2	0.33u	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C8	1	22u	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	C12	1	0.1u	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	R1, R3	2	4.7k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board	R2	1	2k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board		1	PCB-54R	PCB_TERMINAL:PCB-54R	0	2	no			bottom														
+mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	board		1	PCB-54R	PCB_TERMINAL:PCB-54R	0	2	no			top														
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	P1, P2	2	MJ-40	BOX-HEADER:MJ-40																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	D2, D3, D1	3	Schottky	Diodes_ThroughHole:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	U2	1	NJM2396	TO_SOT_Packages_THT:TO-220-4_Vertical																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C8	1	22u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	SW1	1	SWITCH_INV	BOX-HEADER:SW-1MS1																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C4, C6, C10, C3	4	1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C5, C2, C9	3	10u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C1	1	47u	Capacitors_ThroughHole:CP_Radial_D6.3mm_P2.50mm																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	L1, L2, L3	3	10u	INDUCTOR:TAIYO_YUDEN_NR10050																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C11, C7	2	0.33u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	C12	1	0.1u	Capacitors_SMD:C_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	P3	1	5V_ON	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	D5, D4, D6	3	LED	LEDs:LED_D3.0mm																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	R2	1	2k	Resistors_SMD:R_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	R1, R3	2	4.7k	Resistors_SMD:R_0805_HandSoldering																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	P4, P5	2	CONN_02X08	BOX-HEADER:BOXHEADER-8x2																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	U3	1	LM7805CT	TDK-Lambda-CCx:ROHM-BP5293																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	U1	1	CC10-xxxxxF-E	TDK-Lambda-CCx:CC6-xxxxxF-E																				
+mesotokyo/cheap-power-board	PowerBoard.sch	schematic	F1	1	PTC0.9A	Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Vertical																				

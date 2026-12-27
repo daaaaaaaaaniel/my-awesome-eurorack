@@ -1,0 +1,36 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p299	vco.brd	board	1	C9	1n**	C050-030X075	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	6	C7, C2, C5, C8, C3, C13	100n	C050-030X075	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	C11	10n	C050-030X075	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	C10	100p	C050-030X075	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	3	C6, C4, C1	10µ	E2,5-5	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	5	CV_IN2, CV_IN1, PWM_IN, SAW_OUT, PULSE_OUT	22-23-2021	22-23-2021	unknown	THT			0	2	yes			top	MOLEX	22-23-2021					OC_FARNELL: 1462926 | OC_NEWARK: 25C3832										no			
+p299	vco.brd	board	3	D2, D1, D3	1N4148DO35-7	DO35-7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	IC1	TL074P	DIL14	chip	THT			0	14	yes			top																	no			
+p299	vco.brd	board	1	IC2	TL072P	DIL08	chip	THT			0	8	yes			top																	no			
+p299	vco.brd	board	1	OFFSET	100k	S64YW	panel hardware	THT			0	4	yes			top																	no			
+p299	vco.brd	board	3	PW_POT, TUNE_POT, SUB_OUT	22-23-2031	22-23-2031	unknown	THT			0	3	yes			top	MOLEX	22-23-2031					OC_FARNELL: 1462950 | OC_NEWARK: 30C0862										no			
+p299	vco.brd	board	1	Q1	BC847BS	SOT363_PHILIPS	transistor	SMD			6	0	yes			top																	no			
+p299	vco.brd	board	1	Q2	BS170	SOT54E	transistor	THT			0	3	yes			top																	no			
+p299	vco.brd	board	11	R5, R6, R3, R20, R2, R1, R33, R24, R38, R44, R16	100k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	2	R14, R17	47k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R23	1k8	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	7	R22, R26, R28, R34, R35, R36, R37	10k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	4	R29, R10, R21, R32	4k7	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R15	1M	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	4	R31, R30, R39, R42	1k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R19	180k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	3	R8, R9, R7	10	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R18	270	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R12	2k2	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	2	R27, R25	2k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	R11	NTC 4k7	P640	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	SCALE	100	S64YW	panel hardware	THT			0	4	yes			top																	no			
+p299	vco.brd	board	3	T1, T2, T3	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p299	vco.brd	board	1	PWR		ML16	unknown	THT			0	16	yes			top																	no			
+p299	vco.brd	board	1	R4	470k	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	IC3	4013N	DIL14	chip	THT			0	14	yes			top																	no			
+p299	vco.brd	board	1	R13	100*	0207/7	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	C12	1n	C050-024X044	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	1	C16	47p	C050-030X075	other	THT			0	2	yes			top																	no			
+p299	vco.brd	board	3	C15, C17, C14	22µ	E2,5-5	other	THT			0	2	yes			top																	no			

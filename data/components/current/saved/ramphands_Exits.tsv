@@ -1,0 +1,188 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J2, J3, J4, J5, J6, J7, J1	7	PJ301M12	nearness:PJ301M12	0	3	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	C1, C2	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	C3, C4	2	22p	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	C5, C6	2	22u	nearness:0805	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	D1, D2	2	1N5819HW	nearness:SOD-123	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J8	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J11	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R15, R16	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R17, R18, R19, R20, R21, R22, R27, R28	8	100k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R23, R24, R25, R26	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R29, R30	2	1k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	RV1	1	R_POT_Dual_Separate	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes	THT		top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	U3, U4	2	LME49720	nearness:SOIC-8	8	0	yes	THT		top														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	IC1, IC2	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top	New Japan Radio	NJM4556AV-TE1		513-NJM4556AV-TE1					NJM12903V-TE1					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J14, J13	2	SJ-63083A	nearness:CUI_SJ-63083A	0	3	yes	THT		top	CUI Devices													
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R1, R14	2	100k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R2, R13	2	1M67	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R3, R12	2	103k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R4, R11	2	439k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R5, R10	2	113k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R6, R9	2	215k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	R7, R8	2	141k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J9	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J10	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes	THT		bottom	TE Connectivity	ADP0204		506-ADP0204					ADP0204-3					
+ramphands/Exits	kicad/_autosave-nearness.kicad_pcb	board	J12	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R1, R14, R17, R18, R19, R20, R21, R22, R27, R28, 	10	100k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R2, R13, 	2	1M69	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R3, R12, 	2	102k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R4, R11, 	2	442k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R5, R10, 	2	113k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R6, R9, 	2	215k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R7, R8, 	2	140k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R15, R16, 	2	100k	1206														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R23, R24, R25, R26, 	4	1r	1206														RESISTORS	Resistor		1% 1/2W  (500mW)			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	R29, R30, 	2	1k	0603														RESISTORS	Resistor		0.1% 25ppm 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	C1, C2, 	2	100n	1206														CAPACITORS	Unpolarized capacitor		C0G/NP0, 2% >25v			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	C3, C4, 	2	22p	0603														CAPACITORS	Unpolarized capacitor		C0G/NP0, 2% >25v			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	C5, C6, 	2	22u	0805														CAPACITORS	Unpolarized capacitor		X5R >25v 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	C7, C8, C9, C10, C11, C12, C13, C14, 	8	100n	0603														CAPACITORS	Unpolarized capacitor		X7R 10% >25v 			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	D1, D2, 	2	1N5819HW	SOD-123														DIODES	Diode					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	IC1, IC2, 	2	NJM4556AV-TE1	SSOP-8														ICs	Operational Amplifiers - Op Amps Dual High Current 					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	U3, U4, 	2	LME49720	SOIC-8														ICs	high-fidelity, high performance audio op amp 8-SOIC 					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	RV1, 	1	50k A	R_POT_Dual_Separate														POTS	Dual potentiometer, separate units		Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical			
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9	9	Jack, PJ301M-12															THROUGH-HOLE	shop 3 5mm jacks					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J13, J15, 	2	SJ-63083A	SJ-63083A														THROUGH-HOLE	Audio Jack, 3 Poles (Stereo / TRS)					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	S1, 	1	ADP0204	ADP0204														THROUGH-HOLE	DIP Switches / SIP Switches SPST 2P PIANO T/H DIP SWITCH					
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J8, 	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical														THROUGH-HOLE						
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J9, 	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical														THROUGH-HOLE						
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J10, 	1	Conn_01x06_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical														THROUGH-HOLE						
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J11, 	1	Conn_01x06_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical														THROUGH-HOLE						
+ramphands/Exits	kicad/bom/exits bom.ods	BOM	J12, 	1	Eurorack Power Header 	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical														THROUGH-HOLE	2x10 shrouded header					
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J2, J3, J4, J5, J6, J7, J1	7	PJ301M12	PJ301M12	0	4				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	C1, C2	2	100n	C_1206	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	C3, C4	2	22p	0603	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	C5, C6	2	22u	0805	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	0603	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	D1, D2	2	1N5819HW	SOD-123	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J8	1	Conn_01x04_Male	PinHeader_1x04_P2.54mm_Vertical	0	4				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J11	1	Conn_01x06_Male	PinHeader_1x06_P2.54mm_Vertical	0	6				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R15, R16	2	100k	R_1206_3216Metric	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R17, R18, R19, R20, R21, R22, R27, R28	8	100k	0603	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R23, R24, R25, R26	4	1	R_1206_3216Metric	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R29, R30	2	1k	0603	2	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	RV1	1	50k A	Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	8				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	U3, U4	2	LME49720	SOIC-8	8	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	IC1, IC2	2	NJM4556AV-TE1	SOP65P640X145-8N	8	0				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J14, J13	2	SJ-63083A	CUI_SJ-63083A	0	3				top														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R1, R14	2	100k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R2, R13	2	1M69	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R3, R12	2	102k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R4, R11	2	442k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R5, R10	2	113k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R6, R9	2	215k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	R7, R8	2	140k	0603	2	0				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J9	1	Conn_01x04_Female	PinSocket_1x04_P2.54mm_Vertical	0	4				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J10	1	Conn_01x06_Female	PinSocket_1x06_P2.54mm_Vertical	0	6				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	S1	1	ADP0204	ADP0204	0	4				bottom														
+ramphands/Exits	kicad/bom/ibom.html	iBOM	J12	1	Euro power header	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	C1, C2	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	C3, C4	2	22p	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	C5, C6	2	22u	nearness:0805	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	D1, D2	2	1N5819HW	nearness:SOD-123	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	J8	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	J11	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	R15, R16	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	R17, R18, R19, R20, R21, R22, R27, R28	8	100k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	R23, R24, R25, R26	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	R29, R30	2	1k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	U3, U4	2	LME49720	nearness:SOIC-8	8	0	yes	THT		top														
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	IC1, IC2	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top	New Japan Radio	NJM4556AV-TE1		513-NJM4556AV-TE1					NJM12903V-TE1					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	J14, J13	2	SJ-63083A	Connector:CUI_SJ-63083A	0	3	yes	THT		top	CUI Devices													
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes	THT		bottom	TE Connectivity	ADP0204		506-ADP0204					ADP0204-3					
+ramphands/Exits	kicad/exits board A.kicad_pcb	board	J12	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	J2, J3, J4, J5, J6, J7, J1	7	PJ301M12	nearness:PJ301M12	0	3	yes	THT		top														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	RV1	1	R_POT_Dual_Separate	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes	THT		top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R1, R14	2	100k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R2, R13	2	1M67	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R3, R12	2	103k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R4, R11	2	439k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R5, R10	2	113k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R6, R9	2	215k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	R7, R8	2	141k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	J9	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits board B.kicad_pcb	board	J10	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits.kicad_pcb	board	J2, J3, J4, J5, J6, J7, J1	7	PJ301M12	nearness:PJ301M12	0	3	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	C1, C2	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+ramphands/Exits	kicad/exits.kicad_pcb	board	C3, C4	2	22p	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	C5, C6	2	22u	nearness:0805	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	D1, D2	2	1N5819HW	nearness:SOD-123	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	J8	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+ramphands/Exits	kicad/exits.kicad_pcb	board	J11	1	Conn_01x06_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+ramphands/Exits	kicad/exits.kicad_pcb	board	R15, R16	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits.kicad_pcb	board	R17, R18, R19, R20, R21, R22, R27, R28	8	100k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R23, R24, R25, R26	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits.kicad_pcb	board	R29, R30	2	1k	nearness:0603	2	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	RV1	1	50k A	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes	THT		top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ramphands/Exits	kicad/exits.kicad_pcb	board	U3, U4	2	LME49720	nearness:SOIC-8	8	0	yes	THT		top														
+ramphands/Exits	kicad/exits.kicad_pcb	board	IC1, IC2	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top	New Japan Radio	NJM4556AV-TE1		513-NJM4556AV-TE1					NJM12903V-TE1					
+ramphands/Exits	kicad/exits.kicad_pcb	board	J14, J13	2	SJ-63083A	Connector:CUI_SJ-63083A	0	3	yes	THT		top	CUI Devices													
+ramphands/Exits	kicad/exits.kicad_pcb	board	R1, R14	2	100k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R2, R13	2	1M69	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R3, R12	2	102k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R4, R11	2	442k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R5, R10	2	113k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R6, R9	2	215k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	R7, R8	2	140k	nearness:0603	2	0	yes	THT		bottom														
+ramphands/Exits	kicad/exits.kicad_pcb	board	J9	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits.kicad_pcb	board	J10	1	Conn_01x06_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits.kicad_pcb	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes	THT		bottom	TE Connectivity	ADP0204		506-ADP0204					ADP0204-3					
+ramphands/Exits	kicad/exits.kicad_pcb	board	J12	1	Euro power header	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J11	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes			top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J10	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J9	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes			bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J8	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal	0	4	yes			top									Through hole angled pin header, 1x04, 2.54mm pitch, 6mm pin length, single row					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	RV1	1	R_POT_Dual_Separate	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes			top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J13, J15	2	AudioJack3	Connector_Audio:Jack_6.35mm_Neutrik_NJ3FD-V_Vertical	0	3	yes			top									6.35mm (1/4 in) Vertical Jack, Non-switching stereo jack (T/R/S), https://www.neutrik.com/en/product/nj3fd-v					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	C14, C13, C12, C11, C10, C9, C8, C7	8	100n	nearness:0603	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R26, R25, R24, R23	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R16, R15	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	C2, C1	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	IC2, IC1	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top									NJM12903V-TE1					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J12	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	U4, U3	2	LME49720	nearness:SOIC-8	8	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes			bottom									ADP0204-3					
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R30, R29	2	1k	nearness:0603	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R28, R27, R22, R21, R20, R19, R18, R17	8	100k	nearness:0603	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	J1, J2, J4, J7, J3, J5, J6	7	PJ301M12	nearness:PJ301M12	0	3	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	D2, D1	2	1N5819HW	nearness:SOD-123	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	C6, C5	2	22u	nearness:0805	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	C4, C3	2	22p	nearness:0603	2	0	yes			top														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R11, R4	2	439k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R12, R3	2	103k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R2, R13	2	1M67	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R6, R9	2	215k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R8, R7	2	141k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R5, R10	2	113k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_pcb-bak	board	R14, R1	2	100k	nearness:0603	2	0	yes			bottom														
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J1, J2, J3, J4, J5, J6, J7	7	PJ301M12	nearness:PJ301M12																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R1, R14, R17, R21, R27, R20, R22, R28, R18, R19	10	100k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R2, R13	2	1M69	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R3, R12	2	102k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R4, R11	2	442k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R5, R10	2	113k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R6, R9	2	215k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R7, R8	2	140k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R29, R30	2	1k	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	D1, D2	2	1N5819HW	nearness:SOD-123																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	C5, C6	2	22u	nearness:0805																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	C3, C4	2	22p	nearness:0603																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	U3, U4	2	LME49720	nearness:SOIC-8																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	S1	1	ADP0204	SamacSys_Parts:ADP0204							TE Connectivity	ADP0204		506-ADP0204					DIP Switches / SIP Switches SPST 2P PIANO T/H DIP SWITCH					
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J12	1	Euro power header	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	IC2, IC1	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N							New Japan Radio	NJM4556AV-TE1		513-NJM4556AV-TE1					Operational Amplifiers - Op Amps Dual High Current					
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R16, R15	2	100k	Resistor_SMD:R_1206_3216Metric																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	C2, C1	2	100n	Capacitors_SMD:C_1206																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	R25, R26, R23, R24	4	1	Resistor_SMD:R_1206_3216Metric																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	RV1	1	50k A	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J8	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J9	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J10	1	Conn_01x06_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J11	1	Conn_01x06_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical																				
+ramphands/Exits	kicad/exits.kicad_sch	schematic	J13, J14	2	SJ-63083A	Connector:CUI_SJ-63083A							CUI Devices													
