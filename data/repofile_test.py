@@ -45,8 +45,10 @@ import contextlib, io
 e = io.StringIO()
 with contextlib.redirect_stderr(e): R.show_notes("skipped: a/b CLAUDE.md: x\nnoise\nnot fetched: a/b c.csv: y\nskipped: a/b CLAUDE.md: x\n")
 ok.append(("a helper's skipped / not fetched messages are passed on", e.getvalue() == "skipped: a/b CLAUDE.md: x\nnot fetched: a/b c.csv: y\n"))
-AI = ["CLAUDE.md", "AMY_AGENTS.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
-NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml"]
+AI = ["CLAUDE.md", "AMY_AGENTS.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json",
+      "MODULE_AI_DIRECTIVE.md", "docs/x_ai_directive.md", "Demos/AI/README.md", "ai/notes.TXT"]
+NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml",
+       "panel/AI/front.ai", "AI/v1/README.md", "AI.md", "ai_directives.md", "MIDI/README.md", "AI/BOM.csv"]
 ok.append(("paths for AI agents", all(map(R.for_agents, AI)) and not any(map(R.for_agents, NOT))))
 for n, r in ok: print("ok  " if r else "FAIL", n)
 sys.exit(not all(r for _, r in ok))

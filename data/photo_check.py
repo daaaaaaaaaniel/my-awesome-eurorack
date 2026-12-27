@@ -14,6 +14,8 @@ Rules, tuned on 138 images labelled by eye (data/photo-check-labels.tsv):
   transparent >= 50%                                          -> artwork / icon
   PNG/GIF/WEBP with n95 <= 60, or white >= 40% and n95 <= 150 -> flat graphic
   JPEG with n95 <= 30, soft >= 0.06 and strong/soft <= 1.2    -> line art saved as JPEG
+  JPEG with white >= 60%, strong >= 0.095 and n95 <= 150      -> drawing on white saved as JPEG
+                                                                 (d 2026-12-25 on p614: 'p614-11 is a schematic'; all 8 such images were drawings)
   JPEG named panel/faceplate with n95 <= 30                   -> flat panel artwork / render
 Files d flags by hand go in data/photo-excludes.tsv (panel_photos.py honours it).
 Known misses (kept): colourful flat PNGs with many anti-aliased shades (pinout cards, some 2D
@@ -51,4 +53,5 @@ def check(data, name):
     if jpg and f["n95"] <= 30 and re.search(r"panel|face[_ -]?plate|front[_ -]?plate", name.rsplit("/", 1)[-1], re.I):
         return False, "flat panel artwork (JPEG named panel) " + tag
     if jpg and f["n95"] <= 30 and f["soft"] >= 0.06 and f["strong"] / (f["soft"] + 1e-3) <= 1.2: return False, "line art (JPEG) " + tag
+    if jpg and f["white"] >= 0.6 and f["strong"] >= 0.095 and f["n95"] <= 150: return False, "drawing on white (JPEG) " + tag
     return True, tag
