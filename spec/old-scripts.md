@@ -81,7 +81,7 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 | `runlist.py`, `runlist.tsv` | list the folders that nobody has looked at yet | probably `modules`, with its report | `commit_chunk.py`, `prefetch.sh`, `cards.py` | not yet |
 | `prefetch.sh`, `components-out.tsv` | collect everything about new folders in advance | probably `modules` and `components` | `cards.py`, `multiboard.py` | not yet |
 | `multiboard.py`, `multiboard.tsv` | guess why a folder has several boards | probably `modules` | `cards.py` | not yet |
-| `extract.sh`, `readme-extracts/` | take licence, maker and similar lines out of READMEs | probably `details` | `prefetch.sh`, `cards.py`, by hand | not yet |
+| `extract.sh`, `readme-extracts/` | take licence, maker and similar lines out of READMEs | `details` for the licences (d, 2026-12-26), probably also for the rest | `prefetch.sh`, `cards.py`, by hand | not yet |
 | `cards.py`, `commit_chunk.py`, `drafts/current.json` | prepare the row of a new module, and write it after somebody has decided | probably `modules` and `details`. How they share this work isn't planned | by hand, for new modules | not yet |
 | `deferred.tsv` | folders that were postponed. It is empty now | probably `modules`, with the kind `set aside` | `cards.py`, `commit_chunk.py` | not yet |
 | other files in `drafts/` | decisions from September and October that are already in the main table | nothing planned, and nothing needed | nobody | ask d |
@@ -100,7 +100,7 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 | `readme_links.py`, `readme-links.tsv` | collect links to shops, videos and communities from READMEs | probably `details` | script: `find_boms.py`. Table: only the script itself | not yet |
 | `readme-links-add.tsv`, `readme-links-drop.tsv`, `readme-links-fix.tsv`, `tindie-products.tsv` | corrections of these links, made by hand | probably `details`. No page mentions these tables yet | `readme_links.py` | not yet |
 | `readme_links_preview.py` | makes a test page of these links | nothing planned | nobody | ask d |
-| `design_licence_scan.py`, `design-licences.tsv` | find licences that are written into design files | probably `details` | script: by hand. Table: `backup_files.py`, and evidence in `modules.tsv` | not yet |
+| `design_licence_scan.py`, `design-licences.tsv` | find licences that are written into design files | `details` (d, 2026-12-26) | script: by hand. Table: `backup_files.py`, and evidence in `modules.tsv` | not yet |
 | `peek.py` | shows quickly what a module does | nothing planned | nobody | ask d |
 | **Main table and checks** | | | | |
 | `generate.py` | makes the main table and `enrichment-audit.md`, and stops if something is wrong | `table`, and probably `checking` for the checks | `rerun_rows.py`, and by hand | not yet |
@@ -123,7 +123,8 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 | `pilot-sample.tsv` | the repos that were drawn for the first test in September | nothing planned, and nothing needed | nobody | ask d |
 | `zip-contents/` | lists what is in the archives of two makers | nothing planned | no script. Evidence for modules in `modules.tsv` | no |
 | **Only on the branch `website`** | | | | |
-| `license_map_draft.py`, `type_categories_draft.py` | propose groups for licences and types of modules | nothing planned | by hand. The website reads the two tables that they make, `license-map.tsv` and `type-categories.tsv` | not yet |
+| `license_map_draft.py`, `license-map.tsv` | propose groups for licences, and the table with them | `details` (d, 2026-12-26) | script: by hand. Table: website | not yet |
+| `type_categories_draft.py`, `type-categories.tsv` | propose groups for types of modules, and the table with them | nothing planned | script: by hand. Table: website | not yet |
 
 ## Short list for d
 
@@ -150,7 +151,7 @@ These are gaps that this table has shown. They are recorded here until a page of
 - **Preparing the row of a new module.** `cards.py` and `commit_chunk.py` do this today. `modules` reports a new module, and `details` collects its details, but no page says how the row comes about.
 - **Modules from web pages.** Nobody has decided which program saves these pages and notices changes.
 - **The tables behind the commercial list.** The [overview](README.md#what-has-no-place-in-this-overview-yet) already says that no function makes this list.
-- **The groups for licences and types** on the website. The website is meant to work nothing out itself, but no other function makes these groups.
+- **The groups for the types of modules** on the website. The website is meant to work nothing out itself, but no other function makes these groups.
 - **The heatsink C286227.** Only `known_parts.tsv` knows what this number stands for, and only the old scripts read it.
 
 ## Connections that are easy to miss
