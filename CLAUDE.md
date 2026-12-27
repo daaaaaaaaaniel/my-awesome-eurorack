@@ -83,7 +83,7 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   build/placement maps, firmware-docs images, panel drawings and build-step photos left out).
   **Photos are checked by content too** (d, 2026-09-26 19:55: schematics and wrong images showed as photos). How that works is explained at the top of
   `data/photo_check.py`, and the result for each image is in `data/photo-checks.tsv`. Files d flags by hand go in `data/photo-excludes.tsv`, and photos
-  that are added by hand in `data/photo-includes.tsv`.
+  that are added by hand in `data/photo-includes.tsv`. Panel files that the script can't find by itself go in `data/panel-includes.tsv`.
   **`build guide`** (d, 2026-09-26 17:11) = links to build-guide documents (pdf/md/html/txt/docx
   named or filed as build / assembly / construction / instructions / how-to / soldering; not READMEs, BOMs,
   schematics, user manuals or anything under firmware/software folders; a guide elsewhere in the repo counts when its path
@@ -405,6 +405,11 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 - **A new module:** `spec/components/switch.md`, 'A new module', has the steps. `data/cards.py` comes before `commit_chunk.py`. It skips a folder that already belongs
   to a module, unless you list the folder in a file, one `owner/repo|folder` per line, and run `docker/run.sh env KEYS=FILE python3 data/cards.py`. If it shares a folder with another module, name the files of each one, or
   the program counts the wrong boards.
+- **A newer version of a module that we already have:** correct the commit and date in `data/inventory.tsv`, delete the repo's list in `data/trees/`, and run
+  `data/clone_all.sh` and `python3 data/repofile.py --index REPO`. The commit counts for all modules of this repo, so look at the others too. Then correct the row in
+  `modules.tsv` and its line in `module-files.tsv`, empty the row's old columns for components, and enter the old version's folder in `skips.tsv` with the reason. Then run
+  `skip_panels.py`, `runlist.py`, `panel_photos.py` for this row, `readme_links.py` and `generate.py`.
+- **A new text in `License`** also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the script does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting**, and where they are. A heads-up, not a stop.
