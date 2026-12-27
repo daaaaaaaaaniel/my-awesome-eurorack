@@ -113,6 +113,14 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
+*Kinds of components* (found on 2026-12-27, when the old scripts were searched for what the new program doesn't know. No THT/SMD answer and no generated BOM is wrong because of them. They are for the next version)
+
+- A relay counts as panel hardware if its name contains `DPDT`, because this word mostly names a switch (`Relay_DPDT_Panasonic_JW2`, p462). But it is soldered to the board like any other component. The word list has no word for relays yet.
+- The connector `HW4-SMD-2.0-90D` has no kind (p912). Only the name of its library, `Connector-new`, says what it is.
+- A single pad has no kind if it stands in a BOM (`SIL-1`, p381). On the board, it is `not a component`.
+- A hole for the pin that holds a pot counts as panel hardware (`Mech-Potentiometer-Hole_level`, p312, p1142 and p1144). The pot itself is listed separately, so it is there twice in the parts table.
+- `data/part_class_test.py` has 61 components that the old script once misread, each with its module. They become tests of the component program, and the four above are marked there as not solved yet. Until then, the old file stays.
+
 *What nobody notices*
 
 - If the program misreads a value in a document, it doesn't notice. For missed components, there is [a check](spec-beta.md#how-does-the-program-notice-that-it-missed-a-component).
@@ -242,6 +250,7 @@ p1202 and p1215 aren't in this table, because they stay blank.
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
   - perhaps, ideas from the review of the fourth round (2026-12-26):
     - gerbers settle what a BOM leaves open. A BOM often names the package of a few SMD parts and says nothing about the rest. The gerbers show how many flat pads the board has. If the named SMD parts need exactly that many, nothing else on the board is SMD, and all open components are THT. For example, p741 has 7 flat pads, for two diodes with 2 pads each and one `SOT-23` with 3. p404 has 18, for nine capacitors with 2 pads each. This is a proof and not a guess, and it needs no word list. It doesn't work if panel hardware such as a USB socket has flat pads too, or if places on the board stay empty. Then the numbers don't match, and the answer stays blank
+      - for counting the flat pads, the paste layer can be better than the mask layer. Solder paste is only printed where a factory places a part, but test points and solder jumpers often have an opening in the mask too. If there is no paste layer, that proves nothing, because Eagle doesn't write one by default. And [some makers' paste layers are empty](spec-beta.md#what-does-the-program-read-from-gerbers), so the paste layer alone can't prove that a board has no SMD components
     - a warning if a maker's own order number doesn't fit the value. In p1176, for example, the 22 µF capacitors `C1` and `C2` have a number that other makers use for 100 nF. This would help everybody who orders parts
     - a simpler rule for references in a BOM. The rules have become long, and each new BOM can bring another exception. Instead, the program could ask whether the module's board or schematic has a component with this name. Then `VCA1IN` in p808 and `RL3` in p404 are references, and `SOCKET` and `M3` aren't. The letters would then only matter for modules without a board and a schematic
 - **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
