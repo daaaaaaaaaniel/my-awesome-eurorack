@@ -1143,7 +1143,7 @@ def kicanvas_box(r):
     files, old = kicanvas_listed(r)
     if not files:
         return ""
-    # the commit that the program has read, not the branch: a maker can move or delete files later (Bus Board)
+    # the commit that the program has read, not the branch: a maker can move or delete files later
     raw = lambda d: f"https://raw.githubusercontent.com/{d['repo']}/{pin_of(r, d['repo'])}/{quote(d['path'], safe='/')}"
     page_ = lambda d: file_url(d["repo"], d["path"], pin_of(r, d["repo"]))
     ns, nb = sum(d["path"].endswith(".kicad_sch") for d in files), sum(d["path"].endswith(".kicad_pcb") for d in files)
