@@ -33,10 +33,10 @@ Shayshez/EuroScope	Eagle/DSO150_Conversion_Board_2_1.sch	schematic	R4	1	51R	R080
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	DSO150 Eurorack																					
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	DSO150 Conversion																					
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	Original Dso150																	There’s other places to buy this				
-Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage																	Mouser Part: 511-L78M09ABDT-TR				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage											511-L78M09ABDT-TR										
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	IC2	1	TL072 SMD - SOIC8																					
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	D1,D2	2	Diode 1N5819HW																					
-Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum																	Mouser Part: 581-TAJR334K020R				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum											581-TAJR334K020R										
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C2,C3, Tayda	3	0.1uF – Ceramic															Capacitor (SMD 0805)						
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	C4		Capacitor <25v (SMD															Capacitor (SMD 0805)						
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	10uF Electrolytic															Capacitor (SMD 0805)						
@@ -48,7 +48,7 @@ Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	Jumper
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		1	10 Pin Eurorack																	Box Header Type				
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	3M - 6mm Standoffs																	The Nylon/Plastic Type are				
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	3M – 12mm-16mm																	To mount the panel to DSO150				
-Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder																	Mouser Part:652-PEC11L4215FS0015				
+Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder											652-PEC11L4215FS0015										
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		2	PJ301M-12																					
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW2,	2	DPDT (ON-ON) Sub																					the quantity is 2, but there are 1 references
 Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM	SW3		Miniature Toggle																					
@@ -57,10 +57,10 @@ Shayshez/EuroScope	EuroScope_mk2-Build_Guide.pdf	BOM		8	10cm Wrapping Wires
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	DSO150 Eurorack																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	DSO150 Conversion																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	Original Dso150																	There’s other places to buy this				
-Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage																	Mouser Part: 511-L78M09ABDT-TR				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	IC1	1	L7809CV – 9v Voltage											511-L78M09ABDT-TR										
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	IC2	1	TL072 SMD - SOIC8																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	D1,D2	2	Diode 1N5819HW																					
-Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum																	Mouser Part: 581-TAJR334K020R				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C1	1	0.33uF – Tantalum											581-TAJR334K020R										
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C2,C3, Tayda	3	0.1uF – Ceramic																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	C4		Capacitor <25v (SMD																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	10uF Electrolytic																					
@@ -73,7 +73,7 @@ Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	Jumper
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		1	10 Pin Eurorack																	Box Header Type				
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	3M - 6mm Standoffs																	The Nylon/Plastic Type are				
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	3M – 12mm-16mm																	To mount the panel to DSO150				
-Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder																	Mouser Part:652-PEC11L4215FS0015				
+Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW6	1	PEC11L Encoder											652-PEC11L4215FS0015										
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM		2	PJ301M-12																					
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW2,	2	DPDT (ON-ON) Sub																					the quantity is 2, but there are 1 references
 Shayshez/EuroScope	EuroScope_mk2_v2.2-Build_Guide.pdf	BOM	SW3		Miniature Toggle																					

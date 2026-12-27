@@ -28,6 +28,7 @@ LEGS = {'pot','potentiometer','encoder'}
 
 
 # crutch-beta.md: Things that aren't components
+NOT_PLACED = re.compile(r'(?:hole|img|copper fill|pad|fiducial)\s*\d*',re.I)
 BARE_BOARD = re.compile(r'(?:pcb|panel|faceplate)[\W_]*$',re.I)
 
 
@@ -137,6 +138,8 @@ class Classifier:
         if placeholder(ref) and 'not in BOM' in row.get('marks','').split(' | '):
             return True
         if not kind and ref.strip().upper().startswith(('PCB','PPCB')):
+            return True
+        if not kind and NOT_PLACED.fullmatch(ref.strip()):
             return True
         if not kind and self.bare_board(row,ref):
             return True

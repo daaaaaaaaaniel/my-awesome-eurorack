@@ -11,7 +11,7 @@ from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
 from patterns import joined_rows, list_rows, name_reason, quantity, references, split_quantities, valkey
 from solder import answer_with_optional, bom_is_enough, builder_needs, completed, conclusions, rest_is_tht, settled_by_gerbers
-from tables import analyse
+from tables import analyse, number_with_shop
 
 from results import grade_from_placement, same_part, usable
 
@@ -251,7 +251,7 @@ def grade_of_module(boards):
     return module_grade(lines)[0]
 
 
-RUN = dict(final_answer=with_answer_by_hand, component_numbers=numbers, module_grade=grade_of_module,
+RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), final_answer=with_answer_by_hand, component_numbers=numbers, module_grade=grade_of_module,
            number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,

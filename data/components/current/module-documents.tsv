@@ -5500,7 +5500,7 @@ p1136	musicdevghost/eurorack	TOM YUM - VCO/Gerber Files/main_board.zip	gerbers	y
 p285	mxmxmx/3HP_dual_OA	BOM.md	BOM	yes		no	p285	readable		no	no				no	
 p285	mxmxmx/3HP_dual_OA	main.zip	gerbers	yes		no	p285	readable		no	no			unknown	no	
 p285	mxmxmx/3HP_dual_OA	panel.zip	gerbers	no	front panel	no	p285	readable		no	no			unknown	no	
-p285	mxmxmx/3HP_dual_OA	panel.zip!panel/2xoffset_panel_pnp.txt	placement file	yes		no	p285	readable		no	no		no board matches more than half		no	
+p285	mxmxmx/3HP_dual_OA	panel.zip!panel/2xoffset_panel_pnp.txt	placement file	no	no components	no	p285	readable		no	no		no components		no	
 p285	mxmxmx/3HP_dual_OA	top.zip	gerbers	yes		no	p285	readable		no	no			unknown	no	
 p286	mxmxmx/CV2Midi	hardware/BOM.md	BOM	yes		no	p286	readable		no	no				no	
 p287	mxmxmx/terminal_tedium	BOM_wm8731.md	BOM	yes		no	p287	readable		no	no				no	
@@ -7826,7 +7826,7 @@ p544	vauxflores/Electronics	Eurorack/Resistance Mixer/Panel Files/Gerber/VF_4Cha
 p544	vauxflores/Electronics	Eurorack/Resistance Mixer/Panel Files/VF_4Channel_ResistanceMixer_PANEL.brd	board	no	no components	yes	p544	readable		no	no				no	
 p544	vauxflores/Electronics	Eurorack/Resistance Mixer/Panel Files/VF_4Channel_ResistanceMixer_PANEL.sch	schematic	no	no components	no	p544	readable		no	no				no	
 p862	vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip	gerbers	yes		no	p862	readable		no	no			at least one flat pad	no	
-p862	vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/PnP_deuber sketch4Rev1a_front.txt	placement file	yes		no	p862	readable		no	no		no board matches more than half		no	
+p862	vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/PnP_deuber sketch4Rev1a_front.txt	placement file	no	no components	no	p862	readable		no	no		no components		no	
 p862	vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	yes		no	p862	readable		no	no				no	
 p862	vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_Panel.zip	gerbers	no	front panel	no	p862	readable		no	no			at least one flat pad	no	
 p862	vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	yes		no	p862	readable		no	no				no	

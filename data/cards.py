@@ -194,6 +194,7 @@ for i, r in enumerate(pick):
     for l in ([] if same else br_sig): print(f"   brand: {re.sub(r'^[0-9]+:', '', l).strip()[:140]}")
     print(f"   sch: {sch.split('/blob/'+br+'/')[-1][:80] if sch.startswith('http') else sch or '-'}"
           + (f" (of {len(schs)})" if len(schs) > 1 else "") + f" | layout: {' + '.join(lay) or '-'} | bom: {len(bomf)}")
+    if bomf: print(f"   BOMS ({len(bomf)}, of this module? If the folder holds several modules, name this one's BOM in 'files'): {'; '.join(p if d == '.' else p[len(d) + 1:] for p in bomf[:6])[:260]}")
     # d 2026-12-22 (issue 22): no BOM file in the folder - the places where the designer may give one. Open them; a real one
     # goes in data/bom-links.tsv once the row has its id
     if not bomf:
