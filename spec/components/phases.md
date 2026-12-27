@@ -157,7 +157,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 512b1686b)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 1730074fc)
 
 | Condition | Met? | What is missing |
 |---|---|---|
@@ -165,7 +165,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 2. No new wrong results | yes | In the 8 modules in which the program has another answer than the main table, the program is right. d has confirmed p195 (2026-12-26). See the table below. The review of the fourth round found no wrong answer |
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
-| 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
+| 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. On 2026-12-27, a run from nothing gave the same 869 files as the run before it. All tests and examples pass |
 | 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD`. There are now 9 changed answers, because d has decided two more (2026-12-26). p195 becomes `THT`, because only its second version counts now: 'yes version 2 should be THT based on the info'. p379 becomes `both`: 'MONOFA's capacitors are indeed THT components. So given the rest of the information, yes i agree `both` seems correct to me'. d has also agreed to two more new answers by hand, `SMD` for p1120 and `THT` for p569, if nothing complicates them: 'this reasoning justifies the answers' (2026-12-26). An agent then looked at all of their documents that we have, and the photos confirm both. That makes 94 new answers: 55 `THT`, 29 `both` and 10 `SMD` |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
