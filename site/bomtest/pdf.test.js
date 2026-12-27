@@ -14,7 +14,7 @@ fs.mkdirSync(OUT, { recursive: true }); let bad = 0;   // PJ: a local copy of pd
     const n = await p.locator('.bomfile[data-kind="pdf"]').count();
     for (let i = 0; i < n; i++) {
       const a = p.locator('.bomfile[data-kind="pdf"]').nth(i); const t = await a.textContent();
-      const look = () => p.evaluate(() => ({ st: document.querySelector(".bomstatus").textContent, c: document.querySelectorAll(".bomview canvas").length, w: document.querySelector(".bomview canvas")?.width || 0, ink: (() => { const c = document.querySelector(".bomview canvas"); if (!c) return 0; const d = c.getContext("2d").getImageData(0, 0, c.width, Math.min(c.height, 400)).data; let k = 0; for (let j = 0; j < d.length; j += 4) if (d[j] < 200) k++; return k; })() }));
+      const look = () => p.evaluate(() => ({ st: document.querySelector(".bomstatus").textContent, c: document.querySelectorAll(".bomview canvas").length, w: document.querySelector(".bomview canvas")?.width || 0, ink: (() => { const c = document.querySelector(".bomview canvas"); if (!c) return 0; const d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let k = 0; for (let j = 0; j < d.length; j += 4) if (d[j] < 200) k++; return k; })() }));
       // until something is drawn, at most 40 seconds: beside other programs (full_check.py), 6 seconds were too short (2026-12-27)
       await a.click(); let r, end = Date.now() + 40000;
       do { await p.waitForTimeout(1000); r = await look(); } while (!(r.c && r.ink) && Date.now() < end);
