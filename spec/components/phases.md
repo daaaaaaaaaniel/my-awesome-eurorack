@@ -87,6 +87,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A row that names the bare board with a word for a jack, such as `Eurorack_MIDIThru4_TRS` (p563), counts as panel hardware.
 - A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
+- In three modules, the numbers of components are too high, but the answers are right, and there is no generated BOM with wrong quantities:
+  - **p898:** the program counts a sheet with six copies of the same board.
+  - **p376:** it also counts an old board from a backup in a `.zip` file.
+  - **p918:** it counts three versions of the same board, because their names don't show that they are versions.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
 - A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
