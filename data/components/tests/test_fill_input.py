@@ -108,6 +108,12 @@ class Fill(unittest.TestCase):
             self.assertIn('p1: maker/repo '+named,str(stop.exception))
             self.assertNotIn('p2',str(stop.exception))
 
+    def test_reasons_of_skips(self):
+        for reason in ('older version','an Older board','superseded by v2'):
+            self.assertTrue(F.NOT_NEEDED.search(reason),reason)
+        for reason in ('schematic / board folder - part of the repo-root row','solder jig of the X row','bottom board, pooled in the X row'):
+            self.assertFalse(F.NOT_NEEDED.search(reason),reason)
+
     def test_archive_is_a_folder(self):
         self.assertTrue(F.inside('BBD.zip','BBD.zip'))
         self.assertTrue(F.inside('BBD.zip!a/b.brd','BBD.zip'))
