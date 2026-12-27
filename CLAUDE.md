@@ -255,9 +255,9 @@ from there. Never type them into `data/modules.tsv`: its columns `components`, `
   `data/components-skips.tsv`.
 - **If an answer is wrong,** correct the cause: a rule of the program, or the list of files. If that costs more than it solves, enter the right answer in
   `data/components-by-hand.tsv` with its evidence. An answer that d gives goes there too, with d's words. If the maker's documents say something else, tell d.
-  Then run `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
+  Then run `python3 data/by_hand.py --write` and `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
 - **How to run and change the program:** `data/components/README.md`. **How the table and the website use it:** `spec/components/switch.md`.
-- **Don't run or change the old scripts:** `components.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,
+- **Don't run or change the old scripts:** `components.sh`, `prefetch.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,
   `part_observations.py`, `cpl_audit.py` and what only they use. They will be deleted.
 
 ## Triage — what earns a row
@@ -377,8 +377,9 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
-- **The full check is one command:** `python3 data/full_check.py --site FOLDER`, with the folder of the branch `website`. The new
-  data has to be merged into that folder first, on a branch of its own, or the check fails. It runs once, when finished work is
+- **The full check is one command:** `python3 data/full_check.py --site FOLDER`, where FOLDER holds the
+  website with the new data. Make it new each time: `git fetch`, then a new folder and branch from `origin/website`, and merge the new data into it. Don't use the local
+  branches `main` and `website`, because they can be old, or the folder `my-awesome-eurorack-website`, because it holds another branch. It runs once, when finished work is
   ready for `main`. It doesn't update panels, photos and links.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch, `claude/work-handoff-chat-i8tz65`, is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
@@ -402,13 +403,9 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 `schematic` is left blank or `x`, open every PDF in the module folder — `cards.py` lists them as
 "OPEN THESE PDFs". `pdfinfo` Creator `Eeschema`/`EAGLE`/`DipTrace` or a rendered first page settles it;
 `PCBNEW` means a layout print.
-- **A new module:** `spec/components/switch.md`, 'A new module', has the steps. `data/cards.py` comes before `commit_chunk.py`. It skips a folder that already belongs
-  to a module, unless you list the folder in a file, one `owner/repo|folder` per line, and run `docker/run.sh env KEYS=FILE python3 data/cards.py`. If it shares a folder with another module, name the files of each one, or
-  the program counts the wrong boards.
-- **A newer version of a module that we already have:** correct the commit and date in `data/inventory.tsv`, delete the repo's list in `data/trees/`, and run
-  `data/clone_all.sh` and `python3 data/repofile.py --index REPO`. The commit counts for all modules of this repo, so look at the others too. Then correct the row in
-  `modules.tsv` and its line in `module-files.tsv`, empty the row's old columns for components, and enter the old version's folder in `skips.tsv` with the reason. Then run
-  `skip_panels.py`, `runlist.py`, `panel_photos.py` for this row, `readme_links.py` and `generate.py`.
+- **A new module, or a newer version of a module that we already have:** `spec/components/switch.md`, 'A new module' and 'A newer version of a module', has the steps in
+  order. Don't skip the first one, `data/extract.sh`. Without it, a new module gets the evidence 'no LICENSE file', although nobody has looked. If modules share a
+  folder, name the files of each one, or the program counts the wrong boards.
 - **A new text in `License`** also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the script does not recognise (modules under

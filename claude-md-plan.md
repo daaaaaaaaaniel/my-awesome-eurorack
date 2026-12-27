@@ -37,6 +37,7 @@ Every session adds what it finds: both places that contradict each other, and wh
 - Many open issues describe the old scripts for components, for example issues 4 and 9. Somebody has to check what still holds.
 - Some rules stand only in Claude's memory on this Mac. Codex doesn't see them.
 - Claude on GitHub isn't used. Both of its workflows are switched off in the settings of the repo, the second one since 2026-12-27 (d), but their files are still in `.github/workflows/`. To do, with d's yes: delete the two files and close issue 13.
+- Found in the final test (2026-12-27): `cards.py` should stop, or write 'not read yet', if `extract.sh` hasn't run. `docker/run.sh` still names `rerun_rows.py` in its example. The list of hand corrections in `STATE.md` sends people to issue 4, and nobody has said whether a type that d dictates belongs in it. It isn't settled whether a list of file names counts as a download that needs d's yes. Until then, ask.
 - `full_check.py` could refuse to run twice for the same commit. Then no rule is needed for that.
 
 ## Open: how many sessions?

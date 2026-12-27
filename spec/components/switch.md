@@ -170,7 +170,9 @@ With `--table-only`, it skips the first two steps. That is for changes that have
 
 Until now, `commit_chunk.py` started an old script to get the answer. Now:
 
-1. Whoever adds the module writes its row with `commit_chunk.py`, as today, but without anything about components.
+1. Whoever adds the module gets its texts and its card first, and then writes its row with `commit_chunk.py`, without anything about components.
+   - `data/extract.sh` saves what the README and the licence say. It reads lines with `owner/repo`, a tab and the folder. It can download these files, so it needs d's yes. Without this step, `cards.py` writes 'no LICENSE file, no README statement', although nobody has looked.
+   - `docker/run.sh python3 data/cards.py N` shows the next N folders. For certain folders, or a folder that already belongs to a module, list them in a file inside this project, one `owner/repo|folder` per line, and run `docker/run.sh env KEYS=FILE python3 data/cards.py`.
 2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files in the decision, with `files`. If the folder belonged to one older module until now, the command asks for the files of that module too. If something is missing or wrong, it writes nothing. Nobody has to edit two tables by hand.
 3. The command below brings the table up to date and finds out which documents the module has.
 4. `python3 data/get_documents.py p1268` says how many of these documents have no copy here, and how big they are. With d's yes, `--get` and the number, it downloads them. Then the command below runs once more. The component program never downloads anything itself. This small script is only needed until the function `download` exists.
@@ -180,6 +182,19 @@ The command is `docker/run.sh python3 data/generate.py`.
 If a line in the list is needed and missing, the program names the module and stops. It never becomes a blank silently.
 
 `cards.py` showed an answer for each new folder in advance, from the old script. That is gone, because the answer isn't needed for the decision whether we take a module.
+
+## A newer version of a module
+
+These steps come from the first module that was done this way (p355, 2026-12-27).
+
+1. Find out whether it is the same circuit. If it isn't, it is a new module.
+2. Correct the commit and its date in `data/inventory.tsv`. Delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`.
+3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`, and look at whether their files have changed too.
+4. Correct everything in the module's row that describes the old version, and empty its old columns for components. Correct its line in `data/module-files.tsv`.
+5. Enter the old version's folder in `data/skips.tsv`, with the reason.
+6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.
+7. Run `skip_panels.py`, `runlist.py` and `readme_links.py`. Give `panel_photos.py` one line with the module's number, repo and folder, separated by tabs. It only prints its results, so copy them into the row. Leave out `--checks` for a single module.
+8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there.
 
 ## What is a full check?
 
