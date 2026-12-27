@@ -173,6 +173,32 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 | `LCSC Assembly` | | |
 | `JLCPCB Part Class` | | |
 
+## Order numbers that name their shop
+
+**Gap:** some makers write [an order number](spec-beta.md#what-does-the-program-save) into a column for something else, together with the name of the shop, such as `mouser # 71-CRCW06031K00FKEB` in a column 'part' (seen in p285).
+
+**Pattern:** a cell of a BOM is an order number if it contains nothing but these three things, in this order:
+
+- **The name of a shop:** `Mouser`, `Digikey`, `Digi-Key`, `LCSC` or `Tayda`.
+- **Words for 'number',** if there are any, as in [the headings](#headings-made-of-known-words), also with `:` or `.`.
+- **A number in the form of this shop:** at Mouser two or three digits, a hyphen and more characters, at Digi-Key an ending with `-ND`, at LCSC `C` and digits, and at Tayda `A-` and digits.
+
+It doesn't matter which column the cell is in. The number then goes into the field of the shop, and the cell no longer counts as anything else. If the row already has an order number from a column for this shop, that one stays.
+
+**What it gets wrong:** if the cell also contains other words, the program doesn't recognise the number. It can belong to another part then: in p362, it is a substitute for some builders, and somebody would order the wrong part. That also leaves out right ones, such as '3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7' (seen in p286).
+
+### Examples: `number_with_shop(cell)`
+
+| cell | result |
+|---|---|
+| `mouser # 71-CRCW06031K00FKEB` | mouser 71-CRCW06031K00FKEB |
+| `Mouser Part:652-PEC11L4215FS0015` | mouser 652-PEC11L4215FS0015 |
+| `LCSC: C17710` | lcsc C17710 |
+| `Mouser part no 612-1RWHT, 612-1R-BK` | |
+| `Substitute if you use a Teensy 3.6; Mouser PN 80-C1206C111J1G` | |
+| `tayda 100k` | |
+| `Mouser` | |
+
 ## Cells that aren't part numbers
 
 **Gap:** some makers write something else into a column or a field for [part numbers and order numbers](spec-beta.md#what-does-the-program-save), such as `Thonk`, `DNP`, `hand-soldered` or `I will supply`. If this counted as a number, the component would look as if a factory could order it.
@@ -633,6 +659,7 @@ Behind each file name are the references, and their value if there is one.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
 - Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
 - Its reference begins with `PCB` or `PPCB`, and nothing else names a kind. Some makers list the bare board in their BOM.
+- Its reference is `Hole`, `IMG`, `Copper Fill`, `Pad` or `Fiducial`, with or without a number, and nothing else names a kind. Some placement files also list the holes, pictures and copper areas of a board (seen in p285).
 - It has no reference, nothing names its kind, and its value ends with `PCB`, `panel` or `faceplate`, such as 'Main PCB' or 'Aluminium front panel'. If it has no value, its description counts. It may have at most eight words, because a longer text says something else. But if the maker's notes, or a description beside a value, contain `SMD` or `SMT`, the row counts as SMD of unknown kind. Some boards come with SMD parts that are already soldered, and often only such a note says so. Without it, the module could wrongly become `THT`.
 - None of its pads is connected, its reference isn't an ordinary one, and it isn't THT panel hardware. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. THT panel hardware is an exception, because some makers don't connect their jacks and pots in the file, although the builder needs them (seen in p508). If nothing on the whole board is connected, this point doesn't count.
 
@@ -660,6 +687,9 @@ Behind each file name are the references, and their value if there is one.
 | PCB_CON1_2 | | | | panel hardware THT | |
 | #RV1 | | | | panel hardware | yes |
 | `## End` | | | | | yes |
+| Hole6 | | | | | yes |
+| Copper Fill5 | | | | | yes |
+| PAD1 | | | | other SMD | |
 
 The column `component` contains what the names and pads say. All of these have at least two pads, or the document doesn't show the pads.
 

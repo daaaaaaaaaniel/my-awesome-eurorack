@@ -183,15 +183,24 @@ If a line in the list is needed and missing, the program names the module and st
 
 ## What is a full check?
 
-Until now, it meant running every module again with `rerun_rows.py`. After the switch, it means all of this:
+**It is one command** (d, 2026-12-27: 'no reason to do double work when the program is perfectly capable of handling it automatically'):
 
-1. The component program runs from nothing, into an empty folder. The results are the same as those in the repo.
-2. All tests pass: those of the component program, `spec_test.py`, and those of the old scripts that are still in use.
-3. `generate.py` builds the table without an error.
-4. Every changed answer, grade and generated BOM since the last check has an explanation, and no answer by hand still disagrees with the program without somebody having looked.
-5. The website builds and has a page for each module.
+```bash
+python3 data/full_check.py --site FOLDER
+```
 
-For small changes, the table in [From alpha to beta](../from-alpha-to-beta.md#how-much-to-test) says how much to test. Until the switch is finished, a full check for the branch means the same five points, because the old script shouldn't run any more (d, 2026-12-25).
+FOLDER is the folder with the branch `website`. With `--no-site`, the website is left out. The command takes about half an hour, changes nothing in the repo, and prints one line for each part. It says what somebody has to look at. Nobody repeats these checks by hand.
+
+1. **Results:** the component program runs from nothing into an empty folder. Its results have to be the same as those in the repo.
+2. **Tests:** all tests pass, also those of the component program and `spec_test.py`, and `by_hand.py` finds nothing to look at.
+3. **Table:** everything is committed, and the table in the repo is exactly what `generate.py` builds.
+4. **Changes:** it names what has changed in the table since `main`. A lost answer, a lost module, or an answer by hand that somebody has to look at counts as a fault. Somebody still has to explain the other changes.
+5. **Private things:** there are none in the commits that aren't on GitHub yet.
+6. **Website:** it is built from the same data and has a page for each module. No link inside it is dead, and its browser tests pass.
+
+A part that couldn't run counts as wrong, never as fine.
+
+For small changes, the table in [From alpha to beta](../from-alpha-to-beta.md#how-much-to-test) says how much to test. Until the switch is finished, a full check for the branch means the same, because the old script shouldn't run any more (d, 2026-12-25).
 
 ## The order of the steps
 

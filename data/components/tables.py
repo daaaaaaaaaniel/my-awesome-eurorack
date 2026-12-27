@@ -10,8 +10,21 @@ from patterns import decode_text, joined_rows, layout, link_words, pdf_text, pdf
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
 from patterns import EAGLE_PLACEMENT, eagle_placement, known_references, numbered_references, only_unit, schematic_name, split_quantities, valkey
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, NOTHING_FOUND, NOT_KNOWN, Problem, blocked,
-                    check_xml, folded, norm, tidy, xml)
+                    check_xml, folded, is_number, norm, tidy, xml)
 from patterns import most, quantity, reference_column, reference_words, references, version
+
+
+# crutch-beta.md: Order numbers that name their shop
+SHOP_AND_NUMBER = re.compile(r'\s*(mouser|digi-?key|lcsc|tayda)(?:[\s:.#]+(?:parts?|numbers?|p/n|pn|no|nr|num|id|sku|ref|reference|code|order|optional)+)*'
+                             r'[\s:.#]+(\S+)\s*',re.I)
+SHOP_FORMS = dict(mouser=r'\d{2,3}-(?!.*[,;]\d{2,3}-)\S+', digikey=r'[^\s,;]+-ND', lcsc=r'C\d+', tayda=r'A-\d+')
+
+
+def number_with_shop(cell):
+    """(shop, order number) if the cell contains nothing else"""
+    m = SHOP_AND_NUMBER.fullmatch(cell)
+    shop = m and m[1].casefold().replace('-','')
+    return (shop,m[2]) if m and re.fullmatch(SHOP_FORMS[shop],m[2],re.I) else None
 
 
 # spec-beta.md: How does the program read BOMs and placement files?
@@ -274,7 +287,11 @@ def extract_tables(plan, kind, out):
         out.omitted.update(label+': '+s for s in table['omitted'])
         for n,original in enumerate(table['rows'],1):
             conflicts = []
-            cells,fields = resolve(table['names'],table['keys'],original,out.words,conflicts)
+            found = [number_with_shop(out.words.clean(c)) if kind=='BOM' else None for c in original]
+            rest = ['' if f else c for f,c in zip(found,original)]
+            cells,fields = resolve(table['names'],table['keys'],rest,out.words,conflicts)
+            own = {k for _,k,v in fields if k in SHOP_FORMS and is_number(v)}
+            fields += [(shop,shop,number) for shop,number in filter(None,found) if shop not in own]
             out.warnings.update(f'{label}, data row {n}: '+c for c in conflicts)
             ref, raw = cells.get('reference',''), cells.get('quantity','')
             qty = quantity(raw)
@@ -309,7 +326,7 @@ def extract_tables(plan, kind, out):
                 fields = [f for f in fields if f[1] not in ('quantity','maker_notes')]
             out.add(row, [(h,k if k else 'ignore',v) for h,k,v in fields])
             # crutch-beta.md: Words in links
-            words = link_words(original) if kind=='BOM' else ''
+            words = link_words(rest) if kind=='BOM' else ''
             if words:
                 out.rows[-1]['description'] = ' '.join(filter(None,[out.rows[-1].get('description',''),words]))
     out.info['left_out_rows'] = ' | '.join(left_out[:10])

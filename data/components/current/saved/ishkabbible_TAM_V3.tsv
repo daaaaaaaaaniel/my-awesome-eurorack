@@ -1,22 +1,22 @@
 local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C6,C10	2	22uF	CP_Elec_5x5.8																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U4	1	LM4040C50FTA	LM4040-5																$0.64 Use LM4040A for more accurate 5V normaled to the inputs				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U1,U2,U3	3	OPA1678IDR	SOIC-8_3.9x4.9mm_Pitch1.27mm																$2.49 TL072 is cheaper if you don't care about performance				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	D3,D1	2	1N5819HW-7-F	D_SOD-123																				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C6,C10	2	22uF	CP_Elec_5x5.8										667-EEE-FK1E220R										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U4	1	LM4040C50FTA	LM4040-5										522-LM4040C50FTA						$0.64 Use LM4040A for more accurate 5V normaled to the inputs				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	U1,U2,U3	3	OPA1678IDR	SOIC-8_3.9x4.9mm_Pitch1.27mm										595-OPA1678IDR						$2.49 TL072 is cheaper if you don't care about performance				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	D3,D1	2	1N5819HW-7-F	D_SOD-123										621-1N5819HW-F										
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	X1	1	Header 2 x 5, 0.1"	HEADER_2.54_2x5																$0.57 Available cheaper elsewhere				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6	header-2P, 0.1"	jump-2P																$0.60 Available cheaper elsewhere				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	IN1,IN2,IN3,MIX1,OUT1,OUT2,OUT3	7	PJ301M-12 / PJ398SM Jack	PJ301M-12_shared_ground															shop 3 5mm jacks	$3.71 must buy nuts separately. PJ398SM is upgraded part				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	ATT1,ATT2,ATT3	3	100K	POT_SONG_HUEI_9mm_tall_trimmer															shop ttpots	$3.33 Linear for CV math, Audio for audio mixer				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	MIXLVL1	1	10K	POT_SONG_HUEI_9mm_tall_trimmer															shop ttpots	$1.11 Linear for CV math, Audio for audio mixer				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C1,C2,C3,C4,C5	5	10pF	C_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C7,C8,C9,C11,C12,C13,C14	7	100nF	C_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R1,R2,R3,R5,R6,R7,R9,R10,R11,R15	10	200K, 0.1%	R_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R4,R8,R12,R16	4	330R	R_0805_DKH																$0.06 buy 10				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R13,R14	2	120K, 0.1%	R_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R17	1	43K	R_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R18	1	75K	R_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R19	1	10K	R_0805_DKH																				
-ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6		2-pin Jumpers																$0.13 buy 25, available cheaper elsewhere				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C1,C2,C3,C4,C5	5	10pF	C_0805_DKH										77-VJ0805A100GXAPBC										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	C7,C8,C9,C11,C12,C13,C14	7	100nF	C_0805_DKH										581-08055C104KAT4A										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R1,R2,R3,R5,R6,R7,R9,R10,R11,R15	10	200K, 0.1%	R_0805_DKH										603-AT0805BRD07200KL										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R4,R8,R12,R16	4	330R	R_0805_DKH										603-RC0805FR-07330RL						$0.06 buy 10				
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R13,R14	2	120K, 0.1%	R_0805_DKH										603-RT0805BRD07120KL										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R17	1	43K	R_0805_DKH										603-RC0805FR-0743KL										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R18	1	75K	R_0805_DKH										603-RC0805FR-0775KL										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	R19	1	10K	R_0805_DKH										603-RC0805FR-0710KL										
+ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.pdf	BOM	JP6,JP5,JP4,JP3,JP2,JP1	6		2-pin Jumpers										806-SX1100-B						$0.13 buy 25, available cheaper elsewhere				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	C6,C10	2	22uF	CP_Elec_5x5.8														NOTE: Prices are for rough planning only, they change on a daily basis						
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	U4	1	LM4040C50FTA	LM4040-5														NOTE: Prices are for rough planning only, they change on a daily basis		Use LM4040A for more accurate 5V normaled to the inputs				
 ishkabbible/TAM_V3	PCB/active_3attMix BOM v3.xlsx	BOM	U1,U2,U3	3	OPA1678IDR	SOIC-8_3.9x4.9mm_Pitch1.27mm														NOTE: Prices are for rough planning only, they change on a daily basis		TL072 is cheaper if you don't care about performance				

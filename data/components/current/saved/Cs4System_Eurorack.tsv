@@ -20,8 +20,8 @@ Cs4System/Eurorack	Betula/BOM_Betula_pre_assembled.xlsx	BOM	J2	1	Optical_Receive
 Cs4System/Eurorack	Betula/BOM_Betula_pre_assembled.xlsx	BOM		2	screw											568-A-SCREW-1-8	1937-IO-M3X8STP-50-ND			ADAT PCB						
 Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	C1, C2	2	100n	C_0603										80-C0603C104J5RACLR 										
 Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	C3	1	30p	C_0603										81-GRM185C1H300JA01J										
-Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	J1	1	Optical_Transmitter FCR684205T																					
-Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	J2	1	Optical_Receiver FCR684205R																					
+Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	J1	1	Optical_Transmitter FCR684205T												4654-FCR684205T-ND									
+Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	J2	1	Optical_Receiver FCR684205R												4654-FCR684205R-ND									
 Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM	J3	1	Conn_02x02_Top_Bottom	2x2 PinHeader Horizontal										649-1012938290401BLF										
 Cs4System/Eurorack	Betula/Betula_ADAT/BOM_Betula_ADAT.xlsx	BOM		2	screw											568-A-SCREW-1-8										
 Cs4System/Eurorack	Betula/Betula_ADAT/Betula_ADAT.kicad_pcb	board	C3	1	30p	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					

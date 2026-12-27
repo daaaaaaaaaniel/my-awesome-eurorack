@@ -424,6 +424,24 @@ class Readers(unittest.TestCase):
         self.read('Ref,Val,PosX,PosY,Side,Notes\nC1,1u,1,2,top,SMD only\n','pos.csv','placement file')
         self.assertNotIn('maker_notes',self.out.rows[0])
 
+    def test_order_numbers_that_name_their_shop(self):
+        def rows(text,*file):
+            self.out=common.Reading(self.words)
+            self.read(text,*file)
+            return [{k:r.get(k,'') for k in ('value','description','maker_notes','mouser','digikey','lcsc','tayda')} for r in self.out.rows]
+        blank=dict.fromkeys(('value','description','maker_notes','mouser','digikey','lcsc','tayda'),'')
+        self.assertEqual(rows('Reference,Value,Description,Notes\nR1,1k,mouser # 71-CRCW06031K00FKEB,SMD\nR2,2k,thin film,Digi-Key: 311-1.00KHRCT-ND\n'),
+                         [dict(blank,value='1k',maker_notes='SMD',mouser='71-CRCW06031K00FKEB'),
+                          dict(blank,value='2k',description='thin film',digikey='311-1.00KHRCT-ND')])
+        # The number from the shop's own column stays, unless there is none. The column can also be unknown.
+        self.assertEqual([(r['mouser'],r['lcsc'],r['description']) for r in rows('Reference,Value,Mouser,Description,Bla\n'
+                          'R1,1k,603-A1,Mouser 71-B2,LCSC: C17710\nR2,2k,-,Mouser 71-B2,\nR3,3k,Mouser: 71-C3,,\n')],
+                         [('603-A1','C17710',''),('71-B2','',''),('71-C3','','')])
+        # A comma can be part of a number, but two numbers aren't one.
+        self.assertEqual(tables.number_with_shop('Mouser 771-BC847B,215'),('mouser','771-BC847B,215'))
+        for cell in ('Mouser 612-1RWHT,612-1R-BK','LCSC R17710','Tayda A-1 or A-2','Mouser: 71-B2 or similar','71-B2','a Mouser 71-B2'):
+            self.assertIsNone(tables.number_with_shop(cell),cell)
+
     def test_diy_layout_creator(self):
         def item(name,inside):
             return f'<diylc.{name}>{inside}</diylc.{name}>'
