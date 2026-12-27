@@ -158,12 +158,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 693990b67)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 0399cbf17)
 
 | Condition | Met? | What is missing |
 |---|---|---|
 | 1. The program can read more modules than the old scripts | yes | 78 modules have an answer only in the new program, and 11 only in the main table. (There were 95 until 2026-12-26. Since then, a BOM that [only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts) no longer gives an answer.) In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In the other three, the old script gave an answer although the BOM doesn't say how all parts are soldered. Photos and gerbers show that it was right in p245 and p741, and wrong in p379, which is `both` and not `SMD` |
-| 2. No new wrong results | yes | In the 7 modules with another answer than in the main table, the program is right. See the table below. The review of the fourth round found no wrong answer |
+| 2. No new wrong results | yes | In the 8 modules in which the program has another answer than the main table, the program is right. d has confirmed p195 (2026-12-26). See the table below. The review of the fourth round found no wrong answer |
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
