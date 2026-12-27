@@ -11,7 +11,9 @@
 - **It is published only after a full check, and only on d's own yes** (d, 2026-12-22).
 - **A generated BOM is marked as ours,** never as the maker's. If both exist, they stand beside each other (d, 2026-12-22).
 - **Components on the back of a board aren't shown as a problem** (d, 2026-09-28).
-- **The search box already has a specification of its own,** with d's rules from 2026-12-23. It is `site/SEARCH.md` on the branch `claude/site-component-search-6b6c73`, which isn't merged yet. The search also reads the parts table.
+- **The search box already has a specification of its own,** with d's rules from 2026-12-23. It is `site/SEARCH.md` on the branch `claude/site-component-search-6b6c73`, which isn't merged yet. The search also reads the parts table. **Its branch still reads the old one,** `data/part-observations.tsv`, which will be deleted ([step 9 of the plan](../components/switch.md#the-order-of-the-steps)). Before the branch is merged, the search has to use the parts table of the component program, `parts-table.tsv`. That table isn't in git, because it is too big and can be made again at any time. So somebody has to decide how the website gets it.
+
+- **A sentence can't be wrong without anybody noticing** (d, 2026-12-27: 'why is so much of the text wrong?'). `site/build.py` takes every sentence about the assembly from one table, by everything that decides whether it is true. If a case isn't in the table, the build stops and names the module.
 
 ## What isn't decided
 
