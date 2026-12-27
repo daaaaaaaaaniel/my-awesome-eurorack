@@ -45,7 +45,12 @@
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
-- **What is in it now:** 50 entries. 43 are answers that somebody read out of a document or that d approved, 4 are cases in which d overruled the old script (p243, p359, p695 and p1085), p1202 and p1215 are blank on purpose, and p379 only has today's answer until d has decided. The program has the same answer for 36 of them, none for 12, and another one for p1202 and p1215. (Counted on 2026-12-26, after the last round of rules.)
+- **What is in it now:** 65 entries.
+  - 58 are answers that somebody read out of a document or that d approved. 15 of them are new since 2026-12-26: a BOM that only names THT parts no longer leads to `THT` by itself, so the program will have no answer for these modules. But photos, drawings or gerbers show that they are THT.
+  - 4 are cases in which d overruled the old script: p243, p359, p695 and p1085.
+  - p1202 and p1215 are blank on purpose.
+  - p379 only has today's answer until d has decided.
+  - How many of these answers the program finds too is counted again after the next run, because its code changes before that.
 - **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
