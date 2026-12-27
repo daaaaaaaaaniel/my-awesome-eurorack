@@ -425,6 +425,8 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 - Files from older versions of Eagle have other extensions, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file, or don't say how the numbers in the file are meant. Such gerbers don't lead to an answer.
 - Some openings don't belong to a component, for example test points. A board that has them doesn't get the answer `THT`, even if it has no SMD components.
 
+We tested this on all modules that have gerbers and a board that the program can read (2026-12-26). For 75 of them, the gerbers show that everything is THT, and in 74, the board says the same. The other one is p31: its folder contains the gerbers of [another version](#gerbers-for-every-board).
+
 # Step 3: Build the parts table
 
 The first four patterns help with [choosing the documents of a module](spec-beta.md#which-documents-does-the-program-use-for-a-module).
@@ -890,9 +892,9 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 ## BOMs and schematics that only name THT parts
 
-**Gap:** the components that a BOM or a schematic leaves open [count as THT if its maker builds with THT parts](spec-beta.md#which-documents-does-the-program-use-for-the-answer). The document doesn't say this itself.
+**Gap:** if a BOM leaves some components open, the answer is blank. The reason should say if the module [is probably THT all the same](spec-beta.md#which-documents-does-the-program-use-for-the-answer), so that somebody can look for a proof. The BOM doesn't say this itself.
 
-**Pattern:** the program first lets the documents complete each other. Then it looks at all BOMs of the module together, or at all schematics. All four of these have to be true:
+**Pattern:** the program first lets the documents complete each other. Then it looks at all BOMs of the module together, or at all schematics. The reason says 'probably THT' if the gerbers don't settle the answer, `THT` is still possible, and all four of these are true:
 
 - They name at least ten THT components of the kind `other`. A component that is in two BOMs only counts once, so the program compares [the reference and the value](spec-beta.md#when-do-two-documents-name-the-same-component). For rows without a reference, it can't do that, so it only counts those of the BOM that has the most of them.
 - They name no component that is SMD or `SMD or THT`, whatever its kind.
@@ -901,10 +903,12 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 THT chips aren't enough, because many makers combine DIP chips with SMD resistors. If one BOM names an SMD component, the pattern holds for none of the module's BOMs. The parts table doesn't change, because it only shows what the documents say.
 
+Until 2026-12-26, the pattern led to the answer `THT` by itself. It is right in most cases, but it's no proof, and 'Blank beats plausible, always'.
+
 **What it gets wrong:**
 
-- If a BOM contains SMD components, but doesn't say so for any of them, they count as THT. We hid the boards of all modules to test this: the pattern was right in 107 cases and wrong in 4, in p31, p510, p648 and p884.
-- If a module has several boards, and we only have the BOM of the THT board, the module gets `THT` (would happen in p510 if its boards were missing).
+- If a BOM contains SMD components, but doesn't say so for any of them, the reason is wrong. We hid the boards of all modules to test this: the pattern was right in 107 cases and wrong in 4, in p31, p510, p648 and p884.
+- If a module has several boards, and we only have the BOM of the THT board, the reason is wrong too (would happen in p510 if its boards were missing).
 
 ### Examples: `rest_is_tht(components)`
 
@@ -1105,6 +1109,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 - One BOM can describe two boards. If only one of them has gerbers, the answer can be wrongly `THT`.
 - If a maker publishes the same gerbers twice, for example in a folder and in an archive (seen in p460), they count as two boards.
 - If a module has more BOMs than boards, for example another one for the whole module, the answer stays blank, although the gerbers cover all boards (seen in p15).
+- A board can be called 'panel', although it carries components. Then its gerbers are left out [as those of a front panel](#solder-stencils-and-front-panels). In p207, the answer stays blank because of that, although the gerbers of both boards show no flat pads.
 - The gerbers can belong to another version of the board. In p31, the folder of an SMD board contains the gerbers of a THT version. The answer is right there, because the board file decides. With only a BOM, it could be wrongly `THT`.
 
 ## General names of parts
