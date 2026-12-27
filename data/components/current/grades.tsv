@@ -752,7 +752,7 @@ p495			not available
 p496			not available																			
 p497			not available																			
 p498			not available																			
-p255	PCB/active_3attMix_v3.kicad_pcb	cpl-ready		39	0	39	39	0	0	0	0	0	0	0		add a part or order number for 39 SMD parts		PCB/gerbers_v3b/	no	Panel/1U_gerbers_v2/ | Panel/1U_gerbers_v2/3attmix_panel_1U_gerbers_v2.zip | Panel/3U_gerbers_v2/ | Panel/3U_gerbers_v2/3attmix_panel_3U_gerbers_v2.zip		
+p255	PCB/active_3attMix_v3.kicad_pcb	cpl-ready		39	0	39	39	33	0	0	33	0	0	0		add a part or order number for 6 SMD parts		PCB/gerbers_v3b/	no	Panel/1U_gerbers_v2/ | Panel/1U_gerbers_v2/3attmix_panel_1U_gerbers_v2.zip | Panel/3U_gerbers_v2/ | Panel/3U_gerbers_v2/3attmix_panel_3U_gerbers_v2.zip		
 p256	hardware/active-multiples.brd	cpl-ready		10	0	10	10	0	0	0	0	0	0	0		add a part or order number for 10 SMD parts			no			
 p257	panel layout 4 DIY.dip		unreadable													supply a readable board	Code tips/bistromath.txt | Code tips/encoder_driver.txt | Firmwares/097G/097G.txt | Firmwares/097G/SRR.txt | Firmwares/098/098.txt | Firmwares/099/099B_notes.txt | Firmwares/NON_RELEASE_BETAS/097D/097DWARNING.txt | Firmwares/NON_RELEASE_BETAS/097E/097D_to_097E_changes.txt | Firmwares/NON_RELEASE_BETAS/099B/deleted099B.txt | Firmwares/NON_RELEASE_BETAS/099C/099C_notes.txt | Firmwares/changes.txt	panel layout 4 DIY.dip	yes	stencil/		
 p911			not available																			
@@ -951,7 +951,7 @@ p1135	Sigma - Function Generator/EasyEDA Files/control_board_project.zip!1-PCB_P
 p1135	Sigma - Function Generator/EasyEDA Files/main_board_project.zip!1-PCB_PCB.json	no-smd		0	0	0	0	0	0	0	0	0	0	0					no	Sigma - Function Generator/Gerber Files/front_panel.zip		
 p1136	TOM YUM - VCO/EasyEDA/control_board.zip!TOM YUM VCO CONTROL_fff20d1b30c34cafa1883139e5e121d6.zip!1-PCB_PCB.json	no-smd		0	0	0	0	0	0	0	0	0	0	0					no	TOM YUM - VCO/Gerber Files/faceplate.zip		
 p1136	TOM YUM - VCO/EasyEDA/main_board.zip!TOM YUM VCO MAIN_2e282b3dbc8f4cea94841a2929a15c43.zip!1-PCB_PCB_TOM YUM VCO MAIN.json	no-smd		0	0	0	0	0	0	0	0	0	0	0					no	TOM YUM - VCO/Gerber Files/faceplate.zip		
-p285			nothing says whether the components are SMD	0	25	0	25	0	0	0	0	0	0	0	panel.zip!panel/2xoffset_panel_pnp.txt	say which components are SMD				panel.zip		
+p285			not available																	panel.zip		
 p286			not available																			
 p287			not available														software/OSC client/READMe.md | software/config.txt | software/externals/ReadMe.md | software/externals/abl_link/readme.md	hardware/tedium_panel.fzz				
 p512	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.brd	no-smd		0	0	0	0	0	0	0	0	0	0	0					no			

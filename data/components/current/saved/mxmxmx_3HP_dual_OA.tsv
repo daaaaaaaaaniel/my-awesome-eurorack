@@ -1,13 +1,13 @@
 local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
-mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	1k															SMD resistors (all 0603)	mouser # 71-CRCW06031K00FKEB		1%			
-mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	5k6															SMD resistors (all 0603)	mouser # 603-RC0603FR-075K6L		1%			
-mxmxmx/3HP_dual_OA	BOM.md	BOM		10x	100k															SMD resistors (all 0603)	mouser # 667-ERJ-3EKF1003V		1%			
-mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	100n															SMD caps	mouser # 81-GRM39X104K50D	0603, > 25v				
-mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	1uF															SMD caps	mouser # 810-CGA3E1X7R1C105AC	0603, > 10v				
-mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	22uF															SMD caps	mouser # 667-EEE-FP1V220AR	electrolytic, > 25v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	1k											71-CRCW06031K00FKEB				SMD resistors (all 0603)			1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	5k6											603-RC0603FR-075K6L				SMD resistors (all 0603)			1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		10x	100k											667-ERJ-3EKF1003V				SMD resistors (all 0603)			1%			
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	100n											81-GRM39X104K50D				SMD caps		0603, > 25v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	1uF											810-CGA3E1X7R1C105AC				SMD caps		0603, > 10v				
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	22uF											667-EEE-FP1V220AR				SMD caps		electrolytic, > 25v				
 mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	TL074	SOIC														semi-conductors						
-mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	LM4040	5V / SOT-23, grade not important														semi-conductors	mouser # 926-LM4040DIM350NOPB					
-mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL														semi-conductors	mouser # 833-SM5817PL-TP					
+mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	LM4040	5V / SOT-23, grade not important										926-LM4040DIM350NOPB				semi-conductors						
+mxmxmx/3HP_dual_OA	BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL										833-SM5817PL-TP				semi-conductors						
 mxmxmx/3HP_dual_OA	BOM.md	BOM		3x	breakable pin header															mechanical	3 pin, 2.54mm	**right angle / 90 degrees**				
 mxmxmx/3HP_dual_OA	BOM.md	BOM		1x	2x5 pin header															mechanical		eurorack power connector				
 mxmxmx/3HP_dual_OA	BOM.md	BOM		4x	jacks															mechanical	thonkiconn					

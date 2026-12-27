@@ -800,8 +800,8 @@ p1133	THT	program	THT				0	0	253	7	64	0	no-smd		musicdevghost/eurorack@46ea69c	b
 p1134	THT	program	THT				0	0	106	5	26	0	no-smd		musicdevghost/eurorack@46ea69c	board	Mak Mak - QUAD VCA-ATT-MIXER/EasyEDA/control_pcb.zip!VCA CONTROL_f86aa34e99d449d1886b5f4e7a16a703.zip!1-PCB_PCB.json | Mak Mak - QUAD VCA-ATT-MIXER/EasyEDA/main_pcb.zip!VCA MAIN_351b2594c9714b22834799172c0f72b1.zip!1-PCB_PCB.json					Mak Mak - QUAD VCA-ATT-MIXER/Gerber Files/panel.zip		
 p1135	THT	program	THT				0	0	71	2	21	0	no-smd		musicdevghost/eurorack@46ea69c	board	Sigma - Function Generator/EasyEDA Files/control_board_project.zip!1-PCB_PCB.json | Sigma - Function Generator/EasyEDA Files/main_board_project.zip!1-PCB_PCB.json					Sigma - Function Generator/Gerber Files/front_panel.zip		
 p1136	THT	program	THT				0	0	72	3	24	0	no-smd		musicdevghost/eurorack@46ea69c	board	TOM YUM - VCO/EasyEDA/control_board.zip!TOM YUM VCO CONTROL_fff20d1b30c34cafa1883139e5e121d6.zip!1-PCB_PCB.json | TOM YUM - VCO/EasyEDA/main_board.zip!TOM YUM VCO MAIN_2e282b3dbc8f4cea94841a2929a15c43.zip!1-PCB_PCB_TOM YUM VCO MAIN.json					TOM YUM - VCO/Gerber Files/faceplate.zip		
-p285	SMD	program	SMD				22	1	0	0	12	0		nothing says whether the components are SMD	mxmxmx/3HP_dual_OA@f7d1377	BOM	BOM.md					panel.zip		
-p286	SMD	program	SMD				96	3	1	0	31	12		not available	mxmxmx/CV2Midi@9f5422d	BOM	hardware/BOM.md							
+p285	SMD	program	SMD				22	1	0	0	12	0		not available	mxmxmx/3HP_dual_OA@f7d1377	BOM	BOM.md					panel.zip		
+p286	SMD	program	SMD				96	3	1	0	30	13		not available	mxmxmx/CV2Midi@9f5422d	BOM	hardware/BOM.md							
 p287	SMD	program	SMD				121	7	5	0	25	4		not available	mxmxmx/terminal_tedium@d951dbf	BOM	BOM_wm8731.md		software/OSC client/READMe.md | software/config.txt | software/externals/ReadMe.md | software/externals/abl_link/readme.md	hardware/tedium_panel.fzz				
 p512	THT	program	THT				0	0	6	0	2	0	no-smd		mysticcircuits/0HP_Modular@5db76ab	board	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.brd							
 p513	THT	program	THT				0	0	12	1	1	0	no-smd		mysticcircuits/0HP_Modular@5db76ab	board	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd							
