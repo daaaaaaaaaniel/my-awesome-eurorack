@@ -109,7 +109,7 @@ class Fill(unittest.TestCase):
             self.assertNotIn('p2',str(stop.exception))
 
     def test_reasons_of_skips(self):
-        for reason in ('older version','an Older board','superseded by v2'):
+        for reason in ('older version','an Older board','superseded by v2','solder fume fan controller - not a synth module'):
             self.assertTrue(F.NOT_NEEDED.search(reason),reason)
         for reason in ('schematic / board folder - part of the repo-root row','solder jig of the X row','bottom board, pooled in the X row'):
             self.assertFalse(F.NOT_NEEDED.search(reason),reason)
