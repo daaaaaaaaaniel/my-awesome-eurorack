@@ -58,7 +58,6 @@ this file, open policy questions in `STATE.md`, questions about one module in `d
 issue can be out of date. When they are, work from the current code.
 **Name the specific files, and the line numbers in them, when it seems relevant** (d, 2026-12-22): `data/scope.py` line 16, not 'the script that finds modules'. They
 move, so they count for the commit in 'Checked against'; link to the line in that commit, and name the function or variable too, so it can still be found later.
-**Never write `@claude` on GitHub.** We don't use it (d, 2026-12-27), but it's still switched on there, so writing it would start a public answer.
 
 ## The deliverable
 

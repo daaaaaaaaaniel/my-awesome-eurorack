@@ -36,7 +36,7 @@ Every session adds what it finds: both places that contradict each other, and wh
 - The specs for `modules` and `details` say that their rules stand in `CLAUDE.md`, and `CLAUDE.md` says that these specs are only notes. Both are right for now: the rules here count until the new programs exist.
 - Many open issues describe the old scripts for components, for example issues 4 and 9. Somebody has to check what still holds.
 - Some rules stand only in Claude's memory on this Mac. Codex doesn't see them.
-- d doesn't use Claude on GitHub (2026-12-27), but `.github/workflows/claude.yml` is still active. When it's switched off, the line about `@claude` in `CLAUDE.md` goes out, and issue 13 can be closed.
+- Claude on GitHub isn't used. Both of its workflows are switched off in the settings of the repo (d, 2026-12-27), but their files are still in `.github/workflows/`. To do, with d's yes: delete the two files and close issue 13.
 - `full_check.py` could refuse to run twice for the same commit. Then no rule is needed for that.
 
 ## Open: how many sessions?
