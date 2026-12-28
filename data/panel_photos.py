@@ -15,6 +15,8 @@ panel   "12HP · kicad + gerbers" | "1U 12HP · kicad" | "HP ? · svg" | "" (no 
         0-1 mm (Doepfer: 12HP = 60.6 mm). Otherwise HP is STATED: "12HP" in a panel file or
         folder name, or exactly one HP value in the module's own README. Measured wins over
         stated; a disagreement is written into panel_basis.
+        If you run it for a module that is already in modules.tsv, keep sentences that somebody wrote in panel_basis or
+        build_basis ('It is a tool for the workbench and has no eurorack panel.'): this script doesn't know them.
 photos  space-separated /blob/ links to raster images in the module's scope that are photos or
         renders: not schematics, diagrams, footprints, icons, screenshots, plots, BOMs, gerber
         or layout images, build/placement maps, factory test references, images in firmware /
@@ -524,13 +526,13 @@ def row(rid, repo, md, hint=""):
         for src_name, txt in (("module name", NAMES.get(rid, "")), ("module folder", md)):
             v = sorted({int(x) for x in HP_NAME.findall(txt or "")})
             if len(v) == 1:
-                panel = f"{v[0]}HP"; basis = f'stated in {src_name} "{txt}" (d 2026-09-28 09:06)'
+                panel = f"{v[0]}HP"; basis = f'stated in {src_name} "{txt}"'
                 break
     # 0HP modules (d, 2026-09-28 08:24): a module whose folder says "0HP" (not 10HP / 20HP) is 0 HP - it has no
     # panel of its own, so there is nothing to measure. Overrides whatever was found above.
     if ZERO_HP.search(md):
         panel = "0HP" + (f" · {' + '.join(kinds)}" if pf else "")
-        basis = f'stated in module folder "{md}" (0HP module, d 2026-09-28 08:24)' + (f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) if pf else "")
+        basis = f'stated in module folder "{md}" (0HP: mounted behind the panel)' + (f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) if pf else "")
     # ---- build guides ----
     bdocs = [f for f in files if is_guide(rel(f))]
     named = guides_elsewhere(repo, md, NAMES.get(rid, ""), files)
@@ -573,8 +575,8 @@ def row(rid, repo, md, hint=""):
     # a photo-includes entry may be a full URL (an image the README embeds from elsewhere, e.g. Flickr; d 01:49)
     links = " ".join(f if re.match(r"https?://", f) else blob_link(repo, br, f) for f in ph)
     pbasis = f"{len(ph) - len(extra)} of {len(im)} images in scope" + (f"; {len(dropped)} dropped by content check (not photos)" if dropped else "") + (f"; left out: " + ", ".join(sorted({f.rsplit('/', 1)[-1] for f in im if f not in ph})[:6]) if len(im) > len(ph) else "")
-    if fin: pbasis += f"; {len([f for f in fin if f in ph])} of them named finished/done/final in a build-step folder (d 2026-09-28 09:49)"
-    if extra: pbasis += "; added by hand (data/photo-includes.tsv): " + ", ".join(extra)
+    if fin: pbasis += f"; {len([f for f in fin if f in ph])} of them named finished/done/final in a build-step folder"
+    if extra: pbasis += "; added by hand: " + ", ".join(extra)
     return [rid, panel, basis, links, pbasis if (im or extra) else "", " ".join(blinks), bbasis]
 
 if __name__ == "__main__":

@@ -175,7 +175,8 @@ for i, r in enumerate(pick):
         "creator": repo.split("/")[0], "module_name": name, "type": "", "license": lic, "schematic": sch,
         "layout": " + ".join(lay), "link": link, "notes": "",
         "type_basis": "", "creator_basis": "GitHub owner (no brand name in repo)", "license_basis": lic_b,
-        "bom": "y" if bomf else "-", "followup": "",
+        "bom": "y" if bomf else "-",
+        "build_notes": "", "layout_basis": "", "schematic_basis": "", "for_developers": "",       # what belongs where: data/public_text.py
     })
     # ---- card ----
     top = ", ".join(f"{k}={v}" for k, v in ext.most_common(7))

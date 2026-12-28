@@ -3,7 +3,10 @@
 
   python3 data/components/compare_table.py [--output FOLDER] [--ids p1,p2]
 
-Reads the results in the output folder (default: data/components/current) and writes differences.tsv there: one line for each module
+It has no purpose any more (2026-12-28): the column with the old answers was deleted, and answers.tsv names the answer of the run before
+in `previous`. Use diagnose.py to see why an answer has changed. Nobody has decided yet whether this file is deleted.
+
+It read the results in the output folder (default: data/components/current) and writes differences.tsv there: one line for each module
 whose answer is different, with both sources and the components that decide. It changes nothing else. It looks
 at the program's own answer, never at one that somebody has worked out by hand. It can't say who is right: the maker's document
 decides that, not the table."""
@@ -32,6 +35,9 @@ def main():
     csv.field_size_limit(10**9)
     with open(HERE.parent/'modules.tsv', encoding='utf-8', newline='') as f:
         old = {r['id']: r for r in csv.DictReader(f, delimiter='\t')}
+    if 'components' not in next(iter(old.values())):
+        sys.exit("compare_table.py: data/modules.tsv has no column 'components' any more, so there is nothing to compare with. "
+                 "answers.tsv names the answer of the run before in 'previous'")
     answers = {r['module']: r for r in read_table(a.output/'answers.tsv', output=True)}
     totals = collections.Counter((old[i]['components'] or 'blank', r['program_answer'] or 'blank') for i, r in answers.items())
     different = {i for i, r in answers.items() if (r['program_answer'] != old[i]['components'] or i in ids) and (not ids or i in ids)}
