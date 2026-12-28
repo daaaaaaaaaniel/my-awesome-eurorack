@@ -49,6 +49,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
 - If a maker's BOM is complete enough, the program makes no BOM from the board, and then nothing names the components of the board that the maker's BOM lacks.
 - If a BOM or a schematic has a reference but no value, its number also counts for the component with the same reference on another board of the module. This happened in p919: a number of `bela_cape.sch` counts for `IC1` and `IC2` on two other boards. The grades are right all the same.
+- If a number doesn't count because the document that has it gives another value or another package, `lacking` in `grades.tsv` only says that there is a contradiction. The page of p71, for example, doesn't show which document it is and that its number is for `2.4k`. This is only in `factory-parts.tsv`, which isn't public. d hasn't decided whether it may become public.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When a schematic and a board name the same parts differently, such as `Pi` and `Pi1`, the module gets two nearly equal BOMs (seen in p181 and p182).
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
