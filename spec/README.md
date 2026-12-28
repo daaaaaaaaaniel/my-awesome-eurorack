@@ -52,6 +52,20 @@ A gap is recorded as soon as somebody uncovers it, and it stays recorded until i
 
 **Ideas that were tried out** aren't gaps, but they are recorded too, also those that didn't work. For the component program, they are in [trials.md](components/trials.md).
 
+## Scripts that still read sentences by agents
+
+d, 2026-12-28: 'agents are writing free text that programs process. We need to reign this in with rules'. The rule stands in `CLAUDE.md`, under 'Working habits'. These scripts still break it, or read a sentence without taking a fact about a module from it:
+
+| Text by an agent | Script that reads it, and why | What replaces it | Where it stands |
+|---|---|---|---|
+| reasons in `data/skips.tsv` | `skip_panels.py`, `panel_photos.py`, `backup_files.py` and `fill_input.py` of the component program, to find out which module a folder belongs to, or whether it can be ignored | `modules` works it out from the list of files and the folder's position ([what is still missing](modules/spec.md#what-isnt-solved)) | d agrees (2026-12-28) |
+| 'RECHECK ALLOWED' in `data/skips.tsv` and `data/triage.tsv` | `recheck.py`, to know which left-out repos it should look at again | `crawler` looks for changes in all left-out repos, so nobody marks them. Repos that d excluded stay out | d agrees (2026-12-28) |
+| links in `notes` | `backup_files.py` (`companion_repos`), to save hardware files that are in another repo | the script reads the repo from `data/module-files.tsv`. It already has all 7 of these repos | proposal |
+| the module number at the start of a question in `data/needs-ruling.tsv` | `generate.py`, to show the question with the right module | the script finds the module by the repo and folder in the same line. If several modules share the folder, as with p142, it shows all of them | proposal |
+| the wording in `License` | `site/build.py`, to put the module into a group on the website | `details` works out the license and its group ([its rule for the spelling](details/spec.md#licences)) | proposal. d, 2026-12-28: 'this is close to having my approval' |
+| 'GitHub owner' in `creator_basis` | `generate.py`, to check that the maker's name is spelled as on GitHub | nothing for now. `cards.py` writes these words itself, and without them only this check is skipped | |
+| 'open' before a remark in `for_developers` | `generate.py`, to list what somebody has to look at | nothing. No fact about a module is taken from it | |
+
 ## What has no place in this overview yet
 
 - **When the regular rules take over from an entry made by hand.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' For THT/SMD answers, d has decided it (2026-12-27), and [the plan for the switch](components/switch.md#answers-that-were-worked-out-by-hand) has the rule. For photos and other entries, it isn't decided.
