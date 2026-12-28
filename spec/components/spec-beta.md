@@ -830,7 +830,7 @@ It counts all SMD components that are on the board and that the factory has to p
 - **What the program leaves out:** everything of the kinds `accessory` and `not a component`, and everything that the board marks as `not fitted`, `not in BOM` or `not in placement file`.
 - **Components that are `SMD or THT`** only count if the board also has other SMD components for the factory. Otherwise, the builder can use THT parts for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
 - **If the placement file doesn't name a component of the board,** the component counts all the same. The maker can have left it out on purpose, the file can belong to an older version of the board, or the design file contains several circuit boards and the placement file is only for one of them (seen in p188, p189, p191, p192 and p193). The program can't tell which of these is true.
-- **If the placement file names a component that the board doesn't have,** it doesn't count, because the factory can't solder something for which the board has no pads. In most cases, the file then belongs to another version of the board (seen in p1237).
+- **If the placement file names a component that the board doesn't have,** it doesn't count, because the factory can't solder something for which the board has no pads. In most cases, the file then belongs to another version of the board (seen in p1237). If nothing shows what kind of component it is, the program doesn't record it, because it can be a heading or a row that isn't a component (seen in p503 and p1225).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 
 ### What does the factory need to know about each component?
@@ -971,8 +971,8 @@ These examples are for a module without a readable board. `unclear` means that n
 - the name of the board, the grade or the reason why there is none, and whether the board is new
 - the number of SMD components, the number of components that are unclear, and how many of them have a number and from which shop
 - the placement files that belong to the board
-- the contradictions between the board and its placement files, with the references of the components and what each file says
-- [what is missing](#how-does-the-program-work-out-the-grade) for a better grade
+- `contradictions`: the contradictions between the board and its placement files, with the references of the components and what each file says
+- `lacking`: [what is missing](#how-does-the-program-work-out-the-grade) for a better grade. The field `missing` has the missing files, as in all other results
 
 The contradictions with BOMs, iBOMs and schematics are only in `factory-parts.tsv`, unless they concern a component in the list of what is missing. There are so many of them that nobody would read them in `grades.tsv`.
 

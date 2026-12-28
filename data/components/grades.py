@@ -1,0 +1,282 @@
+"""Step 4: what the documents say about each component for the factory, and the assembly grade that follows from it."""
+import sys
+sys.dont_write_bytecode = True
+
+from collections import Counter, defaultdict
+import re
+
+from common import encode
+from parts_table import Matches, individuals, refkey
+from patterns import another_package, footprint_name, placeholder, same_side, valkey
+from solder import IGNORE
+
+SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
+NUMBERS = ['part_number']+SHOPS
+FACTORY = 'module board references count value footprint side marks counts position numbers contradictions'.split()
+FACTORY_MARKS = {'not fitted','not in BOM','not in placement file'}
+# spec-beta.md: What does the factory need to know about each component? (Its position)
+NO_REFERENCE,TWICE,NOT_MARKED = UNCERTAIN = ('no reference','same reference twice','not marked as SMD')
+# spec-beta.md: What if the documents contradict each other?
+NOT_IN_FILE,NOT_ON_BOARD,VALUE,PACKAGE,SIDE,MARK = ('not in the placement file','not on the board','another value',
+                                                    'another package','another side','another mark')
+
+
+def marks(row):
+    return set(row['marks'].split(' | ')) & FACTORY_MARKS
+
+
+# spec-beta.md: Which components does the grade count?
+def eligible(row):
+    return row['component_kind'] not in IGNORE and not marks(row)
+
+
+def is_smd(row):
+    return row['soldered'] in ('SMD','SMD or THT') and row['component_kind'] not in IGNORE
+
+
+def eligible_smd(row):
+    return is_smd(row) and eligible(row)
+
+
+def is_unclear(row):
+    return row['soldered']=='unknown' and row['component_kind']!='panel hardware' and eligible(row)
+
+
+# crutch-beta.md: General names of parts
+def same_part(first,second):
+    """(reference, value, footprint) of a component on the board and of one in another document"""
+    def bare(text):
+        return re.sub(r'[\W_]','',text.casefold())
+    names=[bare(footprint_name(part[2])) for part in (first,second)]
+    if refkey(first[0])!=refkey(second[0]) or '' in (first[0].strip(),*names) or names[0]!=names[1]:
+        return False
+    a,b=(part[1].casefold().strip() for part in (first,second))
+    if not a or not b:
+        return True
+    if valkey(a)[:1]==valkey(b)[:1]=='#':
+        return False
+    def contains(text,part,where=''):
+        return bool(re.search(where+re.escape(part)+(r'(?!\d)' if part[-1:].isdigit() else ''),text))
+    # A number alone, such as `4001`, can also be the name of a part.
+    for amount,other in ((a,b),(b,a)):
+        if valkey(amount).startswith('#') and not amount.isdigit():
+            return contains(other,amount,'^')
+    return contains(a,b) or contains(b,a) or not all(re.search(r'\d',v) for v in (a,b))
+
+
+class Rows(Matches):
+    """The rows of one or more documents"""
+    def __init__(self,rows):
+        super().__init__([r for r in rows if r['component_kind']!='chip socket'])
+
+    def named(self,ref):
+        return self.index.get(refkey(ref),[])
+
+    def compared(self,ref,row):
+        """(rows that mean this component, rows with the same reference but another value, rows with another package)"""
+        same=self.matches(ref,row)
+        same+=[r for r in self.named(ref) if not any(r is s for s in same) and
+               same_part((ref,row['value'],row['footprint']),(ref,r['value'],r['footprint']))]
+        package=[r for r in same if another_package(row['footprint'],r['footprint'])]
+        fits=[r for r in same if not any(r is p for p in package)]
+        value=[r for r in self.named(ref) if not any(r is s for s in same)]
+        return fits,value,package
+
+    def fits(self,ref,row):
+        return self.compared(ref,row)[0]
+
+
+class Documents:
+    """Several documents, each by itself"""
+    def __init__(self,rows):
+        by=defaultdict(list)
+        for r in rows:
+            by[r['document'],r['kind']].append(r)
+        self.rows={k:Rows(v) for k,v in by.items()}
+
+    def __iter__(self):
+        return iter(self.rows.items())
+
+
+def said(found):
+    """`found`: (contradiction, what the document says, document). The same statement of several documents stands there once."""
+    by=defaultdict(dict)
+    for kind,detail,document in found:
+        by[kind,detail].update({document:None} if document else {})
+    return tuple((kind,detail,tuple(documents)) for (kind,detail),documents in by.items())
+
+
+def written(contradictions):
+    return ' · '.join(kind+(': '+detail if detail else '')+(' ['+' | '.join(documents)+']' if documents else '')
+                      for kind,detail,documents in contradictions)
+
+
+# spec-beta.md: What if the documents contradict each other?
+def compare(ref,row,placement,others,elsewhere):
+    """(rows that mean this component, by document; contradictions). `elsewhere`: the other boards of the module"""
+    fitting,found,named={},[],False
+    own=marks(row)
+    for documents in (placement,others):
+        for (document,kind),rows in documents:
+            fits,value,package=rows.compared(ref,row)
+            named=named or kind=='placement file' and bool(rows.named(ref))
+            if not fits:
+                for label,wrong,field in ((VALUE,value,'value'),(PACKAGE,package,'footprint')):
+                    found+=[(label,r[field],document) for r in wrong
+                            if kind=='placement file' or not elsewhere.fits(ref,r)]
+                if kind!='placement file' or not value:
+                    continue
+            if kind=='placement file' and all(not same_side(row['side'],r['side']) for r in fits+value):
+                found.append((SIDE,(fits+value)[0]['side'],document))
+            if not fits:
+                continue
+            fitting[document,kind]=fits
+            theirs=set.intersection(*map(marks,fits))
+            against={'placement file':{'not fitted','not in placement file'},'schematic':set()}.get(kind,{'not fitted','not in BOM'})
+            if theirs and not own or own & against and not theirs:
+                found.append((MARK,' and '.join(sorted(theirs)) or 'none',document))
+    if placement.rows and not named and not own and not placeholder(ref):
+        found.append((NOT_IN_FILE,'',''))
+    return fitting,said(found)
+
+
+# spec-beta.md: What does the factory need to know about each component?
+def numbers_of(row,fitting):
+    """Every number, with the documents that name it"""
+    result=defaultdict(dict)
+    for r in [row]+[r for rows in fitting.values() for r in rows]:
+        for field in NUMBERS:
+            if r[field].strip():
+                result[field,r[field].strip()][r['document']]=None
+    return tuple((field,number,tuple(documents)) for (field,number),documents in result.items())
+
+
+def position(ref,row,refs,equal,kicad,fitting):
+    """`board`, the path of a placement file, or why the position isn't certain. `equal`: how many components of the board have this reference and value"""
+    if placeholder(ref):
+        return NO_REFERENCE
+    reason=TWICE if refs[refkey(ref)]>1 else NOT_MARKED if kicad and row['mounting']!='SMD' else ''
+    if not reason:
+        return 'board'
+    for (document,kind),rows in fitting.items():
+        if kind=='placement file' and sum(same_side(row['side'],r['side']) for r in rows)>=equal:
+            return document
+    return reason
+
+
+def lines_of(module,board,smd,placement,others,elsewhere,kicad=False):
+    """One line for each SMD component in `smd`, a list of (reference, row). Without a `board`, the rows come from placement files."""
+    counted=[(ref,r) for ref,r in smd if eligible(r)]
+    refs=Counter(refkey(ref) for ref,_ in counted)
+    equal=Counter((refkey(ref),valkey(r['value'])) for ref,r in counted)
+    result=[]
+    for ref,row in smd:
+        fitting,contradictions=compare(ref,row,placement,others,elsewhere)
+        counts=eligible(row)
+        if not counts and not contradictions:
+            continue
+        result.append(dict(module=module,board=board,reference=ref,row=row,counts=counts,contradictions=contradictions,
+                           position=('' if not counts else position(ref,row,refs,equal[refkey(ref),valkey(row['value'])],kicad,fitting)
+                                     if board else row['document']),
+                           numbers=numbers_of(row,fitting)))
+    return result
+
+
+def only_elsewhere(module,board,rows,known,label,test):
+    """Components that another document names, but not the board. They never count."""
+    found=defaultdict(dict)
+    first={}
+    for ref,r in individuals(rows):
+        if refkey(ref) and not placeholder(ref) and not known.named(ref) and test(r):
+            k=refkey(ref),valkey(r['value'])
+            first.setdefault(k,(ref,r))
+            found[k][r['document']]=None
+    return [dict(module=module,board=board,reference=first[k][0],row=first[k][1],counts=False,position='',numbers=(),
+                 contradictions=((label,'',tuple(documents)),)) for k,documents in found.items()]
+
+
+def grouped(lines):
+    """factory-parts.tsv: components that are equal in everything except their references share one line."""
+    result={}
+    for l in lines:
+        r=l['row']
+        line=dict(module=l['module'],board=l['board'],**{k:r[k] for k in ('value','footprint','side','marks')},
+                  counts='yes' if l['counts'] else 'no',position=l['position'],contradictions=written(l['contradictions']),
+                  numbers=' · '.join(f"{field} {number} [{' | '.join(documents)}]" for field,number,documents in l['numbers']))
+        result.setdefault(tuple(line.items()),[]).append(l['reference'])
+    return [dict(k,references=encode(refs),count=len(refs)) for k,refs in result.items()]
+
+
+def listed(items):
+    """`items`: (reference, text). `R2, R3: no number; Q1: …`"""
+    by={}
+    for ref,text in items:
+        by.setdefault(text,{})[ref.strip() or '(no reference)']=None
+    return '; '.join(', '.join(refs)+': '+text for text,refs in by.items())
+
+
+# spec-beta.md: How does the program work out the grade?
+def lacking(line):
+    """What keeps the grade from being higher, or nothing"""
+    lacks=[line['position']]*(line['position'] in UNCERTAIN)+['no number']*(not line['numbers'])
+    return lacks and lacks+list(dict.fromkeys(kind for kind,*_ in line['contradictions']))
+
+
+def set_grade(result,lines):
+    counted=[l for l in lines if l['counts']]
+    lacks=sorted(((l['reference'],lacking(l)) for l in counted if lacking(l)),key=lambda m:m[1][0] not in UNCERTAIN)
+    result.update({k:sum(any(field==k for field,*_ in l['numbers']) for l in counted) for k in NUMBERS},
+                  identified=sum(bool(l['numbers']) for l in counted),lacking=listed((ref,' · '.join(why)) for ref,why in lacks),
+                  grade='no-smd' if not counted else 'needs-cleanup' if any(l['position'] in UNCERTAIN for l in counted)
+                  else 'cpl-ready' if lacks else 'parts-identified')
+    return result
+
+
+def with_placement(line,files):
+    """The contradictions between the board and its placement files, for grades.tsv"""
+    row=line['row']
+    own={VALUE:row['value'],PACKAGE:row['footprint'],SIDE:row['side'],MARK:' and '.join(sorted(marks(row))) or 'none'}
+    for kind,detail,documents in line['contradictions']:
+        placement=' | '.join(d for d in documents if d in files)         # a BOM can say the same as the placement file
+        if kind in own and placement:
+            yield line['reference'],f'{kind} · {own[kind]} on the board · {detail} in {placement}'
+        elif kind==NOT_IN_FILE:
+            yield line['reference'],kind
+        elif placement:
+            yield line['reference'],f'{kind} · {placement}'
+
+
+def grade_board(module,board,rows,placement_rows,other_rows,other_boards):
+    """(what the grade says, the lines that it comes from). `rows`: the components of the board"""
+    smd=[(ref,r) for ref,r in individuals(rows) if is_smd(r)]
+    if not any(r['soldered']=='SMD' and eligible(r) for _,r in smd):
+        smd=[p for p in smd if not eligible(p[1])]          # the builder can use THT parts for all of the others
+    kicad=board.lower().endswith(('.kicad_pcb','.kicad_pcb-bak'))
+    lines=lines_of(module,board,smd,Documents(placement_rows),Documents(other_rows),Rows(other_boards),kicad)
+    lines+=only_elsewhere(module,board,placement_rows,Rows(rows),NOT_ON_BOARD,lambda r:eligible(r) and r['component_kind']!='unknown')
+    files={r['document'] for r in placement_rows}
+    against=[c for l in lines for c in with_placement(l,files)] if files else []
+    result=dict(smd=sum(l['counts'] for l in lines),unclear=sum(is_unclear(r) for _,r in individuals(rows)),contradictions=listed(against))
+    return set_grade(result,lines),lines
+
+
+# spec-beta.md: What if the program can't read any board of the module?
+def grade_placement(module,placed,other_rows):
+    """`placed`: the rows of the placement files, completed by the other documents"""
+    found=[(ref,r) for ref,r in individuals(placed) if eligible(r)]
+    smd=[p for p in found if eligible_smd(p[1])]
+    if not any(r['soldered']=='SMD' for _,r in smd):
+        smd=[]
+    unclear=[p for p in found if is_unclear(p[1])]
+    # Each placement file can be for another board, but a number in one of them counts for the same component in another one.
+    lines=lines_of(module,'',smd+unclear,Documents([]),Documents(other_rows),Rows(placed))
+    files=Rows(placed)
+    for l in lines:
+        l['numbers']=numbers_of(l['row'],{1:files.fits(l['reference'],l['row'])}) if not l['numbers'] else l['numbers']
+    lines+=only_elsewhere(module,'',other_rows,files,NOT_IN_FILE,eligible_smd)
+    result=dict(smd=len(smd),unclear=len(unclear))
+    set_grade(result,lines)
+    if unclear and not smd:
+        result.pop('grade')
+        result.update(lacking='',reason='nothing says whether the components are SMD')
+    return result,lines
