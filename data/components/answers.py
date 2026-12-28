@@ -129,5 +129,6 @@ def module_grade(boards):
     without = [': '.join(filter(None,[b.get('board',''),b.get('reason','')])) for b in boards if not b.get('grade')]
     if without:
         return '',' | '.join(without)
+    # From worst to best (d, 2026-12-28). `no-smd` is neither.
     grades = {b['grade'] for b in boards}
-    return next(g for g in ('needs-cleanup','cpl-ready','parts-identified','no-smd') if g in grades),''
+    return next(g for g in ('needs-cleanup','parts-identified','cpl-ready','no-smd') if g in grades),''

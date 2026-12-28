@@ -13,7 +13,7 @@ from patterns import another_package, joined_rows, list_rows, name_reason, quant
 from solder import answer_with_optional, bom_is_enough, builder_needs, completed, conclusions, rest_is_tht, settled_by_gerbers
 from tables import analyse, number_with_shop
 
-from grades import NOT_ON_BOARD, NUMBERS, Rows, eligible_smd, grade_board, grade_placement, only_elsewhere, same_part
+from grades import NOT_ON_BOARD, NUMBERS, Rows, eligible_smd, grade_board, grade_documents, grade_placement, only_elsewhere, same_part, says_which
 from results import usable
 
 classifier = Classifier()
@@ -220,6 +220,18 @@ def from_placement(components):
     return grade_placement('p1',rows,[])[0].get('grade','')
 
 
+def from_list(components,other_document):
+    def rows(text,document):
+        result=[]
+        for part in text.split(', ') if text else []:
+            ref,value,how,number=re.fullmatch(r'(\S+) (\S+)(?: (THT|unclear))?( with number)?',part).groups()
+            result.append(factory_row(f'{ref} {value}','BOM',document,variants='',description='',soldered={'unclear':'unknown'}.get(how,how or 'SMD'),
+                                      lcsc='C1' if number else ''))
+        return result
+    found=grade_documents('p1',rows(components,'list'),rows(other_document,'other'))
+    return ' | '.join(found[0].get(k,'') for k in ('grade','lacking'))
+
+
 def factory_row(text,kind,document='',**extra):
     ref,value,size,back,mark = re.fullmatch(r'(\S+) (\S+)(?: (\d{4}))?( back)?(?: (not .*))?',text).groups()
     unmarked = mark=='not marked as SMD'
@@ -237,7 +249,7 @@ def factory_rows(text,kind,**extra):
 def board_grade(board,placement_file,with_number):
     result,_ = grade_board('p1','main.kicad_pcb',factory_rows(board,'board'),factory_rows(placement_file,'placement file'),
                            factory_rows(with_number,'BOM',lcsc='C1'),[])
-    return result['grade']+' | '+result['lacking']
+    return ' | '.join(result[k] for k in ('grade','lacking','remarks'))
 
 
 def contradictions(board,placement_file,bom,other_board):
@@ -289,7 +301,7 @@ RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), 
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
-           answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement, board_grade=board_grade, contradictions=contradictions,
+           answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement, grade_from_list=from_list, says_which=lambda value,description:'yes' if says_which(dict(value=value,description=description)) else '', board_grade=board_grade, contradictions=contradictions,
            another_package=lambda first,second:'yes' if another_package(first,second) else '',
            heading=lambda name:(Words().heading(name) or '').replace('_',' '), is_number=lambda cell:'yes' if is_number(cell) else '',
            list_rows=lambda lines:' / '.join('; '.join(v or '-' for v in (row if row[3] else row[:3])) for row in list_rows(lines.split(' / '))),

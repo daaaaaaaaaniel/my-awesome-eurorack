@@ -82,7 +82,7 @@ Everything else in this folder stays out, and so does the input.
 |---|---|---|
 | `answers.tsv` | `by`, `program_answer` and `reason_by_hand`, as described above | main table, website |
 | `answers.tsv` | how many components the answer rests on: SMD, SMD chips, THT, THT chips, panel hardware, and those that are still unclear. Only the program knows which rows of the parts table it has counted | website. It shows these numbers today |
-| `answers.tsv` | one grade for the whole module: the lowest one of its boards that have SMD components. It is `no-smd` only if no board has any. If a board that counts has no grade, for example because its file is missing, the module has none either, and the reason says so | website. Its visitors can filter by it today. The table shows the grades of all boards |
+| `answers.tsv` | one grade for the whole module: [the lowest one](spec-post-beta.md#which-grade-does-the-whole-module-get) of its boards that have SMD components. It is `no-smd` only if no board has any. If a board that counts has no grade, for example because its file is missing, the module has none either, and the reason says so | website. Its visitors can filter by it today. The table shows the grades of all boards |
 | `answers.tsv` | the repo and the commit that the results come from, such as `VoltageFoundryMod/ForgeSeries-Hardware@751f79b`. The repo has to be there too, because the files of 8 modules are in another repo than the one in `modules.tsv` (p29 and p904 to p910) | main table. It has to notice results that are out of date |
 | `generated-boms/` | GitHub can't show a table if a cell has a bare straight quotation mark, as in `1/4"`. 8 of the first 475 files had one. The maker's value doesn't change, but the cell is written as in a CSV file: `"1/4"""`. GitHub shows that correctly (checked with the old BOM of p224). Every script that reads these files then has to read them in the same way | everybody who follows the link |
 
@@ -104,12 +104,12 @@ Everything else in this folder stays out, and so does the input.
 
 | Column | Example | Place |
 |---|---|---|
-| `assembly grade` | `main: parts-identified, control: no-smd` | 14, after `build guide` |
+| `assembly grade` | `main: cpl-ready, control: no-smd` | 14, after `build guide` |
 | `generated BOM` | a link to the module's folder in `generated-boms/`, or blank | 15 |
 
 - **At the end,** because the columns `Panel`, `photo` and `build guide` were added there too, and nothing that counts columns breaks.
 - **If a module has only one board,** the cell has only the grade, without a name. If a board has none, the cell says why, for example `control: missing`.
-- **The legend row** says `parts-identified \| cpl-ready \| needs-cleanup \| no-smd` and `link`. `generate.py` adds both, because `handwritten-origin.csv` is never changed.
+- **The legend row** says `parts-identified \| cpl-ready \| needs-cleanup \| no-smd` and `link`. `generate.py` adds both, because `handwritten-origin.csv` is never changed. The legend only names the grades. [Their order from best to worst](spec-post-beta.md#assembly-grade) is another one.
 
 ### Website (`site/build.py`)
 
