@@ -26,9 +26,15 @@ BOARDS = [   # what, file, content, HP expected
     ("lines of no length far away (Hagiwo 009/030)", "a.kicad_pcb", "(gr_line (start 0 0) (end 29.95 0) (layer Edge.Cuts)) (gr_line (start 29.95 0) (end 29.95 128.45) (layer Edge.Cuts)) (gr_line (start 1518 1518) (end 1518 1518) (layer Edge.Cuts))", 6),
     ("an old KiCad .brd (ERD/SIR)", "a.brd", "PCBNEW-BOARD Version 1\n$DRAWSEGMENT\nPo 0 0 0 16000 0 150\nDe 28 0 900 0 0\n$EndDRAWSEGMENT\n$DRAWSEGMENT\nPo 0 16000 0 16000 50600 150\nDe 28 0 900 0 0\n$EndDRAWSEGMENT\n", 8),
 ]
+def dxf(*boxes): return "0\nSECTION\n2\nENTITIES\n" + "".join(f"0\nLWPOLYLINE\n8\n{layer}\n10\n{x}\n20\n0\n10\n{x + w}\n20\n{h}\n" for layer, x, w, h in boxes) + "0\nENDSEC\n0\nEOF\n"
+BOARDS += [
+    ("a DXF with notes beside the panel, on a layer of their own (util LFO)", "a.dxf", dxf(("0", 0, 29.85, 128.5), ("Notes", 60, 40, 150)), 6),
+]
+# a small shape in a DXF is as high as a 1U panel, but isn't one (analog logic module)
+if any(P.to_hp(w, h) for w, h in P.dxf_parts([l.strip() for l in dxf(("0", 0, 60, 90), ("Object", 0, 20, 39.6)).splitlines()])): bad += 1; print("FAIL a small shape in a DXF counts as a 1U panel")
 for what, name, text, want in BOARDS:
     got = [P.to_hp(w, h) for w, h in P.measure(name, text.encode())]
-    if got != [("3U", want)]: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
+    if [g for g in got if g and g[1]] != [("3U", want)]: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
 CASES += BOARDS
 import zlib
 PDFS = [   # what, page contents in points, HP expected
