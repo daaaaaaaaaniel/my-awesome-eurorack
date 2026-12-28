@@ -1490,25 +1490,35 @@ SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "
 SMT_WHERE = {   # what the grade rests on -> how the positions are known. {b}, {p}: 's' if there are several board or placement files
     "board": "a placement (CPL) file can be made from the board file{b}", "placement": "the designer's placement file{p} {show} where the SMD parts go",
     "both": "the board files or the designer's placement file{p} {show} where the SMD parts go", "no board": "the designer's placement file{p} {show} where the parts go",
-    # The program finds only some of a board file's SMD parts in the placement files. That needn't be a fault of the maker: a file can hold
-    # several circuit boards (p191), the maker can leave parts out on purpose (p424), or the names can differ (p392)
-    "placement, some": "the program finds {found} of the {n} SMD parts in the designer's placement file{p}",
-    "both, some": "a placement (CPL) file can be made from {alone} of the board files; for {rest}, the program finds {found} of {its} {n} SMD parts in the designer's placement file{p}"}
-SMT_MAY = "may be on another circuit board, may have to be soldered by hand, or may have another name in the placement file"
-SMT_NUMBERS = {     # do the parts for the factory have a part number? The same cases as in SMT_WHERE
-    ("parts-identified", ""): "and every part for the factory has a part number", ("cpl-ready", ""): "but some parts still lack a part number",
-    ("parts-identified", "placement"): "and {each_of_these} a part number. The other {missing} {may}",
-    ("cpl-ready", "placement"): "but {some_of_these} a part number. The other {missing} {may}",
-    ("parts-identified", "both"): "and every part with a known position has a part number. The {missing} that it doesn't find {may}",
-    ("cpl-ready", "both"): "but some parts still lack a part number. The {missing} that it doesn't find {may}"}
+    # the placement file doesn't name all SMD parts, but the board file has the positions of the others
+    "together": "the board file{b} and the designer's placement file{p} together show where the SMD parts go"}
+SMT_NUMBERS = {     # do the parts for the factory have a part number? -> how many of them don't: none, some, all, the only one
+    "none": "and every part for the factory has a part number", "some": "but {without} of the {n} parts for the factory still {lack} a part number",
+    "all": "but none of the {n} parts for the factory has a part number", "only": "but the only part for the factory has no part number"}
+# The program compares the placement files with the board file. It can't tell why a part is missing in one of them: a design file can hold
+# several circuit boards (p191), the maker can leave parts out on purpose, or a file is older. So no sentence gives a reason or blames anybody.
+SMT_ABSENT = {
+    "some": ". The placement file{p} {dont} name {absent} of the {of} SMD parts in the board file{pb}, so look at {them} before you order",
+    "all": ". The placement file{p} {dont} name any of the SMD parts in the board file{pb}"}
+# What keeps a grade from being higher ('lacking' in grades.tsv), and where the placement files and the board file differ
+# ('contradictions'). The keys are the program's own words (data/components/grades.py). An unknown one stops the build.
+SMT_LACKING = {
+    "no number": "no part number", "no reference": "no reference in the board file", "same reference twice": "another part has the same reference",
+    "not marked as SMD": "not marked as SMD in the board file, so KiCad can leave it out of a placement file",
+    "not in the placement file": "not in the placement file", "another value": "another document gives another value", "another package": "another document gives another package",
+    "another side": "a placement file has it on the other side", "another mark": "only some of the documents say that it isn't fitted or ordered"}
+SMT_DIFFERS = {
+    "not in the placement file": "not in the placement file", "not on the board": "in {file}, but not in the board file",
+    "another value": "{own} in the board file, {theirs} in {file}", "another package": "{own} in the board file, {theirs} in {file}",
+    "another side": "on the {own} in the board file, on the {theirs} in {file}", "another mark": "marked as '{own}' in the board file, but {file} names it", "another mark, file": "marked as '{theirs}' in {file}, but not in the board file"}
 SMD_NEEDED, OPEN = ("SMD", "both"), ("",)      # the answers. A blank one is open
 SMT_TEXTS = [   # grade, answers, label, sentence
-    ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, {numbers}"),
-    ("cpl-ready", SMD_NEEDED + OPEN, "Placement-ready", "{where}, {numbers}"),
-    ("needs-cleanup", SMD_NEEDED + OPEN, "Needs footprint cleanup", "something in a board file has to be fixed before a placement (CPL) file can list every SMD part"),
-    ("parts-identified", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}"),
-    ("cpl-ready", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}"),
-    ("needs-cleanup", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: something in a board file has to be fixed before a placement (CPL) file can list them all"),
+    ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, {numbers}{absent}"),
+    ("cpl-ready", SMD_NEEDED + OPEN, "Placement-ready", "{where}, {numbers}{absent}"),
+    ("needs-cleanup", SMD_NEEDED + OPEN, "Needs footprint cleanup", "something in a board file has to be fixed before a placement (CPL) file can list every SMD part{absent}"),
+    ("parts-identified", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}{absent}"),
+    ("cpl-ready", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}{absent}"),
+    ("needs-cleanup", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: something in a board file has to be fixed before a placement (CPL) file can list them all{absent}"),
     ("no-smd", ("THT",), "No SMD parts", "the {files} {have} none for a factory"),
     ("no-smd", SMD_NEEDED, "No parts for a factory", "the module needs some SMD soldering, but the {files} {have} no SMD part for a factory"),
     ("no-smd", OPEN, "No parts for a factory", "the {files} {have} no SMD part for a factory, but the mounting isn't settled")]
@@ -1564,21 +1574,52 @@ def smt_no_board(r, L, used):
         or any(x["repo"] == r["repo"] and x["path"].endswith((".kicad_pcb", ".brd")) for x in left_out())): return "not usable", ""
     return ("archive", ", ".join(shut)) if shut else ("nothing", "")
 
+def smt_entries(text):
+    """[(references, the program's words, details)] of a list in grades.tsv, such as 'R1 (2x), R2: no number · not in the placement file; R3: …'"""
+    known = "|".join(map(re.escape, {**SMT_LACKING, **SMT_DIFFERS})); at = list(re.finditer(rf"(?:^|; )((?:(?!; ).)+?): (?={known})", text))
+    return [(m[1].split(", "), text[m.end():n].split(" · ")) for m, n in zip(at, [m.start() for m in at[1:]] + [len(text)])]
+
+def smt_count(refs): return sum(int(m[1]) if (m := re.search(r" \((\d+)x\)$", x)) else 1 for x in refs)
+
+def smt_absent(b):
+    """how many SMD parts of this board its placement files don't name"""
+    return sum(smt_count(refs) for refs, words in smt_entries(b["contradictions"]) if words[0] == "not in the placement file")
+
 def smt_placed(b):
-    """does a placement file say where the SMD parts of this board go? If it names none of them, the program grades the board as if the file weren't there"""
-    return bool(b["placement_files"]) and not (b["board"] and int(b["smd"] or 0) and b["smd"] == b["not_in_placement"])
+    """does a placement file say where at least some of the SMD parts of this board go?"""
+    return bool(b["placement_files"]) and not (b["board"] and int(b["smd"] or 0) and smt_absent(b) >= int(b["smd"]))
 
-def smt_found(b):
-    """(how many SMD parts of this board the program finds in a placement file, how many there are), or None if it finds all or the file doesn't count"""
-    n = int(b["smd"] or 0); missing = int(b["not_in_placement"] or 0)
-    return (n - missing, n) if b["board"] and b["grade"] and smt_placed(b) and missing else None
+def smt_words(G, np):
+    """the numbers for the sentence. G: the boards with SMD parts. np: how many placement files the page lists"""
+    n = sum(int(b["smd"] or 0) + (0 if b["board"] else int(b["unclear"] or 0)) for b in G); without = n - sum(int(b["identified"] or 0) for b in G)
+    P = [b for b in G if b["board"] and b["placement_files"]]; absent, of = sum(map(smt_absent, P)), sum(int(b["smd"]) for b in P)
+    w = dict(n=n, without=without, lack="lacks" if without == 1 else "lack", absent=absent, of=of, them="it" if absent == 1 else "them", pb="s" if len(P) > 1 else "", p="s" if np > 1 else "", dont="don't" if np > 1 else "doesn't")
+    return dict(w, numbers=SMT_NUMBERS["none" if not without else "only" if n == 1 else "all" if without == n else "some"].format(**w),
+                absent=SMT_ABSENT["all" if absent >= of else "some"].format(**w) if absent else ""), absent
 
-def smt_words(G):
-    """the numbers for the sentence, if a placement file names only some of the SMD parts of a board. G: the boards with SMD parts"""
-    P = [b for b in G if smt_placed(b)]; n = sum(int(b["smd"]) for b in P); missing = sum(y - x for x, y in filter(None, map(smt_found, P))); found = n - missing; alone = len(G) - len(P)
-    return dict(found=found, n=n, its="its" if len(P) == 1 else "their", alone="one" if alone == 1 else alone, rest="the other one" if len(P) == 1 else "the others",
-                each_of_these="it has" if found == 1 else f"each of these {found} has", some_of_these="it still lacks" if found == 1 else f"some of these {found} still lack",
-                missing="one" if missing == 1 else missing, may=SMT_MAY + (". Look at it before you order" if missing == 1 else ". Look at them before you order"))
+def smt_unknown(G):
+    """words of the program in grades.tsv that this page has no text for"""
+    return [w for b in G for field, known in (("lacking", SMT_LACKING), ("contradictions", SMT_DIFFERS)) for _, words in smt_entries(b[field]) for w in (words if field == "lacking" else words[:1]) if w not in known]         + [b[f] for b in G for f in ("lacking", "contradictions") if b[f] and not smt_entries(b[f])]
+
+def smt_differs(words):
+    """what a placement file says and what the board file says, in one sentence"""
+    kind = words[0]; w = dict(own="", theirs="", file="a placement file"); short = lambda paths: ", ".join(dict.fromkeys(re.split("[/!]", x)[-1] for x in paths.split(" | ")))
+    if m := re.fullmatch(r"(.*?) on the board · (.*?) in (.*)", " · ".join(words[1:])): w = dict(own=m[1] or "no value", theirs=m[2] or "no value", file=short(m[3]))
+    elif len(words) > 1: w["file"] = short(words[1])
+    if kind == "another side": w.update({k: "back" if w[k][:1].lower() == "b" else "front" for k in ("own", "theirs")})
+    return SMT_DIFFERS["another mark, file" if kind == "another mark" and w["own"] == "none" else kind].format(**w)
+
+def smt_lists(b):
+    """the parts that a factory can't place or order yet, and the differences between the placement files and the board file: all by name"""
+    def names(refs):
+        return e(", ".join(refs)) if len(refs) <= 15 else f'<details style="display:inline"><summary style="display:inline;cursor:pointer">{e(", ".join(refs[:10]))} and {len(refs) - 10} more</summary> {e(", ".join(refs[10:]))}</details>'
+    lack = smt_entries(b["lacking"]); shown = {x for refs, words in lack if "not in the placement file" in words for x in refs}
+    differ = [([x for x in refs if words[0] != "not in the placement file" or x not in shown], words) for refs, words in smt_entries(b["contradictions"])]
+    out = ""
+    for title, L in (("Missing for machine assembly:", [(refs, "; ".join(SMT_LACKING[w] for w in words)) for refs, words in lack]),
+                     ("Differences between the placement files and the board file:", [(refs, smt_differs(words)) for refs, words in differ if refs])):
+        if L: out += f'<p class="small mute" style="margin:4px 0 0">{title}</p><ul class="links small">' + "".join(f"<li>{names(refs)}: <span class=\"mute\">{e(t)}</span></li>" for refs, t in L) + "</ul>"
+    return out
 
 _smt = {}
 def smt(r):
@@ -1599,11 +1640,11 @@ def smt(r):
             basis = "no board" if not any(b["board"] for b in G) else "both" if len(placed) > 1 else "placement" if placed == {True} else "board"
             T = [(lab, says) for k, answers, lab, says in SMT_TEXTS if k == g and r["components"] in answers]
             n = len([b for b in G if b["board"]]); np = len(documents_of(r, "placement file")); word = dict(b="s" if n > 1 else "", p="s" if np > 1 else "", show="show" if np > 1 or basis == "both" else "shows")
-            some = basis if any(map(smt_found, G)) else ""
-            if some: word.update(smt_words(G))
+            words, absent = smt_words(G, np); word.update(words)
+            where = "together" if absent and basis in ("placement", "both") else basis
             files = "board file" + word["b"] if basis != "no board" else "maker's files"
             first = files if basis != "no board" else a["source"].replace(" | ", " and ")
-            _smt[r["id"]] = None if len(T) != 1 else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[basis + ", some" * bool(some)].format(**word), numbers=SMT_NUMBERS.get((g, some), "").format(**word), files=files, have="has" if files == "board file" else "have", optional=optional), basis=basis,
+            _smt[r["id"]] = None if len(T) != 1 or smt_unknown(G) else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[where].format(**word), numbers=words["numbers"], absent=words["absent"], files=files, have="has" if files == "board file" else "have", optional=optional), basis=basis,
                 src=f"from the {first}" + (f" and the designer's placement file{word['p']}" if basis != "board" else ""))
     return _smt[r["id"]]
 
@@ -1630,13 +1671,14 @@ def smt_box(r):
         return ""
     s = smt(r); pn = pn_kind(r); pl = documents_of(r, "placement file"); alone = s["basis"] == "no board"
     out = [f'<p style="margin:0 0 6px"><b>{e(s["label"])}</b>{f" ({e(pn)} part numbers)" if pn else ""}: <span class="mute">{e(s["says"])}.</span></p>']
-    B = [b for b in boards if int(b["smd"] or 0)]; smd = sum(int(b["smd"]) for b in B)
+    B = [b for b in boards if int(b["smd"] or 0)]; smd = sum(int(b["smd"]) for b in B); u = sum(int(b["unclear"] or 0) for b in B if not b["board"])
+    unclear = f'. For {u} more, the documents don\'t say whether {"it is" if u == 1 else "they are"} SMD' if u else ""
     if smd:
         # not 'on 1 board': one file can hold several circuit boards (p191)
-        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} that a factory could place, ' + ("in these files; the program has no board file that it can use" if alone else f'in {len(B)} board file{"s" if len(B) != 1 else ""}') + '.</p>')
-    say = lambda b: (e(SMT_BOARD[b["grade"]]) if b["grade"] else nd(b["reason"])) + (f' <span class="mute small">— to improve: {e(b["improve"])}</span>' if b["improve"] and b["grade"] else "")
-    part = lambda b: (lambda x: f' <span class="mute small">— the program finds {x[0]} of its {x[1]} SMD parts in a placement file</span>' if x and len(boards) > 1 else "")(smt_found(b))
-    li = [f'<li>{e(b["board"]) if b["board"] else "all parts"}: {say(b)}{part(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
+        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} that a factory could place, ' + ("in these files; the program has no board file that it can use" if alone else f'in {len(B)} board file{"s" if len(B) != 1 else ""}') + unclear + '.</p>')
+    say = lambda b: e(SMT_BOARD[b["grade"]]) if b["grade"] else nd(b["reason"])
+    li = [f'<li>{e(b["board"])}: {say(b)}{smt_lists(b)}</li>' for b in boards] if len(boards) > 1 else []
+    if not li: out.append(smt_lists(boards[0]))
     if li:
         out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
     if pl:

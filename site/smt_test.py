@@ -6,12 +6,14 @@
 
 d, 2026-12-27: 'A complete system would preemptively account for all possible permutations to prevent later failure.' So this doesn't look
 at the modules that we have. It takes the grades, the answers and the reasons for a missing grade from the code of the program
-(data/components/), makes boards from them, lets the program work out the grade of the module, and asks build.py for the sentence.
+(data/components/), invents boards, placement files and BOMs that differ in every way that the program knows, lets the program work out
+the lines of grades.tsv and the grade of the module, and asks build.py for the sentence.
 If the program gets a new grade or reason, this test fails, and not the build of the website."""
 import ast, collections, glob, itertools, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PROGRAM = os.path.join(ROOT, "data", "components")
 sys.dont_write_bytecode = True; sys.path[:0] = [HERE, PROGRAM, os.path.join(ROOT, "data")]
-import build, results as program, answers as program_answers, common, by_hand
+import build, grades as program, answers as program_answers, common, by_hand
+from examples import factory_rows
 wrong = collections.Counter()
 def fail(what): wrong[what] += 1
 
@@ -27,10 +29,14 @@ def given(tree, name):
     for n in ast.walk(tree):
         if isinstance(n, ast.Call): yield from (k.value for k in n.keywords if k.arg == name)
         if isinstance(n, ast.Assign) and any(is_field(t, name) for t in n.targets): yield n.value
-FUNCTIONS = {n.name: n for n in ast.walk(CODE["results.py"]) if isinstance(n, ast.FunctionDef)}
-GRADING = [FUNCTIONS[k] for k in ("set_grade", "grade_placement", "grade_from_placement", "grade")]
+FUNCTIONS = {n.name: n for file in ("results.py", "grades.py") for n in ast.walk(CODE[file]) if isinstance(n, ast.FunctionDef)}
+GRADING = [FUNCTIONS[k] for k in ("set_grade", "grade_board", "grade_placement", "grade", "grade_without_board")]
+def leaves(node):
+    """'a' if … else 'b' if … else 'c' -> all three"""
+    if isinstance(node, ast.IfExp): yield from leaves(node.body); yield from leaves(node.orelse)
+    elif not isinstance(node, ast.Call): yield node      # dict(grade=dict(...)) is a whole line and no grade
 
-GRADES = {value(x, "grade") for f in GRADING for x in given(f, "grade")}
+GRADES = {value(x, "grade") for f in GRADING for n in given(f, "grade") for x in leaves(n)}
 STATUSES = {value(x, "status") for t in CODE.values() for x in given(t, "status")}      # readable, missing, unreadable, left out
 for t in CODE.values():
     for n in ast.walk(t):
@@ -44,10 +50,14 @@ OF_A_BOARD, ALONE = set(STATUSES), {program_answers.ON_WEB_PAGE}      # reasons 
 for f in GRADING:
     for x in given(f, "reason"):
         if is_field(x, "status"): continue
-        if value(x, "reason") is None: fail(f"results.py, {f.name}() gives a reason that this test can't read: line {x.lineno}")
+        if value(x, "reason") is None: fail(f"{f.name}() gives a reason that this test can't read: line {x.lineno}")
         else: ALONE.add(value(x, "reason"))
 ANSWERS = ["" if a == "blank" else a for a in by_hand.ANSWERS]
 if GRADES != set(build.SMT_BOARD): fail(f"the program has the grades {sorted(map(str, GRADES))}, build.py knows {sorted(build.SMT_BOARD)}")
+LACKING = {*program.UNCERTAIN, "no number", program.NOT_IN_FILE, program.VALUE, program.PACKAGE, program.SIDE, program.MARK}
+DIFFERS = {program.NOT_IN_FILE, program.NOT_ON_BOARD, program.VALUE, program.PACKAGE, program.SIDE, program.MARK}
+if LACKING != set(build.SMT_LACKING): fail(f"the program names as missing {sorted(LACKING)}, build.py knows {sorted(build.SMT_LACKING)}")
+if DIFFERS != set(build.SMT_DIFFERS) - {"another mark, file"}: fail(f"the program names the differences {sorted(DIFFERS)}, build.py knows {sorted(build.SMT_DIFFERS)}")
 if not {"missing", "unreadable", common.LEFT_OUT} <= STATUSES or len(ALONE) < 3: fail(f"this test no longer finds the reasons in the program: {STATUSES}, {ALONE}")
 
 def report(end):
@@ -58,26 +68,38 @@ for k in sorted(OF_A_BOARD | ALONE - {"not available"}):
 if wrong: report("stopped before the situations, ")      # first build.py has to know everything that the program says
 
 # ---- the situations
-def board(name, grade="", reason="", smd=0, covered=None):
-    """a line of grades.tsv. covered: how many of the SMD parts a placement file names, None if there is no such file"""
-    return dict(board=name, grade=grade, reason=reason, smd=str(smd) if grade else "", not_in_placement=str(smd - (covered or 0)) if grade else "",
-                placement_files="p.csv" if covered is not None else "", improve="", identified="", lcsc="")
+TEXT = {**{k: "" for k in ("board", "grade", "reason", "smd", "unclear", "identified", "lcsc", "placement_files", "contradictions", "lacking")}}
+def line(**found): return {k: str(found.get(k, "")) for k in TEXT}
+def board(name, parts, placed=None, numbers=()):
+    """the line of grades.tsv that the program makes. placed: what the placement file names, None if there is no such file"""
+    found, _ = program.grade_board("test", name, factory_rows(", ".join(parts), "board"), factory_rows(", ".join(placed or []), "placement file"), factory_rows(", ".join(numbers), "BOM", lcsc="C1"), [])
+    b = line(board=name, placement_files="placement file 0" if placed is not None else "", **found)
+    b["absent"] = sum(p.split()[0] not in {x.split()[0] for x in placed} for p in parts if "not fitted" not in p and "?" not in p) if placed else 0     # counted without the program
+    b["without"] = sum(p not in numbers for p in parts if "not fitted" not in p)
+    return b
 def kinds():
-    """every kind of board that the program can describe. A placement file that names SMD parts of the board rules out needs-cleanup (grade())"""
-    for g in sorted(GRADES):
-        smd = 0 if g == "no-smd" else 4
-        yield lambda n, g=g, smd=smd: board(n, g, smd=smd)
-        for c in {0: [0]}.get(smd, [0] if g == "needs-cleanup" else [0, 1, smd - 1, smd]):     # the file names none, one, all but one or all of them
-            yield lambda n, g=g, smd=smd, c=c: board(n, g, smd=smd, covered=c)
-    for s in sorted(OF_A_BOARD): yield lambda n, s=s: board(n, reason=s)
+    """boards that differ in the grade, in the number of parts without a number, and in what the placement file says. (how to make it, is it one of the main kinds?)"""
+    P = ["R1 10k", "R2 10k", "R3 10k", "R4 10k"]; Q = P[:3] + ["Q4 J112 not marked as SMD"]
+    yield lambda n: board(n, []), True
+    for parts, main in ((P, True), (Q, True), (P[:1], False), (["R1 10k", "R1 10k", "R2 10k"], False), (["R? 10k", "R2 10k"], False)):
+        for have in {0, 1, len(parts)}:
+            for names in (None, *sorted({0, 1, len(parts) - 1, len(parts)})):        # there is no file, or it names none (only a jack), one, all but one or all of the parts
+                placed = None if names is None else [x.replace(" not marked as SMD", "") for x in parts[:names]] or ["J9 jack"]
+                yield lambda n, a=parts, b=placed, c=parts[:have]: board(n, a, b, [x.replace(" not marked as SMD", "") for x in c]), main and have != 1 and names in (None, 1, len(parts))
+    for more, says in (("R5 1R", "R5 10R"), ("R5 1k 0603", "R5 1k 0402"), ("R5 1k", "R5 1k back"), ("R5 1k back", "R5 1k"), ("R5 1k not fitted", "R5 1k"), ("R5 1k", "R5 1k not fitted"), ("R5 1k", "R5 1k, C9 1u"), ("Q5 J1 not marked as SMD", "Q5 J2")):
+        for have in (P, P + [more.replace(" not marked as SMD", "").replace(" not fitted", "")]): yield lambda n, m=more, s=says, h=have: board(n, P + [m], P + s.split(", "), h), False
+    for reason in sorted(OF_A_BOARD): yield lambda n, s=reason: line(board=n, reason=s), True
 def boards():
-    K = list(kinds())
+    K = list(kinds()); first = [k for k, main in K if main]
     for n in (1, 2, 3):
-        for c in itertools.combinations_with_replacement(K, n): yield [k("abc"[i] + ".brd") for i, k in enumerate(c)], []
+        # two boards: each kind beside each of the main ones. Three: only the main ones
+        for c in ([(k,) for k, _ in K] if n == 1 else [(k, m) for k, _ in K for m in first] if n == 2 else itertools.combinations_with_replacement(first, 3)):
+            yield [made(k, "abc"[i] + ".kicad_pcb") for i, k in enumerate(c)], []
     # no board that can be read, but a placement file
-    for smd, unclear, identified in itertools.product((0, 4), (0, 2), (0, 3, 9)):
-        r = dict(board="", grade="", reason="", smd=smd, unclear=unclear, graded=smd + unclear, identified=min(identified, smd + unclear), not_in_placement=0, placement_files="p.csv", improve="", lcsc="")
-        yield [{k: str(v) for k, v in program.grade_from_placement(r).items()}], []
+    for smd, unclear, numbered in itertools.product((0, 1, 4), (0, 1, 2), (0, 3, 9)):
+        rows = factory_rows(", ".join(f"R{i} 10k" for i in range(smd + unclear)), "placement file")
+        for i, r in enumerate(rows): r.update(soldered="SMD" if i < smd else "unknown", lcsc="C1" if i < numbered else "")
+        b = line(board="", placement_files="placement file 0", **program.grade_placement("test", rows, [])[0]); b.update(absent=0, without=max(0, smd + unclear - numbered)); yield [b], []
     # nothing to grade: which documents are there instead?
     doc = lambda kind, ext, used, status, why: dict(document="x" + ext, kind=kind, used=used, status=status, why=why, placement_reason="", sheets="", local_repo="o/r")
     D = [doc(k, x, u, s, w) for k, x in [("board", ".brd"), ("gerbers", ".gbr"), ("placement file", ".csv"), ("archive", ".zip"), ("BOM", ".csv"), ("iBOM", ".html"), ("schematic", ".sch"), ("layout drawing", ".diy"), ("unknown", ".pdf"), ("unknown", build.DESIGN[0])]
@@ -85,18 +107,21 @@ def boards():
          if not (u == "yes" and (k == "board" or k == "placement file" and s == "readable"))]       # these would have a grade or a reason of their own
     for n in (0, 1, 2):
         for c in itertools.combinations(D, n):
-            for reason in sorted(ALONE - {"nothing says whether the components are SMD"}): yield [board("", reason=reason)], list(c)
+            for reason in sorted(ALONE - {"nothing says whether the components are SMD"}): yield [line(reason=reason)], list(c)
+_made = {}
+def made(k, name):
+    if (k, name) not in _made: _made[k, name] = k(name)
+    return _made[k, name]
 
 ROW = dict(repo="o/r", layout="", id="test")
 build.left_out = lambda: []
+told = {}      # each different text beside the names of parts
 seen, cases, tried = {}, 0, collections.Counter()
 for B, D in boards():
     g, why = program_answers.module_grade(B)
     has_smd = any(b["grade"] and int(b["smd"] or 0) for b in B); graded = [b for b in B if b["grade"] not in ("", "no-smd")]
-    # boards with a placement file that names some of their SMD parts, but not all
-    partly = [b for b in graded if b["board"] and b["placement_files"] and 0 < int(b["not_in_placement"]) < int(b["smd"])]
-    placed = [b for b in graded if b["board"] and b["placement_files"] and int(b["not_in_placement"]) < int(b["smd"])]
-    missing = sum(int(b["not_in_placement"]) for b in placed); all_ = sum(int(b["smd"]) for b in placed)
+    all_ = sum(int(b["smd"]) + (0 if b["board"] else int(b["unclear"] or 0)) for b in graded); without = sum(b["without"] for b in graded)
+    absent = sum(b["absent"] for b in graded); of = sum(int(b["smd"]) for b in graded if b["board"] and b["placement_files"])
     for answer, n, reason in itertools.product(ANSWERS, ("", "0", "1", "9"), ("", "The maker says so. d's rule: 'yes'")):
         if (D or len(B) > 2) and (n not in ("", "1") or reason): continue       # they only matter for the reason and for the names
         cases += 1; tried[g, answer] += 1
@@ -107,8 +132,8 @@ for B, D in boards():
         name = f"grade {g or 'none, ' + why}, answer {answer or 'blank'}, {n or 'no number of'} SMD parts counted"
         if s is None:
             T = [t for t in build.SMT_TEXTS if t[0] == g and answer in t[1]]
-            fail(f"{'more than one sentence' if len(T) > 1 else 'no sentence'}: " + re.sub(r"[abc]\.brd", "BOARD", name.split(", " + (n or "no number"))[0])); continue
-        text = f'{s["label"]}: {s["says"]}'; seen.setdefault(re.sub(r"\b[abc]\.brd", "BOARD", text), name)
+            fail(f"{'more than one sentence' if len(T) > 1 else 'no sentence'}: " + re.sub(r"[abc]\.kicad_pcb", "BOARD", name.split(", " + (n or "no number"))[0])); continue
+        text = f'{s["label"]}: {s["says"]}'; seen.setdefault(re.sub(r"\b[abc]\.kicad_pcb", "BOARD", text), name)
         # is it true?
         optional = answer == "THT" and (has_smd or n not in ("", "0"))
         for bad, what in [(s["label"] not in build.SMT_ORDER, "a label that the filter doesn't know"),
@@ -120,16 +145,25 @@ for B, D in boards():
                           (optional and reason and "The maker says so" not in text, "leaves out how the SMD parts are avoided"),
                           (g and graded and not any(build.smt_placed(b) for b in graded) and "designer's placement file" in text, "names a placement file that doesn't help"),
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
-                          (g in ("parts-identified", "cpl-ready") and partly and (re.search("every part for the factory|shows? where", text) or f"finds {all_ - missing} of " not in text
-                              or f" {all_} SMD parts" not in text or not re.search(rf"\bThe (other )?{'one' if missing == 1 else missing}( that it doesn't find)? may be on another circuit board.*Look at {'it' if missing == 1 else 'them'} before", text)), "hides that a placement file names only some of the SMD parts"),
-                          (not partly and "the program finds" in text, "says that a placement file lacks parts, but it doesn't"),
-                          (g and g != "no-smd" and bool(re.search("(every part.*|these \\d+|it) has a part number", text)) != (g == "parts-identified"), "the wrong grade")]:
+                          (g and g != "no-smd" and bool(absent) != ("name" in text and "SMD parts in the board file" in text), "hides that a placement file doesn't name all SMD parts, or invents it"),
+                          (g and g != "no-smd" and 0 < absent < of and f"name {absent} of the {of} SMD parts" not in text, "a wrong number of parts that aren't in the placement file"),
+                          (g and g != "no-smd" and absent and re.search("because|circuit board|by hand|on purpose|older|mistake|wrong", text), "gives a reason that nobody knows"),
+                          (g in ("parts-identified", "cpl-ready") and absent and re.search("^[^.]*(?<!together )shows? where", text.replace("SMD soldering. ", "")), "says that the placement file alone shows where the parts go"),
+                          (g == "cpl-ready" and all_ > 1 and (f"{without} of the {all_} parts" if without < all_ else f"none of the {all_} parts") not in text, "a wrong number of parts without a part number"),
+                          (g and g != "no-smd" and bool(re.search("every part.* has a part number", text)) != (g == "parts-identified"), "the wrong grade")]:
             if bad: fail(f"{what}: {name} -> {text}")
         build.smt_cell(r); box = build.smt_box(r)
         if re.search(r"\d boards?\b(?! files?\b)|board's \d", re.sub("<[^>]+>", "", box) + text): fail(f"speaks of a number of boards, but one file can hold several: {name} -> {text}")
-        if partly and len(B) > 1 and box.count("of its 4 SMD parts in a placement file<") != len(partly): fail(f"the list of boards hides that a placement file names only some of the SMD parts: {name}")
+        for b in B if box else []:
+            for refs, words in build.smt_entries(b["lacking"]) + build.smt_entries(b["contradictions"]):
+                if any(build.e(x) not in box for x in refs): fail(f"the box doesn't name {refs}: {words}: {name}")
+        if re.search(r"[{}]|\bNone\b| · |board file, in | in \.", re.sub("<[^>]+>", "", box).replace(" · details", "")): fail(f"a gap in the box: {name} -> {re.sub('<[^>]+>', ' ', box)[:400]}")
+        for x in re.findall(r'<span class="mute">([^<]*)</span></li>', box): told[x] = name
 for g, a in itertools.product(GRADES | {""}, ANSWERS):
     if not tried[g, a]: fail(f"never tried: grade {g or 'none'}, answer {a or 'blank'}")
+for w in [build.SMT_LACKING[k] for k in LACKING]:
+    if not any(w in x for x in told): fail(f"never shown beside a part: {w}")
 if "--show" in sys.argv:
+    for x in sorted(told): print(f"  beside parts: {x}")
     for t, name in sorted(seen.items()): print(f"{t}\n      for example: {name}")
 report(f"{cases} situations, {len(seen)} different sentences, ")
