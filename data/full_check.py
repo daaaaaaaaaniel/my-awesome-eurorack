@@ -147,12 +147,12 @@ def site_part(say):
     other = [f for f in ("data/modules.tsv", "data/bom-links.tsv", "data/components-skips.tsv", TABLE) if open(f, "rb").read() != open(os.path.join(S, f), "rb").read()]
     mine, its = (dict(l.split("\t")[::-1] for l in git("ls-tree", "-r", "HEAD", "data/components/current", cwd=x).splitlines()) for x in (ROOT, S))
     if other or mine != its: wrong.append("it is built from other data than this folder has: " + names(other or ["the results of the program"]))
-    for f in sorted(glob.glob(os.path.join(S, "site/*_test.py"))):      # does the website have a text for everything that the program can say?
+    code, built = run(sys.executable, "site/build.py", cwd=S); say(built)
+    if code: return wrong + ["site/build.py ended with an error"], ""
+    for f in sorted(glob.glob(os.path.join(S, "site/*_test.py"))):      # after the build, because developer_test.py reads the new pages (2026-12-28)
         code, out = run(sys.executable, f, cwd=S); say(out)
         if code: wrong.append(f"{os.path.basename(f)} failed: {out.strip().splitlines()[0][:200]}")
-    code, out = run(sys.executable, "site/build.py", cwd=S); say(out)
-    if code: return wrong + ["site/build.py ended with an error"], ""
-    wrong += [l[:200] for l in out.splitlines() if not l.startswith("wrote ")]
+    wrong += [l[:200] for l in built.splitlines() if not l.startswith("wrote ")]
     ids = {m["id"]: m for m in csv.DictReader(open("data/modules.tsv", encoding="utf-8", newline=""), delimiter="\t")}; pages = {}; dead = []; n = 0
     for f in glob.glob(D + "/**/*.html", recursive=True):
         t = open(f, encoding="utf-8").read(); i = re.search(r"row <code>(p\d+)</code>", t)
