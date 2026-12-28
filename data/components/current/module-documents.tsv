@@ -2439,17 +2439,16 @@ p910	VoltageFoundryMod/ForgeSeries-Hardware	Kicad/Expander-4Outs1In_V1.0/jlcpcb/
 p910	VoltageFoundryMod/ForgeSeries-Hardware	Kicad/Expander-4Outs1In_V1.0/jlcpcb/production_files/BOM-Expander1_V1.0.csv	BOM	yes		no	p910	readable		no	no				no	
 p910	VoltageFoundryMod/ForgeSeries-Hardware	Kicad/Expander-4Outs1In_V1.0/jlcpcb/production_files/CPL-Expander1_V1.0.csv	placement file	yes		no	p910	readable		no	no	Kicad/Expander-4Outs1In_V1.0/Expander1_V1.0.kicad_pcb			no	
 p910	VoltageFoundryMod/ForgeSeries-Hardware	Kicad/Expander-4Outs1In_V1.0/jlcpcb/production_files/GERBER-Expander1_V1.0.zip	gerbers	yes		no	p910	readable		no	no			at least one flat pad	no	
-p355	VoltageFoundryMod/IRONMix	V1/IRONMix_Frontboard_V1.kicad_pcb	board	yes		no	p355	readable		no	no				no	
-p355	VoltageFoundryMod/IRONMix	V1/IRONMix_Mainboard_V1.kicad_pcb	board	yes		no	p355	readable		no	no				no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/gerber/	gerbers	no	front panel	no	p355	readable		no	no			at least one flat pad	no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-4HP_Front_panel.csv	BOM	no	no components	no	p355	readable		no	no				no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Frontboard_V1.csv	BOM	yes		no	p355	readable		no	no				no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/BOM-IRONMix_Mainboard_V1.csv	BOM	yes		no	p355	readable		no	no				no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Frontboard_V1.csv	placement file	yes		no	p355	readable		no	no	V1/IRONMix_Frontboard_V1.kicad_pcb			no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/CPL-IRONMix_Mainboard_V1.csv	placement file	yes		no	p355	readable		no	no	V1/IRONMix_Mainboard_V1.kicad_pcb			no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/GERBER-4HP_Front_panel.zip	gerbers	no	front panel	no	p355	readable		no	no			at least one flat pad	no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/GERBER-IRONMix_Frontboard_V1.zip	gerbers	yes		no	p355	readable		no	no			no flat pads, but holes for components	no	
-p355	VoltageFoundryMod/IRONMix	V1/jlcpcb/production_files/GERBER-IRONMix_Mainboard_V1.zip	gerbers	yes		no	p355	readable		no	no			at least one flat pad	no	
+p355	VoltageFoundryMod/IRONMix	Manual.md	unknown	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_pcb	board	yes		no	p355	readable		no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.pdf	unknown	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/gerber/IRONMix-PCB-V3.0/	gerbers	yes		no	p355	missing	no local copy	no	no			unknown	no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/gerber/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0-NPTH-drl_map.pdf	unknown	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/gerber/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0-PTH-drl_map.pdf	unknown	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	yes		no	p355	readable		no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	unknown	yes		no	p355	missing	no local copy	no	no				no	
+p355	VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/GERBER-IRONMix-PCB-V3.0.zip	archive	yes		no	p355	missing	no local copy	no	no				no	
 p30	WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	yes		no	p30	readable		no	no				no	
 p30	WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	completes	same BOM as psu/eurorack1A/BOM/psu.csv	no	p30	readable		no	no				no	
 p30	WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	completes	same BOM as psu/eurorack1A/BOM/psu.csv	no	p30	readable		no	no				no	
