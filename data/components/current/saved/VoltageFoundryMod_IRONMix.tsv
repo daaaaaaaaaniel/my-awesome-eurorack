@@ -32,6 +32,39 @@ VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_pcb	board	
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_pcb	board	J18, J15, J14	3	Socket_02x05_P2.54mm_H5mm_TH	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom	Samtec						Part Number: CES-110-01-G-D		Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_pcb	board	J5	1	Output_Norm	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes	THT		bottom	Cixi Langlin						Part Number: LL1009-2A, 2.54MM 2*3PIN HEADER,LENGTH=20MM		Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_pcb	board	J12	1	Euro Pwr	4ms_Connector:Pins_2x05_2.54mm_TH_EurorackPower	0	10	yes	THT		bottom									Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm									C12594						Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	POT3, POT2, POT1	3	9mm_Dual_50k_DShaft_DualRow	carlosedp_lib:Potentiometer_Alps_RK09L_Double_Vertical							Top-Up						Part Number: 9M2V5BNB-D-15F-B50K-19WE | Part Number: 9M2V5BNB-D-15F-B50K-19WE | Part Number: 9M2V5BNB-D-15F-B50K-19WE		50k Linear, 9mm pot, Dual, D-Shaft, Dual Row					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R9, R18, R8, R6, R10, R7, R5, R15, R16, R17	10	100k	Resistor_SMD:R_0603_1608Metric									C25803						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C26, C25, C24, C21, C19, C23, C22, C18, C20, C17	10	100n	Capacitor_SMD:C_0603_1608Metric									C14663						Unpolarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R34, R35, R33, R36	4	22	Resistor_SMD:R_0603_1608Metric									C23345						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J12	1	Euro Pwr	4ms_Connector:Pins_2x05_2.54mm_TH_EurorackPower															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	U2, U3	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C6962						Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J6	1	Input1_R	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C3, C1, C2, C4	4	220n	Capacitor_SMD:C_0805_2012Metric									C5378						Polarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C8, C6, C5, C7, C10, C9	6	10p	Capacitor_SMD:C_0603_1608Metric									C1634						Unpolarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J19, J17, J16	3	Socket_02x05_P2.54mm_H5mm_TH	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical							Samtec						Part Number: CES-110-01-G-D		HEADER 2x5 FEMALE PINS 0.100” 180deg Low Profile Height=5.08mm					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R21, R23, R24, R22	4	22k	Resistor_SMD:R_0603_1608Metric									C31850						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	U5, U4	2	NE5532	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C7426						Dual Low-Noise Operational Amplifiers, DIP-8/SOIC-8					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J7	1	Input2_R	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J1	1	LineIn1-L	carlosedp_lib:EighthInch_Stereo_PJ366ST															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C15, C16	2	22u	Capacitor_SMD:CP_Elec_6.3x4.5									C5456759						Polarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R26, R25	2	150k	Resistor_SMD:R_0603_1608Metric									C22807						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R19, R20	2	39K	Resistor_SMD:R_0603_1608Metric									C23153						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R1, R4, R2, R3	4	1M	Resistor_SMD:R_0603_1608Metric									C22935						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J3	1	In_L	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	D9, D10	2	B5819W	Diode_SMD:D_SOD-123									C8598						40V 1A Schottky Barrier Rectifier Diode, DO-41					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J18, J15, J14	3	Socket_02x05_P2.54mm_H5mm_TH	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical							Samtec						Part Number: CES-110-01-G-D		HEADER 2x5 FEMALE PINS 0.100” 180deg Low Profile Height=5.08mm					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C12, C11	2	10u	Capacitor_SMD:C_0603_1608Metric									C96446						Unpolarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R29, R30	2	1k	Resistor_SMD:R_0603_1608Metric									C21190						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	C14, C13	2	22p	Capacitor_SMD:C_0603_1608Metric									C1653						Unpolarized capacitor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J2	1	LineIn2_L	carlosedp_lib:EighthInch_Stereo_PJ366ST															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J4	1	In_R	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	R27, R28, R31, R32	4	10k	Resistor_SMD:R_0603_1608Metric									C25804						Resistor					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J13	1	HeadphoneOut	carlosedp_lib:EighthInch_Stereo_PJ366ST															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J11	1	Out_R	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	FB1, FB2	2	FerriteBead	Inductor_SMD:L_0805_2012Metric															Ferrite bead					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J5	1	Output_Norm	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical							Cixi Langlin						Part Number: LL1009-2A, 2.54MM 2*3PIN HEADER,LENGTH=20MM		HEADER 2x3 MALE PINS 0.100” 180deg					
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/IRONMix-PCB-V3.0.kicad_sch	schematic	J10	1	Out_L	carlosedp_lib:EighthInch_PJ398SM															2-pin audio jack receptable (mono/TS connector) with switching contact					
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	R10,R15,R16,R17,R18,R5,R6,R7,R8,R9	10	100k	R_0603_1608Metric									C25803											
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	C17,C18,C19,C20,C21,C22,C23,C24,C25,C26	10	100n	C_0603_1608Metric									C14663											
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	R27,R28,R31,R32	4	10k	R_0603_1608Metric									C25804											
@@ -72,3 +105,36 @@ VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONM
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	POT1	1	9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical																				
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	POT2	1	9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical																				
 VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/BOM-IRONMix-PCB-V3.0.csv	BOM	POT3	1	9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical																				
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C1, C2, C3, C4	4	220n	C_0805_2012Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C10, C5, C6, C7, C8, C9	6	10p	C_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C11, C12	2	10u	C_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C13, C14	2	22p	C_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C15, C16	2	22u	CP_Elec_6.3x4.5						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	C17, C18, C19, C20, C21, C22, C23, C24, C25, C26	10	100n	C_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	D10, D9	2	B5819W	D_SOD-123						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	FB1, FB2	2	FerriteBead	L_0805_2012Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J1	1	LineIn1-L	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J10	1	Out_L	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J11	1	Out_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J12	1	Euro Pwr	Pins_2x05_2.54mm_TH_EurorackPower						bottom														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J13	1	HeadphoneOut	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J14, J15, J18	3	Socket_02x05_P2.54mm_H5mm_TH	PinHeader_2x05_P2.54mm_Vertical						bottom														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J16, J17, J19	3	Socket_02x05_P2.54mm_H5mm_TH	PinSocket_2x05_P2.54mm_Vertical						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J2	1	LineIn2_L	EighthInch_Stereo_PJ366ST						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J3	1	In_L	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J4	1	In_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J5	1	Output_Norm	PinHeader_2x03_P2.54mm_Vertical						bottom														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J6	1	Input1_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	J7	1	Input2_R	EighthInch_PJ398SM						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	POT1, POT2, POT3	3	9mm_Dual_50k_DShaft_DualRow	Potentiometer_Alps_RK09L_Double_Vertical						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R1, R2, R3, R4	4	1M	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R10, R15, R16, R17, R18, R5, R6, R7, R8, R9	10	100k	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R19, R20	2	39K	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R21, R22, R23, R24	4	22k	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R25, R26	2	150k	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R27, R28, R31, R32	4	10k	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R29, R30	2	1k	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	R33, R34, R35, R36	4	22	R_0603_1608Metric						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	U2, U3	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm						top														
+VoltageFoundryMod/IRONMix	PCB/IRONMix-PCB-V3.0/jlcpcb/production_files/CPL-IRONMix-PCB-V3.0.csv	placement file	U4, U5	2	NE5532	SOIC-8_3.9x4.9mm_P1.27mm						top														
