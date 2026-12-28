@@ -23,7 +23,7 @@ def by_hand(root):
     return entries
 
 
-NO_ANSWER,TEST,OTHER_EVIDENCE,OTHER_ANSWER = COMPARED = ('no answer','only a test','other evidence','another answer')
+NO_ANSWER,TEST,OTHER_EVIDENCE,OTHER_ANSWER = COMPARED = ('no answer from the program','same answer, same evidence','same answer, other evidence','another answer')
 
 
 def same_evidence(program,by_hand):

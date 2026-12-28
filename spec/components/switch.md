@@ -41,7 +41,7 @@
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
 | has the same answer, from the same evidence, as for p1262 | the program's answer | nothing. The entry is only a test now: if a later rule breaks the answer, we notice |
 | has the same answer, from other evidence, as p07 had | the answer by hand, until an agent has looked | an agent checks whether the program's evidence shows the answer. If it does, it is added to `documents`, and the program takes over |
-| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the full check names the module if this is new compared with `main`, and an agent looks at the maker's documents. If the entry is right, it stays, and `reason` says why the program is wrong. If the program is right, the entry is deleted |
+| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the full check names the module if this is new compared with `main`, and an agent looks at the maker's documents. If the entry is right, it stays, and the end of `reason` says why the program is wrong, after d's words if there are any. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
@@ -55,7 +55,7 @@
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
 - **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `compare_table.py` and `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
 - **When does the program take over?** An answer by hand is a temporary stand-in. As soon as the program finds the same answer from the same evidence, it takes over, and the answer by hand becomes a test (d, 2026-12-27).
-  - **The program works this out by itself in every run.** Nobody marks an entry. `compared` in `answers.tsv` says which row of the table above applies ([the exact rule](spec-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand)).
+  - **The program works this out by itself in every run.** Nobody marks an entry. `compared` in `answers.tsv` says which row of the table above applies ([the exact rule](spec-post-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand)).
   - **An entry that is only a test stays in the table.** It is deleted only if the program turns out to be right, if the maker has changed the design and the answer no longer fits, or if the module leaves our table (d, 2026-12-28: 'ok this is a good rule').
 
 ## Which results are kept in the repo

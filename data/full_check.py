@@ -84,9 +84,10 @@ def answers_at(ref):
     return {r["module"]: r for r in csv.DictReader(io.StringIO(git("show", f"{ref}:data/components/current/answers.tsv")), delimiter="\t", quoting=csv.QUOTE_NONE)}
 def to_compare(now, last):
     """the answers by hand that differ from the program's, or rest on other evidence, if that wasn't so in `last`. What was so there has
-    already been looked at (spec-beta.md, 'What if somebody has worked out the answer by hand?')"""
+    already been looked at. Also those that the program had taken over in `last` and has no answer for now (spec-post-beta.md, 'What if somebody has worked out the answer by hand?')"""
     state = lambda r: (r["answer"], r["program_answer"], r["compared"] if "compared" in r else "another answer")      # results from before 2026-12-28 don't have the column
-    return [i for i, r in now.items() if r["compared"] in ("other evidence", "another answer") and (i not in last or state(r) != state(last[i]))]
+    lost = lambda i, r: r["compared"] == "no answer from the program" and i in last and last[i].get("compared") == "same answer, same evidence"      # the program had taken over
+    return [i for i, r in now.items() if lost(i, r) or r["compared"] in ("same answer, other evidence", "another answer") and (i not in last or state(r) != state(last[i]))]
 
 def changes_part(say):
     """4. what has changed in the table. A lost answer or module is a fault; the rest is for people to look at"""
@@ -98,7 +99,7 @@ def changes_part(say):
     def tell(t, L):
         if L: said.append(f"{len(L)} {t}" + (f" ({names(L, 12)})" if len(L) < 13 else "")); say(f"{t}: {' '.join(L)}")
     now = results.answers(); L = to_compare(now, answers_at(args.against))
-    if L: said.append(f"{len(L)} answers by hand to compare with the maker's documents: " + names([f"{i} ({now[i]['answer'] or 'blank'} by hand, {now[i]['program_answer']} by the program{', from other evidence' if now[i]['compared'] == 'other evidence' else ''})" for i in L])); say(said[-1])
+    if L: said.append(f"{len(L)} answers by hand to compare with the maker's documents: " + names([f"{i} ({now[i]['answer'] or 'blank'} by hand, {now[i]['program_answer'] or 'nothing'} by the program{', from other evidence' if now[i]['compared'] == 'same answer, other evidence' else ''})" for i in L])); say(said[-1])
     tell("new modules", [i for i in b if i not in a])
     tell("new answers", [i for i in both if b[i]["components"] and not a[i]["components"]])
     tell("changed answers", [i for i in both if a[i]["components"] and b[i]["components"] not in ("", a[i]["components"])])

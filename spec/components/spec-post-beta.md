@@ -722,18 +722,18 @@ Some right answers come from something that the program can't read, such as a dr
 
 | `compared` | When | Which answer counts |
 |---|---|---|
-| `no answer` | the program has no answer | the one by hand |
-| `only a test` | both answers are the same, and the program's answer rests on the same evidence | the program's. `by` says `program` |
-| `other evidence` | both answers are the same, but the program's answer rests on other evidence. Then the match could be luck | the one by hand |
+| `no answer from the program` | the program has no answer | the one by hand |
+| `same answer, same evidence` | both answers are the same, and the program's answer rests on the same evidence | the program's. `by` says `program` |
+| `same answer, other evidence` | both answers are the same, but the program's answer rests on other evidence. Then the match could be luck | the one by hand |
 | `another answer` | the program has another answer | the one by hand |
 
 **The same evidence** means: each document that the program's answer comes from is also named in the entry. If the entry names an archive, this includes the files in it. The entry may name more documents, for example a photo that the program can't read.
 
 - **`blank` in an entry** means that somebody left the answer empty on purpose. Then it stays empty, also if the program has one.
 - **What somebody has to look at:**
-  - `other evidence` or `another answer`, if this is new compared with `main`. The full check names these modules. If it isn't new, somebody has already looked at it.
+  - `same answer, other evidence` or `another answer`, if this is new compared with `main`. The full check names these modules. If it isn't new, somebody has already looked at it.
   - A document that the entry rests on has changed or isn't there any more. The script that fills the input folder finds this out and writes it into `by-hand.tsv`. `look` in `answers.tsv` and the report name the document until somebody has looked.
-- **If the program has no answer,** there is nothing to look at. The entry exists because of such cases.
+- **If the program has no answer,** there is nothing to look at, because the entry exists for such cases. There is one exception: the program had taken over before. Then a change has broken its answer, and the full check names the module.
 - **Entries never count for anything else.** They change neither the parts table nor the grades or the generated BOMs.
 - **Whoever checks how good the program is,** looks at its own answer and never at the one that counts. This also holds for the tests. Otherwise, an answer by hand would look like a success of the program.
 
@@ -742,13 +742,13 @@ Some right answers come from something that the program can't read, such as a dr
 | program | by_hand | same_evidence | result | Remark |
 |---|---|---|---|---|
 | THT | | | THT, by program | no entry |
-| | THT | | THT, by hand: no answer | as in p1267 |
-| THT | THT | yes | THT, by program: only a test | |
-| THT | THT | | THT, by hand: other evidence | |
+| | THT | | THT, by hand: no answer from the program | as in p1267 |
+| THT | THT | yes | THT, by program: same answer, same evidence | |
+| THT | THT | | THT, by hand: same answer, other evidence | |
 | SMD | THT | yes | THT, by hand: another answer | the program understands the same document in another way |
 | both | THT | | THT, by hand: another answer | as in p774 |
 | both | blank | | blank, by hand: another answer | as in p1202 |
-| | blank | | blank, by hand: no answer | |
+| | blank | | blank, by hand: no answer from the program | |
 
 ### Examples: `same_evidence(program, by_hand)`
 
