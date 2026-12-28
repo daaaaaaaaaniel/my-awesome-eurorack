@@ -18,11 +18,21 @@ Two pages help with the work on all of these functions:
 - **Why:** if two functions work out the same fact, they can disagree. For example, the website could show a BOM from version 2 of a module next to a schematic from version 1.
 - **What it costs:** a mistake reaches every function that reads the fact. But it has to be corrected in one place only.
 
+## A second rule: routine updates run without an agent
+
+**A routine update is every update that neither corrects a bug nor adds a feature,** for example when a maker has changed a board. d, 2026-12-28: 'I want the updated programs to aim for minimal agent reliance.' And on the same day: 'Agents are meant to work as developers and debuggers, but not meant to be a part of the long term operation of the site.'
+
+- **A program never waits for an agent.** If it can't work something out, it leaves the field blank, records the reason, and goes on.
+- **Texts on the website come from fields that a program fills in.** Nobody has to write or correct a sentence for each module.
+- **Agents develop the programs and look for bugs.** If the same work by hand is needed in every update, something is missing in a program.
+
+**What still needs d's yes:** downloads and publishing.
+
 ## The functions
 
 | Function | What it does | Page |
 |---|---|---|
-| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification of the beta](components/spec-beta.md), [its patterns](components/crutch-beta.md), [versions](components/phases.md), [ideas that were tried](components/trials.md). Archived from the alpha: [specification](components/spec-alpha.md), [patterns](components/crutch-alpha.md) |
+| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec-post-beta.md), [its patterns](components/crutch-post-beta.md), [versions](components/phases.md), [ideas that were tried](components/trials.md). Archived from the alpha: [specification](components/spec-alpha.md), [patterns](components/crutch-alpha.md) |
 | **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
 | **backup** | keeps private copies of files that could disappear | [first notes](backup/spec.md) |
@@ -37,14 +47,14 @@ Two pages help with the work on all of these functions:
 A gap is recorded as soon as somebody uncovers it, and it stays recorded until it is resolved (d, 2026-12-24).
 
 - **Gaps between the functions:** on this page, in the sections 'What has no place in this overview yet' and 'Where functions still overlap'.
-- **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'. If a pattern fills a gap for now, in [crutch-beta.md](components/crutch-beta.md).
+- **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'. If a pattern fills a gap for now, in [crutch-post-beta.md](components/crutch-post-beta.md).
 - **Gaps in another function:** in its notes, under 'What isn't solved' and 'What isn't decided'.
 
 **Ideas that were tried out** aren't gaps, but they are recorded too, also those that didn't work. For the component program, they are in [trials.md](components/trials.md).
 
 ## What has no place in this overview yet
 
-- **When an entry made by hand ends.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' A proposal, not decided: the rules take over as soon as they give the same answer from the same evidence. The answer given by hand then becomes a test. [The plan for the switch](components/switch.md#answers-that-were-worked-out-by-hand) shows how this could work for THT/SMD answers.
+- **When the regular rules take over from an entry made by hand.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' For THT/SMD answers, d has decided it (2026-12-27), and [the plan for the switch](components/switch.md#answers-that-were-worked-out-by-hand) has the rule. For photos and other entries, it isn't decided.
 - **The list of commercial DIY modules, and the list of cases.** No function makes them yet. [The notes on `modules`](modules/spec.md#what-is-settled) say what counts when we decide which modules go into the commercial list.
 
 ## Who works out what

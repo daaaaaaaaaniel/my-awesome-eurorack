@@ -42,7 +42,7 @@ def is_unclear(row):
     return row['soldered']=='unknown' and row['component_kind']!='panel hardware' and eligible(row)
 
 
-# crutch-beta.md: General names of parts
+# crutch-post-beta.md: General names of parts
 def same_part(first,second):
     """(reference, value, footprint) of a component on the board and of one in another document"""
     def bare(text):

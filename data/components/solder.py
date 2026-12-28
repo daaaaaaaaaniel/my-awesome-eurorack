@@ -8,7 +8,7 @@ from part_numbers import highest
 from parts_table import CLASS, Matches, refkey, socketed, valkey
 from patterns import placeholder
 
-# spec-beta.md: How does the program work out the answer?
+# spec-post-beta.md: How does the program work out the answer?
 # Only these facts can affect the decision. Six THT others already pass
 # the threshold. A THT chip passes it on its own.
 # (any soldering, any SMD, THT threshold count, at least one non-panel core part)
@@ -44,8 +44,8 @@ def verdict(state):
     return 'both' if tht==6 else 'SMD'
 
 
-# spec-beta.md: What do the maker's marks mean for the builder?
-# crutch-beta.md: Marks that are meant for the factory
+# spec-post-beta.md: What do the maker's marks mean for the builder?
+# crutch-post-beta.md: Marks that are meant for the factory
 FACTORY = {'not fitted','not in BOM'}
 
 
@@ -65,7 +65,7 @@ def builder_needs(kind,solder,marks,factory):
     return not optional or kind=='panel hardware' or (solder=='THT' and optional <= factory)
 
 
-# spec-beta.md: What if the documents are incomplete?
+# spec-post-beta.md: What if the documents are incomplete?
 def possibilities(info,marks,shared,issues,factory=frozenset()):
     kind,solder,package,chip_letter,_ = info
     if kind in IGNORE:
@@ -224,14 +224,14 @@ def conclusions(rows,shared_docs=()):
     return '', 'incomplete · '+(', '.join(sorted(issues)) or 'no relevant components'), answers
 
 
-# spec-beta.md: What if a document is missing or unreadable?
+# spec-post-beta.md: What if a document is missing or unreadable?
 def problems(docs):
     return {d['status']+' '+d['kind'] for d in docs
             if d['status']!='readable' and d['kind'] in ('board','schematic','BOM')}
 
 
-# spec-beta.md: When do gerbers show that everything is THT?
-# crutch-beta.md: Gerbers for every board
+# spec-post-beta.md: When do gerbers show that everything is THT?
+# crutch-post-beta.md: Gerbers for every board
 def gerbers_show_tht(docs,boards):
     """`boards` is the number of documents that the program uses for the answer."""
     layers = [d for d in docs if d['kind']=='gerbers']
@@ -240,7 +240,7 @@ def gerbers_show_tht(docs,boards):
             all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers))
 
 
-# spec-beta.md: When isn't a BOM enough for `THT`?
+# spec-post-beta.md: When isn't a BOM enough for `THT`?
 def names_chip(rows):
     return any(info[0] in ('chip','chip socket','transistor') for row in rows for info,_ in facts(row))
 
@@ -255,8 +255,8 @@ def bom_is_enough(bom,schematic,gerbers):
     return ['BOM','gerbers'] if gerbers else []
 
 
-# spec-beta.md: What if the documents are incomplete?
-# spec-beta.md: What if the SMD components are optional?
+# spec-post-beta.md: What if the documents are incomplete?
+# spec-post-beta.md: What if the SMD components are optional?
 def answer_with_optional(everything,needed):
     """`everything` and `needed`: the answers that are possible with all components, and without the optional ones.
     Returns which of the two counts, or nothing if nobody knows it."""
@@ -269,7 +269,7 @@ def settled_by_gerbers(answer,possible,docs,boards):
     return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)
 
 
-# spec-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
+# spec-post-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
 def filled(info,same,sockets=()):
     """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree.
     `sockets`: rows elsewhere that name a chip socket with this reference.
@@ -356,7 +356,7 @@ def completed(parts):
     return result
 
 
-# crutch-beta.md: BOMs and schematics that only name THT parts
+# crutch-post-beta.md: BOMs and schematics that only name THT parts
 def facts(row):
     """(facts, number of components) in a row"""
     if row['variants']:
@@ -396,8 +396,8 @@ def rest_is_tht(rows):
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
 
 
-# spec-beta.md: Which documents does the program use for the answer?
-# spec-beta.md: What if a document is missing or unreadable?
+# spec-post-beta.md: Which documents does the program use for the answer?
+# spec-post-beta.md: What if a document is missing or unreadable?
 def choose(docs,parts):
     panels = None
     bad = []

@@ -39,10 +39,22 @@ For the component program, d has also decided that somebody looks at every chang
 - **It decides nothing and corrects nothing.** A decision goes to the function that it concerns. For example, a new board is entered in `places.tsv`.
 - **A missing report is a problem too.** If a function didn't run or didn't report anything, `checking` names it. Otherwise, 'no report' would look like 'no problems'.
 
+These proposals are about [updates without an agent](../README.md#a-second-rule-routine-updates-run-without-an-agent) (2026-12-28):
+
+- **If it is unclear whether something is a new module, the question is shown once.** This isn't about every new module, only about the cases that [`modules`](../modules/spec.md#what-isnt-decided) can't settle by its rules. The question is shown again only if something about it has changed. Until somebody has decided, it stays in the list of open questions. It says:
+  - the date when it was first seen
+  - the files
+  - what was decided about them before, if anything
+  - the one thing that is open
+- **Drawings in the same folder are one question,** for example a board and its schematic.
+- **A drawing that appears inside the folder of a known module is looked at first.** The component program already uses it for this module, so the module's result may be wrong now. A drawing in a folder that belongs to no module can wait, because it changes no result.
+- **If nothing is open, a run ends without any message to an agent.**
+
 ## What isn't decided
 
 - How we recognise whether the alpha has worked, and who looks at which results. [The plan of the component program](../components/phases.md#not-decided-yet) has this question.
 - Whether `checking` stops a publication by itself when something is open, or only shows it.
+- Which checks still need an agent in a routine update. This page names two: somebody looks at every changed answer of the component program, and an agent compares samples with the makers' documents. Neither of them fits the aim of [updates without an agent](../README.md#a-second-rule-routine-updates-run-without-an-agent).
 - What d gets to see: a page, a list or something else.
 - Which version of the component program needs `checking` first. The alpha doesn't need it, because it writes its own report.
 - When an answer given by hand is no longer needed. [The overview](../README.md#what-has-no-place-in-this-overview-yet) has this question, because it concerns several functions.

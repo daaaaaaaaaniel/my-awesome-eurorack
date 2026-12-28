@@ -2,7 +2,7 @@
 
 This page helps to decide whether a specification in this folder is good enough to build from, and what to improve if it isn't. It is meant for the author of a spec and for anybody who reviews one. The questions come from d's feedback on the first spec, the one for the component program (d, 2026-12-24). The quotes are d's.
 
-## Nine questions
+## Ten questions
 
 1. **Can d use it?** Take questions that d has asked, or would ask, and look for the answers as somebody who doesn't know the page. If the answers are hard to find, the spec is 'unreadable and unusable', even if everything in it is right. In the end, only d can answer this question.
 2. **Is it as simple as it can be?** If a spec is too complex, 'it needs to be communicated more concisely and using better rules'. A new arrangement doesn't help. Look for rules that follow from another rule, and for rules that need exceptions. Often a simpler question makes a rule unnecessary. Purpose and context are worth their length, repetition isn't.
@@ -13,10 +13,11 @@ This page helps to decide whether a specification in this folder is good enough 
 7. **Are the gaps recorded?** 'Its important to record gaps when they are uncovered and leave them recorded until they get resolved.' A gap can be recorded without a solution.
 8. **Is it right for its version?** A prototype needs the whole shape, and errors in its rules are acceptable. A missing or unclear shape isn't. A version that replaces something needs more.
 9. **Does it say how we recognise whether the program has worked?** Somebody has to look at certain results and know what they should show. Otherwise the program is finished, and nobody knows whether it is good.
+10. **Which step of a routine update still needs an agent or a person, and why?** The aim is 'minimal agent reliance' (d, 2026-12-28, [the second rule for all functions](README.md#a-second-rule-routine-updates-run-without-an-agent)). The spec names each such step with its reason. If the only reason is that the program can't do it yet, that is a gap, and it is recorded.
 
 ## What belongs in the spec, and what in the crutch?
 
-A spec says what counts, and why. A page of patterns, such as [crutch-beta.md](components/crutch-beta.md), says how the program recognises it. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
+A spec says what counts, and why. A page of patterns, such as [crutch-post-beta.md](components/crutch-post-beta.md), says how the program recognises it. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
 
 - **A good first question:** Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
 - **A shortcut:** does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch: it is quick to use and right most of the time, but sometimes wrong. For example, `dnp` is a specific symbol and still belongs in the spec.

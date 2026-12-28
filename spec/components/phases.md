@@ -295,7 +295,7 @@ The program gets everything in one folder, the input folder. A script of ours fi
 | `places.tsv` | `module`, `repo`, `commit`, `folder`, `files`, `same_hardware` |
 | `skips.tsv` | `repo`, `path`, `reason` |
 | `agent-paths.tsv` | `kind`, `text` |
-| `by-hand.tsv` | `module`, `answer`, `rejected`, `reason`, `by`, `changed` |
+| `by-hand.tsv` | `module`, `answer`, `documents`, `reason`, `by`, `changed` |
 
 All of them are text files in UTF-8. Tabs separate the columns, the first line names them, and quotation marks have no special meaning. `repo` is always written as `OWNER/REPO`.
 

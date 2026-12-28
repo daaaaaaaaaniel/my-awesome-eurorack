@@ -20,23 +20,23 @@ PARTS = ('module local_repo document kind used references count quantity compone
          'known_package chip_reference kind_by_letters variants').split()+DETAIL+['from_other_modules','own_facts']
 
 
-# crutch-beta.md: Names of libraries in footprints
+# crutch-post-beta.md: Names of libraries in footprints
 LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
-# crutch-beta.md: Flat pads that don't mean SMD
+# crutch-post-beta.md: Flat pads that don't mean SMD
 THT_ON_FLAT_PADS = re.compile(r'(?<![a-z])(?:no[\W_]*holes?|pad[\W_]*mount)(?![a-z])',re.I)
 LEGS = {'pot','potentiometer','encoder'}
 
 
-# crutch-beta.md: Things that aren't components
+# crutch-post-beta.md: Things that aren't components
 NOT_PLACED = re.compile(r'(?:hole|img|copper fill|pad|fiducial)\s*\d*',re.I)
 BARE_BOARD = re.compile(r'(?:pcb|panel|faceplate)[\W_]*$',re.I)
 
 
-# crutch-beta.md: Panel hardware that looks like something else
+# crutch-post-beta.md: Panel hardware that looks like something else
 FOR_WIRES = re.compile(r'(?:wire|solder)[\W_]*pad|solder[\W_]*wire',re.I)
 
 
-# spec-beta.md: How does the program find a word in a name?
+# spec-post-beta.md: How does the program find a word in a name?
 class Classifier:
     def __init__(self):
         self.rows = list(read_table(LISTS/'component-words.tsv'))
@@ -80,14 +80,14 @@ class Classifier:
             tokens = [t if i in keep else self.restore.get(t,t) for i,t in enumerate(tokens)]
         return [self.rows[i] for i in sorted({rank for rank,_ in entries(self.lengths)})]
 
-    # crutch-beta.md: Names of libraries in footprints
+    # crutch-post-beta.md: Names of libraries in footprints
     def footprint_soldering(self,footprint,words):
         """What the footprint says outright, or else the name of its library."""
         plain = next((w['soldered'] for w in words if w['word'] in self.outright),'')
         said = {LIBRARY[t] for t in word_tokens(library_name(footprint)) if t in LIBRARY}
         return plain or (said.pop() if len(said)==1 else '')
 
-    # crutch-beta.md: Words in descriptions
+    # crutch-post-beta.md: Words in descriptions
     def described_kind(self,words,letter_kind):
         """The kind that the words of a description name, if it counts beside the letters of the reference"""
         first = next((w for w in words if w['kind']),None)
@@ -105,7 +105,7 @@ class Classifier:
         said = {w['soldered'] for w in words if w['soldered']}
         return said.pop() if len(said)==1 else ''
 
-    # crutch-beta.md: Flat pads that don't mean SMD
+    # crutch-post-beta.md: Flat pads that don't mean SMD
     def panel_with_holes(self,row):
         """Panel hardware whose flat pads don't mean SMD"""
         name,text = row.get('footprint',''),row.get('description','')
@@ -118,14 +118,14 @@ class Classifier:
         plain = {w['soldered'] for w in self.matches(name)+self.matches(text) if w['word'] in self.outright}
         return 'SMD' not in plain and any(w['word'] in ('through hole','thru hole') for w in self.matches(text))
 
-    # crutch-beta.md: Titles in a BOM
+    # crutch-post-beta.md: Titles in a BOM
     def from_title(self,title):
         words = self.matches(title)
         kind = next((w['kind'] for w in words if w['kind']),'')
         said = {w['soldered'] for w in words if w['soldered']}
         return kind if kind=='other' else '', said.pop() if len(said)==1 else ''
 
-    # crutch-beta.md: Things that aren't components
+    # crutch-post-beta.md: Things that aren't components
     def not_a_component(self,row,ref,kind='',solder=''):
         """`kind` and `solder` are what the names and pads say."""
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
@@ -153,12 +153,12 @@ class Classifier:
         text = row.get('value','').strip() or row.get('description','').strip()
         return bool(not ref.strip() and BARE_BOARD.search(text) and len(text.split())<=8)
 
-    # crutch-beta.md: Things that aren't components (A bare board can have SMD parts that are already soldered)
+    # crutch-post-beta.md: Things that aren't components (A bare board can have SMD parts that are already soldered)
     def soldered_by_factory(self,row):
         beside = [row.get('maker_notes','')]+([row.get('description','')] if row.get('value','').strip() else [])
         return any({'smd','smt'} & set(word_tokens(text)) for text in beside)
 
-    # spec-beta.md: Is it SMD or THT? (The maker's notes)
+    # spec-post-beta.md: Is it SMD or THT? (The maker's notes)
     def with_notes(self,row):
         """The row, with what the notes say if nothing else shows how the component is soldered. They never show its kind."""
         if row['soldered']!='unknown' or not row['maker_notes'] or row['variants'] or row['component_kind']=='not a component':
@@ -173,7 +173,7 @@ class Classifier:
         # What another document of the module says still counts more.
         return dict(row,component_kind=kind,soldered=solder,own_facts=row['own_facts'] or json.dumps([row[k] for k in CLASS]))
 
-    # crutch-beta.md: Panel hardware that looks like something else
+    # crutch-post-beta.md: Panel hardware that looks like something else
     def disguised_panel(self,row,ref,fp,letter_kind):
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
         if flat=='' and drilled=='' and pot_letter(row.get('value','')):
@@ -193,7 +193,7 @@ class Classifier:
                     (ref_letters(ref) in ('RV','VR','POT','SW') or
                      {'jack','pot','switch','led'} & set(word_tokens(row.get('value','')))))
 
-    # spec-beta.md: What kind of component is it? / Is it SMD or THT?
+    # spec-post-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref,named_tht=False):
         """`named_tht`: the name of the file or of a folder says THT."""
         footprint = row.get('footprint','')
@@ -221,7 +221,7 @@ class Classifier:
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
         if pads_shown:
             solder = 'SMD' if int(flat) else 'THT'
-        # crutch-beta.md: Flat pads that don't mean SMD
+        # crutch-post-beta.md: Flat pads that don't mean SMD
         if kind=='panel hardware' and self.panel_with_holes(row):
             solder = 'THT'
         elif kind!='panel hardware' and not (pads_shown and solder=='THT') and len(
@@ -252,12 +252,12 @@ class Classifier:
                 'yes' if letter_kind=='chip' else 'no','yes' if by_letters else 'no')
 
 
-# crutch-beta.md: Files and folders whose name says THT
+# crutch-post-beta.md: Files and folders whose name says THT
 def name_says_tht(path):
     return bool(re.search(r' (?:tht|through hole) ',' '+' '.join(word_tokens(path))+' '))
 
 
-# crutch-beta.md: Sockets of chips
+# crutch-post-beta.md: Sockets of chips
 def socketed(info):
     """The facts about a component whose reference also belongs to a chip socket"""
     return (info[0],'THT',*info[2:]) if tuple(info[:2])==('chip','unknown') else tuple(info)
@@ -272,7 +272,7 @@ def ref_letters(ref):
     return match[0] if match else ''
 
 
-# spec-beta.md: When do two documents name the same component?
+# spec-post-beta.md: When do two documents name the same component?
 def refkey(s):
     return s.strip().casefold()
 
@@ -318,12 +318,12 @@ def placement_matches(board,placement):
     return n
 
 
-# crutch-beta.md: The same board in two files
+# crutch-post-beta.md: The same board in two files
 DRAWN_TWICE = ('same board as ','front panel drawn a second time')
 OLDER = ', which has a higher version'
 
 
-# spec-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
+# spec-post-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
 def leave_out_schematics(docs,another_board):
     """`another_board`: the program can read a board of the module that has components, and uses it."""
     def drawings(kind):
@@ -375,7 +375,7 @@ def one_of_each(boards):
     return kept
 
 
-# spec-beta.md: Which documents does the program use for a module?
+# spec-post-beta.md: Which documents does the program use for a module?
 def select_documents(docs):
     def active():
         return [d for d in docs if not d['why']]
@@ -424,14 +424,14 @@ def select_documents(docs):
             d['why']='identical copy'
     boards = [d for d in active() if d['kind']=='board' and d['status']=='readable']
     kept = one_of_each(boards)
-    # crutch-beta.md: The same board in two files (Drawings of the front panel)
+    # crutch-post-beta.md: The same board in two files (Drawings of the front panel)
     for d,sig in kept[::-1]:
         others = {ref for b,_ in kept if b is not d for ref,_,_ in b['points']}
         if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
             d['why']=DRAWN_TWICE[1]
             kept.remove((d,sig))
     leave_out_schematics(docs,bool(kept))
-    # spec-beta.md: Which documents does the program use for a module? (Layout drawings beside a board, or beside each other)
+    # spec-post-beta.md: Which documents does the program use for a module? (Layout drawings beside a board, or beside each other)
     drawings = [d for d in active() if d['kind']=='layout drawing']
     if kept or any(d['kind']=='iBOM' and d['status']=='readable' for d in active()):
         for d in drawings:
@@ -442,7 +442,7 @@ def select_documents(docs):
                                     -d['components'],d['document']))
         for d in drawings[1:]:
             d['why']='another layout drawing counts: '+drawings[0]['document']
-    # crutch-beta.md: The same BOM in two files
+    # crutch-post-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
     larger = []
     for d,values in sorted(boms,key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document'])):
@@ -452,7 +452,7 @@ def select_documents(docs):
             d['completes']=True
         else:
             larger.append((d,values))
-    # spec-beta.md: Which board does a placement file belong to?
+    # spec-post-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
         if d.get('completes'):
@@ -466,14 +466,14 @@ def select_documents(docs):
         d['placement_board'],d['placement_reason']=placement_choice(scores,len(d['points']))
 
 
-# spec-beta.md: How many components does a row of a BOM stand for?
-# spec-beta.md: What is in the parts table?
+# spec-post-beta.md: How many components does a row of a BOM stand for?
+# spec-post-beta.md: What is in the parts table?
 CLASS = ['component_kind','soldered','known_package','chip_reference','kind_by_letters']
 
 
 def group_parts(kind,rows,classifier,named_tht=False):
     groups = {}
-    # crutch-beta.md: Sockets of chips. The socket can have a row of its own, with the reference of its chip.
+    # crutch-post-beta.md: Sockets of chips. The socket can have a row of its own, with the reference of its chip.
     sockets = set()
     if kind=='BOM':
         for row in rows:
@@ -551,7 +551,7 @@ def build_module(module,repo,evidence,classifier):
     return dict(docs=[dict({k:d.get(k,'') for k in MD},sheets=' | '.join(d.get('sheets',()))) for d in docs],parts=result)
 
 
-# spec-beta.md: When the program runs again
+# spec-post-beta.md: When the program runs again
 def split_repos(path):
     result = defaultdict(list)
     for r in read_table(path,output=True):
@@ -665,7 +665,7 @@ def run(root,out):
             issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))
     # Write full tables from per-repo checkpoints without keeping all parts in memory.
     tsv(out/'module-documents.tsv',MD,(r for s in snapshots(out,assignments,'parts') for r in s['docs']))
-    # spec-beta.md: What can other modules show? The saved parts of each repo stay without these facts.
+    # spec-post-beta.md: What can other modules show? The saved parts of each repo stay without these facts.
     known = part_numbers.Known(r for s in snapshots(out,assignments,'parts') for r in s['parts'])
     tsv(out/'part-numbers.tsv',part_numbers.TABLE,known.table())
     classifier = Classifier()

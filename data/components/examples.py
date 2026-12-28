@@ -5,7 +5,7 @@ import json
 import re
 
 import part_numbers
-from answers import component_numbers, final_answer, module_grade, tally
+from answers import TEST, component_numbers, final_answer, module_grade, same_evidence, tally
 from common import Words, is_number, is_optional, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
@@ -259,9 +259,9 @@ def number_fits(value,reference,others):
     return '' if known.misfit('number',row('own',value)) else 'yes'
 
 
-def with_answer_by_hand(program,by_hand,rejected):
-    result,look = final_answer(program,by_hand,rejected)
-    return (result or 'blank')+(', look' if look else '')
+def with_answer_by_hand(program,by_hand,same):
+    result,compared = final_answer(program,by_hand,same=='yes')
+    return (result or 'blank')+', by '+('hand' if compared not in ('',TEST) else 'program')+(': '+compared if compared else '')
 
 
 def numbers(components,answer):
@@ -282,7 +282,8 @@ def grade_of_module(boards):
     return module_grade(lines)[0]
 
 
-RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), final_answer=with_answer_by_hand, component_numbers=numbers, module_grade=grade_of_module,
+RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), final_answer=with_answer_by_hand,
+           same_evidence=lambda program,by_hand:'yes' if same_evidence(*([d for d in t.split(', ') if d] for t in (program,by_hand))) else '', component_numbers=numbers, module_grade=grade_of_module,
            number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,

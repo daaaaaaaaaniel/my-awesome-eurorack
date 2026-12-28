@@ -149,7 +149,7 @@ def norm(s):
     return ''.join(c for c in s.replace('#','number').casefold() if c.isalnum())
 
 
-# crutch-beta.md: Words in names
+# crutch-post-beta.md: Words in names
 def outright_words(rows):
     """The words that say SMD or THT outright. They are at the top of the word list."""
     return [r['word'] for r in takewhile(lambda r:r['soldered'] and not r['kind'] and not r['package'],rows)]
@@ -165,7 +165,7 @@ def tidy(text):
     return re.sub('[\u00ad\u200b-\u200d\u2060\ufeff]','',text).replace('\u2010','-').replace('\u2011','-')
 
 
-# crutch-beta.md: Spelling of headings and cells (Links in Markdown)
+# crutch-post-beta.md: Spelling of headings and cells (Links in Markdown)
 LINKED = re.compile(r'!?\[([^\]\n]*)\]\((?:https?:)?[^)\s]*[/#.][^)\s]*(?:\s+"[^"\n]*")?\)',re.I)
 
 
@@ -174,7 +174,7 @@ def folded(text):
     return ''.join(text.split()).casefold()
 
 
-# crutch-beta.md: Headings made of known words
+# crutch-post-beta.md: Headings made of known words
 SHOP_NAMES = {'lcsc':'lcsc','jlc':'lcsc','jlcpcb':'lcsc','mouser':'mouser','digikey':'digikey','tayda':'tayda',
               **dict.fromkeys(('arrow','farnell','newark','reichelt','rs','tme','conrad'),'other_order_number'),
               **dict.fromkeys(('manufacturer','manufacturers','mfr','mfgr','mfg','manuf','manf'),'part_number')}
@@ -192,7 +192,7 @@ def known_words(name):
     return None
 
 
-# crutch-beta.md: Cells that aren't part numbers
+# crutch-post-beta.md: Cells that aren't part numbers
 NUMBER_FIELDS = ('part_number','lcsc','mouser','digikey','tayda','other_order_number')
 
 
@@ -204,7 +204,7 @@ def is_number(cell):
     return bool(re.fullmatch('[A-Z]+(?:-[A-Z]+)+',cell)) and not re.search('(?:^|-)(?:DO-NOT|NON|ON-ON|ON-OFF)(?:-|$)',cell)
 
 
-# crutch-beta.md: Spelling of values and references (Values that say nothing)
+# crutch-post-beta.md: Spelling of values and references (Values that say nothing)
 def says_nothing(value,references):
     value = value.strip().casefold()
     names = [n.rsplit(':',1)[-1] for n in re.split(r'[\s,;]+',references.casefold()) if n]
@@ -217,7 +217,7 @@ def reference_letters():
     return {r['letters'].upper() for r in read_table(LISTS/'reference-letters.tsv')}
 
 
-# crutch-beta.md: Components that the maker calls optional
+# crutch-post-beta.md: Components that the maker calls optional
 def is_optional(text):
     """Does the word stand by itself, between commas or brackets?"""
     return any(part.strip().casefold() in ('optional','opt') for part in re.split(r'[,()\[\]{}|]',text))
@@ -252,13 +252,13 @@ class Words:
         text = s.strip().casefold()
         return self.cells.get(text, '') or ('not fitted' if self.cells.get(loose(text))=='not fitted' else '')
 
-    # crutch-beta.md: Spelling of headings and cells
+    # crutch-post-beta.md: Spelling of headings and cells
     def left_out(self, value):
         """Does a word in the value mean `not fitted`, also beside something else?"""
         text = ' '+loose(value.casefold())+' '
         return any(' '+cell+' ' in text for cell,meaning in self.cells.items() if meaning=='not fitted')
 
-    # crutch-beta.md: Forms of the cells in a column
+    # crutch-post-beta.md: Forms of the cells in a column
     def mounting(self, s):
         """SMD or THT, if the cell says nothing else. An addition in brackets doesn't matter."""
         return self.says.get(norm(re.sub(r'\([^()]*\)|\[[^\[\]]*\]','',s)), '')
@@ -268,7 +268,7 @@ class Words:
         return '' if not s.strip() or self.cell(s) == 'empty' else s
 
 
-# spec-beta.md: Which files does the program look at?
+# spec-post-beta.md: Which files does the program look at?
 @cache
 def archive_separator():
     extensions = [re.escape(r['extension']) for r in read_table(LISTS/'file-types.tsv')
@@ -401,7 +401,7 @@ def split_references(text):
 
 
 class Reading:
-    """spec-beta.md: What does the program save? One reading per document."""
+    """spec-post-beta.md: What does the program save? One reading per document."""
     def __init__(self, words):
         self.words = words
         self.rows = []
@@ -411,7 +411,7 @@ class Reading:
 
     def finish(self, together=False):
         """`together`: components that are equal in everything except their references share one row."""
-        # crutch-beta.md: Things that aren't components. If nothing on the board is connected, the board doesn't show it.
+        # crutch-post-beta.md: Things that aren't components. If nothing on the board is connected, the board doesn't show it.
         if not any(row.get('connected')=='yes' for row in self.rows):
             for row in self.rows:
                 row.pop('connected',None)
@@ -431,7 +431,7 @@ class Reading:
         return reading
 
     def add(self, row, fields=(), marks=()):
-        # spec-beta.md: How does the program read BOMs and placement files?
+        # spec-post-beta.md: How does the program read BOMs and placement files?
         # Reuse the same logic for authors' custom properties.
         w = self.words
         marks = set(marks)
@@ -514,7 +514,7 @@ class Reading:
         return [(k,None if key=='maker_notes' else key,v) for k,key,v in meanings]
 
 
-# spec-beta.md: How does the program read boards, schematics and iBOMs?
+# spec-post-beta.md: How does the program read boards, schematics and iBOMs?
 def pads(flat, drilled):
     surface = set(flat)
     return dict(flat_pads=len(surface), drilled_pads=len(set(drilled) - surface))

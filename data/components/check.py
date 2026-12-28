@@ -1,5 +1,5 @@
 """Step 2, last part. A second, simpler way to find the components of a drawing.
-spec-beta.md: How does the program notice that it missed a component?"""
+spec-post-beta.md: How does the program notice that it missed a component?"""
 import json
 import re
 
