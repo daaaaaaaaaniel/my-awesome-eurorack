@@ -48,6 +48,8 @@ These follow from [the second rule for all functions](../README.md#a-second-rule
 - **Some folders in makers' repos were never looked at,** and no list says so. [Issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) has the folders found so far. One cause is that the search for modules only knows certain file types and ignores all others without a message. Another is that two of our lists of file types have drifted apart. By [the rule for all functions](../README.md#one-rule-for-all-functions), there should be only one such list.
 - **Some modules have their boards in another repo than the one in our list of modules,** and one module has them in two other repos ([issue 16](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/16)). `places.tsv` has only one local repo for each module.
 
+- `data/skip_panels.py` passes over too many lines of `data/skips.tsv`. `NOT_CURRENT` in line 15 looks for `older` without a word boundary, so it also finds it in 'folder'. At least 9 lines that name a panel folder are affected (found on 2026-12-28 with 695e1ca37). The correction changes `data/skip-panels.tsv`, which the component program reads, so it needs a complete run.
+
 ## What isn't decided
 
 - **Whether the program recognises modules by itself,** by the rules for it, and only leaves the unclear cases open. d, 2026-12-27: 'instructions about recognizing modules, which is a job that, as I understand it, only the `modules` program is supposed to do'. The aim of [updates without an agent](../README.md#a-second-rule-routine-updates-run-without-an-agent) speaks for it too. Until 2026-12-28, this page said that people decide what a module is. That was never d's decision.

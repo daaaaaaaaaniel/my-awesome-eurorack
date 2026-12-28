@@ -166,9 +166,6 @@ nobody has checked it	p921	RebelTechnology/RebelTechnology	Expander	panel: is Pa
 nobody has checked it	p930	RebelTechnology/RebelTechnology	VactrolMixer	layout: does VactrolMixer.brd in the same folder (SMD, 67 parts) belong to this module? The question is in data/needs-ruling.tsv
 nobody has checked it	p931	RebelTechnology/RebelTechnology	Wizard	panel: is Panels/FP_MagusEurorack.pdf the panel of this module?
 nobody has checked it	p1077	microresearch/allcolours	TOAD/FINAL_FINAL	layout: does the folder filter/ belong to this module? It has sheets with the same names (bintic, control, power)
-nobody has checked it	p1078	microresearch/allcolours	SR_segments/segments_fixed_adc	panel: `Panel` is blank, but there are panel boards in SR_segments/segments/segments_panel
-nobody has checked it	p1079	microresearch/allcolours	touch_toggle_final/touch_toggle_latest_ADG	panel: `Panel` is blank, but there is a panel in touch_toggle_final/touch_toggle_latest_panel
-nobody has checked it	p1082	microresearch/allcolours	populus/touch_toggle_KICAD	panel: `Panel` is blank, but there is a populus_panel in populus/POPULUS_kicad_old-panelnew
 nobody has checked it	p1085	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021	layout: the board was chosen by its name, and nobody has compared the two
 nobody has checked it	p1095	recursinging/kxmx_bluemchen	.	module: the kxmx_nehcmeulb and the 1U version have no entry yet
 nobody has checked it	p1147	kstammits/Mutable	Beads	layout: what is the difference between the two?

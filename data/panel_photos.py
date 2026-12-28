@@ -217,7 +217,21 @@ def dxf_outline(t):
         ys = [float(E[i + 1]) for i in range(len(E) - 1) if E[i] == "20" and num(E[i + 1])]
         if xs and ys:
             w, h = max(xs) - min(xs), max(ys) - min(ys); out += [(w, h), (w * 25.4, h * 25.4)]
-    return out
+    return out + dxf_parts(L)
+
+def dxf_parts(L):
+    """the size of what each kind of line draws on each layer, in mm. Notes and dimensions around a panel make the whole drawing larger
+    than the panel (Pure VCF, util LFO, 2026-12-28). It comes after the size of the whole drawing, so it only counts if that isn't a panel's"""
+    kind = layer = ""; at = {}
+    for i in range(L.index("ENTITIES") + 1 if "ENTITIES" in L else len(L), len(L) - 1, 2):
+        c, v = L[i], L[i + 1]
+        if c == "0": kind, layer = v, ""
+        elif c == "8": layer = v
+        elif c in ("10", "11", "20", "21") and kind in ("LINE", "LWPOLYLINE"):
+            try: at.setdefault((kind, layer), ([], []))[c[0] == "2"].append(float(v))
+            except ValueError: pass
+    sizes = [(max(x) - min(x), max(y) - min(y)) for x, y in at.values() if x and y]
+    return [(w, h) for w, h in sizes if 127.5 <= h <= 129.5]     # only 3U: a smaller shape is easily as high as a 1U panel (p524)
 
 def svg_outline(t):
     m = re.search(r"<svg\b[^>]*>", t, re.S)
