@@ -1,8 +1,8 @@
 # Plan: evidence for visitors, notes for agents
 
-**Status:** step 1, the plan. Nothing is built yet. A reviewer reads this plan, then d looks at the ten examples and answers the one question below. Only then does the work begin.
+**Status:** step 1, the plan. Nothing is built yet. A reviewer has agreed to the design, and the changes that the review asked for are in this version. Next, d looks at [the ten examples](evidence-and-notes-examples.md) and answers one question. Only then does the work begin.
 **Checked against:** table `d6ad83af1` (branch `claude/check-small-fixes`), website `8effab6ef` (branch `claude/check-small-fixes-website`), on 2026-12-28.
-This page goes when the work is done. What stays true moves to `CLAUDE.md` and to the top of the scripts.
+This page and the examples go when the work is done. What stays true moves to `CLAUDE.md` and to the top of the scripts.
 
 ## In short
 
@@ -10,23 +10,20 @@ This page goes when the work is done. What stays true moves to `CLAUDE.md` and t
 - **Three columns are new in `data/modules.tsv`:** `schematic_basis` and `layout_basis` for visitors, and `for_agents` for us.
 - **`data/components-by-hand.tsv` gets a column `for_agents` too.** Its column `reason` is for visitors from then on.
 - **One rule for both tables:** `for_agents` is for us, and every other text is for visitors. The website never shows `for_agents`.
-- **The main table gets no new column.** But the text in its column `notes` would change for about 69 modules, and that needs d's yes.
+- **The main table gets no new column.** But the text in its column `notes` would change for about 70 modules, and that needs d's yes.
 - **A check** refuses a text for visitors that contains internal wording. It runs whenever the table is built.
 
 `for_agents` isn't secret. The repo is public, so anybody can open the file and read it. It only isn't shown as information about the module.
 
 ## The question for d
 
-**May the texts in the column `notes` of the main table change in two ways?**
+It stands word for word in [the examples](evidence-and-notes-examples.md#the-question): may `notes` also hold warnings and tips for builders, and may our internal remarks go out of it? It changes a rule. `CLAUDE.md` says today: '`notes` carries cross-references only'. The recommendation is yes.
 
-1. **Remarks for builders go in.** Example MotorPot (p566): the cell is empty today. It would say: 'The footprint of the 2N3904 is wrong. Put the transistor in with pins 2 and 3 swapped (build guide).' This concerns about 40 modules.
-2. **Internal wording comes out.** Example Castor & Pollux (p11): '(d, 2026-09-26)' at the end of the note goes. This concerns 29 modules.
+**If d says no,** this happens:
 
-**Recommendation: yes.** Somebody who works with the main table and not with the website needs a warning about a wrong footprint just as much. No other cell of the main table changes.
-
-If the answer is no, the remarks go into a further column, `for_builders`, which only `data/modules.tsv` and the website have. The internal wording then stays in the main table.
-
-**Why the main table needs no evidence columns.** d asked on 2026-12-27: 'perhaps it should change? otherwise where would the extra columns go?' There are two tables. The main table, `eurorack-open-source.csv`, has no evidence for any value, also not for the type or the licence. All evidence is in `data/modules.tsv`, from which the main table is made. That is where the columns for schematic and layout are missing, so that is where they go. The website shows them from there.
+- **The remarks for builders go into a further column, `for_builders`,** in `data/modules.tsv` only. The website shows it in the box 'Notes', below the text of `notes`.
+- **The internal wording stays in `notes` for 29 modules,** and so it stays on the website. The aim that visitors only see texts for visitors isn't reached in this one place.
+- **The check leaves out `notes`,** because it would refuse these 29 texts.
 
 ## What the texts look like today
 
@@ -52,33 +49,33 @@ The website also shows the column `note` of `data/license-map.tsv`, which only e
 
 | Column | For | What it says | Example |
 |---|---|---|---|
-| `schematic_basis` (new) | visitors | why the cell says `x` or is blank, or why this file is linked and not another one. If the link explains itself, it stays empty | p912: 'The schematic of version 1.5 is only in the Eagle file amyboard-v1.5.sch.' |
+| `schematic_basis` (new) | visitors | why the cell says `x` or is blank, why this file is linked and not another one, or which other files belong to the schematic. If the link explains itself, it stays empty | p912: 'The schematic of version 1.5 is only in the Eagle file amyboard-v1.5.sch.' |
 | `layout_basis` (new) | visitors | which files the layout rests on, or why the cell is blank | p185: 'The photo photos/prototype-board.jpg shows the module built on perfboard.' |
 | the other columns ending in `_basis` | visitors | the same as today, without internal wording | p126: see the examples |
-| `notes` | visitors | what a builder has to know and no other column says: other versions, designs it is based on, parts from elsewhere, known faults | p566: 'The footprint of the 2N3904 is wrong. …' |
-| `for_agents` (new) | us | d's decisions with d's words, open questions about the module, how our programs handled it, and why a text reads as it does | p1262: 'module: taken in although it has no eurorack panel. d, 2026-12-20: 'yes'' |
+| `notes` | visitors | what somebody has to know before they buy or build, and no other column says: known faults, parts from elsewhere, other versions, designs it is based on | p566: 'The footprint of the 2N3904 is wrong. …' |
+| `for_agents` (new) | us | d's decisions with d's words, what nobody has checked yet, and how our programs handled the module | p1262: 'module: taken in although it has no eurorack panel. d, 2026-12-20: 'yes'' |
 | `reason` in `components-by-hand.tsv` | visitors | what the maker's documents show | p359: 'The board has only two pots and three jacks. …' |
 | `for_agents` in `components-by-hand.tsv` (new) | us | who decided it and in which words, what our program says and why it is wrong, and when the entry can go | p359: 'd decided that it stays THT (2026-12-19)' |
 
 **How `for_agents` is written in `modules.tsv`.** Each entry begins with the name of the column that it is about, or with `module`. Several entries are separated by ` | `. `generate.py` refuses an entry without such a beginning.
 
-**Answers by hand.** The reason for visitors stands in `reason`, and everything for us stands in `for_agents` of the same line. If an entry is deleted later, because the program finds the answer itself, its notes go with it. This plan doesn't touch `rejected`.
+**Questions for d don't go into `for_agents`.** They go into `data/needs-ruling.tsv`, and `CLAUDE.md` says that a question anywhere else doesn't count as recorded. Three questions from `followup` aren't there today, and step 2 adds them: p12 (is it a module or a platform for developers?), p142 (does a replacement for a voice chip of the Juno-106 belong in the table?) and p610 (is it in eurorack format?).
 
-**Why our program is wrong goes into `for_agents`,** never into `reason`. The job about answers by hand deletes the column `rejected`, and keeps its content as a sentence in `reason`, for example 'The program says `both`, because …' (p774). That is right for now, because `for_agents` doesn't exist yet. The two jobs don't wait for each other:
+**Answers by hand.** The reason for visitors stands in `reason`, and everything for us stands in `for_agents` of the same line. If an entry is deleted later, its notes go with it.
 
-- **If that job is merged first,** step 2 of this plan moves those sentences into `for_agents`, unchanged.
-- **If this job is merged first,** that job writes them into `for_agents` at once. If it still writes one into `reason`, the check refuses it.
-
-Often the same fact matters to both readers. In p774, visitors read that Q1 can be left out, and we read that the program can't tell this.
+**Why our program is wrong goes into `for_agents`,** never into `reason`. The session for answers by hand has deleted the column `rejected` on its branch `claude/answers-by-hand` (`c1cb758fb`), and adds a sentence about our program to `reason`, for example for p774. That is right for now, because `for_agents` doesn't exist yet. Step 2 moves these sentences into `for_agents`, unchanged. If this plan is merged first, the check refuses such a sentence in `reason`, so it can't get in without anybody noticing.
 
 ## Where does a sentence go?
 
 Go through the questions in this order, for each sentence and not for each text.
 
-1. **Is it about us?** That means: what d decided, what somebody still has to look at, how our programs work, or what we changed. Then it goes into `for_agents`.
-2. **Does it say what a value rests on, or why a cell is blank?** Then it goes into the `_basis` column of this value. For THT/SMD answers by hand, it goes into `reason`.
-3. **Does a builder have to know it, and no other column says it?** Then it goes into `notes`.
-4. **Does the page already say it, or is it no longer true?** Then it goes nowhere, and the report lists it.
+1. **Is it about us?** That means: what d decided, what somebody still has to look at, how our programs work, or what we changed. Then it goes into `for_agents`. A question that only d can answer goes into `data/needs-ruling.tsv`.
+2. **Could somebody build or buy the wrong thing without it?** Then it goes into `notes`, also if it is evidence at the same time. `notes` is at the top of the page, and the evidence is in a closed box near the bottom. A short form may stand in the evidence too.
+3. **Does it say what a value rests on, or why a cell is blank?** Then it goes into the `_basis` column of this value. For THT/SMD answers by hand, it goes into `reason`.
+4. **Is it useful for a builder in another way, and no other column says it?** Then it goes into `notes`.
+5. **Does the page already say it, or is it no longer true?** Then it goes nowhere, and the report lists it.
+
+**A warning names its consequence.** 'The picture shows version 1.4' looks unimportant. 'Don't build version 1.5 from the picture' doesn't.
 
 **If a fact matters to both,** it stands in both places, each time in words for that reader.
 
@@ -89,10 +86,11 @@ Cases that are hard to sort:
 | Case | What happens |
 |---|---|
 | **d read it in a document** (p1267) | The document is the evidence, so visitors read what it shows. d's sentence goes into `for_agents` |
-| **Only d knows it,** and no document says so (p126) | Visitors read: 'The repo doesn't say so. The editor of this table knows it.' Otherwise they would look for it in the repo in vain. The date and d's words go into `for_agents` |
+| **Only d knows it,** and no document says so (p126) | Visitors read: 'The repo doesn't name the maker. The editor of this table knows that …' Otherwise they would look for it in the repo in vain. The date and d's words go into `for_agents` |
 | **It comes from the first version of the table,** which was written by hand (p1134) | Visitors read: 'From the first version of this table. The repo doesn't name the maker.' The number of the old row goes into `for_agents` |
 | **A folder has several versions of a board** (p1078) | Visitors read which version the entry describes, and what shows that it is the newest. The names of the files that our program leaves out go into `for_agents` |
-| **Nobody has checked something** (p610: is it in eurorack format?) | It is a task for us, so it goes into `for_agents`. If a builder could lose money because of it, a sentence goes into `notes` too |
+| **Nobody has checked something** (p610, p142: is it a eurorack module?) | It is a task for us, so it goes into `for_agents`. If it matters to somebody who wants to build the module, `notes` says what is known, and what the maker doesn't say |
+| **The files belong to another version** than the text of the maker (p1130) | The files show the original board, and only the README describes the change. Somebody could build the wrong board, so this goes into `notes` |
 
 ## What the website shows
 
@@ -100,21 +98,19 @@ Cases that are hard to sort:
 - **'Evidence' gets two new lines,** Schematic and Layout. All other lines stay.
 - **'Notes', at the top of the page, shows the column `notes`,** now with the remarks for builders. The search finds them too.
 - **`for_readers()` goes.** Its two callers show the text as it is, because it has no words of d any more.
-- **The line 'the program's own answer: …' goes** from the evidence of answers by hand (`answer_text()` in `site/build.py`). A visitor would read 'THT' and then 'both', without the explanation, which is in `for_agents`. The documents that the program has read stay on the page. Its own answer stays in `answers.tsv` and in `enrichment-audit.md`.
+- **For an answer by hand, 'Evidence' shows only the reason and the documents that it rests on.** These are the columns `reason` and `documents` of `components-by-hand.tsv`. Everything from the program goes from this place: its own answer, its documents and its numbers. They belong to another answer. For the Vorg, the page names `Vorg/vorg.html` today, although the answer rests on the build guide. 62 of the 69 answers by hand have such numbers. `answers.tsv` keeps everything, and each page links it. The code is `answer_text()` in `site/build.py`.
 - **The page 'About'** explains the two new lines.
 
 `enrichment-audit.md` isn't a page for visitors. It is our list for checking, and nothing on the website links to it. It gets the new evidence and a column 'For agents' in place of 'Follow-up'. What the program adds there by itself, for example documents that it can't read, stays.
 
 ## How does a session see that a text was already corrected?
 
-**The reason stands in `for_agents`, in the same line of the same file as the text.** Example AMYboard (p912): 'schematic_basis: keep the words about the regulator. Somebody who builds from the picture would use the wrong one.' So whoever opens the line to change the text has the reason in front of them.
+**The text itself shows why the fact matters.** On 2026-12-27, a session cut the regulator out of the note about the AMYboard (p912). The sentence didn't say what the fact was good for, so it was easy to take for a detail. The new text says: 'Don't build version 1.5 from the picture amyboard-1.4-sch.png. It shows version 1.4, which has another regulator for the negative rail.' That is much harder to cut by mistake, and it also works if a script changes only this one column.
 
-- **An entry is only written if somebody could undo the correction by mistake.** The full history is in git.
-- **`CLAUDE.md` tells sessions to read `for_agents` before they change a text.** There is no list of corrections and no extra check.
-- **The cause becomes weaker too.** The note of p912 lost a fact because it was too long for visitors and somebody shortened it. Now there is a second place, so nothing has to be cut.
+- **Nothing has to be cut any more to make room.** What only we need has its own column.
+- **If the text can't show the reason,** a sentence about it goes into `for_agents` in the same line. This is for rare cases.
+- **There is no list of corrections and no extra check.** The history is in git.
 - **The list of values corrected by hand in `STATE.md` stays as it is.** It is about values, and this is about the wording of texts.
-
-This doesn't force anybody to read the entry. If the same mistake happens again, `generate.py` could print the entry when its text changes. I leave that out until it is needed.
 
 ## The check
 
@@ -122,22 +118,25 @@ A new script, `data/public_text.py`, has the rules in one place. It is used by `
 
 | What it refuses | Example |
 |---|---|
-| d, 'user', 'Claude' | 'd ruled IN', 'user: …' |
+| d as a person, 'Claude', and 'user' if it means d | 'd ruled IN', 'user: …', 'per user' |
 | 'we', 'our', 'us' | 'so we keep no copy' |
 | names of our own scripts and tables. It takes them from the folder `data/`, so the list stays complete by itself | 'data/photo-includes.tsv', 'STATE.md' |
 | a full date since 1 September 2026, the month in which this project began | '2026-12-27' |
-| words from our work | 'row', 'ruling', 'detector', 'not counted', 'pooled', 'handwritten' |
+| words from our work, together with the words around them | 'the other rows of this repo', 'handwritten row 11', 'the detector', 'ruling', 'not counted', 'pooled' |
 | our program as somebody who acts | 'The program says', 'The program leaves out', 'A script counted'. 'The program DesignSpark PCB' is allowed |
 | our module numbers | 'p597' |
 
-**Text between quotation marks is left out,** because makers may write all of this. A maker's README says 'designed for a single row', for example.
+**Ordinary words of builders are allowed:** 'user manual', 'two rows of pins', 'envelope detector'. `notes` will get such sentences.
+
+**Text between quotation marks is left out,** because makers may write all of this. A maker's README says 'designed for a single row', for example. An opening mark only counts at the start of a word, and a closing mark only at its end. Otherwise, the apostrophes in 'the maker's drawing was chosen; d ruled it in, and it's fine' would hide the middle.
 
 **Tried out with a draft:**
 
-- **It found hardly any false alarms.** I looked at the refused texts in `type_basis`, `creator_basis`, `notes` and `reason`. All of them have internal wording.
+- **The narrower word list finds the same modules** as the first draft with single words, with one exception in each direction in `creator_basis` (p1125 and p354). Both have internal wording, so step 2 adds the missing case.
+- **No false alarms so far.** I looked at the refused texts in `type_basis`, `creator_basis`, `notes` and `reason`. All of them have internal wording.
 - **It would have stopped three of the four notes of 27 December:** p355, p566 and p912. It doesn't stop p625 ('layout stripboard, not perfboard: …'). That text argues with somebody, but it has no internal word. No list of words can find this. The rule 'Evidence says what a document shows' has to prevent it.
 
-**A second, small check:** if `layout` has a value or `schematic?` says `x`, the evidence may not be empty. `generate.py` already has the same rule for panels and prototypes.
+**A second, small check:** if `layout` has a value or `schematic?` says `x`, the evidence may not be empty. It runs after the component program, because the evidence comes from there. `generate.py` already has the same rule for panels and prototypes.
 
 ## How the existing texts are sorted
 
@@ -146,11 +145,11 @@ I sorted all 155 texts of `followup` once, as a trial. The list is `followup-sor
 | Where | Different texts | Modules |
 |---|---|---|
 | `layout_basis` | 82 | 192 |
-| `for_agents` | 60 | 71 |
+| `for_agents` | 61 | 72 |
 | `schematic_basis` | 38 | 51 |
-| `notes` | 40 | 41 |
+| `notes` | 42 | 43 |
 | another evidence column | 3 | 3 |
-| nowhere, at least in part | 45 | 72 |
+| nowhere, at least in part | 46 | 98 |
 
 Of the last group, 24 texts go completely. They are on 49 modules. The report of step 2 lists each one with the reason.
 
@@ -158,133 +157,48 @@ Of the last group, 24 texts go completely. They are on 49 modules. The report of
 
 - **All of `panel_basis`, `photos_basis` and most of `license_basis`.** The additions always look the same. `panel_photos.py` is changed too, or it would write them again.
 - **Most of `creator_basis`,** because a few sentences are used for many modules. One sentence covers 49 modules, for example.
-- **The layout evidence of modules without a note.** 915 modules have a layout. For 853 of them, a trial with the lists of files found the matching files by their names. Most of the other 62 have their files in an archive or in another repo, and there the existing note often says so.
-- **The evidence for `x` in `schematic?`.** For 462 of 487 modules, the trial found a file that can contain the schematic.
-- **Blank layouts.** 249 modules have none. If the script finds no design file either, it writes that. If it finds one, it writes nothing and names the module.
+- **The evidence for layout and schematic.** It comes from `module-documents.tsv`, a result of the component program. This table already says which boards, gerbers and schematics belong to a module, which ones count, and why others don't, for example 'old version' or 'backup'. A second search by file names could contradict it on the same page.
 
-Where several modules share a folder (179 modules), the script takes the files of each module from `module-files.tsv`. If that isn't clear, it names the module and doesn't guess.
+| Value | Modules | What the script does |
+|---|---|---|
+| `layout` has a value | 915 | The table lists a board or gerbers for 878 of them. Most of the other 37 are drawings and photos of builds without a circuit board. For those, `layouts.py` finds candidates by their names, and somebody looks at them |
+| `schematic?` says `x` | 487 | The table lists a schematic for 467 of them. 12 of the other 20 are modules by Erica Synths (p14 to p25), whose files are in archives. Their notes of today say so |
+| `layout` is blank | 249 | It only writes that there is no board file if that is certain: the component program lists no board, no gerbers, no archive and no document of an unknown kind, and the folder has no type of file that the script doesn't know. In a trial, this was the case for 161 modules. The others are named, and somebody looks at them |
 
-**What has to be written by hand:** 131 texts of `followup`, the 20 of `notes`, the 15 reasons, and what remains of `creator_basis` and `type_basis`. That is about 250 texts.
+**If the value and the table don't fit together,** the script names the module and writes nothing. For example, 49 modules have 'gerbers' in `layout`, but the component program lists none for them. p324 shows why blank cells need care: its board files end in `.pcb`, and the component program doesn't list them at all.
 
-**New modules:** `cards.py` already looks for the files when it works out the layout. It will also write their names into `layout_basis` and `schematic_basis`. `commit_chunk.py` accepts `for_agents`.
+**What has to be written by hand:** 131 texts of `followup`, the 20 of `notes`, the 15 reasons, and what remains of `creator_basis` and `type_basis`. That is about 250 texts. The modules that the script names come on top.
+
+**New modules:** the component program runs after the module is in the table. So the same script fills in the evidence after that run, and `generate.py` asks for it. `cards.py` creates the new columns, and `commit_chunk.py` accepts texts for them.
 
 ## Ten modules before and after
 
-'Today' is what the website shows in full. A column that isn't named stays as it is.
+They have [a page of their own](evidence-and-notes-examples.md), so that the texts stand in only one place. 'Only for us' there means `for_agents`. In the file, each entry begins with the name of its column, for example 'creator: from d, 2026-09-28'.
 
-### p126, Dub Delay (Noise Reap)
-
-**Today,** Evidence, Creator: 'user: d 2026-09-28 00:08: the GitHub account odeliy is the maker Noise Reap (the repo itself names no brand)'. Open follow-up: 'schematic PDF only (KiCad export) - no EDA source, BOM or gerbers in the repo'.
-
-| Column | After |
-|---|---|
-| `creator_basis` | The GitHub account odeliy belongs to the maker Noise Reap. The repo doesn't say so. The editor of this table knows it. |
-| `layout_basis` | The repo only has the schematic as a PDF. It has no board file and no gerbers. |
-| `for_agents` | creator: from d, 2026-09-28 |
-
-This maker has 49 modules in the table, and both texts fit 43 of them.
-
-### p185, Eurorack PT2399 Delay (DIYSynthMNL)
-
-**Today,** Open follow-up: 'kicad_pcb is an empty board - schematic only so far. layout from photos/prototype-board.jpg, a build on perfboard'
-
-| Column | After |
-|---|---|
-| `layout_basis` | The photo photos/prototype-board.jpg shows the module built on perfboard. The KiCad board file is empty. |
-
-### p324, EuroPi, through-hole (Allen Synthesis)
-
-**Today,** Open follow-up: 'board files are .pcb (not read by the detector); THT from README'
-
-| Column | After |
-|---|---|
-| `layout_basis` | The two board files end in .pcb. The README says that they open in the program DesignSpark PCB. |
-| `for_agents` | layout: blank, although there are two board files. The table has no word for DesignSpark yet |
-
-'THT from README' goes, because the reason for THT already says it.
-
-### p355, IRONMix (Voltage Foundry Modular)
-
-**Today,** Open follow-up: 'Readme.md calls version 3.0 the current project. The maker marks version 1.0 with BUGGY-DO-NOT-USE.txt'
-
-| Column | After |
-|---|---|
-| `notes` | This is version 3.0, which Readme.md calls the current one. Don't build version 1.0: the maker marks it with BUGGY-DO-NOT-USE.txt. |
-| `for_agents` | module: was version 1.0 until 2026-12-27. The reminder to look again is in spec/crawler/spec.md |
-
-The warning that version 3.0 hasn't been built yet stays beside the prototype mark.
-
-### p566, Eurorack MotorPot (Deftaudio)
-
-**Today,** Open follow-up: 'from the build guide: the module is 12HP, and the 2N3904 has to go in with pins 2 and 3 swapped, because its footprint is wrong'
-
-| Column | After |
-|---|---|
-| `notes` | The footprint of the 2N3904 is wrong. Put the transistor in with pins 2 and 3 swapped (build guide). The module is 12HP wide. |
-| `for_agents` | notes: from Eurorack_MotorPot_Assembly_Intructions.pdf. It has 68 MB, so there is no copy in our files |
-
-### p610, midi2cv (Elkayem)
-
-**Today,** Open follow-up: 'installed in a home-built synth - check it is eurorack format. layout from images/IMG_0776.JPG, a build on perfboard'
-
-| Column | After |
-|---|---|
-| `layout_basis` | The photo images/IMG_0776.JPG shows the module built on perfboard. |
-| `for_agents` | module: the photos show it in a home-built synth. Nobody has checked whether it is in eurorack format |
-
-### p774, Vorg (Korg + Vult)
-
-**Before,** Evidence, Components, as it will be after the job about answers by hand: 'The only SMD component is the transistor pair Q1 (BCM857DS). If you leave it out, you must fit two matched BC556 transistors (Q2 and Q3) instead. They are THT. The build guide says: 'you can use a pair of matched BC556 (Q2 and Q3)'. The program says `both`, because it counts Q1 as an SMD part and can't tell that it can be left out. d's rule of 2026-12-24: 'in cases where …'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to …'. The sentence about the program isn't on the website yet. Its place in the text is my assumption.
-
-| Column in `components-by-hand.tsv` | After |
-|---|---|
-| `reason` | The only SMD component is the transistor pair Q1 (BCM857DS). You can leave it out and fit two matched BC556 transistors (Q2 and Q3) instead. They are THT. The build guide says: 'you can use a pair of matched BC556 (Q2 and Q3)' |
-| `for_agents` | The program says `both`, because it counts Q1 as an SMD part and can't tell that it can be left out. d's rule of 2026-12-24: 'in cases where there is an option to skip all SMD soldering, then THT is the correct answer'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to 'I'd keep THT and correct the sentence' |
-
-### p912, AMYboard (shorepine)
-
-**Today,** Open follow-up: 'the schematic of version 1.5 is only in the Eagle file amyboard-v1.5.sch. The picture amyboard-1.4-sch.png shows version 1.4, which has another regulator for the negative rail'
-
-| Column | After |
-|---|---|
-| `schematic_basis` | The schematic of version 1.5 is only in the Eagle file amyboard-v1.5.sch. The picture amyboard-1.4-sch.png shows version 1.4, which has another regulator for the negative rail. |
-| `layout_basis` | The board is the Eagle file amyboard-v1.5.brd. |
-| `for_agents` | schematic_basis: keep the words about the regulator. Somebody who builds from the picture would use the wrong one. They were cut out by mistake on 2026-12-27 and put back \| layout: until 2026-12-27, schematic and layout belonged to the Tulip Creative Computer, another device in the same repo |
-
-### p1262, Euro Mate (Lenimal)
-
-**Today,** Open follow-up: 'bench tool, no eurorack panel; d ruled IN 2026-12-20 ('yes'). Gerbers: pcb_finals/run_2/helper_euro-mate_v1.zip. BOM: helpers/euro-mate/ibom.html'
-
-| Column | After |
-|---|---|
-| `layout_basis` | The board is a KiCad file in helpers/euro-mate/kiCad. The gerbers are in pcb_finals/run_2/helper_euro-mate_v1.zip. |
-| `notes` | A tool for the workbench, without a eurorack panel. |
-| `for_agents` | module: taken in although it has no eurorack panel. d, 2026-12-20: 'yes' |
-
-The BOM goes, because the page already links it.
-
-### p1267, PT2399 Simple Modular Delay (Look Mum No Computer)
-
-**Today,** Evidence, Components: 'THT, looked up by hand: d on the drawing: 'this is a stripboard diagram. it shows that the components are all THT.''. Open follow-up: 'own row by d's ruling 2026-12-25 ('ok add it'); shares its folder with p597 (2399 Triple Splashback), whose BOM and photos don't belong to it. The schematic (file 'single version.sch') has a TL074 and a 100nF capacitor at the 7805 (C41), the stripboard drawing a TL072 and no such capacitor; all other parts are the same. pt2399+simple+module.png is a smaller copy of the schematic'
-
-| Column | After |
-|---|---|
-| `reason` in `components-by-hand.tsv` | The stripboard drawing shows only THT parts: resistors and capacitors with leads, two DIP chips and a regulator with three legs |
-| `for_agents` in `components-by-hand.tsv` | d on the drawing: 'this is a stripboard diagram. it shows that the components are all THT.' |
-| `schematic_basis` | The schematic is 2399+SIMPLE.png. The file pt2399+simple+module.png is a smaller copy of it. |
-| `layout_basis` | PT2399+DIY+DELAY.jpg is a drawing for stripboard. |
-| `notes` | based on the PT2399 datasheet design. The schematic and the stripboard drawing differ: the schematic has a TL074 and a 100nF capacitor at the 7805 (C41), the drawing has a TL072 and no such capacitor. The BOM and the photos in the folder belong to another module, the 2399 Triple Splashback. |
-| `for_agents` | module: a module of its own by d's decision, 2026-12-25: 'ok add it'. It shares its folder with p597 |
-
-**Why the reason may leave d out here:** d's sentence describes the drawing, and the drawing is public. I looked at it, and it shows what d says. So a visitor can check the statement without knowing who d is. The column `by` still says `d`.
+- **p774** shows what the page says after the small fixes. The branch `claude/answers-by-hand` adds a sentence about our program to its `reason`, and step 2 moves it into `for_agents`.
+- **p126:** this maker has 49 modules in the table. The sentence about the maker fits all of them, and the one about the layout fits 43.
+- **p355:** the reminder to look at it again stays in `spec/crawler/spec.md`.
+- **p689 and 25 other modules from the same repo** (`pichenettes/eurorack`) aren't among the ten, but the review asked about them. Their remark 'count taken from the fork's XML copy' goes nowhere, because it is no longer true. The component program now takes the counts of all 26 from the maker's BOMs.
 
 ## What `CLAUDE.md` will say
 
-These lines go into 'Generated, not hand-maintained', which only sessions read that change the table or its sources:
+Nothing changes there until d has seen it. These places change in the same commit as the columns, because otherwise `CLAUDE.md` would tell sessions to write what the check refuses. The line numbers are those of `d6ad83af1`.
 
-> **Who reads which text.** In `data/modules.tsv` and `data/components-by-hand.tsv`, the column `for_agents` is for us: d's decisions and words, open questions about the module, and how our programs handled it. Every other text is for visitors, and the website shows it. The columns ending in `_basis` and `reason` say what a value rests on, or why it is blank. `notes` says what a builder has to know and no other column says. If a fact matters to both, write it twice, each time for that reader. Before you change a text, read `for_agents` in the same line.
+**New, in 'Generated, not hand-maintained',** which only sessions read that change the table or its sources:
 
-In 'Table conventions', the rule that `notes` carries 'cross-references only' changes with it, if d agrees.
+> **Who reads which text.** In `data/modules.tsv` and `data/components-by-hand.tsv`, the column `for_agents` is for us: d's decisions and words, what nobody has checked yet, and how our programs handled the module. Every other text is for visitors, and the website shows it. The columns ending in `_basis` and `reason` say what a value rests on, or why it is blank. `notes` says what somebody has to know before they buy or build. A warning goes into `notes`, also if it is evidence, and it names its consequence. If a fact matters to visitors and to us, write it twice, each time for that reader. A question that only d can answer goes into `data/needs-ruling.tsv`.
+
+**Changed:**
+
+| Line | Today | New |
+|---|---|---|
+| 104 | 'prints it in the audit's Follow-up column' | 'prints it in the audit's column 'For agents'' |
+| 157 | 'record it with a `creator_basis` starting `user:`' | 'say in `creator_basis` that the editor of this table knows it, and put d's words into `for_agents`' |
+| 189 | 'the complication is noted in the row's follow-up with every schematic file named. `generate.py` adds that note automatically (…); split rows sharing a folder get it by hand.' | '`schematic_basis` names every schematic file. `generate.py` lists modules with several schematic files in the audit, so that somebody can check them.' |
+| 203, only if d says yes | '`notes` carries cross-references only: …' | '`notes` says what somebody has to know before they buy or build, and no other column says: warnings with their consequence, parts from elsewhere, other versions, expanders, and designs it is based on if there is more than one.' The sentences after it stay |
+| 256 | 'An answer that d gives goes there too, with d's words.' The branch `claude/answers-by-hand` changes this sentence as well | '… `reason` says what the maker's documents show, in words for visitors. d's words, and why the program is wrong, go into `for_agents`.' |
+
+`spec/components/switch.md`, 'Answers that were worked out by hand', gets the same change for `reason`, and a line for the new column.
 
 ## What 'optional' means
 
@@ -296,21 +210,21 @@ The program's rule and its results don't change.
 
 ## Does it fit the later programs?
 
-- **`details`** will save each value together with its evidence. The `_basis` columns are exactly that, and now every value has one. The program can overwrite its own columns at any time, because no notes by people are in them. They stand in `for_agents`, which no program writes.
+- **`details`** will save each value together with its evidence. The `_basis` columns are exactly that, and now every value has one. The evidence for boards and schematics comes from `components`, as `spec/details/spec.md` says. The program can overwrite its own columns at any time, because no notes by people are in them. They stand in `for_agents`, which no program writes.
 - **`table`** will bring together what others have saved. It takes `notes` and needs nothing from `for_agents`.
 - **If something isn't clear,** the `_basis` column says what was found and why it doesn't settle the value. A blank value then has a reason.
 
-## Where this meets the other session
+## Where this meets other sessions
 
 Another session changes how the program grades factory assembly. Nothing in the code of `data/components/` has to change for this plan: `fill_input.py` only takes the columns that it knows. The two jobs meet in three places:
 
 1. **`smt()` in `site/build.py`.** One line there calls `for_readers()`. I change only this line.
 2. **`spec-beta.md`.** I add a paragraph under 'What if the SMD components are optional?'. The other session works on 'Assembly grade'.
-3. **`data/components/current/answers.tsv`.** It contains the reasons by hand, so 15 of them change, and also those that the job about `rejected` adds a sentence to. Whoever is merged second runs `generate.py` again.
+3. **`data/components/current/answers.tsv`.** It contains the reasons by hand, so 15 of them change, and also those to which the job about answers by hand adds a sentence. Whoever is merged second runs `generate.py` again. That job also changes `by_hand.py`, its test and the section of `switch.md`.
 
 ## What it costs
 
-- **Once:** I expect one to two hours, about 30 minutes of it for the full check. The work changes `generate.py`, `by_hand.py`, `cards.py`, `commit_chunk.py`, `panel_photos.py`, `site/build.py`, their tests, `spec/components/switch.md` and `CLAUDE.md`.
+- **Once:** I expect about two hours, about 30 minutes of it for the full check. How many modules the script names isn't known exactly, and each of them takes a look. The work changes `generate.py`, `by_hand.py`, `cards.py`, `commit_chunk.py`, `panel_photos.py`, `site/build.py`, their tests, `spec/components/switch.md` and `CLAUDE.md`.
 - **For good:** two more columns in `modules.tsv` (three new ones, one gone), one more in `components-by-hand.tsv`, and one small script. For a new module, a script fills in the evidence for schematic and layout. `for_agents` stays empty for most modules.
 - **Table and website have to be merged together.** Today's website stops with an error if `followup` is missing.
 - **No download is needed.** The lists of files are in the repo.
@@ -319,7 +233,7 @@ Another session changes how the program grades factory assembly. Nothing in the 
 
 - A script compares every value before and after. Only `notes` may differ.
 - Every old text is either in a new place or in the list of texts that went.
-- A test tries the check with the four notes of 27 December and with quotes by makers.
+- A test tries the check with the four notes of 27 December, with quotes by makers, with apostrophes, and with ordinary words of builders.
 - I build the website and look at the pages of the ten modules.
 - The full check runs once, at the end.
 
