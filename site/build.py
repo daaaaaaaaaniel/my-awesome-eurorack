@@ -1489,14 +1489,23 @@ render();
 SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No parts for a factory", "SMD parts optional", "No SMD parts", "Not checked"]
 SMT_WHERE = {   # what the grade rests on -> how the positions are known. {b}, {p}: 's' if there are several board or placement files
     "board": "a placement (CPL) file can be made from the board file{b}", "placement": "the designer's placement file{p} {show} where the SMD parts go",
-    "both": "the board files or the designer's placement file{p} {show} where the SMD parts go", "no board": "the designer's placement file{p} {show} where the parts go"}
+    "both": "the board files or the designer's placement file{p} {show} where the SMD parts go", "no board": "the designer's placement file{p} {show} where the parts go",
+    # the placement files name only some of a board's SMD parts, or the program finds only some of them there (19 modules on 2026-12-27)
+    "placement, some": "the program finds {found} of {of} SMD parts in the designer's placement file{p}",
+    "both, some": "for {alone}, a placement (CPL) file can be made from the board file{b}; for {rest}, the program finds {found} of {of} SMD parts in the designer's placement file{p}"}
+SMT_NUMBERS = {     # do the parts for the factory have a part number? The same cases as in SMT_WHERE
+    ("parts-identified", ""): "and every part for the factory has a part number", ("cpl-ready", ""): "but some parts still lack a part number",
+    ("parts-identified", "placement"): "and {each_of_these} a part number. Check the {other} before you order",
+    ("cpl-ready", "placement"): "but {some_of_these} a part number. Check the {other} before you order",
+    ("parts-identified", "both"): "and every part with a known position has a part number. Check the {missing} that it doesn't find before you order",
+    ("cpl-ready", "both"): "but some parts still lack a part number. Check the {missing} that it doesn't find before you order"}
 SMD_NEEDED, OPEN = ("SMD", "both"), ("",)      # the answers. A blank one is open
 SMT_TEXTS = [   # grade, answers, label, sentence
-    ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, and every part for the factory has a part number"),
-    ("cpl-ready", SMD_NEEDED + OPEN, "Placement-ready", "{where}, but some parts still lack a part number"),
+    ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, {numbers}"),
+    ("cpl-ready", SMD_NEEDED + OPEN, "Placement-ready", "{where}, {numbers}"),
     ("needs-cleanup", SMD_NEEDED + OPEN, "Needs footprint cleanup", "something in a board file has to be fixed before a placement (CPL) file can list every SMD part"),
-    ("parts-identified", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, and every part for the factory has a part number"),
-    ("cpl-ready", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, but some of them still lack a part number"),
+    ("parts-identified", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}"),
+    ("cpl-ready", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, {numbers}"),
     ("needs-cleanup", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: something in a board file has to be fixed before a placement (CPL) file can list them all"),
     ("no-smd", ("THT",), "No SMD parts", "the {files} {have} none for a factory"),
     ("no-smd", SMD_NEEDED, "No parts for a factory", "the module needs some SMD soldering, but the {files} {have} no SMD part for a factory"),
@@ -1557,6 +1566,19 @@ def smt_placed(b):
     """does a placement file say where the SMD parts of this board go? If it names none of them, the program grades the board as if the file weren't there"""
     return bool(b["placement_files"]) and not (b["board"] and int(b["smd"] or 0) and b["smd"] == b["not_in_placement"])
 
+def smt_found(b):
+    """(how many SMD parts of this board the program finds in a placement file, how many there are), or None if it finds all or the file doesn't count"""
+    n = int(b["smd"] or 0); missing = int(b["not_in_placement"] or 0)
+    return (n - missing, n) if b["board"] and b["grade"] and smt_placed(b) and missing else None
+
+def smt_words(G):
+    """the numbers for the sentence, if a placement file names only some of the SMD parts of a board. G: the boards with SMD parts"""
+    P = [b for b in G if smt_placed(b)]; n = sum(int(b["smd"]) for b in P); missing = sum(y - x for x, y in filter(None, map(smt_found, P))); found = n - missing; alone = len(G) - len(P)
+    return dict(found=found, of=f"the board's {n}" if len(G) == 1 else f"the {n}" if not alone else f"its {n}" if len(P) == 1 else f"their {n}",
+                each_of_these="it has" if found == 1 else f"each of these {found} has", some_of_these="it still lacks" if found == 1 else f"some of these {found} still lack",
+                missing="one" if missing == 1 else missing, other="other one" if missing == 1 else f"other {missing}",
+                b="s" if alone > 1 else "", alone="one of the boards" if alone == 1 else f"{alone} of the boards", rest="the other one" if len(P) == 1 else "the others")
+
 _smt = {}
 def smt(r):
     """dict(label for the filter, says, src, basis), or None if the tables have no sentence for this module"""
@@ -1576,9 +1598,11 @@ def smt(r):
             basis = "no board" if not any(b["board"] for b in G) else "both" if len(placed) > 1 else "placement" if placed == {True} else "board"
             T = [(lab, says) for k, answers, lab, says in SMT_TEXTS if k == g and r["components"] in answers]
             n = len([b for b in G if b["board"]]); np = len(documents_of(r, "placement file")); word = dict(b="s" if n > 1 else "", p="s" if np > 1 else "", show="show" if np > 1 or basis == "both" else "shows")
+            some = basis if any(map(smt_found, G)) else ""
+            if some: word.update(smt_words(G))
             files = "board file" + word["b"] if basis != "no board" else "maker's files"
             first = files if basis != "no board" else a["source"].replace(" | ", " and ")
-            _smt[r["id"]] = None if len(T) != 1 else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[basis].format(**word), files=files, have="has" if files == "board file" else "have", optional=optional), basis=basis,
+            _smt[r["id"]] = None if len(T) != 1 else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[basis + ", some" * bool(some)].format(**word), numbers=SMT_NUMBERS.get((g, some), "").format(**word), files=files, have="has" if files == "board file" else "have", optional=optional), basis=basis,
                 src=f"from the {first}" + (f" and the designer's placement file{word['p']}" if basis != "board" else ""))
     return _smt[r["id"]]
 
@@ -1609,7 +1633,8 @@ def smt_box(r):
     if smd:
         out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} for a factory ' + ("in these files; the program has no board file that it can use" if alone else f'on {len(B)} board{"s" if len(B) != 1 else ""}') + '.</p>')
     say = lambda b: (e(SMT_BOARD[b["grade"]]) if b["grade"] else nd(b["reason"])) + (f' <span class="mute small">— to improve: {e(b["improve"])}</span>' if b["improve"] and b["grade"] else "")
-    li = [f'<li>{e(b["board"]) if b["board"] else "all parts"}: {say(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
+    part = lambda b: (lambda x: f' <span class="mute small">— the program finds {x[0]} of its {x[1]} SMD parts in a placement file</span>' if x and len(boards) > 1 else "")(smt_found(b))
+    li = [f'<li>{e(b["board"]) if b["board"] else "all parts"}: {say(b)}{part(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
     if li:
         out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
     if pl:
@@ -1692,8 +1717,8 @@ def hp_cell(r):
 
 def build_status(r):
     """the prototype mark with what it rests on, so that a warning of the maker stands where a builder looks (p355, 2026-12-27)"""
-    says = {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
-            "?": '<span class="chip warn">prototype?</span> — wording is ambiguous'}.get(r["prototype"])
+    says = {"X": "<span class='chip warn'>prototype</span> — the maker's files show that it is a prototype, untested or unfinished",
+            "?": "<span class='chip warn'>prototype?</span> — the maker's files leave open whether this version works, or name a known fault"}.get(r["prototype"])
     if not says: return "no prototype mark"
     why = for_readers(r["prototype_basis"])
     return says + (f":<br>{e(why)}" if why else "")
@@ -2118,7 +2143,7 @@ The table behind this site is <a href="{REPO_URL}/blob/website/data/modules.tsv"
 <dt>Photos, Build guide</dt><dd>Links to photos and renders in the module's folder, and to build/assembly documents or a folder of build-step photos. Schematics, diagrams and screenshots are left out.</dd>
 <dt>Files in repo</dt><dd>Which design files exist: a schematic (linked when it's a PDF or a picture), KiCad / Eagle / other layout sources, gerbers, a BOM.</dd>
 <dt>License</dt><dd>The raw statement is kept as recorded. On top of it, <a href="{REPO_URL}/blob/website/data/license-map.tsv">data/license-map.tsv</a> splits each statement into <b>grants</b> — a module can carry one license for hardware and another for firmware — each with a version-free family (filterable by <code>?lic=</code> in the URL) and a <b>terms</b> class that describes the license family, never the module (the <b>License terms</b> filter). Versions are shown only when the repo states one. A blank cell means <b>no license found</b> in the files checked, which is not the same as the repo saying there is none. Rules in <a href="{REPO_URL}/blob/website/data/licenses.md">data/licenses.md</a>.</dd>
-<dt>Build status</dt><dd><b>prototype</b> when the repo clearly labels the build untested or in progress; <b>prototype?</b> when the wording is ambiguous. Never inferred from a version number.</dd>
+<dt>Build status</dt><dd><b>prototype</b> when the maker's files show that the module is a prototype, untested or unfinished; <b>prototype?</b> when they leave open whether this version works, or name a known fault. The module page shows what the mark rests on. Never inferred from a version number.</dd>
 <dt>Evidence</dt><dd>Each module page quotes the file path or README line every non-blank cell came from.</dd>
 </dl>
 <h2>Rules the data follows</h2>
