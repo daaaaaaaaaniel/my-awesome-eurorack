@@ -121,11 +121,12 @@ for B, D in boards():
                           (g and graded and not any(build.smt_placed(b) for b in graded) and "designer's placement file" in text, "names a placement file that doesn't help"),
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
                           (g in ("parts-identified", "cpl-ready") and partly and (re.search("every part for the factory|shows? where", text) or f"finds {all_ - missing} of " not in text
-                              or f" {all_} SMD parts" not in text or not re.search(f"Check the (other )?{'one' if missing == 1 else missing}\\b", text)), "hides that a placement file names only some of the SMD parts"),
+                              or f" {all_} SMD parts" not in text or not re.search(rf"\bThe (other )?{'one' if missing == 1 else missing}( that it doesn't find)? may be on another circuit board.*Look at {'it' if missing == 1 else 'them'} before", text)), "hides that a placement file names only some of the SMD parts"),
                           (not partly and "the program finds" in text, "says that a placement file lacks parts, but it doesn't"),
                           (g and g != "no-smd" and bool(re.search("(every part.*|these \\d+|it) has a part number", text)) != (g == "parts-identified"), "the wrong grade")]:
             if bad: fail(f"{what}: {name} -> {text}")
         build.smt_cell(r); box = build.smt_box(r)
+        if re.search(r"\d boards?\b(?! files?\b)|board's \d", re.sub("<[^>]+>", "", box) + text): fail(f"speaks of a number of boards, but one file can hold several: {name} -> {text}")
         if partly and len(B) > 1 and box.count("of its 4 SMD parts in a placement file<") != len(partly): fail(f"the list of boards hides that a placement file names only some of the SMD parts: {name}")
 for g, a in itertools.product(GRADES | {""}, ANSWERS):
     if not tried[g, a]: fail(f"never tried: grade {g or 'none'}, answer {a or 'blank'}")
