@@ -208,7 +208,7 @@ These steps come from the first module that was done this way (p355, 2026-12-27)
 4. Correct everything in the module's row that describes the old version, also `build_notes` and `for_developers`: a warning about the old board may be wrong for the new one. Correct its line in `data/module-files.tsv`.
 5. Enter the old version's folder in `data/skips.tsv`, with the reason.
 6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.
-7. Run `skip_panels.py`, `runlist.py` and `readme_links.py`. Give `panel_photos.py` one line with the module's number, repo and folder, separated by tabs. It only prints its results, so copy them into the row. Leave out `--checks` for a single module.
+7. Run `skip_panels.py`, `runlist.py` and `readme_links.py`. Give `panel_photos.py` one line with the module's number, repo and folder, separated by tabs. It prints its results, so copy them into the row. Start it with `--save-files`, so that it also saves the module's panel files in `data/panel-files.tsv`: the website takes its links from there. `generate.py` stops if one of these files isn't in the new list of the repo. Leave out `--checks` for a single module.
 8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there.
 
 ## What is a full check?

@@ -96,7 +96,8 @@ def schematic_link_problem(module):
     without the maker's program. For a schematic in a KiCad, Eagle, EasyEDA or DipTrace file or in a zip, the value is x, and
     schematic_basis names the file (rule in CLAUDE.md; 14 modules had such links until 2026-12-28)"""
     v = module["schematic"]
-    if v in ("", "x", "n/a") or v == module["link"]: return ""          # a web page can show the schematic itself
+    if v in ("", "x", "n/a"): return ""
+    if v == module["link"] and module["sha"].startswith("sha256:") and "/blob/" not in v: return ""      # a row from a web page: the page can show the schematic itself
     return "" if PICTURE.search(re.split(r"[?#]", v)[0]) else f"schematic {v!r} doesn't lead to a PDF or a picture. If the schematic is only in a design file or a zip, write x"
 
 def schematic(module, D):
