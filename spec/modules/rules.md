@@ -83,6 +83,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
 - **A new module, or a newer version of a module that we already have:** `spec/components/switch.md`, 'A new module' and 'A newer version of a module', has the steps in
   order. Don't skip any of them. If modules share a
   folder, name the files of each one, or the program counts the wrong boards.
+- **A new text in `License`** also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the script does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting**, and where they are. A heads-up, not a stop.

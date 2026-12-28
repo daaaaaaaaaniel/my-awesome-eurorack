@@ -196,7 +196,6 @@ doesn't exist yet, so they are in force here. What counts as one module is in `s
   2026-09-25 — BastianSPCTRL/COEUR).
 - **Multi-licence repos record the full split in `License`**, e.g.
   `CERN-OHL-P v2 (hardware) / CC BY-SA 4.0 (panel) / MIT (firmware)`. Never in `notes`.
-- **A new text in `License`** also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - **Lineage is often at the END of a README**, in a `# References` / `# Credits` section as
   bare URLs rather than prose. `data/extract.sh` greps for those headings and for known
   designer domains; do not rely on "based on" appearing in the text.
