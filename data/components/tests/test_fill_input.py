@@ -84,10 +84,10 @@ class Fill(unittest.TestCase):
         self.assertEqual(self.said('entry of skips.tsv not used')+self.said('entry of components-skips.tsv not used'),['gone','gone.brd'])
 
     def test_answers_by_hand(self):
-        entry = dict(module='p1',answer='THT',rejected='',reason='why',documents='https://a.example/x',fingerprints='abc',by='d',date='2026-12-25')
+        entry = dict(module='p1',answer='THT',reason='why',documents='https://a.example/x',fingerprints='abc',by='d',date='2026-12-25')
         def lines(web,**more):
             return F.answers_by_hand([dict(entry,**more)],{'p1':module('p1','.')},web)
-        self.assertEqual(lines({'https://a.example/x':'abc'}),[('p1','THT','','why','d','')])
+        self.assertEqual(lines({'https://a.example/x':'abc'}),[('p1','THT','https://a.example/x','why','d','')])
         self.assertEqual(lines({'https://a.example/x':'abd'})[0][5],'https://a.example/x')       # it has changed
         self.assertEqual(lines({})[0][5],'https://a.example/x')                                  # it isn't there any more
         for wrong,says in ((dict(answer='tht'),"answer 'tht'"),(dict(fingerprints=''),'--write'),

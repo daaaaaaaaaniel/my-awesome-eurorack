@@ -1,4 +1,4 @@
-"""Patterns specified in crutch-beta.md."""
+"""Patterns specified in crutch-post-beta.md."""
 import csv
 import io
 import re
@@ -14,7 +14,7 @@ from pathlib import PurePosixPath
 from common import Problem, bounded, archive_parts, archive_tail, norm, reference_letters
 
 
-# crutch-beta.md: References in a row of a BOM
+# crutch-post-beta.md: References in a row of a BOM
 CHANNEL = r'(?:[a-z0-9]{1,3}:)?'      # Eagle writes `A:R8` for the R8 of channel A
 REF = re.compile('('+CHANNEL+r'[a-z]+(?:_[a-z]+)*)(\d+)(?:_[a-z0-9]+|[a-z]+)?', re.I)
 RANGE = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)-\1(\d+)', re.I)
@@ -127,13 +127,13 @@ def references(cell, qty=None, *, searching=False, recognizing=False):
     return [w for w in found if words.index(w)<front or named_reference(w) or letters_of(w) in reference_letters() or group[letters_of(w)]>1]
 
 
-# crutch-beta.md: Lists of references over several rows
+# crutch-post-beta.md: Lists of references over several rows
 def only_references(cell, first=True):
     words = reference_words(cell) if len(cell)<=2000 else []
     return bool(words) and bool(full_references(words if first else ['R1']+words))
 
 
-# crutch-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
+# crutch-post-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
 def numbered_references(cell, letters):
     """The references in a cell such as `7 C13` or `2 D1, D2`."""
     m = re.fullmatch(r'\s*\d+\s+(\D.*)',cell,re.S)
@@ -163,7 +163,7 @@ def joined_rows(rows):
     return result
 
 
-# crutch-beta.md: Titles in a BOM
+# crutch-post-beta.md: Titles in a BOM
 class Table(list):
     """Rows of a table, with the heading that stands above it in a Markdown file."""
     title = ''
@@ -187,7 +187,7 @@ def running_titles(rows, first, counts):
     return titles
 
 
-# crutch-beta.md: Limits for the columns of a table
+# crutch-post-beta.md: Limits for the columns of a table
 def most(hits, total):
     return hits * 2 > total
 
@@ -202,7 +202,7 @@ def reference_column(cells, named=False):
     return most(hits, len(cells)) and (named or (seen.total() - len(seen))*10 <= seen.total())
 
 
-# crutch-beta.md: Columns in a PDF or a text file
+# crutch-post-beta.md: Columns in a PDF or a text file
 def layout(text, notices=None, single_spaces=False):
     """`single_spaces`: in a text file, one space also separates two cells if the next word begins where a column begins."""
     lines = []
@@ -255,7 +255,7 @@ def into_columns(lines, notices=None):
     return rows
 
 
-# crutch-beta.md: Columns in a PDF or a text file (Second way, with the positions of the words)
+# crutch-post-beta.md: Columns in a PDF or a text file (Second way, with the positions of the words)
 SAME_LINE = .45                     # of the height of the smaller word
 SPACES = .08, 1                     # all distances between two words that count as a space, in heights of the text
 NARROWEST = .12                     # a narrower space never separates two cells
@@ -310,7 +310,7 @@ def placed_words(pages, notices=None):
     return into_columns([cells(line,columns) for line in lines],notices)
 
 
-# crutch-beta.md: Gerbers: layers and holes
+# crutch-post-beta.md: Gerbers: layers and holes
 def layer(path, data=b''):
     name = archive_parts(path)[-1].rsplit('/',1)[-1].casefold()
     ext = name.split('.')[-1]
@@ -366,13 +366,13 @@ def component_hole(d):
     return 0.6 <= d <= 1.6
 
 
-# crutch-beta.md: Files that only look like documents
+# crutch-post-beta.md: Files that only look like documents
 def leftover(path):
     parts = re.split(r'[/\\]', '/'.join(archive_parts(path)).casefold())
     return '__macosx' in parts[:-1] or parts[-1].startswith(('._','~$'))
 
 
-# crutch-beta.md: File names that say BOM
+# crutch-post-beta.md: File names that say BOM
 def bom_name(path):
     return 'bom' in archive_tail(path)[2].rsplit('/',1)[-1].casefold()
 
@@ -383,7 +383,7 @@ def schematic_name(path):
     return name.endswith('.pdf') and 'schem' in name and 'bom' not in name
 
 
-# crutch-beta.md: Encoding of a text file
+# crutch-post-beta.md: Encoding of a text file
 def decode_text(data):
     if data.startswith((b'\xff\xfe', b'\xfe\xff')):
         return data.decode('utf-16'), ''
@@ -396,7 +396,7 @@ def decode_text(data):
         return data.decode('cp1252',errors='replace'), 'read as Windows-1252'
 
 
-# crutch-beta.md: Where a table begins and ends
+# crutch-post-beta.md: Where a table begins and ends
 def boundaries(rows, words):
     """The headings of each table, and where its rows begin and end."""
     if not rows:
@@ -416,7 +416,7 @@ def boundaries(rows, words):
     yield best,start,len(rows)
 
 
-# crutch-beta.md: Forms of values and quantities
+# crutch-post-beta.md: Forms of values and quantities
 NUMBER = r'(?:[0-9]+(?:[.,][0-9]+)?|[.,][0-9]+)'
 UNIT = r'(?:ω|r|ohm|f|h|hz)'
 VALUE = re.compile(NUMBER + r'(?:[pnuµμmkg]\d*'+UNIT+'?|'+UNIT+r'\d*)',re.I)
@@ -424,21 +424,31 @@ SHAPES = {'tolerance':re.compile(NUMBER+'%'), 'voltage':re.compile(NUMBER+'v', r
           'power':re.compile(NUMBER+r'(?:/\d+)?w',re.I)}
 
 
-# crutch-beta.md: Cells that aren't part numbers
+# crutch-post-beta.md: Cells that aren't part numbers
 NO_NUMBER = re.compile(r'(?!\d+[a-z]\d{3})(?:'+VALUE.pattern+r'|(?:\d+(?:\.\d+)?|\d+/\d+)\s*(?:ohms?|[kmr]?Ω|w|v|%|mm)|0?(?:201|402|603|805)|1206|1210|1812|2010|2512|[$€£]\s*\d+(?:[.,]\d+)?)',re.I)
 
 
-# crutch-beta.md: Spelling of values and references
+# crutch-post-beta.md: Spelling of values and references
 ADDITION = r'(?:(?:\s|[/,;])+(?:±|\+/-)?'+NUMBER+r'(?:%|(?:/\d+)?w|v(?:ac|dc)?))*'
 AMOUNT = re.compile(r'(?!\d+/\d+\s*w)([0-9]*)([.,][0-9]+)?\s*(?:([pnuμmkg])(\d{0,2})\s*(?:[ωrfh]|ohms?|hz)?|(?:[ωr]|ohms?|[fh]|hz)(\d{0,2}))?'
                     + ADDITION, re.I)
 POWERS = dict(p=-12,n=-9,u=-6,μ=-6,k=3,m=6,g=9)
 
 
+def right_encoding(text):
+    """`µ` for `Âµ`: the maker has opened a UTF-8 file as Windows-1252 and saved it again."""
+    if text.isascii():
+        return text
+    try:
+        return text.encode('cp1252').decode('utf-8')
+    except UnicodeError:
+        return text
+
+
 @lru_cache(maxsize=65536)
 def valkey(value):
     """The same text for every spelling of a value."""
-    text = value.casefold().strip()
+    text = re.sub(r'(?<=\d),(?=\d)','.',right_encoding(value).replace('_',' ')).casefold().strip()
     plain = re.sub(r'(?<=\w)\$(?!\S)','',re.sub(r'\([^)]*\)|\[[^]]*\]|\*',' ',text)).strip()
     m = AMOUNT.fullmatch(plain)
     if m and (m[1] or m[2]):
@@ -453,7 +463,7 @@ def valkey(value):
     return ''.join(plain.split()) or ''.join(text.split())
 
 
-# crutch-beta.md: Numbers that don't fit the value
+# crutch-post-beta.md: Numbers that don't fit the value
 MEASURE = re.compile(r'('+NUMBER+r'\s*(?:[pnuµμmkg]\d*\s*(?:[ωrfh]|ohms?|hz)?|(?:[ωrfh]|ohms?|hz)\d*))(?=[\s_/,;(]|$)',re.I)
 
 
@@ -464,7 +474,7 @@ def measure(value,reference):
     return key if key.startswith('#') else ''
 
 
-# crutch-beta.md: Quantities in the column with the values
+# crutch-post-beta.md: Quantities in the column with the values
 def split_quantities(groups, cells):
     """`groups` has the number of references of each row. Returns a pair (quantity, value) for each cell."""
     for pattern in (r'(?P<n>\d+)\s+(?P<v>\S.*)', r'(?P<v>.*\S)\s+x\s*(?P<n>\d+)'):
@@ -488,7 +498,7 @@ def multiple(cell):
     return 'x' in cell.lower() and quantity(cell) is not None
 
 
-# crutch-beta.md: Names of libraries in footprints
+# crutch-post-beta.md: Names of libraries in footprints
 def footprint_name(text):
     return text.split(':',1)[-1]
 
@@ -497,12 +507,12 @@ def library_name(text):
     return text.split(':',1)[0] if ':' in text else ''
 
 
-# spec-beta.md: How does the program find a word in a name?
+# spec-post-beta.md: How does the program find a word in a name?
 def word_tokens(name):
     return re.findall(r'[^\W\d_]+|\d+|×',without_sizes(name.casefold()))
 
 
-# crutch-beta.md: Words in names (Sizes aren't pin headers)
+# crutch-post-beta.md: Words in names (Sizes aren't pin headers)
 def without_sizes(name):
     """`×` instead of an `x` that belongs to a size. No entry of the word list has this sign."""
     def sign(m):
@@ -512,7 +522,7 @@ def without_sizes(name):
     return re.sub(r'(?<=\d)[\W_]*x[\W_]*(?=\d)',sign,name) if 'x' in name else name
 
 
-# crutch-beta.md: Sockets of chips
+# crutch-post-beta.md: Sockets of chips
 CHIP_SOCKET = re.compile(r'\b(?:(?:ic|dip|dil)(?: \d+)?(?: pins?)?|\d+ pins?(?: \d+)?) sockets?\b')
 SOCKET_CABLE = re.compile(r'socket\s*-\s*socket',re.I)
 ONLY_SIZES = re.compile(r'(?=.*(?:mm|pins?|pitch|header))(?:(?:\d{1,2}(?:[.,]\d+)?(?:\s*x\s*\d{1,2})?|mm|pins?|pitch|headers?|ic)[\s,;()/-]*)+',re.I)
@@ -532,7 +542,7 @@ def chip_or_socket(value,footprint,description,letters):
     return 'chip socket' if only else 'chip'
 
 
-# crutch-beta.md: Where a table begins and ends
+# crutch-post-beta.md: Where a table begins and ends
 class HtmlTables(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -565,7 +575,7 @@ class HtmlTables(HTMLParser):
             self.tables.append(self.stack.pop())
 
 
-# crutch-beta.md: Text files from Eagle
+# crutch-post-beta.md: Text files from Eagle
 EAGLE_HEADINGS = re.compile(r'(?m)^ *(?:Part|Qty) (?=[^\t;|\n]*$)(?=.*\bValue\b)(?=.*\bDevice\b)(?=.*\bPackage\b).*$')
 
 
@@ -600,7 +610,7 @@ def eagle_placement(rows):
                                 all(PLAIN_NUMBER.fullmatch(c.strip()) for c in r[1:4]) for r in filled)
 
 
-# crutch-beta.md: BOMs written as lines
+# crutch-post-beta.md: BOMs written as lines
 LIST_LINE = re.compile(r'\s*(?:[-*.•·]\s*)?(\d{1,3}) ?[x×] +(\S.*)',re.I)
 ONE = r'(?:'+REF.pattern+r')(?:\s*-\s*(?:'+REF.pattern+r'|\d+))?(?!\w)'
 IN_BRACKETS = re.compile(r'\(\s*('+ONE+r'(?:[\s,;&]+'+ONE+r')*)(?P<notes>[^)]*)\)',re.I)
@@ -701,7 +711,7 @@ PDF_TIME = 600
 
 
 def poppler(data, how):
-    # crutch-beta.md: Columns in a PDF or a text file. Give Poppler no path or URL.
+    # crutch-post-beta.md: Columns in a PDF or a text file. Give Poppler no path or URL.
     # phases.md, 'Runs that differ': the file must be in the computer's own temporary folder. In an output folder
     # that the Mac shares with the container, a file that is already deleted can't always be read back.
     with tempfile.TemporaryFile() as stream:
@@ -729,7 +739,7 @@ def pdf_words(data):
         yield [(*map(float,m.groups()[:4]),unescape(m[5])) for m in WORD.finditer(page)]
 
 
-# crutch-beta.md: Words in links
+# crutch-post-beta.md: Words in links
 LINK = re.compile(r'https?://[^/\s]+/([^\s)>\]"]*)',re.I)
 
 
@@ -741,13 +751,13 @@ def link_words(row):
     return ' '.join(w for m in LINK.finditer(text) for w in re.split(r'[/_\-+%=&?.]+',m[1]) if w)
 
 
-# crutch-beta.md: Package names of Proteus
+# crutch-post-beta.md: Package names of Proteus
 def proteus_package(footprint):
     return bool(re.fullmatch(r'(?:RES|CAP|DIODE)\d0|ELEC-RAD\d+',footprint.strip(),re.I))
 
 
 # Step 3 patterns
-# crutch-beta.md: Solder stencils and front panels
+# crutch-post-beta.md: Solder stencils and front panels
 def name_reason(path,kind,files=()):
     def words(name):
         token = norm(name)
@@ -771,7 +781,7 @@ def name_reason(path,kind,files=()):
     return reason
 
 
-# crutch-beta.md: Versions
+# crutch-post-beta.md: Versions
 VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+|_\d{1,2}(?![^\W_]))*)([a-z]?)',re.I)
 BACKUP = re.compile(r'backup|autosave|-bak',re.I)
 
@@ -805,7 +815,7 @@ def version(path):
     return '/'.join(cleaned),tuple(numbers)
 
 
-# crutch-beta.md: Backups
+# crutch-post-beta.md: Backups
 def saved_by_kicad(path):
     """A copy that KiCad has saved automatically"""
     return archive_tail(path)[2].rstrip('/').split('/')[-1].casefold().startswith('_autosave-')
@@ -820,7 +830,7 @@ def backup_key(path):
     return strip_tokens(strip_tokens(stem,VERSION),BACKUP)+dot+BACKUP.sub('',ext)
 
 
-# crutch-beta.md: The same board in two files
+# crutch-post-beta.md: The same board in two files
 def board_signature(rows):
     footprints,values = Counter(),Counter()
     for ref,footprint,value in rows:
@@ -837,7 +847,7 @@ def contained(small,large):
             and (values & large[2]).total()*2>=n)
 
 
-# crutch-beta.md: The same BOM in two files
+# crutch-post-beta.md: The same BOM in two files
 def same_bom(small,large):
     """Two dictionaries: reference -> its values."""
     both = small.keys() & large.keys()
@@ -847,7 +857,7 @@ def same_bom(small,large):
             and (len(valued)*2>=len(small) or len(both)*10>=9*len(large)))
 
 
-# crutch-beta.md: Boards and their placement files
+# crutch-post-beta.md: Boards and their placement files
 def placement_choice(scores,n):
     top = max(scores.values(),default=0)
     if top*2<=n:
@@ -858,7 +868,7 @@ def placement_choice(scores,n):
     return winners[0],''
 
 
-# crutch-beta.md: Panel hardware that looks like something else
+# crutch-post-beta.md: Panel hardware that looks like something else
 RESISTANCE = re.compile(r'[abcw]?'+NUMBER+r'(?:[km]\d*(?:ohms?|[ωΩ])?|r\d*|ohms?|[ωΩ])(?:[abcw]|lin(?:ear)?|log(?:arithmic)?)?',re.I)
 
 
@@ -876,6 +886,22 @@ def pot_letter(value):
     return resistance(text) and bool(re.match('[abc]',text,re.I) or re.search('[abc]$',text,re.I))
 
 
-# crutch-beta.md: Placeholders for references
+# crutch-post-beta.md: Placeholders for references
 def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref
+
+
+# crutch-post-beta.md: Sizes of packages
+SIZE = re.compile(r'(?<!\d)(?:0201|0402|0603|0805|1206|1210|1812|2010|2512)(?!\d)')
+
+
+def another_package(first,second):
+    a,b = (set(SIZE.findall(footprint_name(f))) for f in (first,second))
+    return len(a)==len(b)==1 and a!=b
+
+
+# crutch-post-beta.md: Boards and their placement files (The side of a component)
+def same_side(first,second):
+    """Also if one of the two isn't known"""
+    a,b = ({'t':'front','f':'front','b':'back'}.get(s.strip()[:1].casefold()) for s in (first,second))
+    return not a or not b or a==b

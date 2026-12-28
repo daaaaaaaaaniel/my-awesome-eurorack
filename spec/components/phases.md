@@ -41,12 +41,15 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
-- **If a maker published a placement file, the program grades only the SMD parts that this file names,** although the board file has positions for the others too. So a grade can be too good. This was the case in 19 modules on 2026-12-27. In p191, for example, 54 of 68 SMD parts are graded. The cause is a rule: [spec-beta.md](spec-beta.md#assembly-grade) says it, and in `data/components/results.py`, `grade()` follows it with `target=covered or smd`. d, 2026-12-28: 'We need to fix the root cause.' A proposal of the reviewer, not decided: always grade all SMD parts of the board, and use a placement file only where the board file can't give a position. This gets a job of its own.
+- **If a maker published a placement file, the program grades only the SMD parts that this file names,** although the board file has positions for the others too. So a grade can be too good. This was the case in 19 modules on 2026-12-27. In p191, for example, 54 of 68 SMD parts are graded. The cause is a rule: [spec-beta.md](spec-beta.md#assembly-grade) says it, and in `data/components/results.py`, `grade()` follows it with `target=covered or smd`. d, 2026-12-28: 'We need to fix the root cause.' A proposal of the reviewer, not decided: always grade all SMD parts of the board, and use a placement file only where the board file can't give a position. This gets a job of its own. It is corrected in [spec-post-beta.md](spec-post-beta.md#assembly-grade).
 - One design file can hold several circuit boards. The files of p188, p189, p191, p192 and p193 have three outlines each. So the number of board files isn't the number of boards.
 - When a maker writes a version number with an underscore, such as `Rev 1_0` and `Rev 1_1`, the program doesn't notice that one is newer. In p417 and p421, it takes the two BOMs for copies of each other and uses the older one, because that one has more references. An underscore can't simply count like the point in `1.1`, because in other names the number behind it means something else, as in `v2_170`, where `170` is the name of the board.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
+- If a maker's BOM is complete enough, the program makes no BOM from the board, and then nothing names the components of the board that the maker's BOM lacks.
+- If a BOM or a schematic has a reference but no value, its number also counts for the component with the same reference on another board of the module. This happened in p919: a number of `bela_cape.sch` counts for `IC1` and `IC2` on two other boards. The grades are right all the same.
+- If a number doesn't count because the document that has it gives another value or another package, `lacking` in `grades.tsv` only says that there is a contradiction. The page of p71, for example, doesn't show which document it is and that its number is for `2.4k`. This is only in `factory-parts.tsv`, which isn't public. d hasn't decided whether it may become public.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When a schematic and a board name the same parts differently, such as `Pi` and `Pi1`, the module gets two nearly equal BOMs (seen in p181 and p182).
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
@@ -141,7 +144,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
-- **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
+- **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24). The same now holds for `spec-beta.md` and `crutch-beta.md`: 'leave the beta unchanged. its archival now' (d, 2026-12-28).
 - **What it contains:** everything on `spec-beta.md` and `crutch-beta.md`. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **How we work on it:** as described in [From alpha to beta](../from-alpha-to-beta.md), which holds for all programs. When a test needs a sample of modules, `data/test-rows.tsv` has 100 modules with files of every kind. A change in the word lists can be tested without the main table: boards show by their pads whether a component is SMD or THT, so we can compare that with what its name says.
 - **What it adds to the alpha:**
@@ -265,7 +268,10 @@ p1202 and p1215 aren't in this table, because they stay blank.
     - a simpler rule for references in a BOM. The rules have become long, and each new BOM can bring another exception. Instead, the program could ask whether the module's board or schematic has a component with this name. Then `VCA1IN` in p808 and `RL3` in p404 are references, and `SOCKET` and `M3` aren't. The letters would then only matter for modules without a board and a schematic
 - **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
 - **When the work on it begins:** when the beta is finished, also if the beta still uses the crutch. The beta stays in use while the full version is being developed (d, 2026-12-24).
-- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and what else has to be done before it is finished.
+- **Its rules** are on [spec-post-beta.md](spec-post-beta.md) and [crutch-post-beta.md](crutch-post-beta.md). d, 2026-12-28: 'the post-beta version should be essentially a duplicate of the beta version but the bugs should be fixed'. So both pages began as copies of the beta pages.
+  - **Corrected so far:** the [assembly grade](spec-post-beta.md#assembly-grade) counts all SMD components and uses what all documents say. Solder jumpers aren't components, and three more spellings of values count as the same. Four small mistakes in the text are corrected too.
+  - **The word lists** in `spec/components/lists/` are still the same for both versions. Whoever changes one first copies the folder to `lists-beta/`, as an archive for the beta.
+  - **The other plans on this list** aren't on these pages yet. The specification also has to say which faults are acceptable and what else has to be done before the version is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
@@ -289,7 +295,7 @@ The program gets everything in one folder, the input folder. A script of ours fi
 | `places.tsv` | `module`, `repo`, `commit`, `folder`, `files`, `same_hardware` |
 | `skips.tsv` | `repo`, `path`, `reason` |
 | `agent-paths.tsv` | `kind`, `text` |
-| `by-hand.tsv` | `module`, `answer`, `rejected`, `reason`, `by`, `changed` |
+| `by-hand.tsv` | `module`, `answer`, `documents`, `reason`, `by`, `changed` |
 
 All of them are text files in UTF-8. Tabs separate the columns, the first line names them, and quotation marks have no special meaning. `repo` is always written as `OWNER/REPO`.
 

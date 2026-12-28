@@ -67,19 +67,17 @@ Every session adds what it finds: both places that contradict each other, and wh
 - Claude on GitHub isn't used. Both of its workflows are switched off in the settings of the repo, the second one since 2026-12-27 (d), but their files are still in `.github/workflows/`. To do, with d's yes: delete the two files and close issue 13.
 - Found in the final test (2026-12-27): `cards.py` should stop, or write 'not read yet', if `extract.sh` hasn't run. `docker/run.sh` still names `rerun_rows.py` in its example. The list of hand corrections in `STATE.md` sends people to issue 4, and nobody has said whether a type that d dictates belongs in it. It isn't settled whether a list of file names counts as a download that needs d's yes. Until then, ask.
 - Found in the last test (2026-12-27): the browser tests of the full check load makers' files from GitHub, and nobody has said whether that needs d's yes. `cards.py` and `extract.sh` write into files that git tracks, so their changes are easy to commit by accident. Nothing shows a session that another one already has the same job.
+- `CLAUDE.md` ('Components') still names `spec-beta.md`. The beta pages are an archive since 2026-12-28 (d: 'leave the beta unchanged. its archival now'), and `spec-post-beta.md` counts. `spec/README.md` and the comments in the code name the right pages since 2026-12-28. Changing the name in `CLAUDE.md` waits for d's yes.
+- Three comments in the code name a heading that isn't on the page any more: 'File names that say BOM' and 'Forms of values and quantities' in `data/components/patterns.py`, and 'Tables that the program leaves out' in `data/components/tables.py`.
 - `full_check.py` could refuse to run twice for the same commit. Then no rule is needed for that.
 
 Found while p355 IRONMix moved from version 1 to version 3.0 (2026-12-27, branch `claude/ironmix-current-version-d78211`):
 
-- **No rule says how a module that we already have moves to a newer version.** `CLAUDE.md` only has steps for new modules. What was done: `inventory.tsv` (commit and date), the file list in `data/trees/` (delete it, then `clone_all.sh`), `repofile.py --index REPO`, the row in `modules.tsv`, its line in `module-files.tsv`, the old folders in `skips.tsv`, then `skip_panels.py`, `runlist.py`, `panel_photos.py` for this row, `readme_links.py` and `generate.py`.
 - **No rule says that a pinned commit gets old.** `recheck.py` only looks at repos that were left out, never at modules in the table. So no script noticed that the maker had called version 1 faulty.
 - **No rule says which version counts if the newest one isn't built yet.** Here the maker's own word decided (`Readme.md`: 'current'), and the column `prototype` has the warning.
 - `CLAUDE.md` says that the four old columns for components no longer count, but not what to do with them when a row changes. `spec/components/switch.md` says that they stay empty for a new module. They were emptied here, because they described version 1.
-- `CLAUDE.md` doesn't mention `data/panel-includes.tsv`. It is needed when the panel lies outside of the module's folder.
-- `CLAUDE.md` doesn't say that a new text in `License` also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - `CLAUDE.md` says that `readme_links.py` never touches the lines of other people in `bom-links.tsv`. It doesn't change them, but it moves its own lines to the end of the file, so a small change looks like a large one. The old order was put back.
 - A manual with real assembly steps doesn't count as a build guide, because user manuals are left out. For p355, `Manual.md` is only linked as a BOM.
-- `CLAUDE.md` doesn't say that sessions share the file store, and that this changes results. While p355 was worked on, another session added a file of p1153 and removed one of p774, so the run here also changed lines about these two modules. They were left out of the commit. The full check after the merge has to settle them.
 - Hard rule 7 asks for d's yes before every download, but doesn't say how a session proves that it has it. A download that d had agreed to was blocked here, because the yes came through another session.
 - A job can reach two sessions at once: both worked on the layouts for stripboard. No rule says where a session sees that somebody else has a job already.
 

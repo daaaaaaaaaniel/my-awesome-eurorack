@@ -22,8 +22,8 @@
 |---|---|---|
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
-| `rejected` | `SMD` | the program's answer, if it's another one than ours: because somebody has checked it and found it wrong, or because d has decided it. Otherwise empty. If it's missing, the full check names the entry |
-| `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so. d's words stand at the end, because the website leaves them out where it shows the reason to builders |
+| `reason` | `the stripboard drawing shows only THT parts` | what the maker's documents show. Visitors of the website read it, so it doesn't speak of d, of us or of our program |
+| `for_developers` | `components: d approved it on 2026-09-26` | what only we need: d's decision and d's words, and why the program is wrong. The website shows it only in developer mode. Each entry begins with `components: `, and several are separated by ` \| `. The rules are at the top of `data/public_text.py` |
 | `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
 | `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
 | `by` | `d` | `d`, `Claude`, or `not recorded` for old answers. Nobody guesses |
@@ -35,13 +35,14 @@
 
 - **If the answer by hand is right,** the entry stays, and nobody has to change the program for it.
 - **If the program is right,** the entry is deleted.
-- **How we do this** (our reading, not d's words): an agent looks at each of these modules before the table goes to `main`, so that no disagreement is left open. Until then, the entry counts, and the report names the module.
+- **How we do this** (our reading, not d's words): an agent looks at each of these modules before the table goes to `main`, so that no disagreement is left open. Until then, the entry counts, and the full check names the module.
 
 | The program itself | What `answers.tsv` says | What happens |
 |---|---|---|
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
-| has the same answer, as for p1262 | this answer | nothing. The entry is a free test: if a later rule breaks the answer, we notice |
-| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
+| has the same answer, from the same evidence, as for p1262 | the program's answer | nothing. The entry is only a test now: if a later rule breaks the answer, we notice |
+| has the same answer, from other evidence, as p07 had | the answer by hand, until an agent has looked | an agent checks whether the program's evidence shows the answer. If it does, it is added to `documents`, and the program takes over |
+| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the full check names the module if this is new compared with `main`, and an agent looks at the maker's documents. If the entry is right, it stays, and `for_developers` says why the program is wrong. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
@@ -54,7 +55,9 @@
 - **p1120 (`SMD`) and p569 (`THT`)** came in on 2026-12-26, after d had agreed to the reasons: 'this reasoning justifies the answers.'
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
 - **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
-- **When does an entry end?** This is [an open question from d](../README.md#what-has-no-place-in-this-overview-yet). The table answers most of it: as soon as the program gives the same answer, the entry is only a test.
+- **When does the program take over?** An answer by hand is a temporary stand-in. As soon as the program finds the same answer from the same evidence, it takes over, and the answer by hand becomes a test (d, 2026-12-27).
+  - **The program works this out by itself in every run.** Nobody marks an entry. `compared` in `answers.tsv` says which row of the table above applies ([the exact rule](spec-post-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand)).
+  - **An entry that is only a test stays in the table.** It is deleted only if the program turns out to be right, if the maker has changed the design and the answer no longer fits, or if the module leaves our table (d, 2026-12-28: 'ok this is a good rule').
 
 ## Which results are kept in the repo
 
@@ -158,7 +161,7 @@ These old scripts used the four old columns or their answers:
 `docker/run.sh python3 data/generate.py` does this in order:
 
 1. It fills the input folder.
-2. It runs the component program. Without changes, that takes about 4 minutes, and from nothing about 11.
+2. It runs the component program. Without changes, that takes about 4 minutes. The first run in a new worktree starts from nothing, because the folder `data/components/current/.state/`, which saves this time, isn't in git. Such a run takes about 11 minutes if nothing else is running, and much longer beside another large run: on 2026-12-27, it took 42 minutes beside a full check. So run it in the background, and don't stop it because it seems slow.
 3. It builds the main table and says what has changed: answers, grades and generated BOMs.
 4. It says which files are missing in the backup.
 
@@ -192,8 +195,16 @@ If a line in the list is needed and missing, the program names the module and st
 These steps come from the first module that was done this way (p355, 2026-12-27).
 
 1. Find out whether it is the same circuit. If it isn't, it is a new module.
-2. Correct the commit and its date in `data/inventory.tsv`. Delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`.
-3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`, and look at whether their files have changed too.
+2. Correct the commit and its date in `data/inventory.tsv`. No script does this. Ask GitHub for both with one command, where REPO is `owner/repo`, and copy them from its answer:
+
+   ```bash
+   gh api repos/REPO/commits/HEAD --jq '.sha[0:7], .commit.committer.date'
+   ```
+
+   - The first line of the answer is the newest commit, shortened to seven characters. Copy it into the column `head_sha`.
+   - The second line is the date of this commit. Write it into the column `updated` in the form that is used there: `2026-12-16T13:34:46Z` becomes `Dec 16, 2026`. `generate.py` can only read this form. If the date looks different, it doesn't compare it with `modules.tsv`, and doesn't say so. In most older lines, the date is the one that GitHub shows as 'Updated' in d's star list, so it can differ from the date of the commit.
+   - Then delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`. Do this right away: `clone_all.sh` always takes the list of the newest commit, and not of the one in `inventory.tsv`. If the maker changes something in between, the two don't match.
+3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`: `sha` is the same as `head_sha`, and `date` is the year and the month, such as `2026-12`. `generate.py` stops if one of them differs from `inventory.tsv`. Look also at whether their files have changed.
 4. Correct everything in the module's row that describes the old version, also `build_notes` and `for_developers`: a warning about the old board may be wrong for the new one. Correct its line in `data/module-files.tsv`.
 5. Enter the old version's folder in `data/skips.tsv`, with the reason.
 6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.

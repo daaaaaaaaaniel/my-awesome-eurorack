@@ -17,7 +17,7 @@ def extension(name):
     return base.rpartition('.')[2].casefold() if '.' in base else ''
 
 
-# spec-beta.md: Which files does the program look at?
+# spec-post-beta.md: Which files does the program look at?
 def exclusion(name, rules):
     if blocked(name,rules):
         return 'agent path'

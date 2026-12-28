@@ -6,7 +6,7 @@ from collections import defaultdict
 from common import Problem
 from patterns import component_hole, duplicated, on_hole
 
-# spec-beta.md: What does the program read from gerbers?
+# spec-post-beta.md: What does the program read from gerbers?
 XY = re.compile(r'([XY])([-+]?[0-9.]+)')
 
 
