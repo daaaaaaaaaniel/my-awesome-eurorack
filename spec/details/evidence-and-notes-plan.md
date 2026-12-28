@@ -44,7 +44,7 @@ If the answer is no, the remarks go into a further column, `for_builders`, which
 | `type_basis` | 22 | 22 | 'handwritten row 11' |
 | `prototype_basis` | 1 | 1 | p887, a quote by d |
 | `notes` | 29 | 20 | 'IN per d's standing ruling', 'not counted' |
-| `reason` in `components-by-hand.tsv` | 14 | 14 | 'd decided that it stays THT' |
+| `reason` in `components-by-hand.tsv` | 15 | 15 | 'd decided that it stays THT', 'The program leaves out the panel board' |
 
 The website also shows the column `note` of `data/license-map.tsv`, which only exists on the branch `website`. Five of its notes have internal wording.
 
@@ -58,11 +58,18 @@ The website also shows the column `note` of `data/license-map.tsv`, which only e
 | `notes` | visitors | what a builder has to know and no other column says: other versions, designs it is based on, parts from elsewhere, known faults | p566: 'The footprint of the 2N3904 is wrong. …' |
 | `for_agents` (new) | us | d's decisions with d's words, open questions about the module, how our programs handled it, and why a text reads as it does | p1262: 'module: taken in although it has no eurorack panel. d, 2026-12-20: 'yes'' |
 | `reason` in `components-by-hand.tsv` | visitors | what the maker's documents show | p359: 'The board has only two pots and three jacks. …' |
-| `for_agents` in `components-by-hand.tsv` (new) | us | who decided it and in which words, why the program can't find the answer, and when the entry can go | p359: 'd decided that it stays THT (2026-12-19)' |
+| `for_agents` in `components-by-hand.tsv` (new) | us | who decided it and in which words, what our program says and why it is wrong, and when the entry can go | p359: 'd decided that it stays THT (2026-12-19)' |
 
 **How `for_agents` is written in `modules.tsv`.** Each entry begins with the name of the column that it is about, or with `module`. Several entries are separated by ` | `. `generate.py` refuses an entry without such a beginning.
 
-**Answers by hand.** The reason for visitors stands in `reason`, and everything for us stands in `for_agents` of the same line. If an entry is deleted later, because the program finds the answer itself, its notes go with it. The later job about the column `rejected` can put its explanations into `for_agents`. This plan doesn't touch `rejected`.
+**Answers by hand.** The reason for visitors stands in `reason`, and everything for us stands in `for_agents` of the same line. If an entry is deleted later, because the program finds the answer itself, its notes go with it. This plan doesn't touch `rejected`.
+
+**Why our program is wrong goes into `for_agents`,** never into `reason`. The job about answers by hand deletes the column `rejected`, and keeps its content as a sentence in `reason`, for example 'The program says `both`, because …' (p774). That is right for now, because `for_agents` doesn't exist yet. The two jobs don't wait for each other:
+
+- **If that job is merged first,** step 2 of this plan moves those sentences into `for_agents`, unchanged.
+- **If this job is merged first,** that job writes them into `for_agents` at once. If it still writes one into `reason`, the check refuses it.
+
+Often the same fact matters to both readers. In p774, visitors read that Q1 can be left out, and we read that the program can't tell this.
 
 ## Where does a sentence go?
 
@@ -93,6 +100,7 @@ Cases that are hard to sort:
 - **'Evidence' gets two new lines,** Schematic and Layout. All other lines stay.
 - **'Notes', at the top of the page, shows the column `notes`,** now with the remarks for builders. The search finds them too.
 - **`for_readers()` goes.** Its two callers show the text as it is, because it has no words of d any more.
+- **The line 'the program's own answer: …' goes** from the evidence of answers by hand (`answer_text()` in `site/build.py`). A visitor would read 'THT' and then 'both', without the explanation, which is in `for_agents`. The documents that the program has read stay on the page. Its own answer stays in `answers.tsv` and in `enrichment-audit.md`.
 - **The page 'About'** explains the two new lines.
 
 `enrichment-audit.md` isn't a page for visitors. It is our list for checking, and nothing on the website links to it. It gets the new evidence and a column 'For agents' in place of 'Follow-up'. What the program adds there by itself, for example documents that it can't read, stays.
@@ -119,6 +127,7 @@ A new script, `data/public_text.py`, has the rules in one place. It is used by `
 | names of our own scripts and tables. It takes them from the folder `data/`, so the list stays complete by itself | 'data/photo-includes.tsv', 'STATE.md' |
 | a full date since 1 September 2026, the month in which this project began | '2026-12-27' |
 | words from our work | 'row', 'ruling', 'detector', 'not counted', 'pooled', 'handwritten' |
+| our program as somebody who acts | 'The program says', 'The program leaves out', 'A script counted'. 'The program DesignSpark PCB' is allowed |
 | our module numbers | 'p597' |
 
 **Text between quotation marks is left out,** because makers may write all of this. A maker's README says 'designed for a single row', for example.
@@ -155,7 +164,7 @@ Of the last group, 24 texts go completely. They are on 49 modules. The report of
 
 Where several modules share a folder (179 modules), the script takes the files of each module from `module-files.tsv`. If that isn't clear, it names the module and doesn't guess.
 
-**What has to be written by hand:** 131 texts of `followup`, the 20 of `notes`, the 14 reasons, and what remains of `creator_basis` and `type_basis`. That is about 250 texts.
+**What has to be written by hand:** 131 texts of `followup`, the 20 of `notes`, the 15 reasons, and what remains of `creator_basis` and `type_basis`. That is about 250 texts.
 
 **New modules:** `cards.py` already looks for the files when it works out the layout. It will also write their names into `layout_basis` and `schematic_basis`. `commit_chunk.py` accepts `for_agents`.
 
@@ -225,12 +234,12 @@ The warning that version 3.0 hasn't been built yet stays beside the prototype ma
 
 ### p774, Vorg (Korg + Vult)
 
-**Today,** Evidence, Components: 'The only SMD component is the transistor pair Q1 (BCM857DS). If you leave it out, you must fit two matched BC556 transistors (Q2 and Q3) instead. They are THT. The build guide says: 'you can use a pair of matched BC556 (Q2 and Q3)'. d's rule of 2026-12-24: 'in cases where …'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to …'
+**Before,** Evidence, Components, as it will be after the job about answers by hand: 'The only SMD component is the transistor pair Q1 (BCM857DS). If you leave it out, you must fit two matched BC556 transistors (Q2 and Q3) instead. They are THT. The build guide says: 'you can use a pair of matched BC556 (Q2 and Q3)'. The program says `both`, because it counts Q1 as an SMD part and can't tell that it can be left out. d's rule of 2026-12-24: 'in cases where …'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to …'. The sentence about the program isn't on the website yet. Its place in the text is my assumption.
 
 | Column in `components-by-hand.tsv` | After |
 |---|---|
 | `reason` | The only SMD component is the transistor pair Q1 (BCM857DS). You can leave it out and fit two matched BC556 transistors (Q2 and Q3) instead. They are THT. The build guide says: 'you can use a pair of matched BC556 (Q2 and Q3)' |
-| `for_agents` | d's rule of 2026-12-24: 'in cases where there is an option to skip all SMD soldering, then THT is the correct answer'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to 'I'd keep THT and correct the sentence' |
+| `for_agents` | The program says `both`, because it counts Q1 as an SMD part and can't tell that it can be left out. d's rule of 2026-12-24: 'in cases where there is an option to skip all SMD soldering, then THT is the correct answer'. d confirmed THT for this module on 2026-12-27: 'good choice yes', in answer to 'I'd keep THT and correct the sentence' |
 
 ### p912, AMYboard (shorepine)
 
@@ -297,7 +306,7 @@ Another session changes how the program grades factory assembly. Nothing in the 
 
 1. **`smt()` in `site/build.py`.** One line there calls `for_readers()`. I change only this line.
 2. **`spec-beta.md`.** I add a paragraph under 'What if the SMD components are optional?'. The other session works on 'Assembly grade'.
-3. **`data/components/current/answers.tsv`.** It contains the reasons by hand, so 14 of them change. Whoever is merged second runs `generate.py` again.
+3. **`data/components/current/answers.tsv`.** It contains the reasons by hand, so 15 of them change, and also those that the job about `rejected` adds a sentence to. Whoever is merged second runs `generate.py` again.
 
 ## What it costs
 
