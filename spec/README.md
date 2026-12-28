@@ -44,7 +44,7 @@ A gap is recorded as soon as somebody uncovers it, and it stays recorded until i
 
 ## What has no place in this overview yet
 
-- **When an entry made by hand ends.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' A proposal, not decided: the rules take over as soon as they give the same answer from the same evidence. The answer given by hand then becomes a test. [The plan for the switch](components/switch.md#answers-that-were-worked-out-by-hand) shows how this could work for THT/SMD answers.
+- **When the regular rules take over from an entry made by hand.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' For THT/SMD answers, d has decided it (2026-12-27), and [the plan for the switch](components/switch.md#answers-that-were-worked-out-by-hand) has the rule. For photos and other entries, it isn't decided.
 - **The list of commercial DIY modules, and the list of cases.** No function makes them yet. [The notes on `modules`](modules/spec.md#what-is-settled) say what counts when we decide which modules go into the commercial list.
 
 ## Who works out what

@@ -86,8 +86,8 @@ def problems(modules, A=None, hand=True):
     import by_hand
     hand = {e["module"]: e for e in by_hand.read()}
     for i, a in A.items():
-        e = hand.get(i); is_hand = a["by"] != "program"
-        if bool(e) != is_hand or e and (e["by"], e["reason"], e["answer"].replace("blank", "")) != (a["by"], a["reason_by_hand"], a["answer"]):
+        e = hand.get(i); by = a["by"] if a["compared"] != "only a test" else e and e["by"]       # then the program has taken over
+        if bool(e) != bool(a["compared"]) or e and (e["by"], e["reason"], e["answer"].replace("blank", "")) != (by, a["reason_by_hand"], a["answer"]):
             out.append(f"{i}: components-by-hand.tsv has changed since the last run")
     return out
 

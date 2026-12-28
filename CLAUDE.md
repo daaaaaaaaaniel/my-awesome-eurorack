@@ -253,7 +253,8 @@ from there. Never type them into `data/modules.tsv`: its columns `components`, `
 - **Which files belong to which module** is in `data/module-files.tsv`, where the folder alone doesn't show it. Files that count for no module are in
   `data/components-skips.tsv`.
 - **If an answer is wrong,** correct the cause: a rule of the program, or the list of files. If that costs more than it solves, enter the right answer in
-  `data/components-by-hand.tsv` with its evidence. An answer that d gives goes there too, with d's words. If the program says something else, enter its answer in `rejected`, or the full check fails. If the maker's documents say something else, tell d.
+  `data/components-by-hand.tsv` with its evidence.
+  **If d says what the answer is,** enter it in `data/components-by-hand.tsv`, with d's words. First look at the maker's documents. If they say something else, tell d what they show, and ask which answer counts.
   Then run `python3 data/by_hand.py --write` and `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
 - **How to run and change the program:** `data/components/README.md`. **How the table and the website use it:** `spec/components/switch.md`.
 - **Don't run or change the old scripts:** `components.sh`, `prefetch.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,

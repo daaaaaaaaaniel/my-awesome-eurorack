@@ -51,7 +51,7 @@ class Pipeline(unittest.TestCase):
         rows=[(r+'\t'*(4-r.count('\t'))).split('\t') for r in places.splitlines()]
         (self.root/'places.tsv').write_text('module\trepo\tcommit\tfolder\tfiles\tsame_hardware\n'+
                                             ''.join('\t'.join(r[:2]+['abc1234']+r[2:])+'\n' for r in rows))
-        (self.root/'by-hand.tsv').write_text('module\tanswer\trejected\treason\tby\tchanged\n')
+        (self.root/'by-hand.tsv').write_text('module\tanswer\tdocuments\treason\tby\tchanged\n')
         (self.root/'skips.tsv').write_text('repo\tpath\treason\n'+skips)
 
     def add(self,name,data,fp=None):

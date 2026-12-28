@@ -22,7 +22,6 @@
 |---|---|---|
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
-| `rejected` | `SMD` | the program's answer, if it's another one than ours: because somebody has checked it and found it wrong, or because d has decided it. Otherwise empty. If it's missing, the full check names the entry |
 | `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so. d's words stand at the end, because the website leaves them out where it shows the reason to builders |
 | `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
 | `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
@@ -35,13 +34,14 @@
 
 - **If the answer by hand is right,** the entry stays, and nobody has to change the program for it.
 - **If the program is right,** the entry is deleted.
-- **How we do this** (our reading, not d's words): an agent looks at each of these modules before the table goes to `main`, so that no disagreement is left open. Until then, the entry counts, and the report names the module.
+- **How we do this** (our reading, not d's words): an agent looks at each of these modules before the table goes to `main`, so that no disagreement is left open. Until then, the entry counts, and the full check names the module.
 
 | The program itself | What `answers.tsv` says | What happens |
 |---|---|---|
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
-| has the same answer, as for p1262 | this answer | nothing. The entry is a free test: if a later rule breaks the answer, we notice |
-| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
+| has the same answer, from the same evidence, as for p1262 | the program's answer | nothing. The entry is only a test now: if a later rule breaks the answer, we notice |
+| has the same answer, from other evidence, as p07 had | the answer by hand, until an agent has looked | an agent checks whether the program's evidence shows the answer. If it does, it is added to `documents`, and the program takes over |
+| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the full check names the module if this is new compared with `main`, and an agent looks at the maker's documents. If the entry is right, it stays, and `reason` says why the program is wrong. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
@@ -54,7 +54,9 @@
 - **p1120 (`SMD`) and p569 (`THT`)** came in on 2026-12-26, after d had agreed to the reasons: 'this reasoning justifies the answers.'
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
 - **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `compare_table.py` and `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
-- **When does an entry end?** This is [an open question from d](../README.md#what-has-no-place-in-this-overview-yet). The table answers most of it: as soon as the program gives the same answer, the entry is only a test.
+- **When does the program take over?** An answer by hand is a temporary stand-in. As soon as the program finds the same answer from the same evidence, it takes over, and the answer by hand becomes a test (d, 2026-12-27).
+  - **The program works this out by itself in every run.** Nobody marks an entry. `compared` in `answers.tsv` says which row of the table above applies ([the exact rule](spec-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand)).
+  - **An entry that is only a test stays in the table.** It is deleted only if the program turns out to be right, if the maker has changed the design and the answer no longer fits, or if the module leaves our table (d, 2026-12-28: 'ok this is a good rule').
 
 ## Which results are kept in the repo
 

@@ -716,31 +716,51 @@ Otherwise, the answer stays blank, and the reason says that the BOM could be inc
 
 Some right answers come from something that the program can't read, such as a drawing. In other cases, d has decided something else than the rules say. These answers are in `data/components-by-hand.tsv`. The script that fills the input folder copies what the program needs from it into `by-hand.tsv`.
 
-**An entry counts as long as it is in the table.** The program still works out its own answer, and saves it beside the one that counts. d said about this: 'if the program disagrees with the hand results, then the table should record the correct answer, but the program doesn't necessarily need to be updated' (2026-12-25). If the program turns out to be right, somebody deletes the entry.
+**An entry counts as long as it is in the table.** The program still works out its own answer, and saves it beside the one that counts. d said about this: 'if the program disagrees with the hand results, then the table should record the correct answer, but the program doesn't necessarily need to be updated' (2026-12-25). [The plan for the switch](switch.md#answers-that-were-worked-out-by-hand) says when an entry is deleted.
+
+**The program compares its own answer with the entry in every run,** and writes the result into `compared`:
+
+| `compared` | When | Which answer counts |
+|---|---|---|
+| `no answer` | the program has no answer | the one by hand |
+| `only a test` | both answers are the same, and the program's answer rests on the same evidence | the program's. `by` says `program` |
+| `other evidence` | both answers are the same, but the program's answer rests on other evidence. Then the match could be luck | the one by hand |
+| `another answer` | the program has another answer | the one by hand |
+
+**The same evidence** means: each document that the program's answer comes from is also named in the entry. If the entry names an archive, this includes the files in it. The entry may name more documents, for example a photo that the program can't read.
 
 - **`blank` in an entry** means that somebody left the answer empty on purpose. Then it stays empty, also if the program has one.
-- **Entries that somebody has to look at:** `answers.tsv` and the report name the module if one of these is true:
-  - The program has an answer, and it is another one than in the entry. This doesn't hold if the same answer is in the field `rejected`, because then somebody has already checked it and found it wrong.
-  - A document that the entry rests on has changed or isn't there any more. The script that fills the input folder finds this out and writes it into `by-hand.tsv`.
+- **What somebody has to look at:**
+  - `other evidence` or `another answer`, if this is new compared with `main`. The full check names these modules. If it isn't new, somebody has already looked at it.
+  - A document that the entry rests on has changed or isn't there any more. The script that fills the input folder finds this out and writes it into `by-hand.tsv`. `look` in `answers.tsv` and the report name the document until somebody has looked.
 - **If the program has no answer,** there is nothing to look at. The entry exists because of such cases.
 - **Entries never count for anything else.** They change neither the parts table nor the grades or the generated BOMs.
 - **Whoever checks how good the program is,** looks at its own answer and never at the one that counts. This also holds for the tests. Otherwise, an answer by hand would look like a success of the program.
 
-### Examples: `final_answer(program, by_hand, rejected)`
+### Examples: `final_answer(program, by_hand, same_evidence)`
 
-| program | by_hand | rejected | result | Remark |
+| program | by_hand | same_evidence | result | Remark |
 |---|---|---|---|---|
-| THT | | | THT | no entry |
-| | THT | | THT | as in p1267 |
-| THT | THT | | THT | |
-| SMD | THT | | THT, look | |
-| SMD | THT | SMD | THT | somebody has already looked |
-| both | THT | SMD | THT, look | the program has found yet another answer |
-| THT | blank | | blank, look | |
-| THT | blank | THT | blank | somebody has already looked |
-| | blank | | blank | |
+| THT | | | THT, by program | no entry |
+| | THT | | THT, by hand: no answer | as in p1267 |
+| THT | THT | yes | THT, by program: only a test | |
+| THT | THT | | THT, by hand: other evidence | |
+| SMD | THT | yes | THT, by hand: another answer | the program understands the same document in another way |
+| both | THT | | THT, by hand: another answer | as in p774 |
+| both | blank | | blank, by hand: another answer | as in p1202 |
+| | blank | | blank, by hand: no answer | |
 
-`look` means that `answers.tsv` and the report name the module.
+### Examples: `same_evidence(program, by_hand)`
+
+| program | by_hand | result | Remark |
+|---|---|---|---|
+| `main.brd` | `main.brd` | yes | |
+| `main.brd` | `README.md` | | |
+| `main.brd` | `main.brd, photo.jpg` | yes | the program can't read the photo |
+| `main.brd, control.brd` | `main.brd` | | nobody has looked at the second board |
+| `unit.zip!main.brd` | `unit.zip` | yes | the entry names the whole archive |
+| `unit.zip!main.brd` | `unit.zip!control.brd` | | |
+| `main.brd` | | | d knows the module, and the entry names no document |
 
 ### What if the documents are only on a web page?
 
@@ -753,11 +773,12 @@ There is one line for each module. An empty field means that there is nothing to
 | Field | What it contains |
 |---|---|
 | `answer` | the answer that counts, or nothing |
-| `by` | who the answer comes from, also if it is blank: `program`, or what the entry says, so `d`, `Claude` or `not recorded` |
+| `by` | who the answer that counts comes from, also if it is blank: `program`, or what the entry says, so `d`, `Claude` or `not recorded` |
 | `program_answer` | what the program itself says |
 | `reason` | why the program has no answer |
 | `reason_by_hand` | the reason in the entry |
-| `look` | why somebody has to look at the entry: the program's other answer, or the document that has changed |
+| `compared` | how the program's own answer fits [the entry](#what-if-somebody-has-worked-out-the-answer-by-hand). It is empty if there is no entry |
+| `look` | the document of the entry that has changed or isn't there any more, so somebody has to look at it |
 | `smd`, `smd_chips`, `tht`, `tht_chips`, `panel_hardware`, `unclear` | how many components the program's own answer rests on, see below |
 | `grade`, `grade_reason` | [one grade for the whole module](#which-grade-does-the-whole-module-get), or why there is none |
 | `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |

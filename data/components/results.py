@@ -7,7 +7,7 @@ from itertools import groupby
 import json
 import re
 
-from answers import (DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
+from answers import (COMPARED, DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
                      module_grade, tally, with_entry)
 from common import (LEFT_OUT, NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, digest, message, options,
                     parallel, read_state, read_table, state_dir, tsv, write_state)
@@ -18,7 +18,7 @@ from solder import (IGNORE, answer_with_optional, bom_is_enough, builder_needs, 
                     gerbers_show_tht, marks_of, rest_is_tht, settled_by_gerbers)
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
-ANSWERS = ('module answer by program_answer reason reason_by_hand look'.split()+COMPONENTS
+ANSWERS = ('module answer by program_answer reason reason_by_hand compared look'.split()+COMPONENTS
            +'grade grade_reason commit source documents nothing_found'.split()+REPORTING)
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 GRADES = ('module board grade reason smd unclear identified '+ ' '.join(NUMBERS)
@@ -343,7 +343,7 @@ def run(root,out):
         """`own`: what the program itself says"""
         module=own['module']
         grade,why=module_grade(boards)
-        line=dict(own,**with_entry(own['answer'],entries.get(module)),grade=grade,grade_reason=why,commit=join(repos))
+        line=dict(own,**with_entry(own['answer'],own.get('documents',''),entries.get(module)),grade=grade,grade_reason=why,commit=join(repos))
         answers.append(line)
         grades.extend(boards)
         repo=repos[0].partition('@')[0] if repos else ''
@@ -387,6 +387,9 @@ def run(root,out):
     finish_report(out,issues)
     print(f'{len(answers)} modules, {sum(map(len,made.values()))} generated BOMs, '
           f'{len(grades)} board or module grade entries')
+    if entries:
+        compared=Counter(a.get('compared') for a in answers)
+        print('answers by hand, compared with the program: '+', '.join(f'{compared[c]} {c}' for c in COMPARED))
     for issue in (LOOK,DOES_NOT_FIT):
         if named:=sorted((i['path'],i['detail']) for i in issues if i['issue']==issue):
             print(f"{issue}: {'; '.join(': '.join(n) for n in named)}")
