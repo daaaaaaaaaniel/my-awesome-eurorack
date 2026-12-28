@@ -23,7 +23,7 @@
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
 | `rejected` | `SMD` | the program's answer, if it's another one than ours: because somebody has checked it and found it wrong, or because d has decided it. Otherwise empty. If it's missing, the full check names the entry |
-| `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so |
+| `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so. d's words stand at the end, because the website leaves them out where it shows the reason to builders |
 | `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
 | `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
 | `by` | `d` | `d`, `Claude`, or `not recorded` for old answers. Nobody guesses |
@@ -214,7 +214,7 @@ FOLDER is the folder with the branch `website`. With `--no-site`, the website is
 3. **Table:** everything is committed, and the table in the repo is exactly what `generate.py` builds.
 4. **Changes:** it names what has changed in the table since `main`. A lost answer, a lost module, or an answer by hand that somebody has to look at counts as a fault. Somebody still has to explain the other changes.
 5. **Private things:** there are none in the commits that aren't on GitHub yet.
-6. **Website:** it is built from the same data and has a page for each module. No link inside it is dead, and its browser tests pass.
+6. **Website:** it is built from the same data and has a page for each module. No link inside it is dead, and its own tests (`site/*_test.py`) and its browser tests pass.
 
 A part that couldn't run counts as wrong, never as fine.
 

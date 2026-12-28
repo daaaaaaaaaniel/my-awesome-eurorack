@@ -129,12 +129,15 @@ def private_part(say):
     return [f"{n} times: {w}" for w, n in found.items()], f"{len(new)} commits aren't on GitHub yet, nothing private in them"
 
 def site_part(say):
-    """6. the website: a page for each module, no dead link inside it, and its browser tests"""
+    """6. the website: its own tests, a page for each module, no dead link inside it, and its browser tests"""
     S = args.site or ROOT; D = os.path.join(S, "docs"); wrong = []
     if not os.path.exists(os.path.join(S, "site/build.py")): return ["the website isn't here: use --site FOLDER, or --no-site to leave it out"], ""
     other = [f for f in ("data/modules.tsv", "data/bom-links.tsv", "data/components-skips.tsv", TABLE) if open(f, "rb").read() != open(os.path.join(S, f), "rb").read()]
     mine, its = (dict(l.split("\t")[::-1] for l in git("ls-tree", "-r", "HEAD", "data/components/current", cwd=x).splitlines()) for x in (ROOT, S))
     if other or mine != its: wrong.append("it is built from other data than this folder has: " + names(other or ["the results of the program"]))
+    for f in sorted(glob.glob(os.path.join(S, "site/*_test.py"))):      # does the website have a text for everything that the program can say?
+        code, out = run(sys.executable, f, cwd=S); say(out)
+        if code: wrong.append(f"{os.path.basename(f)} failed: {out.strip().splitlines()[0][:200]}")
     code, out = run(sys.executable, "site/build.py", cwd=S); say(out)
     if code: return wrong + ["site/build.py ended with an error"], ""
     wrong += [l[:200] for l in out.splitlines() if not l.startswith("wrote ")]
