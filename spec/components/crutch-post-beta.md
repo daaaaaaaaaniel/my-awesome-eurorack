@@ -1214,6 +1214,30 @@ This only holds for the grade. Everywhere else, [two values have to be the same]
 
 Each entry contains the reference, the value and the footprint. `-` means that there is no value.
 
+## Values that say which part it is
+
+**Gap:** without a board or a placement file, the grade needs to know [whether a BOM, an iBOM or a schematic says which part a component is](spec-post-beta.md#what-if-there-is-no-placement-file-either). Many documents only have a general name in this place, such as `Schottky` or `INDUCTOR`.
+
+**Pattern:** the document says which part it is if the component has a part number or an order number, or if one of these is true:
+
+- The value contains a digit, such as `10k`, `TL072` or `IDC_10`.
+- The description contains a digit after sizes of packages, percentages and measures with a unit are taken out. The units are those of length, power, voltage and current, and pins, positions, ways and poles. Makers such as Mutable Instruments leave the value blank and write `1N5819HW diode` or `V2164 Quad VCA` into the description.
+
+**What it gets wrong:** some digits don't say which part it is, such as `2-pin header` as a value, or `dual 16-bit` as a description. And some parts have a name without a digit, such as `Ferrite bead`. They then need a number.
+
+### Examples: `says_which(value, description)`
+
+| value | description | result | Remark |
+|---|---|---|---|
+| `10k` | | yes | |
+| `TL072` | | yes | |
+| `Schottky` | | | a general name |
+| | `V2164 Quad VCA` | yes | as in p705 |
+| | `220K 1%` | yes | as in p377 |
+| | `0.1uF 0805 SMD ceramic` | yes | as in p404 |
+| | `LED holder 10mm` | | only a length |
+| | `Ferrite bead 0805` | | only a size |
+
 ## Placeholders for references
 
 **Gap:** a component that only has a placeholder [counts as a component without a reference](spec-post-beta.md#assembly-grade). The program has to recognise placeholders.

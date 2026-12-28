@@ -354,6 +354,8 @@ class Choice(unittest.TestCase):
         self.assertEqual(answers.module_grade([dict(reason='not available')]),('','not available'))
         self.assertEqual(answers.module_grade([dict(board='a',grade='cpl-ready'),dict(board='b',reason='missing')]),('','b: missing'))
         self.assertEqual(answers.module_grade([dict(grade='parts-identified'),dict(grade='no-smd')]),('parts-identified',''))
+        self.assertEqual(answers.module_grade([dict(grade='parts-identified'),dict(grade='cpl-ready')]),('parts-identified',''))
+        self.assertEqual(answers.module_grade([dict(grade='parts-identified'),dict(grade='needs-cleanup')]),('needs-cleanup',''))
 
     def test_bare_boards(self):
         c=pt.Classifier()
@@ -384,7 +386,7 @@ class Choice(unittest.TestCase):
         # Its part numbers count for the grade, but it gets no BOM.
         half=dict(docs[2],used='completes')
         made=decide([big,half],[part(big),dict(part(half,part_number='RC0805'),used='completes')])
-        self.assertEqual(made['grade/all.kicad_pcb']['value']['grade']['grade'],'parts-identified')
+        self.assertEqual(made['grade/all.kicad_pcb']['value']['grade']['identified'],1)
         self.assertEqual(len(made['boms']['value']['files']),1)
 
     def test_automatic_copies_of_kicad(self):
@@ -679,7 +681,7 @@ class Decisions(unittest.TestCase):
         d=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']
         g=d['grade']
         self.assertEqual((g['smd'],g['identified'],g['lcsc'],g['grade']),(3,1,1,'cpl-ready'))
-        self.assertEqual(g['lacking'],'R2, R3: no number · not in the placement file')
+        self.assertEqual((g['lacking'],g['remarks']),('','R2, R3: no number'))
         self.assertEqual(g['contradictions'],'R2, R3: not in the placement file')
         self.assertEqual([(l['references'],l['position'],l['numbers'],l['contradictions']) for l in d['lines']],
                          [('["R1"]','board','lcsc C1 [list.csv]',''),('["R2","R3"]','board','','not in the placement file')])
@@ -709,15 +711,25 @@ class Decisions(unittest.TestCase):
 
     def test_position_from_a_placement_file(self):
         def result(*placed):
-            d=decide([self.b,self.p],[part(self.b,'Q1',value='J112',mounting='',side='top',lcsc='C1'),*placed])['grade/main.kicad_pcb']['value']
+            d=decide([self.b,self.p],[part(self.b,'Q1 Q1',value='J112',side='top',lcsc='C1'),*placed])['grade/main.kicad_pcb']['value']
             return d['grade']['grade'],d['lines'][0]['position']
-        self.assertEqual(result(),('needs-cleanup','not marked as SMD'))
-        self.assertEqual(result(part(self.p,'Q1',value='J112')),('parts-identified','top.pos'))
-        self.assertEqual(result(part(self.p,'Q1',value='J112',side='bottom')),('needs-cleanup','not marked as SMD'))
+        self.assertEqual(result(),('needs-cleanup','same reference twice'))
+        self.assertEqual(result(part(self.p,'Q1',value='J112')),('needs-cleanup','same reference twice'))
+        self.assertEqual(result(part(self.p,'Q1 Q1',value='J112')),('cpl-ready','top.pos'))
+        self.assertEqual(result(part(self.p,'Q1 Q1',value='J112',side='bottom')),('needs-cleanup','same reference twice'))
+
+    def test_a_missing_mark_or_number_never_lowers_the_grade(self):
+        def result(board,*placed):
+            d=decide([board,self.p],[part(board,'Q1',value='J112',mounting=''),*placed])['grade/'+board['document']]['value']
+            return d['grade']['grade'],d['grade']['lacking'],d['grade']['remarks'],d['lines'][0]['position']
+        said=('cpl-ready','','Q1: not marked as SMD; Q1: no number','board')
+        self.assertEqual(result(self.b),said)
+        self.assertEqual(result(self.b,part(self.p,'Q1',value='J112')),said)
+        # Only KiCad has this mark.
+        self.assertEqual(result(doc('main.brd'))[2],'Q1: no number')
 
     def test_cleanup_and_exclusions(self):
-        for bad in (part(self.b,'R*'),part(self.b,'?'),part(self.b,''),part(self.b,'R1 R1'),
-                    part(self.b,'R2',mounting='')):
+        for bad in (part(self.b,'R*'),part(self.b,'?'),part(self.b,''),part(self.b,'R1 R1')):
             d=decide([self.b],[bad])['grade/main.kicad_pcb']['value']['grade']
             self.assertEqual(d['grade'],'needs-cleanup')
         for flag in ('not in BOM','not fitted','not in placement file'):
@@ -729,7 +741,7 @@ class Decisions(unittest.TestCase):
         rows=[part(self.b),part(self.p,'J1'),part(self.b,'J1',soldered='THT'),part(second,lcsc='C9')]
         result=decide([self.b,self.p,second],rows)
         self.assertEqual(result['grade/main.kicad_pcb']['value']['grade']['grade'],'cpl-ready')
-        self.assertEqual(result['grade/b.kicad_pcb']['value']['grade']['grade'],'parts-identified')
+        self.assertEqual([result['grade/'+b]['value']['grade']['identified'] for b in ('main.kicad_pcb','b.kicad_pcb')],[0,1])
 
     def test_generated_warnings_and_order(self):
         rows=[part(self.b,'C2',marks='not fitted'),part(self.b,'C3',marks='not in BOM'),
@@ -777,12 +789,34 @@ class Decisions(unittest.TestCase):
         self.assertEqual(grade(self.b,self.p,self.t),[('cpl-ready',1,1,1,None)])
         self.assertEqual(grade(self.p,used=rows[2:3]),[('no-smd',0,0,0,None)])
         self.assertEqual(grade(self.p,self.t,used=[rows[0],rows[5]]),[(None,0,1,1,'nothing says whether the components are SMD')])
-        self.assertEqual(grade(self.p,self.t,used=[rows[0],dict(rows[1],lcsc='C2'),rows[5]]),[('parts-identified',1,1,2,None)])
+        self.assertEqual(grade(self.p,self.t,used=[rows[0],dict(rows[1],lcsc='C2'),rows[5]]),[('cpl-ready',1,1,2,None)])
         # The same reference in two files stands for two components.
         back=doc('bottom.pos','placement file')
         self.assertEqual(grade(self.p,back,used=[part(self.p,'R1'),part(back,'R1')]),[('cpl-ready',2,0,0,None)])
+        # Without a placement file either, the lists of parts have to say which SMD components there are.
         self.assertEqual(grade(self.b,self.t),[(None,None,None,None,'unreadable')])
-        self.assertEqual(grade(self.t),[(None,None,None,None,'not available')])
+        self.assertEqual(grade(self.t,used=[part(self.t,'R1',soldered='THT')]),[(None,None,None,None,'not available')])
+        self.assertEqual(grade(self.t,used=[part(self.t,'R1',soldered='unknown')]),[(None,0,1,None,'nothing says whether the components are SMD')])
+        self.assertEqual(grade(self.t,used=[part(self.t,'R1'),part(self.t,'R2',soldered='unknown')]),[('',1,1,0,grades.NOT_ENOUGH)])
+        self.assertEqual(grade(self.t,used=[part(self.t,'R1',lcsc='C1'),part(self.t,'J1',soldered='THT')]),[('parts-identified',1,0,1,None)])
+
+    def test_grade_from_lists_of_parts(self):
+        def grade(*rows,docs=None):
+            made=decide(docs or [self.t,self.s],list(rows))
+            return [(v['value']['grade'].get('board',''),v['value']['grade'].get('grade',''),v['value']['grade'].get('lacking','')) for k,v in made.items() if k.startswith('grade/')]
+        self.b['status']='unreadable'
+        # An unreadable board doesn't matter if the BOM says everything. Otherwise, the board keeps its line.
+        self.assertEqual(grade(part(self.t),docs=[self.b,self.t]),[('','parts-identified','')])
+        self.assertEqual(grade(part(self.t,value='',footprint='R_0805'),docs=[self.b,self.t]),[(self.b['document'],'','R1: no value')])
+        # A missing board can have parts that no list names.
+        self.b['status']='missing'
+        self.assertEqual(grade(part(self.t),docs=[self.b,self.t]),[(self.b['document'],'','')])
+        # The schematic completes the BOM.
+        self.assertEqual(grade(part(self.t,'U1',value=''),part(self.s,'U1',value='TL072')),[('','parts-identified','')])
+        # A list for several modules can name the parts of another one.
+        shared=dict(self.t,modules='p1 | p2')
+        self.assertEqual(grade(part(shared),docs=[shared]),[('','','')])
+        self.assertEqual(grade(part(shared),docs=[dict(shared,same_hardware='yes')]),[('','parts-identified','')])
 
     def test_generated_missing_rules(self):
         self.s['status']='missing'
@@ -799,4 +833,4 @@ class Decisions(unittest.TestCase):
         self.assertIs(initial['answer'],changed['answer'])
         self.assertIs(initial['boms'],changed['boms'])
         self.assertEqual(initial['answer']['value']['out_of_date'],'main.kicad_pcb')
-        self.assertEqual(changed['grade/main.kicad_pcb']['value']['grade']['grade'],'parts-identified')
+        self.assertEqual(changed['grade/main.kicad_pcb']['value']['grade']['identified'],1)

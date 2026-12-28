@@ -13,7 +13,8 @@ from common import (LEFT_OUT, NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, dig
                     parallel, read_state, read_table, state_dir, tsv, write_state)
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
-from grades import FACTORY, NOT_ON_BOARD, NUMBERS, Rows, eligible_smd, grade_board, grade_placement, grouped, only_elsewhere
+from grades import (FACTORY, FOR_SEVERAL, NOT_ON_BOARD, NUMBERS, Rows, eligible_smd, grade_board, grade_documents, grade_placement, grouped,
+                    only_elsewhere)
 from solder import (IGNORE, answer_with_optional, bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks,
                     gerbers_show_tht, marks_of, rest_is_tht, settled_by_gerbers)
 
@@ -22,7 +23,7 @@ ANSWERS = ('module answer by program_answer reason reason_by_hand compared look'
            +'grade grade_reason commit source documents nothing_found'.split()+REPORTING)
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 GRADES = ('module board grade reason smd unclear identified '+ ' '.join(NUMBERS)
-          +' placement_files contradictions lacking').split()+REPORTING
+          +' placement_files contradictions lacking remarks').split()+REPORTING
 BOM = ('module document kind count references value footprint component_kind soldered '
        'missing_on_boards missing_in_schematics').split()+[k for k in DETAIL if k not in
        ('value','footprint')]+REPORTING
@@ -158,8 +159,8 @@ def number_sources(board,docs):
             or (d['kind']=='placement file' and (board is None or d['placement_board']==board['document'])))]
 
 
-def grade(module,board,docs,parts,excluded,helping=()):
-    """The line for grades.tsv, and the lines for factory-parts.tsv"""
+def grade(module,board,docs,parts,excluded,helping=(),lacking=''):
+    """The line for grades.tsv, and the lines for factory-parts.tsv. `lacking`: what the lists of parts leave open, if the board can't be read"""
     if board is None:
         return dict(grade=dict(module=module,reason='not available',**evidence(docs,[],excluded)),lines=[])
     sources=number_sources(board,[*docs,*helping])
@@ -167,7 +168,7 @@ def grade(module,board,docs,parts,excluded,helping=()):
     info['new']=board['new']
     result=dict(module=module,board=board['document'],**info)
     if board['status']!='readable':
-        return dict(grade=dict(result,reason=board['status']),lines=[])
+        return dict(grade=dict(result,reason=board['status'],lacking=lacking),lines=[])
     placement=[d for d in sources if d['kind']=='placement file']
     boards=[d for d in docs if d['kind']=='board' and d['status']=='readable' and d is not board]
     found,lines=grade_board(module,board['document'],parts[key(board)],parts_of(placement,parts),
@@ -181,6 +182,19 @@ def grade_without_board(module,docs,placed,parts,excluded,helping=()):
     found,lines=grade_placement(module,placed,parts_of([d for d in sources if d['kind']!='placement file'],parts))
     return dict(grade=dict(module=module,**found,**evidence(docs,sources,excluded),
                            placement_files=join(d['document'] for d in sources if d['kind']=='placement file')),lines=grouped(lines))
+
+
+# spec-post-beta.md: What if there is no placement file either?
+def grade_from_lists(module,docs,selected,named,others,shared,excluded):
+    """`named`: the components of the documents `selected`, which the THT/SMD answer uses. `others`: the other BOMs, iBOMs and schematics
+    with their components. Returns nothing if no component can be SMD."""
+    found=grade_documents(module,named,[row for _,rows in others for row in rows])
+    if not found:
+        return None
+    result,lines=found
+    if shared:
+        result,lines=dict(reason=FOR_SEVERAL),[]
+    return dict(grade=dict(module=module,**result,**evidence(docs,selected+[d for d,_ in others],excluded)),lines=grouped(lines))
 
 
 # spec-post-beta.md: What if the documents contradict each other? (Components that only a BOM or an iBOM names)
@@ -282,12 +296,22 @@ def calculate(module,all_docs,all_parts,old,stamps):
         reuse('grade/',[stamps['grade'],placed,sources,evidence(docs,[],excluded),parts_of(sources,parts)],
               lambda:grade_without_board(module,docs,placed,parts,excluded,helping))
         return cache
+    from_lists={}
+    if kind in ('BOM','iBOM','schematic') and not reason and not any(d['status']=='readable' for d in boards):
+        others=[(d,full.get(key(d),[])) for d in docs+helping if d['kind'] in ('BOM','iBOM','schematic') and d['status']=='readable' and key(d) not in chosen]
+        found=reuse('lists',[stamps['grade'],selected,named,others,shared,evidence(docs,[],excluded)],
+                    lambda:grade_from_lists(module,docs,selected,named,others,shared,excluded))
+        from_lists=found['grade'] if found else {}
+        if found and (from_lists.get('grade') or not boards):
+            cache['grade/']=cache['lists']
+            return cache
+    lacking=from_lists.get('lacking','')
     on_boards=parts_of(boards,parts)
     for d in boards or [None]:
         label='grade/'+d['document'] if d else 'grade/'
         sources=number_sources(d,docs+helping) if d else []
-        reuse(label,[stamps['grade'],d,on_boards,sources,evidence(docs,[],excluded),parts_of(sources,parts)],
-              lambda:grade(module,d,docs,parts,excluded,helping))
+        reuse(label,[stamps['grade'],d,on_boards,sources,evidence(docs,[],excluded),parts_of(sources,parts),lacking],
+              lambda:grade(module,d,docs,parts,excluded,helping,lacking))
     boms=[d for d in docs+helping if d['kind'] in ('BOM','iBOM')]
     reuse('only in BOM',[stamps['grade'],boards,boms,on_boards,smaller,parts_of(boms,parts)],lambda:only_in_bom(module,docs+helping,parts,smaller))
     return cache

@@ -16,7 +16,6 @@ belllabsynth/Slew-Limiter	.	2	1	board+panel	THT	Slew Limiter Board.kicad_pcb, Sl
 bmoren/attenuated-nearness	.	2	1	board+panel	SMD	nearness_att_panel.kicad_pcb, nearness.kicad_pcb	
 bummbummgarage/bummbummgarage.github.io	modules/envelope-follower/Rev3	2	1	board+panel		1-PCB_PCB.json, 2-PCB_Panel.json	
 bummbummgarage/bummbummgarage.github.io	modules/envelope-follower/Rev4	2	1	board+panel		PCB.json, Panel.json	
-caseyjholmes/ADSR	.	2	1	board+panel	SMD	ADSR-Panel.kicad_pcb, ADSR.kicad_pcb	
 crowselectromusic/HEAR	.	2	1	board+panel	SMD	HEAR.kicad_pcb, _autosave-nearness.kicad_pcb	
 ctag-fh-kiel/ctag-straempler	hardware/antumbra	2	1	board+panel	SMD	strampler_panel_v2_2.brd, Strampler_redesign_v2_2.brd	
 dchwebb/DisPhaze	Hardware/bu	3	1	board+panel	SMD	DisPhaze.kicad_pcb, DisPhaze_Panel.kicad_pcb, DisPhaze_Panel_mk2.5.kicad_pcb	
