@@ -90,6 +90,15 @@ def layout(module, D):
     why = "the only gerbers are for a front panel" if wrong == ["gerbers"] and panel else "the component program found no such file"
     return "; ".join(out), f"layout says {', '.join(wrong)}, but {why}" if wrong else ""
 
+PICTURE = re.compile(r"\.(pdf|png|jpe?g|svg|gif|bmp|webp|tiff?)$", re.I)
+def schematic_link_problem(module):
+    """why `schematic?` must not hold this link, or "". A link has to lead to a PDF or a picture, because a visitor can't open a design file
+    without the maker's program. For a schematic in a KiCad, Eagle, EasyEDA or DipTrace file or in a zip, the value is x, and
+    schematic_basis names the file (rule in CLAUDE.md; 14 modules had such links until 2026-12-28)"""
+    v = module["schematic"]
+    if v in ("", "x", "n/a") or v == module["link"]: return ""          # a web page can show the schematic itself
+    return "" if PICTURE.search(re.split(r"[?#]", v)[0]) else f"schematic {v!r} doesn't lead to a PDF or a picture. If the schematic is only in a design file or a zip, write x"
+
 def schematic(module, D):
     """(evidence, what doesn't fit) for the column `schematic?`"""
     L = once(name(d, module) for d in D if d["kind"] == "schematic" and d["used"] != "no")

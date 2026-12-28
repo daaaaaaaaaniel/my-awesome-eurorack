@@ -127,7 +127,7 @@ This is only a list. d decides which issues are closed or changed.
 | `runlist.py`, `runlist.tsv` | list the folders that nobody has looked at yet | probably `modules`, with its report | `commit_chunk.py`, `prefetch.sh`, `cards.py` | not yet |
 | `prefetch.sh`, `components-out.tsv` | collect everything about new folders in advance | probably `modules` and `components` | `multiboard.py`, `blanks.py`, which nobody uses either | ask d |
 | `multiboard.py`, `multiboard.tsv` | guess why a folder has several boards | probably `modules` | nobody (checked on 2026-12-28) | ask d |
-| `file_evidence.py` | writes which files the values in `layout` and `schematic?` rest on. It isn't old, but new since 2026-12-28 | `details`, which takes the files from `components` in the same way | `generate.py`, in every run | not yet |
+| `file_evidence.py`, `file_evidence_test.py` | writes which files the values in `layout` and `schematic?` rest on, and says which links `schematic?` may hold. It isn't old, but new since 2026-12-28 | `details`, which takes the files from `components` in the same way | `generate.py`, in every run | not yet |
 | `extract.sh`, `readme-extracts/` | take licence, maker and similar lines out of READMEs | `details` for the licences (d, 2026-12-26), probably also for the rest | `prefetch.sh`, `cards.py`, by hand | not yet |
 | `cards.py`, `commit_chunk.py`, `drafts/current.json` | prepare the row of a new module, and write it after somebody has decided | probably `modules` and `details`. How they share this work isn't planned | by hand, for new modules | not yet |
 | `deferred.tsv` | folders that were postponed. It is empty now | probably `modules`, with the kind `set aside` | `cards.py`, `commit_chunk.py` | not yet |

@@ -180,7 +180,6 @@ a value and the maker's files don't fit together	p182	AudioMorphology/Europi	.	l
 a value and the maker's files don't fit together	p229	bastl-instruments/citadel	.	layout says Eagle, but the component program found no such file
 a value and the maker's files don't fit together	p243	chairaudio/ILSE	.	layout says gerbers, but the only gerbers are for a front panel
 a value and the maker's files don't fit together	p257	jakplugg/Neutron-Sound-Dust-of-Time	.	layout is blank, but there is panel layout 4 DIY.dip
-a value and the maker's files don't fit together	p287	mxmxmx/terminal_tedium	.	schematic? says x, but the component program found no schematic
 a value and the maker's files don't fit together	p341	Pl0p/Modular_Synth	Drum-K_MKII	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p363	ctag-fh-kiel/ctag-tbd	.	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p364	dchwebb/DisPhaze	Hardware_v3.5	layout says gerbers, but the component program found no such file
@@ -188,9 +187,6 @@ a value and the maker's files don't fit together	p380	microresearch/WORM	.	layou
 a value and the maker's files don't fit together	p385	motovilo/eurorack-diy	zLINEIN	layout says gerbers, but the only gerbers are for a front panel
 a value and the maker's files don't fit together	p386	motovilo/eurorack-diy	zOUT	layout says gerbers, but the only gerbers are for a front panel
 a value and the maker's files don't fit together	p388	naokiiwakami/analog2.0	10_miniboard	layout says gerbers, but the component program found no such file
-a value and the maker's files don't fit together	p392	oamodular/uncertainty	hardware/2hp-smt-uncertainty	schematic? says x, but the component program found no schematic
-a value and the maker's files don't fit together	p402	vaeinoe/moraydular	my_little_euro	schematic? says x, but the component program found no schematic
-a value and the maker's files don't fit together	p403	vaeinoe/moraydular	powerbus	schematic? says x, but the component program found no schematic
 a value and the maker's files don't fit together	p443	Schreibmaschine-Berlin/eurorack	Most_Logic	schematic? says x, but the component program found no schematic
 a value and the maker's files don't fit together	p445	acobley/Analog-Voice	AJH_100_ADSR	layout says gerbers, but the only gerbers are for a front panel
 a value and the maker's files don't fit together	p446	acobley/Analog-Voice	AJH_2V_VCA	layout says gerbers, but the only gerbers are for a front panel
@@ -198,7 +194,6 @@ a value and the maker's files don't fit together	p449	acobley/Analog-Voice	AJH_S
 a value and the maker's files don't fit together	p455	acobley/Analog-Voice	AJH_module_tester	layout says gerbers, but the only gerbers are for a front panel
 a value and the maker's files don't fit together	p463	coriolisinstruments/EurorackModules	SnackBus_PSU	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p473	drChungus/VCSequentialSwitch	.	layout says Fritzing, gerbers, but the component program found no such file
-a value and the maker's files don't fit together	p526	nickajeglin/Eurorack-pcbs	util_LFO	schematic? says x, but the component program found no schematic
 a value and the maker's files don't fit together	p621	bummbummgarage/bummbummgarage.github.io	modules/clock-multiplier/Rev2	layout is blank, but there is modules/clock-multiplier/Rev2/Bumm-Bumm-Garage-Clock-Multiplier-Rev2-Gerber-Control_Board.zip, modules/clock-multiplier/Rev2/Bumm-Bumm-Garage-Clock-Multiplier-Rev2-Gerber-Main_Board.zip
 a value and the maker's files don't fit together	p630	bummbummgarage/bummbummgarage.github.io	modules/hihat/Rev2	layout is blank, but there is modules/hihat/Rev2/Bumm-Bumm-Garage-Hihat-Rev2-EasyEDA.zip!Bumm-Bumm-Garage-Hihat-Rev2-PCBs-EasyEDA.json, modules/hihat/Rev2/Gerber_PCB_Hihat_Control.zip, modules/hihat/Rev2/Gerber_PCB_Hihat_Main.zip, modules/hihat/Rev2/Gerber_PCB_Hihat_Noise.zip
 a value and the maker's files don't fit together	p640	bummbummgarage/bummbummgarage.github.io	modules/vcf/Rev4	layout says gerbers, but the component program found no such file
@@ -226,8 +221,6 @@ a value and the maker's files don't fit together	p798	GroundGrown/eurorack-modul
 a value and the maker's files don't fit together	p799	GroundGrown/eurorack-modules	.	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p800	GroundGrown/eurorack-modules	.	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p801	GroundGrown/eurorack-modules	.	layout says gerbers, but the component program found no such file
-a value and the maker's files don't fit together	p897	nickajeglin/Eurorack-pcbs	Mixer	schematic? says x, but the component program found no schematic
-a value and the maker's files don't fit together	p1106	poetaster/marvelousMI	.	schematic? says x, but the component program found no schematic
 a value and the maker's files don't fit together	p1121	wgd-modular/chambord	.	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p1122	wgd-modular/utf-8-samplified	.	layout says gerbers, but the component program found no such file
 a value and the maker's files don't fit together	p1158	Emute-Lab-Instruments/Myriad	.	layout says gerbers, but the component program found no such file

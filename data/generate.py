@@ -150,6 +150,7 @@ def validate(mods):
         s = m["schematic"]
         if s not in ("", "x", "n/a") and not is_web(m) and not s.startswith(f"https://github.com/{m['repo']}/blob/"):
             errs.append(f"{i}: schematic {s!r} is neither x / n/a / blank nor a /blob/ link into {m['repo']}")
+        if bad := file_evidence.schematic_link_problem(m): errs.append(f"{i}: {bad}")
         t = (m["type"] or "").strip().lower()
         if t in GENERIC_TYPES:
             errs.append(f"{i}: Type of Module {m['type']!r} is generic - state a function")
