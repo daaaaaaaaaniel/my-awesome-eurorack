@@ -12,36 +12,47 @@ LOOK = 'answer by hand to look at'
 DOES_NOT_FIT = "numbers don't fit the answer"
 
 
-# spec-beta.md: What if somebody has worked out the answer by hand?
+# spec-post-beta.md: What if somebody has worked out the answer by hand?
 def by_hand(root):
     """module -> its entry"""
     entries = {}
-    for r in read_table(root/'by-hand.tsv',('module','answer','rejected','reason','by','changed')):
+    for r in read_table(root/'by-hand.tsv',('module','answer','documents','reason','by','changed')):
         if r['module'] in entries or r['answer'] not in ('THT','SMD','both','blank'):
             raise Problem('invalid entry for '+r['module']+' in by-hand.tsv')
         entries[r['module']] = r
     return entries
 
 
-def final_answer(program,entry,rejected):
-    """The answer that counts, and whether somebody has to look at the entry, because the program says something else"""
+NO_ANSWER,TEST,OTHER_EVIDENCE,OTHER_ANSWER = COMPARED = ('no answer from the program','same answer, same evidence','same answer, other evidence','another answer')
+
+
+def same_evidence(program,by_hand):
+    """Whether the entry names each document that the program's answer comes from. An archive includes its files"""
+    return bool(program) and all(any(d==h or d.startswith(h+'!') for h in by_hand) for d in program)
+
+
+def final_answer(program,entry,same):
+    """The answer that counts, and how the program's own answer fits the entry. The program takes over if both answers and their evidence are the same"""
     if not entry:
-        return program,False
-    return '' if entry=='blank' else entry, bool(program) and program not in (entry,rejected)
+        return program,''
+    answer = '' if entry=='blank' else entry
+    if not program:
+        return answer,NO_ANSWER
+    if program!=answer:
+        return answer,OTHER_ANSWER
+    return answer,TEST if same else OTHER_EVIDENCE
 
 
-def with_entry(program_answer,entry):
-    """The fields of answers.tsv that depend on the entry"""
+def with_entry(program_answer,documents,entry):
+    """The fields of answers.tsv that depend on the entry. `documents`: those that the program's answer comes from"""
     if not entry:
         return dict(answer=program_answer,by='program',program_answer=program_answer)
-    answer,differs = final_answer(program_answer,entry['answer'],entry['rejected'])
-    look = ['the program says '+program_answer] if differs else []
-    if entry['changed']:
-        look.append('changed or not there any more: '+entry['changed'])
-    return dict(answer=answer,by=entry['by'],program_answer=program_answer,reason_by_hand=entry['reason'],look=' | '.join(look))
+    answer,compared = final_answer(program_answer,entry['answer'],same_evidence(*(t.split(' | ') if t else [] for t in (documents,entry['documents']))))
+    return dict(answer=answer,by='program' if compared==TEST else entry['by'],program_answer=program_answer,reason_by_hand=entry['reason'],compared=compared,
+                look='changed or not there any more: '+entry['changed'] if entry['changed'] else '')
 
 
-# spec-beta.md: What is in answers.tsv? (The numbers of components)
+# spec-post-beta.md: What is in answers.tsv? (The numbers of components)
 def field_of(kind,solder,needed,answer):
     if solder=='SMD or THT':
         solder = {'THT':'THT','SMD':'SMD','both':'SMD'}.get(answer,'unknown')
@@ -112,7 +123,7 @@ def fits(answer,total):
     return answer!='both' or n['smd']>0 and n['tht']>0
 
 
-# spec-beta.md: Which grade does the whole module get?
+# spec-post-beta.md: Which grade does the whole module get?
 def module_grade(boards):
     """`boards`: the module's lines in grades.tsv. Returns the grade, and the reason if there is none."""
     without = [': '.join(filter(None,[b.get('board',''),b.get('reason','')])) for b in boards if not b.get('grade')]

@@ -13,11 +13,10 @@ of a repo's files is fetched if it isn't in the file store yet. Other scripts us
 import csv, os, re, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import repofile
+import public_text, repofile
 TABLE = os.path.join(HERE, "components-by-hand.tsv")
-COLS = "module answer rejected reason documents fingerprints by date".split()
+COLS = "module answer reason for_developers documents fingerprints by date".split()
 ANSWERS = ("THT", "SMD", "both", "blank")   # blank: somebody left the field empty on purpose
-# rejected: the answer of the component program that somebody has checked and found wrong. The report doesn't name it again
 BY = ("d", "Claude", "not recorded")
 SEP = " | "
 
@@ -60,9 +59,9 @@ def problems(rows, mods):
         seen.add(i)
         if i not in mods: say("isn't in modules.tsv")
         if e["answer"] not in ANSWERS: say(f"answer '{e['answer']}' isn't one of {', '.join(ANSWERS)}")
-        if e["rejected"] and (e["rejected"] not in ANSWERS or e["rejected"] == e["answer"]): say(f"rejected '{e['rejected']}' has to be another answer than '{e['answer']}'")
         if e["by"] not in BY: say(f"by '{e['by']}' isn't one of {', '.join(BY)}")
         if not e["reason"].strip(): say("has no reason")
+        out += public_text.check_by_hand(e)      # visitors read the reason
         if not e["documents"] and e["by"] != "d": say("names no document")
         if e["date"] and not re.fullmatch(r"\d{4}-\d\d-\d\d", e["date"]): say(f"date '{e['date']}' isn't a date such as 2026-12-25")
         if any('"' in v for v in e.values()): say("has a straight double quotation mark, and GitHub can't show the table then")

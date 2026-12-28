@@ -9,6 +9,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import answers
 import common
 from common import encode
+import grades
 import part_numbers
 import parts_table as pt
 import patterns
@@ -125,7 +126,7 @@ class Choice(unittest.TestCase):
         made=decide([bom,one],[part(one,soldered='THT'),part(bom)])
         self.assertEqual((made['answer']['value']['answer'],made['answer']['value']['source']),('THT','layout drawing'))
         self.assertFalse(decide([one],[part(one,soldered='THT')])['boms']['value']['files'])
-        self.assertEqual(made['grade/']['value']['reason'],'not available')
+        self.assertEqual(made['grade/']['value']['grade']['reason'],'not available')
 
     def test_kind_by_letters(self):
         c=pt.Classifier()
@@ -282,7 +283,7 @@ class Choice(unittest.TestCase):
         self.assertEqual(answer(smd),('SMD',''))            # without it, nothing is left
         # The grade and the generated BOM treat it like all others.
         made=decide([board],[smd,tht])
-        self.assertEqual(made['grade/main.kicad_pcb']['value']['smd'],1)
+        self.assertEqual(made['grade/main.kicad_pcb']['value']['grade']['smd'],1)
 
     def test_bom_without_components(self):
         info=dict(doc('bom.csv','BOM'),has_parts=False,nothing_found=True)
@@ -383,7 +384,7 @@ class Choice(unittest.TestCase):
         # Its part numbers count for the grade, but it gets no BOM.
         half=dict(docs[2],used='completes')
         made=decide([big,half],[part(big),dict(part(half,part_number='RC0805'),used='completes')])
-        self.assertEqual(made['grade/all.kicad_pcb']['value']['grade'],'parts-identified')
+        self.assertEqual(made['grade/all.kicad_pcb']['value']['grade']['grade'],'parts-identified')
         self.assertEqual(len(made['boms']['value']['files']),1)
 
     def test_automatic_copies_of_kicad(self):
@@ -673,30 +674,62 @@ class Decisions(unittest.TestCase):
         rows[0]['quantity']='7'
         self.assertEqual(solder.conclusions(rows)[0],'both')
 
-    def test_number_transfer_and_position_scope(self):
+    def test_all_parts_of_the_board_count(self):
         rows=[part(self.b,'R1 R2 R3'),part(self.p,'R1'),part(self.t,'r1',value='10 K',lcsc='C1')]
         d=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']
-        self.assertEqual((d['smd'],d['not_in_placement'],d['graded'],d['lcsc'],d['grade']),
-                         (3,2,1,1,'parts-identified'))
+        g=d['grade']
+        self.assertEqual((g['smd'],g['identified'],g['lcsc'],g['grade']),(3,1,1,'cpl-ready'))
+        self.assertEqual(g['lacking'],'R2, R3: no number · not in the placement file')
+        self.assertEqual(g['contradictions'],'R2, R3: not in the placement file')
+        self.assertEqual([(l['references'],l['position'],l['numbers'],l['contradictions']) for l in d['lines']],
+                         [('["R1"]','board','lcsc C1 [list.csv]',''),('["R2","R3"]','board','','not in the placement file')])
+        # A placement file of another board says nothing about this one.
         self.p['placement_board']='other'
-        d=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']
-        self.assertEqual(d['grade'],'cpl-ready')
+        g=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']['grade']
+        self.assertEqual((g['grade'],g['contradictions']),('cpl-ready',''))
+
+    def test_what_each_document_says(self):
+        back=doc('back.pos','placement file',placement_board=self.b['document'])
+        rows=[part(self.b,'R1 R2',side='top',value='1R'),part(self.b,'C4',side='bottom',value='100n',marks='not fitted'),
+              part(self.p,'R1',side='T',value='10R'),part(back,'R1',value='10R'),part(self.p,'R2',side='Top',value='1R'),
+              part(self.p,'C4',side='B',value='100n'),part(self.p,'C9',value='1u'),part(self.p,'F1',component_kind='not a component',soldered=''),part(self.p,'Designator',component_kind='unknown'),
+              part(self.t,'R1',value='10R'),part(self.t,'R2',value='1R',lcsc='C2'),part(self.s,'R2',value='1R',lcsc='C2'),part(self.t,'R7 R8',value='1k'),part(self.t,'K1',component_kind='accessory')]
+        made=decide([self.b,self.p,back,self.t,self.s],rows)
+        self.assertEqual(made['grade/main.kicad_pcb']['value']['grade']['contradictions'],
+                         'R1: another value · 1R on the board · 10R in top.pos | back.pos; C4: another mark · not fitted on the board · none in top.pos; C9: not on the board · top.pos')
+        lines={l['references']:l for l in made['grade/main.kicad_pcb']['value']['lines']}
+        self.assertEqual(lines['["R2"]']['numbers'],'lcsc C2 [list.csv | main.sch]')
+        self.assertEqual((lines['["C4"]']['counts'],lines['["C9"]']['counts']),('no','no'))
+        only=made['only in BOM']['value']
+        self.assertEqual([(l['references'],l['board'],l['counts'],l['contradictions']) for l in only],[('["R7","R8"]','','no','not on the board [list.csv]')])
+        # Nobody knows this if a board can't be read, or if the BOM is for other modules too.
+        self.assertEqual(decide([self.b,self.t,doc('x.brd',status='unreadable')],rows)['only in BOM']['value'],[])
+        self.t['modules']='p1 | p2'
+        self.assertEqual(decide([self.b,self.t],rows)['only in BOM']['value'],[])
+
+    def test_position_from_a_placement_file(self):
+        def result(*placed):
+            d=decide([self.b,self.p],[part(self.b,'Q1',value='J112',mounting='',side='top',lcsc='C1'),*placed])['grade/main.kicad_pcb']['value']
+            return d['grade']['grade'],d['lines'][0]['position']
+        self.assertEqual(result(),('needs-cleanup','not marked as SMD'))
+        self.assertEqual(result(part(self.p,'Q1',value='J112')),('parts-identified','top.pos'))
+        self.assertEqual(result(part(self.p,'Q1',value='J112',side='bottom')),('needs-cleanup','not marked as SMD'))
 
     def test_cleanup_and_exclusions(self):
         for bad in (part(self.b,'R*'),part(self.b,'?'),part(self.b,''),part(self.b,'R1 R1'),
                     part(self.b,'R2',mounting='')):
-            d=decide([self.b],[bad])['grade/main.kicad_pcb']['value']
+            d=decide([self.b],[bad])['grade/main.kicad_pcb']['value']['grade']
             self.assertEqual(d['grade'],'needs-cleanup')
         for flag in ('not in BOM','not fitted','not in placement file'):
-            d=decide([self.b],[part(self.b,marks=flag)])['grade/main.kicad_pcb']['value']
+            d=decide([self.b],[part(self.b,marks=flag)])['grade/main.kicad_pcb']['value']['grade']
             self.assertEqual(d['grade'],'no-smd')
 
     def test_jacks_only_and_cross_board_numbers(self):
         second=doc('b.kicad_pcb')
         rows=[part(self.b),part(self.p,'J1'),part(self.b,'J1',soldered='THT'),part(second,lcsc='C9')]
         result=decide([self.b,self.p,second],rows)
-        self.assertEqual(result['grade/main.kicad_pcb']['value']['grade'],'cpl-ready')
-        self.assertEqual(result['grade/b.kicad_pcb']['value']['grade'],'parts-identified')
+        self.assertEqual(result['grade/main.kicad_pcb']['value']['grade']['grade'],'cpl-ready')
+        self.assertEqual(result['grade/b.kicad_pcb']['value']['grade']['grade'],'parts-identified')
 
     def test_generated_warnings_and_order(self):
         rows=[part(self.b,'C2',marks='not fitted'),part(self.b,'C3',marks='not in BOM'),
@@ -717,7 +750,7 @@ class Decisions(unittest.TestCase):
     def test_grade_of_footprints_for_both_types(self):
         both=part(self.b,'R1',soldered='SMD or THT')
         def grade(*rows):
-            r=decide([self.b],list(rows))['grade/'+self.b['document']]['value']
+            r=decide([self.b],list(rows))['grade/'+self.b['document']]['value']['grade']
             return r['grade'],r['smd']
         self.assertEqual(grade(both),('no-smd',0))
         self.assertEqual(grade(both,part(self.b,'C1'))[1],2)
@@ -725,11 +758,11 @@ class Decisions(unittest.TestCase):
     def test_numbers_under_general_names(self):
         def identified(row,**other):
             rows=[part(self.b,'U1',value='TL072',footprint='lib:SOIC-8'),part(row,'U1',lcsc='C7',**other)]
-            return decide([self.b,row],rows)['grade/main.kicad_pcb']['value']['identified']
+            return decide([self.b,row],rows)['grade/main.kicad_pcb']['value']['grade']['identified']
         self.assertEqual(identified(self.t,value='TL072CDT',footprint='SOIC8'),1)
         self.assertEqual(identified(self.t,value='TL072CDT',footprint='TSSOP-8'),0)
         self.assertEqual(identified(self.t,value='LM358',footprint='SOIC-8'),0)
-        same=lambda a,b: results.same_part(('C1',a,'C_0805'),('C1',b,'C_0805'))
+        same=lambda a,b: grades.same_part(('C1',a,'C_0805'),('C1',b,'C_0805'))
         self.assertEqual([same(*v) for v in (('220pF','220pF NP0'),('220pF','ceramic'),('10k','10k5 1%'),('4001','CD4001'),('0','10'),('D','1N4148'),('LM393','LM3930'),('','TL072'))],
                          [True,False,False,True,False,True,False,True])
 
@@ -738,7 +771,7 @@ class Decisions(unittest.TestCase):
               part(self.p,'D1',value='1N4148',soldered='unknown'),part(self.t,'D1',value='1N4148',soldered='THT'),part(self.t,'R1',lcsc='C1',soldered='unknown')]
         def grade(*docs,used=rows):
             made=decide(list(docs),used)
-            return [(v['value'].get('grade'),v['value'].get('smd'),v['value'].get('unclear'),v['value'].get('identified'),v['value'].get('reason')) for k,v in made.items() if k.startswith('grade/')]
+            return [tuple(v['value']['grade'].get(f) for f in ('grade','smd','unclear','identified','reason')) for k,v in made.items() if k.startswith('grade/')]
         self.assertEqual(grade(self.p,self.t),[('cpl-ready',1,1,1,None)])
         self.b['status']='unreadable'
         self.assertEqual(grade(self.b,self.p,self.t),[('cpl-ready',1,1,1,None)])
@@ -766,4 +799,4 @@ class Decisions(unittest.TestCase):
         self.assertIs(initial['answer'],changed['answer'])
         self.assertIs(initial['boms'],changed['boms'])
         self.assertEqual(initial['answer']['value']['out_of_date'],'main.kicad_pcb')
-        self.assertEqual(changed['grade/main.kicad_pcb']['value']['grade'],'parts-identified')
+        self.assertEqual(changed['grade/main.kicad_pcb']['value']['grade']['grade'],'parts-identified')

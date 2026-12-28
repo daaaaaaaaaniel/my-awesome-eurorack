@@ -18,7 +18,7 @@ from common import (DOCS, EXTRACT, LEFT_OUT, MISSED, REPORT, SAVED, Problem, Rea
 from sources import exclusion, extension, load_member
 
 
-# spec-beta.md: When the program runs again
+# spec-post-beta.md: When the program runs again
 def dependencies(words):
     base = code_stamp('extract','common','sources','check')
     fields = digest([base,words.cells,words.fields,words.plain])
@@ -64,7 +64,7 @@ class Reader:
                        for m in s['facts'] if 'layer' in m}
 
     def read(self,doc):
-        """spec-beta.md: What does the program save?"""
+        """spec-post-beta.md: What does the program save?"""
         path,kind = doc['document'],doc['kind']
         files = json.loads(doc['files'])
         archive = {}
@@ -118,14 +118,14 @@ class Reader:
             kicad.schematic(path,opened,out)
         else:
             raise Problem("unrecognised document")
-        # spec-beta.md: How does the program notice that it missed a component?
+        # spec-post-beta.md: How does the program notice that it missed a component?
         lost = check.missed([(extension(p),data) for p,data in seen.items()],kind,[r.get('references') or '' for r in out.rows])
         if lost:
             raise Problem(MISSED+': '+', '.join(lost[:10]))
         return out.finish(kind!='BOM')
 
     def attempt(self,doc,last):
-        # spec-beta.md: What if a document that was read before is now missing or unreadable?
+        # spec-post-beta.md: What if a document that was read before is now missing or unreadable?
         path,kind,fp = doc['document'],doc['kind'],doc['fingerprint']
         if kind=='unknown' and last.get('saved') and doc['status']!=LEFT_OUT:
             kind = last['saved']['kind']

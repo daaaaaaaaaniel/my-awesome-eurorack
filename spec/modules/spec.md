@@ -6,11 +6,10 @@
 
 `modules` records which makers' repos we take. It also records what is a module in them, what isn't, and where the files of each module are. In d's words, it has to 'figure out what documents belong to a given module' (2026-12-24).
 
-The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `modules` records what we decide about them. All other functions read it. The component program, for example, gets the folder and the files of each module from `places.tsv`, which is described in [step 1 of its specification](../components/spec-beta.md).
+The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `modules` records what we decide about them. All other functions read it. The component program, for example, gets the folder and the files of each module from `places.tsv`, which is described in [step 1 of its specification](../components/spec-post-beta.md).
 
 ## What is settled
 
-- **People decide what a module is.** A program can only suggest possible modules.
 - **The rules for this decision stand in `CLAUDE.md`,** under 'Triage' and at the beginning of 'Table conventions'. For example, a module that can be built in two different ways gets two rows. A specification of `modules` has to account for each of these rules.
 - **Whatever we leave out is recorded with its reason and date,** and nobody opens it again without d's yes (d, 2026-09-26). Some reasons only hold for now, for example that a module hasn't been published yet. These are looked at again when the repo has changed (d, 2026-12-20).
 - **A new module in a repo that we already have must not go unnoticed.** d, 2026-12-24: 'we need to fix this gap, or at the very least, the spec must account for it.' There are two forms:
@@ -37,6 +36,13 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
 - **What it doesn't solve:** it doesn't make sure that the files fit together. If a maker changes only the board, the panel of version 1 is still the right one for the board of version 2.
 - **What it costs:** `components` would then depend on `modules`, which needs a specification of its own first. The alpha doesn't depend on this proposal.
 
+## Proposals for updates without an agent, not decided
+
+These follow from [the second rule for all functions](../README.md#a-second-rule-routine-updates-run-without-an-agent) (2026-12-28).
+
+- **A person only sees the unclear cases.** The program collects what somebody needs to decide them. [The notes on `checking`](../checking/spec.md#proposals-not-decided) say how such a question is shown, and which ones come first.
+- **`crawler` reports each completely new repo to `modules`.** The component program can't do this: it only reads repos that already have a module in our list, so it never sees a new one.
+
 ## What isn't solved
 
 - **Some folders in makers' repos were never looked at,** and no list says so. [Issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) has the folders found so far. One cause is that the search for modules only knows certain file types and ignores all others without a message. Another is that two of our lists of file types have drifted apart. By [the rule for all functions](../README.md#one-rule-for-all-functions), there should be only one such list.
@@ -44,4 +50,5 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
 
 ## What isn't decided
 
+- **Whether the program recognises modules by itself,** by the rules for it, and only leaves the unclear cases open. d, 2026-12-27: 'instructions about recognizing modules, which is a job that, as I understand it, only the `modules` program is supposed to do'. The aim of [updates without an agent](../README.md#a-second-rule-routine-updates-run-without-an-agent) speaks for it too. Until 2026-12-28, this page said that people decide what a module is. That was never d's decision.
 - Which version supports modules that don't come from a GitHub repo, and which one looks into the other branches of makers' repos. Both are recorded in [the plan of the component program](../components/phases.md#not-decided-yet), but they concern `modules` too.

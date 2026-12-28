@@ -24,7 +24,7 @@ def _lists(name):
     for r in _rows(name): out[r["module"]].append(r)
     return dict(out)
 def answers():
-    """module -> its line. What the fields mean: spec/components/spec-beta.md, 'What is in answers.tsv?'"""
+    """module -> its line. What the fields mean: spec/components/spec-post-beta.md, 'What is in answers.tsv?'"""
     return {r["module"]: r for r in _rows("answers.tsv")}
 def grades(): return _lists("grades.tsv")            # module -> its boards
 def boms(): return {r["module"]: r for r in _rows("generated-boms.tsv")}
@@ -86,8 +86,8 @@ def problems(modules, A=None, hand=True):
     import by_hand
     hand = {e["module"]: e for e in by_hand.read()}
     for i, a in A.items():
-        e = hand.get(i); is_hand = a["by"] != "program"
-        if bool(e) != is_hand or e and (e["by"], e["reason"], e["answer"].replace("blank", "")) != (a["by"], a["reason_by_hand"], a["answer"]):
+        e = hand.get(i); by = a["by"] if a["compared"] != "same answer, same evidence" else e and e["by"]       # then the program has taken over
+        if bool(e) != bool(a["compared"]) or e and (e["by"], e["reason"], e["answer"].replace("blank", "")) != (by, a["reason_by_hand"], a["answer"]):
             out.append(f"{i}: components-by-hand.tsv has changed since the last run")
     return out
 

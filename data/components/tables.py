@@ -14,7 +14,7 @@ from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, NOTHING_FOUND, 
 from patterns import most, quantity, reference_column, reference_words, references, version
 
 
-# crutch-beta.md: Order numbers that name their shop
+# crutch-post-beta.md: Order numbers that name their shop
 SHOP_AND_NUMBER = re.compile(r'\s*(mouser|digi-?key|lcsc|tayda)(?:[\s:.#]+(?:parts?|numbers?|p/n|pn|no|nr|num|id|sku|ref|reference|code|order|optional)+)*'
                              r'[\s:.#]+(\S+)\s*',re.I)
 SHOP_FORMS = dict(mouser=r'\d{2,3}-(?!.*[,;]\d{2,3}-)\S+', digikey=r'[^\s,;]+-ND', lcsc=r'C\d+', tayda=r'A-\d+')
@@ -27,7 +27,7 @@ def number_with_shop(cell):
     return (shop,m[2]) if m and re.fullmatch(SHOP_FORMS[shop],m[2],re.I) else None
 
 
-# spec-beta.md: How does the program read BOMs and placement files?
+# spec-post-beta.md: How does the program read BOMs and placement files?
 def string(x):
     if x is None:
         return ''
@@ -134,7 +134,7 @@ def package(cell, words):
                for i in range(len(tokens)) for size in (1,2,3) if i+size<=len(tokens))
 
 
-# crutch-beta.md: Tables that the program leaves out (Several versions in one spreadsheet)
+# crutch-post-beta.md: Tables that the program leaves out (Several versions in one spreadsheet)
 def newest_sheets(tables):
     named = [(*version(name),name,rows) for name,rows in tables]
     newest = {}
@@ -150,7 +150,7 @@ def inspect_tables(data, path, ext, words, rules):
         return {}, 'the name says that it is a schematic'
     notices = set()
     if ext=='pdf':
-        # crutch-beta.md: Columns in a PDF or a text file. The better of the two tables counts.
+        # crutch-post-beta.md: Columns in a PDF or a text file. The better of the two tables counts.
         first = read_tables([('1',layout(pdf_text(data),notices))],path,ext,words,notices)
         notices = set()
         try:
@@ -183,7 +183,7 @@ def described(plans,words):
     return total
 
 
-# crutch-beta.md: File names that say what a file is
+# crutch-post-beta.md: File names that say what a file is
 def enough_rows(plans,warning,words):
     """A PDF whose name doesn't say BOM needs eight rows with a reference and something else about the component."""
     if 'BOM' not in plans:
@@ -215,7 +215,7 @@ def read_tables(tables, path, ext, words, notices, warning=''):
                 continue
             rows = joined_rows(rows)
             titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
-            # crutch-beta.md: Where a table begins and ends. Tables with the same headings share their columns.
+            # crutch-post-beta.md: Where a table begins and ends. Tables with the same headings share their columns.
             parts = list(boundaries(rows,words))
             if not parts:
                 continue
@@ -259,7 +259,7 @@ def read_tables(tables, path, ext, words, notices, warning=''):
     return result, warning
 
 
-# crutch-beta.md: Tables that add nothing
+# crutch-post-beta.md: Tables that add nothing
 def only_names_references(table, words):
     """Do more than half of the references stand in rows that say nothing else?"""
     alone = total = 0
@@ -304,11 +304,11 @@ def extract_tables(plan, kind, out):
             only_ordered = bool(ordered) and not refs and (quantity(cells.get('ordered','').removesuffix('.0')) or 0)>0
             if only_ordered:
                 qty = 1
-            # spec-beta.md: How many components does a row of a BOM stand for? (A quantity alone doesn't say what it is.)
+            # spec-post-beta.md: How many components does a row of a BOM stand for? (A quantity alone doesn't say what it is.)
             if not refs and (qty is None or kind!='BOM' or not any(v and k not in ('ignore','quantity') for _,k,v in fields)):
                 out.skipped += 1
                 if kind=='BOM' and len({k for _,k,v in fields if v and k!='ignore'})>=2:
-                    # spec-beta.md: How does the program notice that it missed a component?
+                    # spec-post-beta.md: How does the program notice that it missed a component?
                     left_out.append(f'{label}, data row {n}: '+'; '.join(c.strip() for c in original if c.strip())[:300])
                 continue
             row = {}
@@ -325,7 +325,7 @@ def extract_tables(plan, kind, out):
                     continue
                 fields = [f for f in fields if f[1] not in ('quantity','maker_notes')]
             out.add(row, [(h,k if k else 'ignore',v) for h,k,v in fields])
-            # crutch-beta.md: Words in links
+            # crutch-post-beta.md: Words in links
             words = link_words(rest) if kind=='BOM' else ''
             if words:
                 out.rows[-1]['description'] = ' '.join(filter(None,[out.rows[-1].get('description',''),words]))
@@ -334,7 +334,7 @@ def extract_tables(plan, kind, out):
         out.warnings.add(NOTHING_FOUND)
 
 
-# spec-beta.md: How does the program read BOMs and placement files?
+# spec-post-beta.md: How does the program read BOMs and placement files?
 def resolve(names, keys, row, words, conflicts=None):
     by_key = {}
     fields = []
@@ -436,7 +436,7 @@ def analyse(headings,rows,words):
             continue
         if meaning and not heads[i] and keys[i] is None and meaning not in keys and any(cols[i]):
             keys[i]=meaning
-    # crutch-beta.md: Limits for the columns of a table ('Part' above references)
+    # crutch-post-beta.md: Limits for the columns of a table ('Part' above references)
     if 'reference' not in keys:
         for i,name in enumerate(names):
             filled = [v for v in cols[i] if v]
@@ -453,7 +453,7 @@ def analyse(headings,rows,words):
     return dict(names=names,keys=keys,rows=rows,omitted=omitted)
 
 
-# crutch-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
+# crutch-post-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
 def with_references(table,words):
     keys = table['keys']
     if keys.count('reference')!=1:
@@ -495,7 +495,7 @@ def with_part_names(table,words):
     return dict(table,names=names+['description in '+names[column]],keys=keys+['description' if known==len(keys) else None],rows=rows)
 
 
-# crutch-beta.md: Quantities in the column with the values (Rows in which the column for the quantity is empty)
+# crutch-post-beta.md: Quantities in the column with the values (Rows in which the column for the quantity is empty)
 def with_own_quantities(table,words):
     names,keys = table['names'],table['keys'].copy()
     own = [i for i,n in enumerate(names) if words.heading(n)=='quantity']
@@ -523,7 +523,7 @@ def with_own_quantities(table,words):
     return dict(table,keys=keys,rows=rows,omitted=[o for o in table['omitted'] if not o.startswith(names[amount]+' (')])
 
 
-# spec-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
+# spec-post-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
 def ordered_quantity(name):
     return bool(re.fullmatch('order(?:ed)?(?:qty|quantity)|(?:qty|quantity)order(?:ed)?',norm(name)))
 
@@ -536,7 +536,7 @@ def with_ordered(table):
     return dict(table,keys=[k if i not in found[:1] else 'ordered' for i,k in enumerate(keys)]) if found else table
 
 
-# crutch-beta.md: Quantities in the column with the values
+# crutch-post-beta.md: Quantities in the column with the values
 def with_quantities(table,words):
     names,keys = table['names'],table['keys']
     if keys.count('value')!=1 or 'reference' not in keys:

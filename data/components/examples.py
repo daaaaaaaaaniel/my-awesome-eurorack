@@ -5,15 +5,16 @@ import json
 import re
 
 import part_numbers
-from answers import component_numbers, final_answer, module_grade, tally
+from answers import TEST, component_numbers, final_answer, module_grade, same_evidence, tally
 from common import Words, is_number, is_optional, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
-from patterns import joined_rows, list_rows, name_reason, quantity, references, split_quantities, valkey
+from patterns import another_package, joined_rows, list_rows, name_reason, quantity, references, split_quantities, valkey
 from solder import answer_with_optional, bom_is_enough, builder_needs, completed, conclusions, rest_is_tht, settled_by_gerbers
 from tables import analyse, number_with_shop
 
-from results import grade_from_placement, same_part, usable
+from grades import NOT_ON_BOARD, NUMBERS, Rows, eligible_smd, grade_board, grade_placement, only_elsewhere, same_part
+from results import usable
 
 classifier = Classifier()
 
@@ -210,10 +211,40 @@ def bare_board(value,description,notes):
 
 
 def from_placement(components):
-    found = [re.fullmatch(r'(\d+) (SMD|THT|unclear)( with number)?',c).groups() for c in components.split(', ')]
-    count = lambda *kinds,numbered=False: sum(int(n) for n,kind,number in found if kind in kinds and (number or not numbered))
-    return grade_from_placement(dict(smd=count('SMD'),unclear=count('unclear'),graded=count('SMD','unclear'),
-                                     identified=count('SMD','unclear',numbered=True))).get('grade','')
+    rows,n = [],0
+    for text in components.split(', '):
+        count,kind,number = re.fullmatch(r'(\d+) (SMD|THT|unclear)( with number)?',text).groups()
+        for n in range(n,n+int(count)):
+            rows.append(factory_row(f'X{n} 10k','placement file',soldered={'unclear':'unknown'}.get(kind,kind),lcsc='C1' if number else ''))
+        n += 1
+    return grade_placement('p1',rows,[])[0].get('grade','')
+
+
+def factory_row(text,kind,document='',**extra):
+    ref,value,size,back,mark = re.fullmatch(r'(\S+) (\S+)(?: (\d{4}))?( back)?(?: (not .*))?',text).groups()
+    unmarked = mark=='not marked as SMD'
+    value = '' if value=='-' else value
+    return dict(dict(document=document or kind,kind=kind,references=json.dumps([ref]),value=value,footprint='R_'+(size or '0805'),side='bottom' if back else 'top',
+                     marks='' if unmarked or not mark else mark,mounting='' if unmarked else 'SMD',component_kind='other',soldered='SMD'),
+                **dict(dict.fromkeys(NUMBERS,''),**extra))
+
+
+def factory_rows(text,kind,**extra):
+    """` / ` separates two documents."""
+    return [factory_row(t,kind,f'{kind} {n}',**extra) for n,doc in enumerate(text.split(' / ')) for t in doc.split(', ')] if text else []
+
+
+def board_grade(board,placement_file,with_number):
+    result,_ = grade_board('p1','main.kicad_pcb',factory_rows(board,'board'),factory_rows(placement_file,'placement file'),
+                           factory_rows(with_number,'BOM',lcsc='C1'),[])
+    return result['grade']+' | '+result['lacking']
+
+
+def contradictions(board,placement_file,bom,other_board):
+    rows,others,boms = factory_rows(board,'board'),factory_rows(other_board,'board'),factory_rows(bom,'BOM')
+    _,lines = grade_board('p1','main.kicad_pcb',rows,factory_rows(placement_file,'placement file'),boms,others)
+    lines += only_elsewhere('p1','',boms,Rows(rows+others),NOT_ON_BOARD,eligible_smd)
+    return ', '.join(l['reference']+' '+kind for l in lines for kind,*_ in l['contradictions'])
 
 
 def number_fits(value,reference,others):
@@ -228,9 +259,9 @@ def number_fits(value,reference,others):
     return '' if known.misfit('number',row('own',value)) else 'yes'
 
 
-def with_answer_by_hand(program,by_hand,rejected):
-    result,look = final_answer(program,by_hand,rejected)
-    return (result or 'blank')+(', look' if look else '')
+def with_answer_by_hand(program,by_hand,same):
+    result,compared = final_answer(program,by_hand,same=='yes')
+    return (result or 'blank')+', by '+('hand' if compared not in ('',TEST) else 'program')+(': '+compared if compared else '')
 
 
 def numbers(components,answer):
@@ -251,13 +282,15 @@ def grade_of_module(boards):
     return module_grade(lines)[0]
 
 
-RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), final_answer=with_answer_by_hand, component_numbers=numbers, module_grade=grade_of_module,
+RUN = dict(number_with_shop=lambda cell:' '.join(number_with_shop(cell) or ()), final_answer=with_answer_by_hand,
+           same_evidence=lambda program,by_hand:'yes' if same_evidence(*([d for d in t.split(', ') if d] for t in (program,by_hand))) else '', component_numbers=numbers, module_grade=grade_of_module,
            number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
-           answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement,
+           answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement, board_grade=board_grade, contradictions=contradictions,
+           another_package=lambda first,second:'yes' if another_package(first,second) else '',
            heading=lambda name:(Words().heading(name) or '').replace('_',' '), is_number=lambda cell:'yes' if is_number(cell) else '',
            list_rows=lambda lines:' / '.join('; '.join(v or '-' for v in (row if row[3] else row[:3])) for row in list_rows(lines.split(' / '))),
            bom_is_enough=enough, bare_board=bare_board, is_optional=lambda cell:'yes' if is_optional(cell) else '', answer_with_optional=with_optional,

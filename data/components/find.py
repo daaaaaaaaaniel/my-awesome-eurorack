@@ -17,7 +17,7 @@ from tables import inspect_tables
 
 
 class Ownership:
-    # spec-beta.md: Which module does a document belong to?
+    # spec-post-beta.md: Which module does a document belong to?
     def __init__(self, places, skips):
         self.entries = defaultdict(set)
         self.skips = {s['path']:s['reason'] for s in skips}
@@ -63,7 +63,7 @@ class Scan:
         self.facts.append(dict(path=path,fp=fp,kind=kind,status=status,reason=reason,**extra))
 
     def unavailable(self,path,fp,status,reason,old):
-        # spec-beta.md: How does the program notice that a document is missing or unreadable?
+        # spec-post-beta.md: How does the program notice that a document is missing or unreadable?
         action,kinds = self.words.files.get(extension(path),('',[]))
         if not action or action=='ignore':
             return
@@ -174,7 +174,7 @@ class Scan:
             self.unavailable(path,fp,'unreadable',message(exc),old)
 
     def files(self, entries, previous):
-        # spec-beta.md: When the program runs again. Fingerprints are supplied by the
+        # spec-post-beta.md: When the program runs again. Fingerprints are supplied by the
         # index. Look for copies on every run, even when the hashes did not change.
         common = code_stamp('common','find','sources')
         table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.unclear, self.words.cells,
@@ -215,7 +215,7 @@ class Scan:
         return current
 
     def documents(self):
-        # spec-beta.md: What is in the document list?
+        # spec-post-beta.md: What is in the document list?
         docs = []
         unassigned = defaultdict(list)
         def put(path,kind,group,owner_path):

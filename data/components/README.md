@@ -1,8 +1,8 @@
-# Component program (beta, in progress)
+# Component program (post-beta, in progress)
 
-This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-beta.md](../../spec/components/spec-beta.md) says what it does and why, [crutch-beta.md](../../spec/components/crutch-beta.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the work stands and lists the known shortcomings.
+This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-post-beta.md](../../spec/components/spec-post-beta.md) says what it does and why, [crutch-post-beta.md](../../spec/components/crutch-post-beta.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the work stands and lists the known shortcomings.
 
-An external agent wrote the first version, the alpha, from `spec-alpha.md` and `crutch-alpha.md`, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The program now follows `spec-beta.md` and `crutch-beta.md`, not the pages of the alpha. New in the rules: gerbers can settle an answer that another document leaves open, descriptions can show that something is panel hardware, and modules that only differ in their firmware share all components.
+An external agent wrote the first version, the alpha, from `spec-alpha.md` and `crutch-alpha.md`, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The program now follows `spec-beta.md` and `crutch-beta.md`, not the pages of the alpha. Since 28 December 2026, it follows `spec-post-beta.md` and `crutch-post-beta.md`, which began as copies of the beta pages. Most comments in the code still name the beta pages. The headings there are the same. New in the rules: gerbers can settle an answer that another document leaves open, descriptions can show that something is panel hardware, and modules that only differ in their firmware share all components.
 
 `compare_table.py` has no purpose any more: it compared the answers with the old column `components` in `data/modules.tsv`, which was deleted on 2026-12-28. It says so and stops. [The plan](../../spec/components/switch.md#other-scripts-that-read-the-old-columns) proposes to delete it.
 
@@ -13,12 +13,13 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The program only uses it for SMD or THT, and only if nothing else shows this. The column `own_facts` then says what the row looked like before. The field `notes` is something else: there, the program says what it noticed in a row.
 - Files of DIY Layout Creator (`.diy`) are read as `layout drawing`, a kind of document of their own. The program only uses one if it can read no board and no iBOM of the module. It makes no BOM from it. The column `drawn_on` in `extraction-report.tsv` says whether it is for a stripboard, a perfboard or a breadboard.
 - `grades.tsv` can have a line without a board. The grade then comes from the placement files, because the program can't read any board of the module. The column `unclear` counts the components for which no document says whether they are SMD.
+- The assembly grade is worked out in `grades.py`, a part of step 4. It uses what all documents say about each SMD part (d, 2026-12-28), and not only the parts that a placement file names.
 - `check.py` is a second, simple count of the components in boards, schematics and layout drawings. It shares no code with the readers. If it finds a component that the reader missed, the document counts as unreadable, with the reason `components missed` and up to ten names. In the run of 25 December 2026, this happened to no document.
 - `quantity` can be `?`: the maker's table only says how many somebody has ordered. The program then assumes that it can be one component or more than five, so the answer stays blank if this matters.
 - Other modules only fill in a manufacturer, a part number, an order number, a voltage, a power or a tolerance if at least two makers say the same, and if the number fits the component's own value. Otherwise, `notes` in `parts-table.tsv` says `the number … doesn't fit the value`. Look at these notes before you order by such a number.
 - `marks` can be `optional`: the maker says that the module works without this component. If the module has no SMD soldering without these components, its answer is `THT`. The generated BOMs and the assembly grade treat them like all others.
 - If a BOM has rows, but the program finds no component in them, `extraction-report.tsv` says `no components found`, and `nothing_found` in `answers.tsv` names the BOM. The BOM stays readable. The column `left_out_rows` quotes up to ten rows that the program left out although they say something.
-- **Answers by hand:** `answer` in `answers.tsv` is the answer that counts, and `program_answer` is what the program itself says. They differ if somebody has worked out the answer by hand in `data/components-by-hand.tsv`. `by` says who. `look` names the entries that somebody has to look at, and so do `report.tsv` and the last lines of a run. To judge how good the program is, always use `program_answer`. `diagnose.py` does this too.
+- **Answers by hand:** `answer` in `answers.tsv` is the answer that counts, and `program_answer` is what the program itself says. They can differ if somebody has worked out the answer by hand in `data/components-by-hand.tsv`. `by` says whose answer counts, and `compared` how the two fit together ([the rule](../../spec/components/spec-post-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand)). The end of a run counts the entries for each case. `look` and `report.tsv` name the entries whose documents have changed. To judge how good the program is, always use `program_answer`. `diagnose.py` does this too.
 - `answers.tsv` also has the numbers of components that the program's answer rests on, one grade for the whole module, and the commit that the results come from. If the numbers don't fit the program's answer, `report.tsv` says so. Then either the way of counting or the answer is wrong.
 - p1146 and p1265 have a line in the results too, although their documents are only on a web page and the program can't read them.
 - If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file, because GitHub can't show the table otherwise. Use `common.read_table(path, output=True, quoted=True)` to read these files. All other tables have no such cells.
@@ -33,7 +34,7 @@ The component program needs the files below, although they aren't in `data/compo
 
 | File | What it is for |
 |---|---|
-| `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. It and `by_hand.py` are the only scripts in `data/` that the program needs, and `docker/run.sh` needs it too |
+| `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. It, `by_hand.py` and `public_text.py`, which `by_hand.py` uses, are the only scripts in `data/` that the program needs, and `docker/run.sh` needs it too |
 | `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it |
 | `data/components-by-hand.tsv`, `data/by_hand.py` | the THT/SMD answers that people have worked out, and the script that checks them. `by_hand.py` also reads `data/web-sources.tsv`. If the table contains a mistake, or an entry has no fingerprint yet, `fill_input.py` stops and says what to do |
 | `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
@@ -64,7 +65,7 @@ The component program needs the files below, although they aren't in `data/compo
 
 | File | What needs it |
 |---|---|
-| `spec/components/spec-beta.md` and `spec/components/crutch-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows |
+| `spec/components/spec-post-beta.md` and `spec/components/crutch-post-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows |
 | `spec/components/spec_test.py` | tries these examples on the program |
 
 **Not in git:**
@@ -123,20 +124,37 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 ## Start with these results
 
-All of these are in `data/components/current/`.
+All of these are in `data/components/current/`. The main table only copies its results about components from here, and what each step makes stands in [spec-post-beta.md](../../spec/components/spec-post-beta.md#the-four-steps), 'The four steps'.
 
-- `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
-- `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
-- `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
-- `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
+| File or folder | What one line stands for | What is in it | Where it is |
+|---|---|---|---|
+| `answers.tsv` | a module | the THT/SMD answer, the numbers of components, and one grade for the whole module | GitHub |
+| `grades.tsv` | a board, or a module without a readable board | the assembly grade, and what is missing for a better one | GitHub |
+| `generated-boms.tsv` | a module | which BOMs the program has made for it, or why there are none | GitHub |
+| `generated-boms/` | a group of equal components | the generated BOMs, with one folder for each module | GitHub |
+| `module-documents.tsv` | a document of a module | whether the program uses the document for this module, and why not if it doesn't | GitHub |
+| `saved/` | a group of equal components in a document, or a row of a BOM | what the program has read from the documents, with one file for each maker's repo | GitHub |
+| `parts-table.tsv` | a group of equal components in a document of a module | all components of each module, with their kind and whether they are SMD or THT | only on this Mac |
+| `factory-parts.tsv` | a group of equal SMD components of a board | what each grade is made from: positions, numbers and contradictions, with the documents that name them | only on this Mac |
+| `part-numbers.tsv` | a part number or an order number | everything that the documents of all modules say about this number | only on this Mac |
+| `documents.tsv` | a document | what step 1 has found, and which modules the document belongs to | only on this Mac |
+| `extraction-report.tsv` | a document | whether the program could read it, and what it left out | only on this Mac |
+| `report.tsv` | one thing that somebody may have to look at | for example new boards, unknown file extensions, and repos on which the program failed | only on this Mac |
+
+What you need to know when you use them:
+
+- `answers.tsv`: [spec-post-beta.md](../../spec/components/spec-post-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
+- `generated-boms.tsv`: check the comparison warnings of the BOMs. Separate drawings can cover the same parts. Do not add the quantities across files.
+- `grades.tsv`: the grade is always about all parts in `smd` (and in `unclear`, if there is no board). `lacking` names the parts that keep the grade from being higher and says why. `contradictions` says where the board and its placement files differ. Shop counts can overlap.
+- `module-documents.tsv` also says which board each placement file belongs to. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
 - `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
 ## Check the source readings
 
-- `documents.tsv` records what Step 1 found. The files column is a JSON list. A document can have several modules. A workbook can have two entries.
-- `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
-- `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
-- `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
+- `documents.tsv`: the files column is a JSON list. A document can have several modules. A workbook can have two entries.
+- `report.tsv` also lists skips and blocked paths. Step 3 removes excluded drawings from the new drawing list.
+- `extraction-report.tsv` only has the documents that belong to a module. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
+- `saved/`: a BOM row can cover many parts. A shared board appears once.
 - `.state/` holds the information used to avoid rereading files and the last good readings. Its files are JSON, compressed with zlib to save disk space (d, 2026-12-26). `read_state` in `common.py` reads them. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.

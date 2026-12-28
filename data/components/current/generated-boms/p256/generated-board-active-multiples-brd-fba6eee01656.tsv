@@ -3,4 +3,3 @@ p256	hardware/active-multiples.brd	board	8	A, B, A1, A2, A3, B1, B2, B3	AUDIO-JA
 p256	hardware/active-multiples.brd	board	1	POWER	POWER_SIMPLE10	POWER_10	panel hardware	THT			0	10	yes			top																	no			
 p256	hardware/active-multiples.brd	board	3	IC1, IC2, IC3	TL072TSSOP	TSSOP8	chip	SMD			8	0	yes			top																	no			
 p256	hardware/active-multiples.brd	board	6	DC1, DC2, DC3, DC4, DC5, DC6	100n	0603-CAP	unknown	SMD			2	0	yes			top																	no			
-p256	hardware/active-multiples.brd	board	1	A->B		PAD-JUMPER-2-NC_BY_TRACE_NO_SILK	unknown	SMD			2	0	yes			top																	no			
