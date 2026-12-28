@@ -1184,9 +1184,9 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 ## General names of parts
 
-**Gap:** the grade needs [the number of each part](spec-beta.md#assembly-grade), but the BOM and the board often call the same part by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
+**Gap:** for the grade, the program has to know [whether another document means the same component as the board](spec-beta.md#what-does-the-factory-need-to-know-about-each-component), but the two often call the same part by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
 
-**Pattern:** a number from another document counts for a component of the board, although the values differ, if all of these are true:
+**Pattern:** another document means the same component as the board, although the values differ, if all of these are true:
 
 - The reference is the same, and so is the name of the footprint. The library, capital letters and punctuation marks don't matter.
 - One of the two values contains the other, or one of them is blank or has no digit, such as `Schottky`. Capital letters don't matter. `LM3930` doesn't contain `LM393`, because another digit follows.
@@ -1195,7 +1195,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 This only holds for the grade. Everywhere else, [two values have to be the same](#spelling-of-values-and-references).
 
-**What it gets wrong:** a general name can contradict the exact one. In p188, the board says `D_Schottky`, and the BOM says `1N4148`, which isn't a Schottky diode. The number counts, although one of the two must be wrong.
+**What it gets wrong:** a general name can contradict the exact one. In p188, the board says `D_Schottky`, and the BOM says `1N4148`, which isn't a Schottky diode. The number counts, and nothing is recorded as a contradiction, although one of the two must be wrong.
 
 ### Examples: `same_part(first, second)`
 
