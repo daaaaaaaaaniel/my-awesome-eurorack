@@ -177,6 +177,8 @@ nobody has checked it	p1085	ThisIsNotRocketScience/Eurorack-Modules	Development/
 nobody has checked it	p1095	recursinging/kxmx_bluemchen	.	module: the kxmx_nehcmeulb and the 1U version have no entry yet
 nobody has checked it	p1096	apfaudio/eurorack-pmod	hardware/eurorack-pmod-r3.5	panel: the README says 3HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p1147	kstammits/Mutable	Beads	layout: what is the difference between the two?
+the program says something else than the answer by hand	p774	vult-dsp/Vult-DIY-Resources	Vorg	by hand: THT. The program: both
+the program says something else than the answer by hand	p1202	lennartquerter/euro-rack-synth	modules/clones/2-solina	by hand: blank. The program: both
 a value and the maker's files don't fit together	p73	AfterLaterAudio/Eurorack	Baker	layout is blank, but there is Baker/BAKER V1.1b.dip
 a value and the maker's files don't fit together	p73	AfterLaterAudio/Eurorack	Baker	schematic? is blank, but there is Baker/BAKER V1.dch
 a value and the maker's files don't fit together	p75	AfterLaterAudio/Eurorack	Rainier	layout is blank, but there is Rainier/Rainier V1.0b.dip

@@ -300,7 +300,8 @@ with open("data/needs-ruling.tsv", encoding="utf-8", newline="") as f:
 for m in mods:
     a, w = ANSWERS[m["id"]], (m["id"], m["repo"], m["module_dir"])
     look += [("nobody has checked it", *w, e[len("open "):]) for e in public_text.entries(m["for_developers"]) if e.startswith("open ")]
-    if a["look"]: look.append(("the program says something else than the answer by hand", *w, a["look"]))
+    if a["compared"] == "another answer": look.append(("the program says something else than the answer by hand", *w, f"by hand: {a['answer'] or 'blank'}. The program: {a['program_answer'] or 'no answer'}"))
+    if a["look"]: look.append(("a document of an answer by hand has changed", *w, a["look"]))
     blank = "" if a["answer"] else "The THT/SMD answer is blank. "
     for k, kind in (("unreadable", "the program can't read a document"), ("missing", "a document of which we have no copy"), ("new", "a new board or schematic that nobody has assigned")):
         if named(a[k]): look.append((kind, *w, blank + named(a[k], 20)))
@@ -309,7 +310,7 @@ _known = {i for i, _, _ in _wrong}
 _wrong += [(m["id"], c, f"nothing shows what the value in {n} rests on") for m in mods if m["id"] not in _known
            for c, n, v in (("layout_basis", "layout", m["layout"]), ("schematic_basis", "schematic?", m["schematic"] == "x")) if v and not m[c]]
 look += [("a value and the maker's files don't fit together", i, _by[i]["repo"], _by[i]["module_dir"], t) for i, _, t in _wrong]
-KINDS = ["waits for d's decision", "nobody has checked it", "the program says something else than the answer by hand", "a value and the maker's files don't fit together",
+KINDS = ["waits for d's decision", "nobody has checked it", "the program says something else than the answer by hand", "a document of an answer by hand has changed", "a value and the maker's files don't fit together",
          "the program can't read a document", "a document of which we have no copy", "a new board or schematic that nobody has assigned"]
 look.sort(key=lambda l: (KINDS.index(l[0]), not l[1], not l[4].startswith("The THT/SMD answer is blank")))      # a document could settle a blank, so these come first
 with open("data/to-look-at.tsv", "w", encoding="utf-8") as f:

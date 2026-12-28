@@ -631,6 +631,8 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 
 For example, the BOM of p404 names nine SMD capacitors, which are optional, and otherwise only components that count as THT. So p404 gets `THT`. In p1208, two SMD components are optional, but others aren't, so the answer stays `both`.
 
+**When is SMD soldering optional?** If there is a way to build the module without it. This is also the case if THT parts have to take the place of the SMD parts. d, 2026-12-27, about the Vorg (p774): 'It is optional, because you have the option to leave it out. If you leave it out, you must use THT transistors instead. That makes the SMD soldering optional.'
+
 ### Examples: `answer_with_optional(all, without_optional)`
 
 | all | without_optional | result | Remark |
