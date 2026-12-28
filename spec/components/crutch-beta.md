@@ -622,12 +622,16 @@ Behind each file name are the references, and their value if there is one.
 - **Values:** the program ignores spaces, capitals, stars, a `$` right behind a value and everything in brackets. So `100k`, `100 K`, `100k *`, `100k$` and `100k (Linear)` are the same. A `$` that stands alone or in front belongs to the text.
 - **Values that say nothing:** a value that is only `~`, or only the one or two letters of its reference, such as `R` for `R1`, counts as blank. KiCad writes `~` for an empty value, and it uses the letters until the maker has given the component a value.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
+- **Underscores:** they count as spaces, because KiCad writes `_` instead of a space into its placement files (seen in p392). So `Fuse 2A` is the same as `Fuse_2A`.
+- **Commas between two digits:** they count as a decimal point, also in the middle of a name (seen in p949). So `LM4040AIM3-5,0` is the same as `LM4040AIM3-5.0`.
+- **Symbols that were saved in the wrong encoding:** if a maker opens a UTF-8 file as Windows-1252 and saves it again, `µ` turns into `Âµ` (seen in p681). If the value can be written in Windows-1252, and the bytes are valid UTF-8, the program compares the text that these bytes stand for. The parts table keeps what the maker wrote.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
 - **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the part of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
 
 **What it gets wrong:**
 
+- `TL084` and `TL084D` count as two values. If a document names no footprint, the [grade](spec-beta.md#what-if-the-documents-contradict-each-other) records this as a contradiction, although it can be the same chip (seen in p780).
 - `10k lin` and `10k` count as two values, even if both mean the same pot.
 - `1M` and `1m` count as the same value, because capitals don't matter.
 
@@ -647,6 +651,9 @@ Behind each file name are the references, and their value if there is one.
 | `10u bipolar` | 10u | |
 | 1N4001 | 1N4004 | |
 | 100n | 100p | |
+| Fuse 2A | Fuse_2A | yes |
+| `LM4040AIM3-5.0/NOPB` | `LM4040AIM3-5,0/NOPB` | yes |
+| 10µF | 10ÂµF | yes |
 
 ## Things that aren't components
 
@@ -1122,6 +1129,8 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 **Gap:** a placement file belongs to [the board whose components it names](spec-beta.md#which-board-does-a-placement-file-belong-to). But a file and its board are rarely exactly the same, for example because the maker has changed the board since then. Nobody knows yet how much has to be the same.
 
 **Pattern:** a placement file belongs to the board that has the most of its components, if that is more than half of them. Otherwise, the placement file of a board that we don't have would end up with another board.
+
+**The side of a component:** makers write it in different ways, such as `top`, `Top`, `T`, `bottom` or `B`. The program only looks at the first letter: `T` and `F` stand for the front, and `B` stands for the back. If a file writes something else or nothing, its side isn't known, and it [can't contradict the board](spec-beta.md#what-if-the-documents-contradict-each-other).
 
 **What it gets wrong:**
 
