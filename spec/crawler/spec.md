@@ -32,6 +32,8 @@ A saved list doesn't show everything that a maker has published. The [known shor
 2. **Deciding what a change means:** many changes don't matter to us, for example new firmware. If there is a new version of the board, who or what decides that our table moves to it?
 3. **Keeping old versions:** what does the backup keep when a maker replaces a version?
 
+Until a program does this, somebody has to look at IRONMix again when the maker reports the first build of version 3.0. Its row is marked as a prototype until then.
+
 ## What isn't decided
 
 - How often to look for changes.
