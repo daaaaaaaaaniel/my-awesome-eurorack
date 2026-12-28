@@ -303,11 +303,11 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   drifted apart (the Eagle errors come from that drift; Eagle has no designator check). (c) Line-173 history: fc6e6e5
   (2026-09-25) drops a KiCad board with no counted parts so EasyEDA can decide (deliberate, Testbild headphone); b4f1d93
   (v13) also cleared the file list, so the basis reads 'no .kicad_pcb'; v22 runs after it. (d) The same name gap skews
-  the panel=N count shown on the website: caseyjholmes ADSR (p236) counts 4 'panel parts' = 1 LED + 3 faceplate screw
+  the panel=N count shown on the website: one ADSR counts 4 'panel parts' = 1 LED + 3 faceplate screw
   holes ('Screw'), missing its custom-library pots, jacks and power header (8 real), and counts its faceplate PCB
   ADSR-Panel.kicad_pcb as a second board. (e) Website bug, not a detector question: site/build.py board_parts_short()
   shows SMD as smd + smd_ic, but smd_ic is a sub-count of smd on every path, so SMD ICs are counted twice on the 390
-  rows with smd_ic > 0 (p236: page says 37 SMD, board has 35). (f) Later: rerun_rows.py DET and generate.py
+  rows with smd_ic > 0 (one page says 37 SMD, the board has 35). (f) Later: rerun_rows.py DET and generate.py
   CHANGED_PATHS list detector paths by hand (DET missed v22's gerber path until 2026-10-23); a generate.py check that
   refuses a detector-made row DET does not match would guard it.
   **Shared-classifier test (2026-10-24, later; prototype in the untracked .measure/x, report classifier-test-report.md)**:
@@ -432,7 +432,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   older ones skipped as superseded; sub-boards in sibling folders pooled (`"pool"` decision);
   firmware-per-hardware rows (HAGIWO 009/030, 029/033; 4ms RCD/SCM).
 - Forks: poetaster/sluisbrinkie (fork of niektb) and FuturePresentLabs/mia-eurorack (fork of
-  pichenettes/eurorack) skipped as duplicates; caseyjholmes/ADSR = kraakenstuff/ADSR flagged.
+  pichenettes/eurorack) skipped as duplicates.
   Mutable Instruments rows take their part counts from the mia fork's Eagle XML copies (the
   original .brd files are old binary Eagle) - stated in basis and follow-up.
 - Deferred blocks for dedicated passes: ThisIsNotRocketScience/Eurorack-Modules (dev dump),
