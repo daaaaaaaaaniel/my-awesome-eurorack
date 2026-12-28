@@ -20,7 +20,7 @@ Ask them in this order.
 
 | What it is | Where it goes |
 |---|---|
-| a rule for one kind of work | a section for that work, or its page, for example `spec/modules/rules.md`. The first line or the pointer says **when** to read it |
+| a rule for one kind of work | a section for that work, for example 'When you add modules' in `CLAUDE.md`, or a page of its own. The first line or the pointer says **when** to read it |
 | a rule about what the table may contain | the spec of the program that fills it in, or the page about the columns |
 | how a script works | the top of the script |
 | what an old file is, until it is deleted | `spec/old-scripts.md` |

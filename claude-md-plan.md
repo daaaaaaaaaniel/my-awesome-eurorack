@@ -18,7 +18,7 @@ The drafts in this table are only on d's Mac, in the main project folder.
 |---|---|---|
 | 1. `CLAUDE.md` | what every session needs, and a table that says which page to read for which job | `CLAUDE-new-draft.md` |
 | 2. How d works with agents | coordinator, other sessions, reviewer, approvals, how to write to d. The rules of 22 and 23 December stay, brought up to date | the old section 'Working habits', `coordinating-draft.md` |
-| 3. Pages for single jobs | The rules about which modules we take, and how to add them, are in `spec/modules/rules.md` (done, 2026-12-27; d: 'this isn't relevant for all sessions. It probably belongs elsewhere.'). The rules about the columns go to `spec/details/`, also onto a page that says 'in force today'. A third page is about coordinating and publishing | `CLAUDE-draft.md`, `coordinating-draft.md` |
+| 3. Pages for single jobs | The rules about which modules we take can go to `spec/modules/`, and those about the columns to `spec/details/`, each onto a page that says 'in force today'. This isn't urgent: d, 2026-12-27: 'it doesn't need to be out of CLAUDE.md, so long as its nested under a section that the agent is told to read only under specific circumstances.' It was tried for the modules and taken back, because nobody had tested whether a session opens the page (commit 58dc95a56). A third page is about coordinating and publishing | `CLAUDE-draft.md`, `coordinating-draft.md` |
 | 4. Codex | when a job goes to Codex, how it starts, what it may do, and how its results are checked | nothing yet |
 | 5. Everything that points to the old file | scripts, specs, `STATE.md`, issues 2, 10, 12 and 13 | the list in issue 15 |
 

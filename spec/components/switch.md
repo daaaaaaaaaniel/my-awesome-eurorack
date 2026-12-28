@@ -168,8 +168,6 @@ With `--table-only`, it skips the first two steps. That is for changes that have
 
 ## A new module
 
-Which modules we take, and what to look at before these steps, is in [the rules for modules](../modules/rules.md).
-
 Until now, `commit_chunk.py` started an old script to get the answer. Now:
 
 1. Whoever adds the module gets its texts and its card first, and then writes its row with `commit_chunk.py`, without anything about components.
