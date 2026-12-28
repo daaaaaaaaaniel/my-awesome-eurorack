@@ -26,6 +26,34 @@ Each part can be finished by itself. Part 3 comes before part 1, because the sho
 
 **How we know that it's good:** a new session gets two or three real jobs and has to find the rules it needs. Then d looks at the whole page.
 
+## Waiting for d: the new columns of `data/modules.tsv`
+
+Since 2026-12-28, `followup` and the four old columns about components are deleted, and `build_notes`, `schematic_basis`, `layout_basis` and `for_developers` are new. d agreed to the columns, but hasn't seen the wording for `CLAUDE.md`. Until these sentences are changed there, `CLAUDE.md` is wrong in these places, and the top of `data/public_text.py` counts. The line numbers are those of commit `d6ad83af1`.
+
+1. **'The deliverable', line 67, the list of columns**
+   - Old: `prototype, Panel, photo, build guide, assembly grade, generated BOM`
+   - New: `prototype, Panel, photo, build guide, build notes, assembly grade, generated BOM`
+2. **`prototype`, line 103**
+   - Old: '`generate.py` refuses a mark without one and prints it in the audit's Follow-up column.'
+   - New: '`generate.py` refuses a mark without one.'
+3. **Where the maker's name comes from, line 157**
+   - Old: '**the user's own knowledge is a valid source** — record it with a `creator_basis` starting `user:`.'
+   - New: '**d's own knowledge is a valid source.** `creator_basis` then says that the editor of this table knows it, and `for_developers` has d's words and the date.'
+4. **Schematic split over several files, line 189**
+   - Old: '- and the complication is noted in the row's follow-up with every schematic file named. `generate.py` adds that note automatically ("schematic split over N files") for rows that have their folder to themselves; split rows sharing a folder get it by hand.'
+   - New: '- and `schematic_basis` names the schematic files. `data/file_evidence.py` writes them.'
+5. **`notes`, lines 203 and 207**
+   - Old: '**`notes` carries cross-references only**' and '**A required proprietary part is noted too** (user, 2026-09-26): Erica Delay's notes link the closed DSP MCU board it cannot be built without, and `License` names it `proprietary`.'
+   - New: the first sentence stays. The second becomes: '**A required proprietary part is named in `build_notes`** (d, 2026-09-26 and 2026-12-28): Erica Delay can't be built without the closed DSP MCU board, and `License` names it `proprietary`.'
+6. **Components, line 249**
+   - Old: 'Never type them into `data/modules.tsv`: its columns `components`, `comp_basis`, `comp_conf` and `detector_version` no longer count.'
+   - New: '`data/modules.tsv` has no columns for them.'
+7. **Components, line 256.** The branch `claude/answers-by-hand` changes this line too. This is for the time when `components-by-hand.tsv` has the column `for_developers`.
+   - Old: 'An answer that d gives goes there too, with d's words.' On the other branch: '**If d says what the answer is,** enter it in `data/components-by-hand.tsv`, with d's words.'
+   - New: '**If d says what the answer is,** enter it in `data/components-by-hand.tsv`. `reason` says what the maker's documents show, and `for_developers` has d's words.'
+8. **'Generated, not hand-maintained', a new paragraph after 'They therefore cannot drift apart.'**
+   - New: '**Which text belongs where** stands at the top of `data/public_text.py`. In short: `notes` names the relatives of a module, `build_notes` has warnings for builders and is empty for most modules, the columns ending in `_basis` say what a value rests on or why it is blank, and `for_developers` is for d and agents. Everything except `for_developers` is for visitors, and `generate.py` refuses our internal wording there. `data/to-look-at.tsv` lists what d or an agent should look at, and the website shows it with `?developer` at the end of the address.'
+
 ## Known faults and contradictions
 
 Every session adds what it finds: both places that contradict each other, and what it did. An entry goes when it is settled.

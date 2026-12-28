@@ -4,7 +4,7 @@ This program reads the boards, schematics, BOMs and other documents that makers 
 
 An external agent wrote the first version, the alpha, from `spec-alpha.md` and `crutch-alpha.md`, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The program now follows `spec-beta.md` and `crutch-beta.md`, not the pages of the alpha. New in the rules: gerbers can settle an answer that another document leaves open, descriptions can show that something is panel hardware, and modules that only differ in their firmware share all components.
 
-`compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
+`compare_table.py` has no purpose any more: it compared the answers with the old column `components` in `data/modules.tsv`, which was deleted on 2026-12-28. It says so and stops. [The plan](../../spec/components/switch.md#other-scripts-that-read-the-old-columns) proposes to delete it.
 
 The program now runs on the rules of the beta up to 25 December 2026. These things have changed in its files since the alpha:
 
@@ -18,7 +18,7 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - Other modules only fill in a manufacturer, a part number, an order number, a voltage, a power or a tolerance if at least two makers say the same, and if the number fits the component's own value. Otherwise, `notes` in `parts-table.tsv` says `the number … doesn't fit the value`. Look at these notes before you order by such a number.
 - `marks` can be `optional`: the maker says that the module works without this component. If the module has no SMD soldering without these components, its answer is `THT`. The generated BOMs and the assembly grade treat them like all others.
 - If a BOM has rows, but the program finds no component in them, `extraction-report.tsv` says `no components found`, and `nothing_found` in `answers.tsv` names the BOM. The BOM stays readable. The column `left_out_rows` quotes up to ten rows that the program left out although they say something.
-- **Answers by hand:** `answer` in `answers.tsv` is the answer that counts, and `program_answer` is what the program itself says. They differ if somebody has worked out the answer by hand in `data/components-by-hand.tsv`. `by` says who. `look` names the entries that somebody has to look at, and so do `report.tsv` and the last lines of a run. To judge how good the program is, always use `program_answer`. `compare_table.py` and `diagnose.py` do this too.
+- **Answers by hand:** `answer` in `answers.tsv` is the answer that counts, and `program_answer` is what the program itself says. They differ if somebody has worked out the answer by hand in `data/components-by-hand.tsv`. `by` says who. `look` names the entries that somebody has to look at, and so do `report.tsv` and the last lines of a run. To judge how good the program is, always use `program_answer`. `diagnose.py` does this too.
 - `answers.tsv` also has the numbers of components that the program's answer rests on, one grade for the whole module, and the commit that the results come from. If the numbers don't fit the program's answer, `report.tsv` says so. Then either the way of counting or the answer is wrong.
 - p1146 and p1265 have a line in the results too, although their documents are only on a web page and the program can't read them.
 - If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file, because GitHub can't show the table otherwise. Use `common.read_table(path, output=True, quoted=True)` to read these files. All other tables have no such cells.
@@ -34,7 +34,7 @@ The component program needs the files below, although they aren't in `data/compo
 | File | What it is for |
 |---|---|
 | `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. It and `by_hand.py` are the only scripts in `data/` that the program needs, and `docker/run.sh` needs it too |
-| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it. `compare_table.py` reads it too |
+| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it |
 | `data/components-by-hand.tsv`, `data/by_hand.py` | the THT/SMD answers that people have worked out, and the script that checks them. `by_hand.py` also reads `data/web-sources.tsv`. If the table contains a mistake, or an entry has no fingerprint yet, `fill_input.py` stops and says what to do |
 | `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
 | `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |

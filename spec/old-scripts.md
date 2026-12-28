@@ -23,7 +23,7 @@ d, 2026-12-27: 'If they contain any leads for future work, we should take note o
 | `known_parts.tsv` | one part number that d identified: LCSC C286227 is a heatsink (p71, p72) | the component program already gets it right without this table |
 | `comp_pins.tsv` | why some files of a module don't count | the reasons are in `components-skips.tsv`, and the files that count in `module-files.tsv` |
 | `board_copies_test.py`, `board_backups_test.py`, `kicad_parts_test.py` | boards that are there twice, backups, and names with a space in them | the rules are in [the specification](components/spec-beta.md). Nobody has run these cases with the component program yet |
-| `modules.tsv`, columns `comp_basis` and `comp_conf` | remarks by people about the answers of 20 modules | 19 are in `components-by-hand.tsv`. The other one (p68: the board file is empty) is what the program finds by itself |
+| `modules.tsv`, columns `comp_basis` and `comp_conf` (deleted on 2026-12-28; commit `d6ad83af1` still has them) | remarks by people about the answers of 20 modules | 19 are in `components-by-hand.tsv`. The other one (p68: the board file is empty) is what the program finds by itself |
 
 **The 61 components, tried with the component program (2026-12-27):** for 51 of them, it gives the same result as the old script. Of the other ten, six are right in the parts table, where the program knows more than in this test. The fork of the coordinator looked the cases up in the parts table too. Four gaps remain. No answer in the main table depends on them:
 
@@ -125,8 +125,9 @@ This is only a list. d decides which issues are closed or changed.
 | `flat_boards.py` | lists folders with several boards | probably `modules`, with its report | by hand, for example for [issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) | not yet |
 | **Adding new modules** | | | | |
 | `runlist.py`, `runlist.tsv` | list the folders that nobody has looked at yet | probably `modules`, with its report | `commit_chunk.py`, `prefetch.sh`, `cards.py` | not yet |
-| `prefetch.sh`, `components-out.tsv` | collect everything about new folders in advance | probably `modules` and `components` | `cards.py`, `multiboard.py` | not yet |
-| `multiboard.py`, `multiboard.tsv` | guess why a folder has several boards | probably `modules` | `cards.py` | not yet |
+| `prefetch.sh`, `components-out.tsv` | collect everything about new folders in advance | probably `modules` and `components` | `multiboard.py`, `blanks.py`, which nobody uses either | ask d |
+| `multiboard.py`, `multiboard.tsv` | guess why a folder has several boards | probably `modules` | nobody (checked on 2026-12-28) | ask d |
+| `file_evidence.py` | writes which files the values in `layout` and `schematic?` rest on. It isn't old, but new since 2026-12-28 | `details`, which takes the files from `components` in the same way | by hand after a new module; `generate.py` asks for it | not yet |
 | `extract.sh`, `readme-extracts/` | take licence, maker and similar lines out of READMEs | `details` for the licences (d, 2026-12-26), probably also for the rest | `prefetch.sh`, `cards.py`, by hand | not yet |
 | `cards.py`, `commit_chunk.py`, `drafts/current.json` | prepare the row of a new module, and write it after somebody has decided | probably `modules` and `details`. How they share this work isn't planned | by hand, for new modules | not yet |
 | `deferred.tsv` | folders that were postponed. It is empty now | probably `modules`, with the kind `set aside` | `cards.py`, `commit_chunk.py` | not yet |
@@ -149,6 +150,8 @@ This is only a list. d decides which issues are closed or changed.
 | `design_licence_scan.py`, `design-licences.tsv` | find licences that are written into design files | `details` (d, 2026-12-26) | script: by hand. Table: `backup_files.py`, and evidence in `modules.tsv` | not yet |
 | `peek.py` | shows quickly what a module does | nothing planned | nobody | ask d |
 | **Main table and checks** | | | | |
+| `public_text.py`, `public_text_test.py` | say which text belongs in which column, and refuse internal wording in texts for visitors. They aren't old, but new since 2026-12-28 | `details` for the rules, `checking` for the check | `generate.py`, `commit_chunk.py`, `site/build.py` | not yet |
+| `to-look-at.tsv` | lists everything that d or an agent should look at. New since 2026-12-28. `generate.py` makes it, so nobody edits it | `checking` | the website, in developer mode | not yet |
 | `generate.py` | makes the main table and `enrichment-audit.md`, and stops if something is wrong | `table`, and probably `checking` for the checks | `rerun_rows.py`, and by hand | not yet |
 | `rerun_rows.py` | works out all THT/SMD answers again and compares them | `components`, and probably `checking` for the comparison. The full check is `full_check.py` now | nobody | not yet |
 | `test-rows.tsv` | 100 modules of every kind, for quick tests | nothing planned. The [plan of the beta](components/phases.md) uses it too | `rerun_rows.py`, people | not yet |
@@ -208,5 +211,5 @@ A search for `import` doesn't find all of these:
 - `panel_photos.py` imports `find_boms.py`, and that one imports `readme_links.py`. So photos and panels depend on the script for links.
 - `part_observations.py` runs a piece of `ibom_parts.py`, and `rerun_rows.py` reads the number of the version from the text of `generate.py`.
 - `kicad_parts.py` takes a function from `derive_bom.py`. So the THT/SMD answer depends on the script for BOMs.
-- The website runs none of the old scripts. But it reads their tables, and it also reads numbers and file names out of `comp_basis` in `modules.tsv`.
+- The website runs none of the old scripts. But it reads some of their tables, such as `bom-links.tsv`.
 - The backup finds out from `part-observations.tsv`, `cpl-shipped.tsv` and other tables which files it has to keep. If one of them goes, the backup misses files, and nobody notices.

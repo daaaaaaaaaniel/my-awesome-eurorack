@@ -324,7 +324,7 @@ The input folder never goes to GitHub, because the full paths show where our cop
 
 `data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it. A file that `data/components-skips.tsv` rules out must not be named in it too. Otherwise the file counts all the same, as happened in p540, p1175 and p1237. So the script that fills the input folder stops if a file is in both tables, and names it.
 
-**Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis` in `data/modules.tsv`. When the main table takes its answers from the component program, this column will contain the program's own results. Then the program would read them as input, and a wrong assignment would confirm itself in every run.
+**Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis`, which `data/modules.tsv` had until 2026-12-28. With the main table taking its answers from the component program, this column would have contained the program's own results. Then the program would have read them as input, and a wrong assignment would confirm itself in every run.
 
 **Its columns:** those of `places.tsv`, and also `note`. `note` says why a module has an entry of its own kind, for example because its board is in another repo. `places.tsv` is a copy of this list without the notes.
 
@@ -332,7 +332,7 @@ The input folder never goes to GitHub, because the full paths show where our cop
 
 **What the script does with it:**
 
-- **It reads neither `comp_basis` nor `data/part-observations.tsv`.** From `data/modules.tsv`, it only takes the module's number, repo, folder, pinned commit and the date of that commit. If modules of the same repo have different commits, the date says which one is the newest. For a repo that is only in the list, the commit comes from `data/inventory.tsv`.
+- **It doesn't read `data/part-observations.tsv`.** From `data/modules.tsv`, it only takes the module's number, repo, folder, pinned commit and the date of that commit. If modules of the same repo have different commits, the date says which one is the newest. For a repo that is only in the list, the commit comes from `data/inventory.tsv`.
 - **A module that isn't in the list:** what happens depends on whether somebody has to decide something.
   - **It has its folder to itself:** the script takes the repo and the folder from `data/modules.tsv` and goes on. The module's boards and schematics count as [new](spec-beta.md#what-if-nobody-has-decided-yet-where-a-document-belongs), and `fill-report.tsv` names the module.
   - **It shares its folder with other modules, or the list gives a file in its folder to another module:** nobody knows yet which files are the new module's. The script names the module and stops before it changes the input folder. Otherwise, the module could lose its files to the other one, and nobody would notice. In p381's folder, for example, there are nine files that p380 uses too.
