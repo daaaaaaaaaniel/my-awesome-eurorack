@@ -26,6 +26,14 @@ The crawler would look for changes in the repos of our modules and in those that
 
 A saved list doesn't show everything that a maker has published. The [known shortcomings of the component program](../components/phases.md) name the gaps under 'What our saved list can't show', for example documents on a website, files in repos that are only linked, and large `.zip` files.
 
+**We don't notice when a maker publishes a new version of a module in our table.** Seen with IRONMix (p355) on 2026-12-27: our row was fixed to the state of July, when only version 1 existed. By December the maker had added 2.0 and 3.0 and marked 1.0 as faulty, and we found out by accident. d, 2026-12-27: 'this is a specific case of a much bigger question. The bigger question involves developing the program for the spec for the relevant program.' The program has to answer three questions:
+
+1. **Noticing changes:** it checks regularly whether a maker's repo has changed. On 2026-12-20, 26 of 392 had.
+2. **Deciding what a change means:** many changes don't matter to us, for example new firmware. If there is a new version of the board, who or what decides that our table moves to it?
+3. **Keeping old versions:** what does the backup keep when a maker replaces a version?
+
+Until a program does this, somebody has to look at IRONMix again when the maker reports the first build of version 3.0. Its row is marked as a prototype until then.
+
 ## What isn't decided
 
 - How often to look for changes.

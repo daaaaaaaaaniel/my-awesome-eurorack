@@ -195,7 +195,8 @@ a module, and `details` fills in the columns that aren't about components (`spec
   there is deliberately no separate column for it.
   Hand-wired builds (d, 2026-12-22): stripboard / veroboard is `stripboard`, perfboard is `protoboard` (d's own word in the original table),
   and a breadboard layout is `breadboard` (as p06), whether drawn or photographed. Any photo of the module on a breadboard
-  counts; its quality is not checked (d, 2026-12-22: 'its ok if this is too liberal'). A DIY Layout Creator file
+  counts; its quality is not checked (d, 2026-12-22: 'its ok if this is too liberal'). A photo of a build on perfboard counts as
+  `protoboard` too (d, 2026-12-27, about p185, p327 and p328: 'good call, you made a good decision'). A DIY Layout Creator file
   (`.diy`) names its board type inside: `VeroBoard`, `PerfBoard` or `Breadboard`.
   **`layout` describes the circuit board, not the panel** (d, 2026-09-28): a KiCad panel beside an
   EasyEDA board is `easyEDA + gerbers`, with `kicad` in the Panel column (Krach HP).
@@ -365,9 +366,14 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
     2026-12-27: 'I don't want to waste them all relaunching a bunch of old sessions'). So a job is finished only when its pages say what the next
     session has to know.
   - Every other session stays with its own job. If a different subject comes up there, the session may take a quick look, but doesn't research it in depth.
-  - **Small jobs go to a session for small fixes,** for example a wrong line or a few files to download. The coordinator collects these jobs and passes them on, and
-    doesn't do them itself (d, 2026-12-27: 'This isn't a job for the coordinator'). There is only one such session at a time, so that two don't change the same files.
-    When its work is merged, it ends, and the next small jobs go to a new one.
+  - **Small jobs go to a session for small fixes** (d, 2026-12-27: 'This isn't a job for the coordinator'). The coordinator collects them and passes on several
+    together. The session does two things:
+    - **It does the small jobs,** for example a wrong line or a few files to download. It decides whether to do them one after the other or as a group.
+    - **It takes a first look at a problem that may be bigger.** If it is, the session doesn't solve it. It reports to the coordinator what it found, where, and
+      what it would do. The coordinator then starts a session of its own for that.
+
+    Only one session for small fixes is open at a time, so that two don't change the same files. When its batch is merged, it ends, and the next batch gets a
+    new session.
   - The coordinator automatically receives the last message of each answer from the sessions it started. It learns of anything else only when d or a session
     tells it.
   - When a different subject reaches the coordinator, it answers the question, records it or starts a session for it. It doesn't do long research itself.
