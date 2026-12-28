@@ -151,7 +151,6 @@ nobody has checked it	p117	Mental-Noise/Synapse	.	build: the build guide 'Mental
 nobody has checked it	p142	odeliy/schema-cave	.	module: it replaces a voice chip of the Juno-106, so it may not be a eurorack module
 nobody has checked it	p236	caseyjholmes/ADSR	.	module: p236 and p263 have the same files. Keep only one of them?
 nobody has checked it	p263	kraakenstuff/ADSR	.	module: p236 and p263 have the same files. Keep only one of them?
-nobody has checked it	p324	Allen-Synthesis/EuroPi	hardware/through-hole	layout: which word should `layout` have for DesignSpark PCB?
 nobody has checked it	p455	acobley/Analog-Voice	AJH_module_tester	prototype: the README says 'awaiting PCBs, not fully tested', but the mark is missing
 nobody has checked it	p457	acobley/Analog-Voice	as3320-Vowel	prototype: the README says 'In Design', but the mark is missing
 nobody has checked it	p458	acobley/Analog-Voice	as3320_BP	prototype: the README says 'In Design', but the mark is missing

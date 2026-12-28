@@ -55,6 +55,10 @@ def main():
     if F.find([names], {"p1": D})[0]: bad.append("evidence: files are named twice")
     if [w[1] for w in F.find([mod], {"p1": D[:1] + D[3:]})[1]] != ["layout_basis"]: bad.append("evidence: missing gerbers aren't reported")
     if [w[1] for w in F.find([dict(mod, layout="")], {"p1": D})[1]] != ["layout_basis"]: bad.append("evidence: a board without a value in layout isn't reported")
+    keep = F.files_of; F.files_of = lambda m: ["a/x.pcb", "a/y.md"]      # DesignSpark PCB: the component program doesn't list these files
+    got = F.find([dict(mod, layout="designspark", schematic="")], {"p1": []})
+    if got[0].get(("p1", "layout_basis")) != "Files: DesignSpark PCB a/x.pcb" or got[1]: bad.append(f"evidence for designspark: {got}")
+    F.files_of = keep
     blank, keep = dict(mod, layout="", schematic=""), F.files_of      # blank cells get a sentence too, and it stays the same in the next run
     for files, lay, sch in ((["README.md"], F.NO_LAYOUT, "No schematic file was found for this module."), (["a.pdf", "b.pcb"], "contain a board: b.pcb", "shows the schematic: a.pdf")):
         F.files_of = lambda m: files

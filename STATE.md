@@ -272,8 +272,6 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
 - 2026-12-28 **Panel width that only a text states**: should `Panel` say how wide a module is if there are no panel files, but the README or the
   build guide says it? Today, only panel files, their names and the module's name or folder count for such a module. Evidence: p05 MiniDrumkit
   (README: 30HP), p566 Eurorack MotorPot (build guide: 12HP), p1096 (3HP). The three modules have an entry with `open panel` in `for_developers`.
-- 2026-12-28 **A word for boards made with DesignSpark PCB**: which word should `layout` have for them? p324 (EuroPi, through-hole) has two such
-  board files, and `layout` is blank. Its README names the program. The module has an entry with `open layout` in `for_developers`.
 - 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
   retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
   original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
