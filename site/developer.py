@@ -18,11 +18,12 @@ from collections import defaultdict
 from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
-ONLY_LIST = "nobody has checked it"            # these lines repeat an entry of for_developers, so the module's box doesn't show them again
+ONLY_LIST = ("nobody has checked it", "the program says something else than the answer by hand")      # the module's box shows these in another way
 # what the kinds of data/to-look-at.tsv mean, for the list
 EXPLAIN = {"waits for d's decision": "From data/needs-ruling.tsv. Most of these questions are about possible new modules.",
            "nobody has checked it": "Entries with 'open' in the column for_developers.",
-           "the program says something else than the answer by hand": "One of the two is wrong, or the documents have changed.",
+           "the program says something else than the answer by hand": "Somebody has checked that the answer by hand is right. for_developers says why the program is wrong.",
+           "a document of an answer by hand has changed": "Does the answer still hold? Then: python3 data/by_hand.py --looked with the module's number.",
            "a value and the maker's files don't fit together": "The value in the table can be wrong, or the component program doesn't know the file.",
            "the program can't read a document": "Modules without a THT/SMD answer come first, because the document could settle it.",
            "a document of which we have no copy": "Modules without a THT/SMD answer come first. A download needs d's yes.",
@@ -69,11 +70,11 @@ def entries(rows, answers, program_text):
     for r in rows:
         i, a, h = r["id"], answers[r["id"]], hand.get(r["id"]); L = []
         for l in sorted(look[i], key=lambda l: l["kind"] != "waits for d's decision"):
-            if l["kind"] != ONLY_LIST: L.append([l["kind"], l["text"]])
+            if l["kind"] not in ONLY_LIST: L.append([l["kind"], l["text"]])
         for x in split(r["for_developers"]) + split((h or {}).get("for_developers")):
             about, _, text = x.partition(": "); L.append([about.replace("open ", "still open: ", 1) if about.startswith("open ") else about, text])
         if h:
-            used = a["by"] != "program"
+            used = a["by"] != "program"          # False: the program has taken over, and the answer by hand is only a test
             L.append(["answer by hand", f"{h['answer']}, by {h['by']}, {h['date']}" + ("" if used else f". The program now finds the same, so its own evidence is on the page. The reason by hand: {h['reason']}")])
             if used: L.append(["what the program says", program_text(r)])
         if L: out[i] = L
