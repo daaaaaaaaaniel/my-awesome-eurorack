@@ -64,7 +64,7 @@ move, so they count for the commit in 'Checked against'; link to the line in tha
 
 `eurorack-open-source.csv` has exactly these columns. **None is added or removed without a ruling from d:**
 
-    creator, Module Name, Type of Module, License, schematic?, layout, components, link, notes, prototype, Panel, photo, build guide, assembly grade, generated BOM
+    creator, Module Name, Type of Module, License, schematic?, layout, components, link, notes, prototype, Panel, photo, build guide, build notes, assembly grade, generated BOM
 
 Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
 (`x | n/a`, `kicad | eagle`, `THT | SMD`, `X | ?`, then the Panel and photo entries). Rows 3+ are module rows.
@@ -100,8 +100,7 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   ambiguous - an unreleased folder, a `draft` flag, "this revision untested but earlier ones
   worked", a known erratum on a built prototype. Never inferred from a version number or from
   the absence of a statement. The evidence goes in `prototype_basis` in `data/modules.tsv`
-  (a quoted line or file name); `generate.py` refuses a mark without one and prints it in the
-  audit's Follow-up column. The legend cell reads `X | ?`.
+  (a quoted line or file name); `generate.py` refuses a mark without one. The legend cell reads `X | ?`.
 
 ## Hard rules
 
@@ -154,8 +153,8 @@ a module, and `details` fills in the columns that aren't about components (`spec
   prettified (`508-loop-detected`, not `508 loop detected`). Record an owner fallback with a
   `creator_basis` containing "GitHub owner"; `generate.py` then flags it in the audit and
   refuses a creator that doesn't match the handle. Never infer a fuller name yourself;
-  **the user's own knowledge is a valid source** — record it with a `creator_basis`
-  starting `user:`. Precedent: the Workshop Computer README only says "Music Thing"; the
+  **d's own knowledge is a valid source.** `creator_basis` then says that the editor of this table knows it, and
+  `for_developers` has d's words and the date. Precedent: the Workshop Computer README only says "Music Thing"; the
   user supplied `Music Thing Modular` (Tom Whitwell's company). Where both a person and
   their company are candidates, that precedent chose the company — confirmed again for
   Kristian Blåsol → `Look Mum No Computer`.
@@ -186,9 +185,8 @@ a module, and `details` fills in the columns that aren't about components (`spec
 - **Schematic split over several files** (user, 2026-09-26 05:51): a module with 2+ PCBs in the
   same revision (stacked boards) whose schematic is not one file keeps a single value in
   `schematic?` - `x`, or a link to one of the files (prefer the main board's; the column
-  validator accepts one link) - and the complication is noted in the row's follow-up with every
-  schematic file named. `generate.py` adds that note automatically ("schematic split over N
-  files") for rows that have their folder to themselves; split rows sharing a folder get it by hand.
+  validator accepts one link) - and `schematic_basis` names the schematic files.
+  `data/file_evidence.py` writes them.
 - **`layout` extends past its legend** in practice, and this is the idiom for recording
   fabrication files too: `easyEDA + gerbers`, `kicad + stripboard`, `stripboard`, `protoboard`,
   `commercially available`, `n/a`. **Gerber availability is recorded here as `+ gerbers`** —
@@ -204,8 +202,8 @@ a module, and `details` fills in the columns that aren't about components (`spec
   and lineage with **more than one ancestor** (vca-8 draws on YuSynth *and* Kassutronics, so
   `creator` stays `Polykit` and both sources go here — `creator` keeps its
   `original + this version` shape). Not board names, licence detail, or repo trivia.
-  **A required proprietary part is noted too** (user, 2026-09-26): Erica Delay's notes link
-  the closed DSP MCU board it cannot be built without, and `License` names it `proprietary`.
+  **A required proprietary part is named in `build_notes`** (d, 2026-09-26 and 2026-12-28): Erica Delay can't be built
+  without the closed DSP MCU board, and `License` names it `proprietary`.
   **One format marker is allowed: `1U`** for 1U tiles, which are in scope (user,
   2026-09-25 — BastianSPCTRL/COEUR).
 - **Multi-licence repos record the full split in `License`**, e.g.
@@ -246,15 +244,15 @@ a module, and `details` fills in the columns that aren't about components (`spec
 **This work is already done by a program.** You need this section if you use its answers, correct one or change the program.
 
 **The component program works all of this out from the makers' documents.** Its results are in `data/components/current/`, and `generate.py` takes them
-from there. Never type them into `data/modules.tsv`: its columns `components`, `comp_basis`, `comp_conf` and `detector_version` no longer count.
+from there. `data/modules.tsv` has no columns for them.
 
 - **`THT`** tells a builder that no SMD soldering is needed, **`SMD`** that there is very little THT soldering, and **`both`** that there is SMD
-  soldering and a real amount of THT soldering. **Blank** means that the documents don't settle it. The exact rules are in `spec/components/spec-beta.md`.
+  soldering and a real amount of THT soldering. **Blank** means that the documents don't settle it. The exact rules are in `spec/components/spec-post-beta.md`.
 - **Which files belong to which module** is in `data/module-files.tsv`, where the folder alone doesn't show it. Files that count for no module are in
   `data/components-skips.tsv`.
 - **If an answer is wrong,** correct the cause: a rule of the program, or the list of files. If that costs more than it solves, enter the right answer in
   `data/components-by-hand.tsv` with its evidence.
-  **If d says what the answer is,** enter it in `data/components-by-hand.tsv`, with d's words. First look at the maker's documents. If they say something else, tell d what they show, and ask which answer counts.
+  **If d says what the answer is,** enter it in `data/components-by-hand.tsv`. `reason` says what the maker's documents show, and `for_developers` has d's words. First look at the maker's documents. If they say something else, tell d what they show, and ask which answer counts.
   Then run `python3 data/by_hand.py --write` and `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
 - **How to run and change the program:** `data/components/README.md`. **How the table and the website use it:** `spec/components/switch.md`.
 - **Don't run or change the old scripts:** `components.sh`, `prefetch.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,
@@ -466,6 +464,12 @@ pages and links to BOMs. They don't exist yet. Until then, `data/generate.py` bu
 - `enrichment-audit.md` = evidence/confidence projection of the same rows.
 
 They therefore cannot drift apart.
+
+**Which text belongs where** stands at the top of `data/public_text.py`. In short: `notes` names the relatives of a module, `build_notes` has warnings
+for builders and is empty for most modules, the columns ending in `_basis` say what a value rests on or why it is blank, and `for_developers` is for d
+and agents. Everything except `for_developers` is for visitors, and `generate.py` refuses our internal wording there. `data/to-look-at.tsv` lists what d
+or an agent should look at, and the website shows it with `?developer` at the end of the address.
+
 **Web-sourced rows** (d, 2026-10-23, retiring the handwritten rows: 'if they have linked websites outside of github, its ok
 to use that'): `data/web_fetch.py PAGE` records the page (sha256, fetch date) in `data/web-sources.tsv` and its links in
 `data/web-links.tsv`; `--from PAGE FILE` fetches a file the page links. The row copies repo = host, module_dir = path,
