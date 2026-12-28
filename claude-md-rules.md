@@ -6,9 +6,11 @@ Read this page before you change `CLAUDE.md`. It records what d decided about th
 
 ## Ask these questions about every sentence
 
-Ask them in this order. The first 'no' decides.
+Ask them in this order.
 
-1. **Does every session need it, whatever its job is?** If only some sessions need it, it goes on the page for their job, and `CLAUDE.md` points to that page. This also holds for an important rule, and for a fault that a test has just found.
+1. **Does every session need it, whatever its job is?** If only some sessions need it, it mustn't stand among the rules for everybody. This also holds for an important rule, and for a fault that a test has just found. There are two good places:
+   - **a section of `CLAUDE.md` that says in its first line who has to read it, and when.** No session can miss it, but every session loads it.
+   - **a page of its own,** with a pointer in `CLAUDE.md` that says when to read it. That keeps the file short, but a session has to open the page.
 2. **Is it an instruction?** A description, a wish, a reason or a piece of history doesn't tell a session what to do.
 3. **Is this the only place that says it?** The same rule in two places will differ one day.
 4. **Is it true today, and will it stay true?** No old counts, and no correct ones that will go out of date. A limit such as 'at most 15 modules in one go' is a rule and not a count.
@@ -18,7 +20,7 @@ Ask them in this order. The first 'no' decides.
 
 | What it is | Where it goes |
 |---|---|
-| a rule for one kind of work | the page for that work, for example `spec/modules/rules.md`. The pointer in `CLAUDE.md` says **when** to read it |
+| a rule for one kind of work | a section for that work, or its page, for example `spec/modules/rules.md`. The first line or the pointer says **when** to read it |
 | a rule about what the table may contain | the spec of the program that fills it in, or the page about the columns |
 | how a script works | the top of the script |
 | what an old file is, until it is deleted | `spec/old-scripts.md` |
@@ -65,6 +67,10 @@ Everything above follows from these remarks. The wording above is Claude's, and 
 | 2026-12-27 | counts | 'Accurate current counts shouldn't be part of CLAUDE.md if they will go stale, either.' |
 | 2026-12-27 | rules for recognising modules | they are for a job that 'only the `modules` program is supposed to do' |
 | 2026-12-27 | the steps for new modules | 'this isn't relevant for all sessions. It probably belongs elsewhere.' |
+| 2026-12-27 | the same steps, after Claude had moved them to another page | 'it doesn't need to be out of CLAUDE.md, so long as its nested under a section that the agent is told to read only under specific circumstances.' |
 | 2026-12-27 | changes after the tests | 'If we end up making dramatic changes that haven't been tested, we risk damaging the project.' |
 
-**An example of the mistake.** On 2026-12-27, a test found that a new module could get a false 'no licence', because nothing named the step that reads the README. Claude put that step into `CLAUDE.md`. d: 'this correction was a mistake. It didn't belong in CLAUDE.md, it belonged elsewhere, as I already said.' The fault was real and serious, but only sessions that add modules can make it. The step belongs on their page, `spec/components/switch.md`, 'A new module'.
+**An example.** On 2026-12-27, a test found that a new module could get a false 'no licence', because nothing named the step that reads the README. Claude put that step into `CLAUDE.md`, under 'When you add modules', where the first line says that only sessions that add modules need it. But the list of changes for d showed the step without this heading, so it looked like a rule for everybody. d: 'this correction was a mistake. It didn't belong in CLAUDE.md, it belonged elsewhere, as I already said.' Two things follow from it:
+
+- **Show d the section as well** when you show a change: its heading, and the line that says who has to read it.
+- **Look for the page that already has the other steps** before you add one here. In this case it was `spec/components/switch.md`, 'A new module'.
