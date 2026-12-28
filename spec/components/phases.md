@@ -48,7 +48,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
 - If a maker's BOM is complete enough, the program makes no BOM from the board, and then nothing names the components of the board that the maker's BOM lacks.
-- If a row of a BOM has a reference but no value, its number also counts for the component with the same reference on another board of the module. This may have happened in p270.
+- If a BOM or a schematic has a reference but no value, its number also counts for the component with the same reference on another board of the module. This happened in p919: a number of `bela_cape.sch` counts for `IC1` and `IC2` on two other boards. The grades are right all the same.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When a schematic and a board name the same parts differently, such as `Pi` and `Pi1`, the module gets two nearly equal BOMs (seen in p181 and p182).
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
