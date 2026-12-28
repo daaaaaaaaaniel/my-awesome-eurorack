@@ -70,8 +70,9 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
 (`x | n/a`, `kicad | eagle`, `THT | SMD`, `X | ?`, then the Panel and photo entries). Rows 3+ are module rows.
 
 - **`Panel`** and **`photo`** (d, 2026-09-26 16:52). `Panel` = HP and the panel's
-  source files: `12HP · kicad + gerbers`, `1U 12HP · kicad`, `HP ? · svg`; blank when the module ships no
-  panel files. Source types: kicad, eagle, easyeda, gerbers, svg, dxf, ai, pdf, fpd (Front Panel Designer),
+  source files: `12HP · kicad + gerbers`, `1U 12HP · kicad`, `HP ? · svg`; the width alone (`30HP`, `1U 12HP`)
+  when there are no panel files, but the module's name, folder, README or build guide states it (d, 2026-12-28); blank when
+  neither is known. Source types: kicad, eagle, easyeda, gerbers, svg, dxf, ai, pdf, fpd (Front Panel Designer),
   3D (stl/step/scad/f3d/FreeCAD); images are not panel sources. HP is **measured** from the panel outline
   (KiCad Edge.Cuts, gerber outline, Eagle dimension layer, DXF, SVG size, PDF MediaBox) and accepted only
   when the outline is 3U (127.5-129.5 mm) or 1U (38.5-44 mm) high and the width is HP x 5.08 mm minus 0-1 mm;
@@ -82,6 +83,7 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   **Photos are checked by content too** (d, 2026-09-26 19:55: schematics and wrong images showed as photos). How that works is explained at the top of
   `data/photo_check.py`, and the result for each image is in `data/photo-checks.tsv`. Files d flags by hand go in `data/photo-excludes.tsv`, and photos
   that are added by hand in `data/photo-includes.tsv`. Panel files that the script can't find by itself go in `data/panel-includes.tsv`.
+  A width that the script can't read by itself, for example from a build guide, goes in `data/panel-sizes.tsv`.
   **`build guide`** (d, 2026-09-26 17:11) = links to build-guide documents (pdf/md/html/txt/docx
   named or filed as build / assembly / construction / instructions / how-to / soldering; not READMEs, BOMs,
   schematics, user manuals or anything under firmware/software folders; a guide elsewhere in the repo counts when its path
@@ -189,7 +191,7 @@ a module, and `details` fills in the columns that aren't about components (`spec
   `data/file_evidence.py` writes them.
 - **`layout` extends past its legend** in practice, and this is the idiom for recording
   fabrication files too: `easyEDA + gerbers`, `kicad + stripboard`, `stripboard`, `protoboard`,
-  `commercially available`, `n/a`. **Gerber availability is recorded here as `+ gerbers`** —
+  `designspark` (boards made with DesignSpark PCB; d, 2026-12-28), `commercially available`, `n/a`. **Gerber availability is recorded here as `+ gerbers`** —
   there is deliberately no separate column for it.
   Hand-wired builds (d, 2026-12-22): stripboard / veroboard is `stripboard`, perfboard is `protoboard` (d's own word in the original table),
   and a breadboard layout is `breadboard` (as p06), whether drawn or photographed. Any photo of the module on a breadboard
@@ -238,6 +240,8 @@ a module, and `details` fills in the columns that aren't about components (`spec
   backup / excluded folders never count.
 - **HP stated in the module name counts** (d, 2026-09-28 09:06, "ADSR (4HP)": "its in the name"): when there are
   no panel files, one HP value in the module name (else its folder path) gives panel `NHP`, no source part.
+  If there is none, exactly one HP value in the module's README counts, or in the README of the repo if the table has no other
+  module from it (d, 2026-12-28).
 
 ## Components — THT / SMD / both, assembly grades, generated BOMs
 
