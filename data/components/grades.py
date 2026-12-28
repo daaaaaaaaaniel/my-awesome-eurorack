@@ -14,9 +14,9 @@ SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
 FACTORY = 'module board references count value footprint side marks counts position numbers contradictions'.split()
 FACTORY_MARKS = {'not fitted','not in BOM','not in placement file'}
-# spec-full.md: What does the factory need to know about each component? (Its position)
+# assembly-grade-after-beta.md: What does the factory need to know about each component? (Its position)
 NO_REFERENCE,TWICE,NOT_MARKED = UNCERTAIN = ('no reference','same reference twice','not marked as SMD')
-# spec-full.md: What if the documents contradict each other?
+# assembly-grade-after-beta.md: What if the documents contradict each other?
 NOT_IN_FILE,NOT_ON_BOARD,VALUE,PACKAGE,SIDE,MARK = ('not in the placement file','not on the board','another value',
                                                     'another package','another side','another mark')
 
@@ -25,7 +25,7 @@ def marks(row):
     return set(row['marks'].split(' | ')) & FACTORY_MARKS
 
 
-# spec-full.md: Which components does the grade count?
+# assembly-grade-after-beta.md: Which components does the grade count?
 def eligible(row):
     return row['component_kind'] not in IGNORE and not marks(row)
 
@@ -111,7 +111,7 @@ def written(contradictions):
                       for kind,detail,documents in contradictions)
 
 
-# spec-full.md: What if the documents contradict each other?
+# assembly-grade-after-beta.md: What if the documents contradict each other?
 def compare(ref,row,placement,others,elsewhere):
     """(rows that mean this component, by document; contradictions). `elsewhere`: the other boards of the module"""
     fitting,found,named={},[],False
@@ -140,7 +140,7 @@ def compare(ref,row,placement,others,elsewhere):
     return fitting,said(found)
 
 
-# spec-full.md: What does the factory need to know about each component?
+# assembly-grade-after-beta.md: What does the factory need to know about each component?
 def numbers_of(row,fitting):
     """Every number, with the documents that name it"""
     result=defaultdict(dict)
@@ -215,7 +215,7 @@ def listed(items):
     return '; '.join(', '.join(ref+f' ({n}x)'*(n>1) for ref,n in refs.items())+': '+text for text,refs in by.items())
 
 
-# spec-full.md: How does the program work out the grade?
+# assembly-grade-after-beta.md: How does the program work out the grade?
 def lacking(line):
     """What keeps the grade from being higher, or nothing"""
     lacks=[line['position']]*(line['position'] in UNCERTAIN)+['no number']*(not line['numbers'])
@@ -260,7 +260,7 @@ def grade_board(module,board,rows,placement_rows,other_rows,other_boards):
     return set_grade(result,lines),lines
 
 
-# spec-full.md: What if the program can't read any board of the module?
+# assembly-grade-after-beta.md: What if the program can't read any board of the module?
 def grade_placement(module,placed,other_rows):
     """`placed`: the rows of the placement files, completed by the other documents"""
     found=[(ref,r) for ref,r in individuals(placed) if eligible(r)]

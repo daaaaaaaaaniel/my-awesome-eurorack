@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tries the examples in spec-beta.md, crutch-beta.md and spec-full.md (what changes after the beta) on the program.   python3 spec/components/spec_test.py [FOLDER]
+"""Tries the examples in spec-beta.md, crutch-beta.md and assembly-grade-after-beta.md (what changes after the beta) on the program.   python3 spec/components/spec_test.py [FOLDER]
 FOLDER holds examples.py (default data/components), with one function in RUN for each heading '### Examples: `name(inputs)`'.
 Exit code 0: every example gives the result on the page, or its function isn't in RUN yet and is named as not built; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an extension, or spec-beta.md doesn't link to a crutch; 3: there is no program yet."""
 import os, re, sys
@@ -12,7 +12,7 @@ def examples(text):
         n = len(inputs.split(",")); end = head.index("Remark") if "Remark" in head else len(head)
         for cells in rows: yield name, cells[:n], " | ".join(cells[n:end])
 
-page, crutches, new = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in ("spec-beta.md", "crutch-beta.md", "spec-full.md"))
+page, crutches, new = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in ("spec-beta.md", "crutch-beta.md", "assembly-grade-after-beta.md"))
 wrong, tried = [], [*examples(page), *examples(crutches), *examples(new)]
 for f in sorted(os.listdir(os.path.join(HERE, "lists"))):
     rows = [l.split("\t") for l in open(os.path.join(HERE, "lists", f), encoding="utf-8").read().splitlines()]
