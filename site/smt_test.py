@@ -60,6 +60,12 @@ if LACKING != set(build.SMT_LACKING): fail(f"the program names as missing {sorte
 if DIFFERS != set(build.SMT_DIFFERS) - {"another mark, file"}: fail(f"the program names the differences {sorted(DIFFERS)}, build.py knows {sorted(build.SMT_DIFFERS)}")
 if not {"missing", "unreadable", common.LEFT_OUT} <= STATUSES or len(ALONE) < 3: fail(f"this test no longer finds the reasons in the program: {STATUSES}, {ALONE}")
 
+for w in [*build.SMT_LACKING.values(), *build.SMT_DIFFERS.values()]:
+    if re.search(r"\b(it|them|they)\b", w): fail(f"this text doesn't fit one part and several: {w}")
+A = ["a/x/pos.csv", "a/x/g.zip!pos.csv", "b/x/pos.csv", "b/other.csv", "pos.csv"]        # files with the same name need their folders
+NAMES = [build.smt_file(x, A) for x in A]
+if NAMES != ["a/x/pos.csv", "g.zip (pos.csv)", "b/x/pos.csv", "other.csv", "pos.csv"]: fail(f"the names of the files: {NAMES}")
+
 def report(end):
     for w, n in list(wrong.items())[:20]: print(f"WRONG ({n}x) {w}")
     print("smt_test.py: " + end + (f"{len(wrong)} kinds of mistakes" if wrong else "all fine")); sys.exit(1 if wrong else 0)
@@ -145,8 +151,9 @@ for B, D in boards():
                           (optional and reason and "The maker says so" not in text, "leaves out how the SMD parts are avoided"),
                           (g and graded and not any(build.smt_placed(b) for b in graded) and "designer's placement file" in text, "names a placement file that doesn't help"),
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
-                          (g and g != "no-smd" and bool(absent) != ("name" in text and "SMD parts in the board file" in text), "hides that a placement file doesn't name all SMD parts, or invents it"),
+                          (g and g != "no-smd" and bool(absent) != bool(re.search(r"name .*SMD parts in (the board file|[abc]\.kicad_pcb)", text)), "hides that a placement file doesn't name all SMD parts, or invents it"),
                           (g and g != "no-smd" and 0 < absent < of and f"name {absent} of the {of} SMD parts" not in text, "a wrong number of parts that aren't in the placement file"),
+                          (g and g != "no-smd" and absent and of < all_ and "SMD parts in the board file" in text, "two different totals, but the sentence doesn't name the board file"),
                           (g and g != "no-smd" and absent and re.search(r"because|circuit board|by hand|on purpose|\bolder|mistake|wrong", text), "gives a reason that nobody knows"),
                           (g in ("parts-identified", "cpl-ready") and absent and re.search("^[^.]*(?<!together )shows? where", text.replace("SMD soldering. ", "")), "says that the placement file alone shows where the parts go"),
                           (g == "cpl-ready" and all_ > 1 and (f"{without} of the {all_} parts" if without < all_ else f"none of the {all_} parts") not in text, "a wrong number of parts without a part number"),

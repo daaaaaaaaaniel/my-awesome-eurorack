@@ -1498,19 +1498,19 @@ SMT_NUMBERS = {     # do the parts for the factory have a part number? -> how ma
 # The program compares the placement files with the board file. It can't tell why a part is missing in one of them: a design file can hold
 # several circuit boards (p191), the maker can leave parts out on purpose, or a file is older. So no sentence gives a reason or blames anybody.
 SMT_ABSENT = {
-    "some": ". The placement file{p} {dont} name {absent} of the {of} SMD parts in the board file{pb}, so look at {them} before you order",
-    "all": ". The placement file{p} {dont} name any of the SMD parts in the board file{pb}"}
+    "some": ". The placement file{p} {dont} name {absent} of the {of} SMD parts in {boards}, so look at {them} before you order",
+    "all": ". The placement file{p} {dont} name any of the SMD parts in {boards}"}
 # What keeps a grade from being higher ('lacking' in grades.tsv), and where the placement files and the board file differ
 # ('contradictions'). The keys are the program's own words (data/components/grades.py). An unknown one stops the build.
-SMT_LACKING = {
+SMT_LACKING = {      # each of these texts has to fit one part and several
     "no number": "no part number", "no reference": "no reference in the board file", "same reference twice": "another part has the same reference",
-    "not marked as SMD": "not marked as SMD in the board file, so KiCad can leave it out of a placement file",
+    "not marked as SMD": "not marked as SMD in the board file, and KiCad can leave such parts out of a placement file",
     "not in the placement file": "not in the placement file", "another value": "another document gives another value", "another package": "another document gives another package",
-    "another side": "a placement file has it on the other side", "another mark": "only some of the documents say that it isn't fitted or ordered"}
+    "another side": "on the other side in a placement file", "another mark": "marked as 'not fitted' or 'not in BOM' in only some of the documents"}
 SMT_DIFFERS = {
     "not in the placement file": "not in the placement file", "not on the board": "in {file}, but not in the board file",
     "another value": "{own} in the board file, {theirs} in {file}", "another package": "{own} in the board file, {theirs} in {file}",
-    "another side": "on the {own} in the board file, on the {theirs} in {file}", "another mark": "marked as '{own}' in the board file, but {file} names it", "another mark, file": "marked as '{theirs}' in {file}, but not in the board file"}
+    "another side": "on the {own} in the board file, on the {theirs} in {file}", "another mark": "marked as '{own}' in the board file, but named in {file}", "another mark, file": "marked as '{theirs}' in {file}, but not in the board file"}
 SMD_NEEDED, OPEN = ("SMD", "both"), ("",)      # the answers. A blank one is open
 SMT_TEXTS = [   # grade, answers, label, sentence
     ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, {numbers}{absent}"),
@@ -1589,11 +1589,21 @@ def smt_placed(b):
     """does a placement file say where at least some of the SMD parts of this board go?"""
     return bool(b["placement_files"]) and not (b["board"] and int(b["smd"] or 0) and smt_absent(b) >= int(b["smd"]))
 
+def smt_file(path, others):
+    """the name of a file, with as many of its folders as it takes to tell it from the others (p376 has three files called positions.csv)"""
+    parts = lambda x: re.split("[/!]", x)
+    own = parts(path); n = next((n for n in range(1, len(own)) if not any(x != path and parts(x)[-n:] == own[-n:] for x in others)), len(own))
+    name = re.search(r"[^/!]*(?:[/!][^/!]*){%d}$" % (n - 1), path)[0]
+    return re.sub("!(.*)", r" (\1)", name)
+
 def smt_words(G, np):
     """the numbers for the sentence. G: the boards with SMD parts. np: how many placement files the page lists"""
     n = sum(int(b["smd"] or 0) + (0 if b["board"] else int(b["unclear"] or 0)) for b in G); without = n - sum(int(b["identified"] or 0) for b in G)
-    P = [b for b in G if b["board"] and b["placement_files"]]; absent, of = sum(map(smt_absent, P)), sum(int(b["smd"]) for b in P)
-    w = dict(n=n, without=without, lack="lacks" if without == 1 else "lack", absent=absent, of=of, them="it" if absent == 1 else "them", pb="s" if len(P) > 1 else "", p="s" if np > 1 else "", dont="don't" if np > 1 else "doesn't")
+    P = [b for b in G if b["board"] and b["placement_files"]]; B = [b["board"] for b in G if b["board"]]
+    # the page also has the number of all SMD parts, so the sentence names the board file that it means (p367, p369)
+    boards = "the board file" if len(B) == 1 else "the board files" if len(P) == len(B) else " and ".join(smt_file(b["board"], B) for b in P)
+    absent, of = sum(map(smt_absent, P)), sum(int(b["smd"]) for b in P)
+    w = dict(n=n, without=without, lack="lacks" if without == 1 else "lack", absent=absent, of=of, them="it" if absent == 1 else "them", boards=boards, p="s" if np > 1 else "", dont="don't" if np > 1 else "doesn't")
     return dict(w, numbers=SMT_NUMBERS["none" if not without else "only" if n == 1 else "all" if without == n else "some"].format(**w),
                 absent=SMT_ABSENT["all" if absent >= of else "some"].format(**w) if absent else ""), absent
 
@@ -1601,15 +1611,15 @@ def smt_unknown(G):
     """words of the program in grades.tsv that this page has no text for"""
     return [w for b in G for field, known in (("lacking", SMT_LACKING), ("contradictions", SMT_DIFFERS)) for _, words in smt_entries(b[field]) for w in (words if field == "lacking" else words[:1]) if w not in known]         + [b[f] for b in G for f in ("lacking", "contradictions") if b[f] and not smt_entries(b[f])]
 
-def smt_differs(words):
-    """what a placement file says and what the board file says, in one sentence"""
-    kind = words[0]; w = dict(own="", theirs="", file="a placement file"); short = lambda paths: ", ".join(dict.fromkeys(re.split("[/!]", x)[-1] for x in paths.split(" | ")))
+def smt_differs(words, files):
+    """what a placement file says and what the board file says, in one sentence. files: all placement files of the page"""
+    kind = words[0]; w = dict(own="", theirs="", file="a placement file"); short = lambda paths: ", ".join(smt_file(x, files) for x in paths.split(" | "))
     if m := re.fullmatch(r"(.*?) on the board · (.*?) in (.*)", " · ".join(words[1:])): w = dict(own=m[1] or "no value", theirs=m[2] or "no value", file=short(m[3]))
     elif len(words) > 1: w["file"] = short(words[1])
     if kind == "another side": w.update({k: "back" if w[k][:1].lower() == "b" else "front" for k in ("own", "theirs")})
     return SMT_DIFFERS["another mark, file" if kind == "another mark" and w["own"] == "none" else kind].format(**w)
 
-def smt_lists(b):
+def smt_lists(b, files):
     """the parts that a factory can't place or order yet, and the differences between the placement files and the board file: all by name"""
     def names(refs):
         return e(", ".join(refs)) if len(refs) <= 15 else f'<details style="display:inline"><summary style="display:inline;cursor:pointer">{e(", ".join(refs[:10]))} and {len(refs) - 10} more</summary> {e(", ".join(refs[10:]))}</details>'
@@ -1617,7 +1627,7 @@ def smt_lists(b):
     differ = [([x for x in refs if words[0] != "not in the placement file" or x not in shown], words) for refs, words in smt_entries(b["contradictions"])]
     out = ""
     for title, L in (("Missing for machine assembly:", [(refs, "; ".join(SMT_LACKING[w] for w in words)) for refs, words in lack]),
-                     ("Differences between the placement files and the board file:", [(refs, smt_differs(words)) for refs, words in differ if refs])):
+                     ("Differences between the placement files and the board file:", [(refs, smt_differs(words, files)) for refs, words in differ if refs])):
         if L: out += f'<p class="small mute" style="margin:4px 0 0">{title}</p><ul class="links small">' + "".join(f"<li>{names(refs)}: <span class=\"mute\">{e(t)}</span></li>" for refs, t in L) + "</ul>"
     return out
 
@@ -1676,9 +1686,10 @@ def smt_box(r):
     if smd:
         # not 'on 1 board': one file can hold several circuit boards (p191)
         out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} that a factory could place, ' + ("in these files; the program has no board file that it can use" if alone else f'in {len(B)} board file{"s" if len(B) != 1 else ""}') + unclear + '.</p>')
+    files = [d["document"] for d in DOCUMENTS.get(r["id"], []) if d["kind"] == "placement file" and d["used"] != "no"]
     say = lambda b: e(SMT_BOARD[b["grade"]]) if b["grade"] else nd(b["reason"])
-    li = [f'<li>{e(b["board"])}: {say(b)}{smt_lists(b)}</li>' for b in boards] if len(boards) > 1 else []
-    if not li: out.append(smt_lists(boards[0]))
+    li = [f'<li>{e(b["board"])}: {say(b)}{smt_lists(b, files)}</li>' for b in boards] if len(boards) > 1 else []
+    if not li: out.append(smt_lists(boards[0], files))
     if li:
         out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
     if pl:
