@@ -26,12 +26,12 @@ file, and between this file, the scripts, the pages in `spec/`, `STATE.md`, the 
 
 **The hard rules below and everything that needs d's yes hold in any case.** A contradiction is never a reason to skip them, and no rule is skipped silently.
 
-The old text of this file is in git, commit 9eff20a5a. The complete revision is planned in `claude-md-plan.md` and in issue 15. This section goes when it is done.
+The old text of this file is in git, commit 9eff20a5a. The complete revision is planned in `claude-md-plan.md` and in issue 15. This section is deleted when the revision is done.
 
 ## Where things are recorded
 
 **`STATE.md` is only for three things** (after d, 2026-10-24 and 2026-12-22). It became a file 'that never gets read', because everything was put into it.
-1. Open questions about a rule, under 'Open questions from the rulings'. When d has answered one, the answer goes where it applies, and the question goes out.
+1. Open questions about a rule, under 'Open questions from the rulings'. When d has answered one, write the answer in the place where the rule applies, and delete the question here.
 2. Decisions by d that have no better place, such as how the open-source and the commercial table are split.
 3. The list of values that were corrected by hand.
 
@@ -359,6 +359,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 - **How to write to d.** d isn't a programmer. Write plain, full sentences, and explain a word before you use it. When you
   ask for comments on a text, quote it word for word or link the exact line (d, 2026-12-27).
   A question or a remark isn't an order, and only a plain yes to exactly this counts as a yes.
+  Say what happens to something: it is deleted, moved to a place that you name, or replaced by something that you name. Don't write that it 'goes'.
 - **One session is the coordinator; d says which one** (d, 2026-12-23).
   - The coordinator keeps track of the work and starts a session for each new job. Its instructions to that session contain what d asked for; the
     coordinator's own ideas go to d as questions.
