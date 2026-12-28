@@ -435,9 +435,9 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 | `panel hardware` | jacks, pots and trimmers, switches, LEDs, displays, connectors, pin headers |
 | `accessory` | knobs, screws, heatsinks, ready-made boards that are plugged in |
 | `other` | everything else in the circuit, such as resistors, capacitors and diodes |
-| `not a component` | things that are only drawn like a component: holes, logos, test points, wire pads |
+| `not a component` | things that nobody has to buy or place, although they are drawn like a component: holes, logos, test points, wire pads, solder jumpers |
 
-A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. This is also true of footprints that aren't connected to anything, such as a printed guide that shows the sizes of packages. The program sorts this out first, and [crutch-beta.md](crutch-beta.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
+A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. This is also true of footprints that aren't connected to anything, such as a printed guide that shows the sizes of packages. A solder jumper is an exception: it connects several points, but it only consists of bare pads, so it is `not a component` either. The program sorts this out first, and [crutch-beta.md](crutch-beta.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
 
 1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
@@ -835,18 +835,22 @@ It counts all SMD components that are on the board and that the factory has to p
 
 ### What does the factory need to know about each component?
 
+It needs the position and the number of each component. Both can come from another document, but only if this document means the same component as the board. For the grade, that is the case if all of these are true:
+
+- **The reference and the value** are the same, as [everywhere in the program](#when-do-two-documents-name-the-same-component). It is also enough if one of the two values is only a more general name for the other. Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-beta.md#general-names-of-parts) says when this holds.
+- **The document doesn't name [another package](crutch-beta.md#sizes-of-packages).** Otherwise, it means another part.
+
 **Its position.** The board has the position of every component, so a placement file can be made from it. But in three cases, this file can leave out the component, or nobody can tell which component it means. Then the position isn't certain:
 
 - `no reference`: the component has none, or only [a placeholder](crutch-beta.md#placeholders-for-references).
 - `same reference twice`: another one of these components has the same reference.
 - `not marked as SMD`: it is a KiCad board, and the field `mounting` doesn't say `SMD` for this component. KiCad can then leave it out.
 
-A placement file of the maker can fill this gap, but only if it belongs to this board and names [the same component](#when-do-two-documents-name-the-same-component) on the same side. If several components have the same reference and value, one file has to name them as often as the board. Otherwise, the position stays uncertain. The program works this out for each component by itself. So one placement file can fill the gap for some components, and leave it open for others.
+A placement file of the maker can fill this gap, but only if it belongs to this board and names the same component on the same side. If several components have the same reference and value, one file has to name them as often as the board. Otherwise, the position stays uncertain. The program works this out for each component by itself. So one placement file can fill the gap for some components, and leave it open for others.
 
 **Its number.** This is a part number or an order number.
 
 - It can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24).
-- It counts for the component of the board that is the same (see step 3). Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-beta.md#general-names-of-parts) says when such a number counts too. A number that stands beside another value or [another package](crutch-beta.md#sizes-of-packages) doesn't count, because it belongs to another part.
 - If two documents give different numbers, that doesn't change the grade, because one number is enough. The program saves both.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 
@@ -871,13 +875,12 @@ The program can't tell which document is right. So it saves what each of them sa
 |---|---|---|
 | `not in the placement file`: the board has the component, but none of the board's placement files names its reference | 14 of 68 SMD components in p191 | It counts |
 | `not on the board`: a placement file names a component that the board doesn't have, or a BOM or an iBOM names an SMD component that no board of the module has | `C9` in p453 | It doesn't count |
-| `another value`: a document names the same reference with another value | four resistors in p447 are `1R` on the board and `10R` in the placement file | It counts. The document gives it neither a position nor a number |
+| `another value`: a document names the same reference with another value, and neither value is only a more general name for the other | four resistors in p447 are `1R` on the board and `10R` in the placement file | It counts. The document gives it neither a position nor a number |
 | `another package`: a document names the same reference and value, but a package of [another size](crutch-beta.md#sizes-of-packages) | `R45` in p284 is `0603` on the board and `0402` in the BOM | It counts. The document gives it neither a position nor a number |
 | `another side`: a placement file has the component on the other side of the board | `C4` and `U3` in p191 | It counts. The file gives it no position |
 | `another mark`: a document names a component although the mark on the board says that it isn't there, or another document marks a component that the board doesn't mark | `R26` in p376 is `not fitted` on the board, but the placement file names it. `C2` in p189 is only marked in a BOM | The mark on the board decides whether it counts |
 
-- **General names:** in all documents, another value isn't a contradiction if [one value is only a more general name](crutch-beta.md#general-names-of-parts) for the other, such as `D_Schottky` and `4148` in p192.
-- **Components without a reference:** the program can't look for them in a placement file, so it doesn't call them `not in the placement file`.
+- **Components that are never called `not in the placement file`:** those without a reference, because the program can't look for them there, and those with a mark on the board, because the mark already says why they are missing.
 - **Placement files:** if several belong to the board, the program compares each of them with it. A component is only `not in the placement file` if none of them names it, because one file can be for the front and another one for the back.
 - **BOMs, iBOMs and schematics:** they can cover several boards, and each board can have its own `R1`. So another value or another package is only a contradiction if no other board of the module has this component. If such a document doesn't name a component at all, the program doesn't call that a contradiction, because many BOMs only list a part of the components.
 - **Components that only a BOM or an iBOM names:** if an SMD component has a reference there that no board of the module has, the document is probably for another version of the board, or for another board (in p888, this concerns 92 components). The program records the component, but this doesn't change the grade. Everything else that only a BOM names isn't a contradiction, because BOMs also list things such as knobs. The program records nothing if a board of the module is missing or unreadable, or if the BOM belongs to several modules with different hardware (as in p429), because the component can then be on one of these boards. For schematics, [the generated BOMs](#generated-bom) warn about such components.
@@ -923,6 +926,7 @@ All components are SMD components on the front of a KiCad board, unless they say
 | `C4 100n back` | `C4 100n` | | | C4 another side | |
 | `C4 100n back` | `C4 1u` | | | C4 another value, C4 another side | |
 | `R26 400k not fitted` | `R26 400k` | | | R26 another mark | |
+| `R1 10k, R26 400k not fitted` | `R1 10k` | | | | the mark already says why `R26` is missing |
 | `R4 4.8k` | | `R4 2.4k` | | R4 another value | |
 | `R4 4.8k` | | `R4 2.4k` | `R4 2.4k` | | the BOM means the component on the other board |
 | `R4 4.8k` | | `R5 1k` | | R5 not on the board | |
@@ -938,7 +942,7 @@ If there is a placement file, the module gets one grade from the placement files
 
 - **Components of which nobody knows whether they are SMD:** often, no document says how a component is soldered. Unless it is panel hardware, it then needs a number for the grade `parts-identified`, just like an SMD component, because it could be one. But `grades.tsv` counts it separately as unclear, and not as SMD.
 - **The same reference in two placement files:** these are two components, because each file belongs to another board or to another side of it.
-- **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same board (seen in p218). The program records them as `not in the placement file`, but not as missing.
+- **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same board (seen in p218). The program records them as `not in the placement file`, although there is no board to compare with, but it doesn't list them under what is missing.
 - **If the program doesn't know of any component that it is SMD,** there is no grade, unless all of them are THT, which leads to `no-smd`. The reason is then that nothing says whether the components are SMD.
 
 If a module has neither a readable board with components nor a placement file, there is nothing to grade. The reason is then `not available`, or that the board is missing or unreadable.
