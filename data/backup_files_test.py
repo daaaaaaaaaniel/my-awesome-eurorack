@@ -27,6 +27,19 @@ B.Repo("o/r", {"m/backup/a.kicad_sch": (1, "h", "100644")}, {"m"}, set()).only_c
 
 ok.append(("a panel the table names is taken", rule(D + "jump_panel.kicad_pcb", True) == "evidence"))
 
+# ---------- hardware in another repo: only from module-files.tsv, never from a sentence ----------
+def companions(files, inventory=(("m/hw", "abcdef1"), ("m/other", "abcdef2"))):
+    lists = {"module-files.tsv": [{"module": i, "repo": r} for i, r in files], "inventory.tsv": [{"repo": r, "head_sha": h, "description": "git submodule of m/fw"} for r, h in inventory]}
+    rows = [{"id": "p1", "repo": "m/fw", "notes": "Hardware: https://github.com/m/other"}, {"id": "p2", "repo": "m/two", "notes": ""}]; keep, B.tsv = B.tsv, lambda n: lists.get(n, [])
+    try: return B.companion_repos(rows)
+    except SystemExit as e: return str(e)
+    finally: B.tsv = keep
+ok += [("a repo in module-files.tsv that isn't the module's own is found, with its pin", companions([("p1", "m/fw"), ("p1", "m/hw")]) == ({"m/hw": "abcdef1"}, {"p1": {"m/hw"}})),
+       ("a link in notes or a description in the inventory doesn't count", companions([("p1", "m/fw")]) == ({}, {})),
+       ("a line of a module that isn't in the table doesn't count", companions([("p9", "m/hw")]) == ({}, {})),
+       ("a repo with modules of its own keeps the pin of the table", companions([("p1", "m/two")]) == ({}, {"p1": {"m/two"}})),
+       ("a repo without a commit in the inventory stops the script, by name", all("p1 in m/new" in companions([("p1", "m/new")], inv) for inv in ((), (("m/new", "NONE"),))))]
+
 # ---------- adding ----------
 T = tempfile.mkdtemp(); R.STORE, R.BACK = T + "/store", T + "/stages/backup"; PIN = "b" * 40; got = []
 F = {"a.kicad_pcb": b"board", "sch.json": b'{"docType":"5","schematics":[]}', "other.json": b'{"a":1}', "lfs.zip": b"version https://git-lfs.github.com/spec/v1\n", "sub/b.sch": b"sheet", "SUB": b"clash", "bad.brd": b"right"}

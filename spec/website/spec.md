@@ -22,6 +22,7 @@
 ## What isn't done yet
 
 - **Nothing checks whether a panel drawing shows the whole panel.** The page of a module without photos shows the first drawing from `data/panel-files.tsv`. For ltrooney's Sequencer (p70), the picture is only a small part of the drawing, and in Passive Multiple (p69) the title is cut off. The makers' drawings are complete, so our small pictures cause it. They are made by the service wsrv.nl. We tell it to cut away the empty page around the drawing (`trim=10` in `site/build.py`), and for p70 it also cuts away the thin gray outline and most of the panel. `trim=1` doesn't help. Without `trim`, the whole panel is there, but tiny on a large page. For p69, the service probably uses another, wider font, but nobody has checked this. The page links the maker's drawing itself, so visitors can still see all of it.
+- **The list for developers repeats a question for every module that it is about** (2026-12-28). `developer.html` has one line for each line of `data/to-look-at.tsv`, and a question about a shared folder has one line there for each module. So the question about p142 is on the list 45 times, once for each module in the repo `odeliy/schema-cave`. The list has 186 lines for 138 questions. One line that names all the modules would be enough. On the pages of the modules, this causes no repetition.
 
 ## What isn't decided
 
