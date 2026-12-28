@@ -1485,6 +1485,7 @@ render();
 # Every sentence about the assembly comes from the tables below, chosen by everything that decides whether it is true: the grade, the
 # THT/SMD answer, and what the grade rests on. A case that isn't in them stops the build (smt_problems) and never gets a general
 # sentence (d, 2026-12-27: 'why is so much of the text wrong?'). What each grade means: spec-beta.md, 'Assembly grade'.
+# site/smt_test.py goes through all situations that the component program allows, also those that no module has today.
 SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No parts for a factory", "SMD parts optional", "No SMD parts", "Not checked"]
 SMT_WHERE = {   # what the grade rests on -> how the positions are known. {b}, {p}: 's' if there are several board or placement files
     "board": "a placement (CPL) file can be made from the board file{b}", "placement": "the designer's placement file{p} {show} where the SMD parts go",
@@ -1494,6 +1495,9 @@ SMT_TEXTS = [   # grade, answers, label, sentence
     ("parts-identified", SMD_NEEDED + OPEN, "Parts identified", "{where}, and every part for the factory has a part number"),
     ("cpl-ready", SMD_NEEDED + OPEN, "Placement-ready", "{where}, but some parts still lack a part number"),
     ("needs-cleanup", SMD_NEEDED + OPEN, "Needs footprint cleanup", "something in a board file has to be fixed before a placement (CPL) file can list every SMD part"),
+    ("parts-identified", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, and every part for the factory has a part number"),
+    ("cpl-ready", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: {where}, but some of them still lack a part number"),
+    ("needs-cleanup", ("THT",), "SMD parts optional", "{optional}. If a factory solders the SMD parts: something in a board file has to be fixed before a placement (CPL) file can list them all"),
     ("no-smd", ("THT",), "No SMD parts", "the {files} {have} none for a factory"),
     ("no-smd", SMD_NEEDED, "No parts for a factory", "the module needs some SMD soldering, but the {files} {have} no SMD part for a factory"),
     ("no-smd", OPEN, "No parts for a factory", "the {files} {have} no SMD part for a factory, but the mounting isn't settled")]
@@ -1501,6 +1505,7 @@ SMT_BOARD = {"parts-identified": "Parts identified", "cpl-ready": "Placement-rea
 SMT_NOT = {     # why there is no grade -> sentence
     "THT": "from Mounting: every part is through-hole",
     "unreadable": "a board file can't be read: {names}",
+    "left out": "a board file is too large for the program: {names}",
     "missing": "a board file is named, but there is no copy to read: {names}",
     "nothing says whether the components are SMD": "the documents don't say which parts are SMD",
     "web page": "the documents are only on a web page",
@@ -1512,6 +1517,7 @@ SMT_NOT = {     # why there is no grade -> sentence
     "nothing": "no board file, gerbers or placement file found"}
 # THT although SMD parts were counted: the module can be built without them (spec-beta.md, 'What if the SMD components are optional?')
 SMT_OPTIONAL = "the maker lists {n} SMD part{s}, but the module can be built without SMD soldering"
+SMT_OPTIONAL_0 = "the maker's files have SMD parts for a factory, but the module can be built without SMD soldering"     # the program's own THT doesn't count optional parts
 DESIGN = (".fzz", ".pcbdoc", ".schdoc", ".epro", ".dip", ".dch", ".lay6")     # formats that the program can't open
 
 _left_out = None
@@ -1527,13 +1533,17 @@ def for_readers(text):
     return re.split(r"(?:^|(?:;|(?<=[.'])) )(?=d(?:'s)? )", text, maxsplit=1)[0].rstrip(". ")
 
 def smt_why_not(r):
-    """(key of SMT_NOT, names) for a module without a grade"""
+    """[(key of SMT_NOT, names)] for a module without a grade: one for each reason, because two boards can lack a grade for different ones"""
     w = ANSWERS[r["id"]]["grade_reason"]; L = DOCUMENTS.get(r["id"], []); used = [d for d in L if d["used"] == "yes"]
-    if r["components"] == "THT": return "THT", ""
+    if r["components"] == "THT": return [("THT", "")]
     if w and w != "not available":          # 'board: reason | board: reason', or a reason alone
-        parts = [x.rpartition(": ") for x in results.parts(w)]; why = {x[2] for x in parts}; names = [os.path.basename(x[0]) for x in parts if x[0]]
-        if why == {"the documents are only on a web page"}: return "web page", ""
-        return (why.pop() if len(why) == 1 else w), ", ".join(names[:3]) + (f" and {len(names) - 3} more" if len(names) > 3 else "")
+        why = defaultdict(list)
+        for board, _, reason in (x.rpartition(": ") for x in results.parts(w)): why[reason] += [os.path.basename(board)] if board else []
+        return [("web page" if k == "the documents are only on a web page" else k, ", ".join(n[:3]) + (f" and {len(n) - 3} more" if len(n) > 3 else "")) for k, n in why.items()]
+    return [smt_no_board(r, L, used)]
+
+def smt_no_board(r, L, used):
+    """(key of SMT_NOT, names): why the program has nothing to grade"""
     if any(d["kind"] == "gerbers" for d in used): return "gerbers", ""         # d, 2026-12-27 on p721: gerbers are a board file too
     boards = [d for d in L if d["kind"] == "board"]
     if boards and all(d["why"] == "no components" for d in boards): return "empty board", ""      # often the empty board of a new KiCad project
@@ -1543,26 +1553,32 @@ def smt_why_not(r):
         or any(x["repo"] == r["repo"] and x["path"].endswith((".kicad_pcb", ".brd")) for x in left_out())): return "not usable", ""
     return ("archive", ", ".join(shut)) if shut else ("nothing", "")
 
+def smt_placed(b):
+    """does a placement file say where the SMD parts of this board go? If it names none of them, the program grades the board as if the file weren't there"""
+    return bool(b["placement_files"]) and not (b["board"] and int(b["smd"] or 0) and b["smd"] == b["not_in_placement"])
+
 _smt = {}
 def smt(r):
     """dict(label for the filter, says, src, basis), or None if the tables have no sentence for this module"""
     if r["id"] not in _smt:
-        g, G = ANSWERS[r["id"]]["grade"], [b for b in GRADES.get(r["id"], []) if b["grade"]]
-        a = ANSWERS[r["id"]]; n = int(a["smd"] or 0)
-        if g in ("", "no-smd") and r["components"] == "THT" and n:
-            why = for_readers(a["reason_by_hand"])
-            _smt[r["id"]] = dict(label="SMD parts optional", says=SMT_OPTIONAL.format(n=n, s="s" if n > 1 else "") + (f". {why}" if why else ""), src="", basis="")
+        a = ANSWERS[r["id"]]; g, n = a["grade"], int(a["smd"] or 0); G = [b for b in GRADES.get(r["id"], []) if b["grade"]]
+        optional = ""
+        if r["components"] == "THT" and (n or any(int(b["smd"] or 0) for b in G)):
+            why = for_readers(a["reason_by_hand"])       # it says how to do without the SMD parts
+            optional = (SMT_OPTIONAL.format(n=n, s="s" if n > 1 else "") if n else SMT_OPTIONAL_0) + (f". {why}" if why else "")
+        if optional and g in ("", "no-smd"):
+            _smt[r["id"]] = dict(label="SMD parts optional", says=optional, src="", basis="")
         elif not g:
-            key, names = smt_why_not(r)
-            _smt[r["id"]] = None if key not in SMT_NOT else dict(label="No SMD parts" if key == "THT" else "Not checked", says=SMT_NOT[key].format(names=names), src="", basis="")
+            W = smt_why_not(r)
+            _smt[r["id"]] = None if any(k not in SMT_NOT for k, _ in W) else dict(label="No SMD parts" if W[0][0] == "THT" else "Not checked", says="; ".join(SMT_NOT[k].format(names=names) for k, names in W), src="", basis="")
         else:
-            G = [b for b in G if b["grade"] != "no-smd"] or G; placed = {bool(b["placement_files"]) for b in G}
+            G = [b for b in G if b["grade"] != "no-smd"] or G; placed = {smt_placed(b) for b in G}
             basis = "no board" if not any(b["board"] for b in G) else "both" if len(placed) > 1 else "placement" if placed == {True} else "board"
             T = [(lab, says) for k, answers, lab, says in SMT_TEXTS if k == g and r["components"] in answers]
             n = len([b for b in G if b["board"]]); np = len(documents_of(r, "placement file")); word = dict(b="s" if n > 1 else "", p="s" if np > 1 else "", show="show" if np > 1 or basis == "both" else "shows")
             files = "board file" + word["b"] if basis != "no board" else "maker's files"
-            first = files if basis != "no board" else ANSWERS[r["id"]]["source"].replace(" | ", " and ")
-            _smt[r["id"]] = None if len(T) != 1 else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[basis].format(**word), files=files, have="has" if files == "board file" else "have"), basis=basis,
+            first = files if basis != "no board" else a["source"].replace(" | ", " and ")
+            _smt[r["id"]] = None if len(T) != 1 else dict(label=T[0][0], says=T[0][1].format(where=SMT_WHERE[basis].format(**word), files=files, have="has" if files == "board file" else "have", optional=optional), basis=basis,
                 src=f"from the {first}" + (f" and the designer's placement file{word['p']}" if basis != "board" else ""))
     return _smt[r["id"]]
 
@@ -1579,7 +1595,7 @@ def pn_kind(r):
 def smt_cell(r):
     s = smt(r); pn = pn_kind(r)
     if s["label"] == "Not checked": return nd("not checked — " + s["says"])
-    if s["label"] in ("SMD parts optional", "No SMD parts", "No parts for a factory"):    # no box without SMD parts (d 08:48), so the sentence stands here
+    if s["label"] in ("No SMD parts", "No parts for a factory") or s["label"] == "SMD parts optional" and not s["src"]:    # no box without SMD parts (d 08:48), so the sentence stands here
         return f'{e(s["label"])} <span class="mute small">· {e(s["says"])}</span>'
     return f'{e(s["label"])}{f" ({e(pn)})" if pn else ""} <span class="mute small">· {e(s["src"])} · <a href="#smt">details</a></span>'
 
