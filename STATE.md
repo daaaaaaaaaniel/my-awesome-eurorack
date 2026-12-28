@@ -1,7 +1,6 @@
 # STATE — where the work stands
 
-Read this first when resuming. `CLAUDE.md` holds the rules; this file holds progress.
-Update it whenever a phase finishes or a decision lands.
+This is mostly an old log. `CLAUDE.md`, 'Where things are recorded', says what still belongs here and what doesn't. Don't add progress or reports.
 
 _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 reserved for the review branch); `data/needs-ruling.tsv` holds 131 questions for d; exclusions are recorded per CLAUDE.md hard rule 5._
 
