@@ -11,7 +11,7 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
 ## What is settled
 
 - **People decide what a module is.** A program can only suggest possible modules.
-- **The rules for this decision stand in `CLAUDE.md`,** under 'Triage' and at the beginning of 'Table conventions'. For example, a module that can be built in two different ways gets two rows. A specification of `modules` has to account for each of these rules.
+- **The rules for this decision stand on [a page of their own](rules.md),** and they are in force today. For example, a module that can be built in two different ways gets two rows. A specification of `modules` has to account for each of these rules.
 - **Whatever we leave out is recorded with its reason and date,** and nobody opens it again without d's yes (d, 2026-09-26). Some reasons only hold for now, for example that a module hasn't been published yet. These are looked at again when the repo has changed (d, 2026-12-20).
 - **A new module in a repo that we already have must not go unnoticed.** d, 2026-12-24: 'we need to fix this gap, or at the very least, the spec must account for it.' There are two forms:
   - **The new module has a folder of its own.** Then its files belong to no module.
