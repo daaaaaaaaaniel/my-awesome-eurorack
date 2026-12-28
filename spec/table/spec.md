@@ -12,6 +12,7 @@
 
 - **From `components`, the main table records three results:** the THT/SMD answer, the assembly grade of each board, and a link to the generated BOMs (d, 2026-12-24). [The plan of the component program](../components/phases.md) shows how they look. The rest comes from `modules` and `details`.
 - **So the main table gets more columns than today's 13.** They come with the beta. Until then, the 13 columns stay as they are.
+- **Warnings for builders have a column of their own, `build notes`** (d, 2026-12-28). It stands after `build guide`. Evidence and our own remarks (`for_developers`) stay in `data/modules.tsv`, and the website brings everything together. d first asked whether they belong in the main table too, and then agreed to leave them out. One reason: GitHub only shows a table [up to a size of 512 KB](https://docs.github.com/en/github/managing-files-in-a-repository/working-with-non-code-files/rendering-csv-and-tsv-data). The main table has about 440 KB, and the evidence would add about as much again.
 - **Nobody edits the main table by hand.** A row changes only when its source changes (`CLAUDE.md`, 'Hard rules').
 
 ## What the assembly grades cost
@@ -20,5 +21,4 @@ All boards of a module have their grades in one cell. So the main table can't be
 
 ## What isn't decided
 
-- What the new columns are called, and where they stand.
-- Whether `table` also makes the list that shows the evidence for each value. Today that is `enrichment-audit.md`.
+- Whether we still need `enrichment-audit.md`. It shows the evidence for each value, and the website shows the same on the pages of the modules. Its last column, 'For developers', is shown there in [developer mode](../website/spec.md#what-is-settled).

@@ -53,7 +53,7 @@
 - **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 (`SMD`) and p569 (`THT`)** came in on 2026-12-26, after d had agreed to the reasons: 'this reasoning justifies the answers.'
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
-- **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `compare_table.py` and `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
+- **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
 - **When does an entry end?** This is [an open question from d](../README.md#what-has-no-place-in-this-overview-yet). The table answers most of it: as soon as the program gives the same answer, the entry is only a test.
 
 ## Which results are kept in the repo
@@ -92,7 +92,7 @@ Everything else in this folder stays out, and so does the input.
 | `components` in `modules.tsv` | `answers.tsv` |
 | the numbers in `comp_basis`, to check the answer | not needed. The tests of the component program check this |
 | `comp_conf` and `detector_version`, to find answers that are too old | the commit in `answers.tsv` |
-| `enrichment-audit.md` shows `comp_basis` | it shows the answer, where it comes from, and the reason for a blank or an answer by hand |
+| `enrichment-audit.md` showed `comp_basis` | it shows the answer, where it comes from, and the reason for a blank or an answer by hand |
 | requests to look at a module, such as '2 board files pooled' | only what `answers.tsv` names: new, missing and unreadable documents, and entries by hand that differ |
 
 `generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`, or in `inventory.tsv` for files in another repo. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
@@ -143,14 +143,14 @@ If several modules share a folder, this script finds out from the board names in
 
 ### Other scripts that read the old columns
 
-On this branch and on `website`, these scripts read the four old columns too:
+These old scripts used the four old columns or their answers:
 
 | Script | What happens to it |
 |---|---|
 | `components.sh`, `rerun_rows.py`, `prefetch.sh`, `part_observations.py`, `derive_board_bom.py`, `cpl_audit.py` | they go in step 9. The component program does their work |
 | `blanks.py` | it goes in step 9. `answers.tsv` gives the reason for each blank |
-| `multiboard.py` | it goes in step 9. It reads the old answers in `components-out.tsv`, and only `cards.py` uses its list. `cards.py` stops doing so in step 4 |
-| `compare_table.py` | it compares the program with the old column, so it goes together with that column. `answers.tsv` names the answer of the run before |
+| `multiboard.py` | it is deleted in step 9. It reads the old answers in `components-out.tsv`, not `modules.tsv`. Nobody uses its list any more, also not `cards.py` |
+| `compare_table.py` | it compared the program with the old column. Since 2026-12-28, that column doesn't exist, so the script only says this and stops. Proposal: delete it together with the last paragraph about it in `data/components/README.md`. `answers.tsv` names the answer of the run before, and the full check compares with `main` |
 | `diagnose.py` | it reads from the old column which modules have no answer. In step 2, it gets this from `answers.tsv` |
 
 ## One command for everything
@@ -179,6 +179,7 @@ Until now, `commit_chunk.py` started an old script to get the answer. Now:
 2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files in the decision, with `files`. If the folder belonged to one older module until now, the command asks for the files of that module too. If something is missing or wrong, it writes nothing. Nobody has to edit two tables by hand.
 3. The command below brings the table up to date and finds out which documents the module has.
 4. `python3 data/get_documents.py p1268` says how many of these documents have no copy here, and how big they are. With d's yes, `--get` and the number, it downloads them. Then the command below runs once more. The component program never downloads anything itself. This small script is only needed until the function `download` exists.
+5. `python3 data/file_evidence.py --write` writes which files the values in `layout` and `schematic?` rest on. It takes them from the results of the component program, so it can only run after it. Then run `python3 data/generate.py --table-only`. If a value and the files don't fit together, the module is on the list `data/to-look-at.tsv`.
 
 The command is `docker/run.sh python3 data/generate.py`.
 
@@ -193,11 +194,11 @@ These steps come from the first module that was done this way (p355, 2026-12-27)
 1. Find out whether it is the same circuit. If it isn't, it is a new module.
 2. Correct the commit and its date in `data/inventory.tsv`. Delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`.
 3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`, and look at whether their files have changed too.
-4. Correct everything in the module's row that describes the old version, and empty its old columns for components. Correct its line in `data/module-files.tsv`.
+4. Correct everything in the module's row that describes the old version, also `build_notes` and `for_developers`: a warning about the old board may be wrong for the new one. Correct its line in `data/module-files.tsv`.
 5. Enter the old version's folder in `data/skips.tsv`, with the reason.
 6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.
 7. Run `skip_panels.py`, `runlist.py` and `readme_links.py`. Give `panel_photos.py` one line with the module's number, repo and folder, separated by tabs. It only prints its results, so copy them into the row. Leave out `--checks` for a single module.
-8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there.
+8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there, and then `file_evidence.py --write`, as in step 5.
 
 ## What is a full check?
 
@@ -236,7 +237,7 @@ After each step, everything still works. If a step fails, the step before it sti
 | 8 | `main` gets everything, then the website. The website and the data have to arrive together, because the new pages need the new files. The new text of `CLAUDE.md` comes along, because every new session would otherwise follow the old rules. d sees it before (`main` and the website are done, 2026-12-27. The text of `CLAUDE.md` isn't) | the coordinator, after d's yes | step 7 |
 | 9 | What nobody reads any more goes | this session, after d's yes | step 8 |
 
-**Until step 9, `comp_basis` and the old columns are still in `modules.tsv`,** although they are out of date. That is on purpose: the website that is online reads them until step 8. For a new module, they stay empty. In step 9, `components`, `comp_basis`, `comp_conf` and `detector_version` are removed, so that the same fact isn't in two places.
+**The four old columns are no longer in `modules.tsv`** (2026-12-28, d agreed if they were really out of date). `components`, `comp_basis`, `comp_conf` and `detector_version` were deleted before the rest of step 9, so that the same fact isn't in two places. The old scripts that read them can't run any more: `rerun_rows.py`, `part_observations.py`, `derive_board_bom.py`, `cpl_audit.py` and `blanks.py`. Nobody needs them. To look something up, use the version of `modules.tsv` in commit `d6ad83af1`.
 
 **What can go in step 9.** d, 2026-12-27: 'If they are truly useless, then delete them. But we need to verify that they are truly irrelevant/obsolete before we do that. If they contain any leads for future work, we should take note of that.'
 
