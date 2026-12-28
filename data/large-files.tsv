@@ -1,4 +1,4 @@
-repo	path	fingerprint	bytes	keep	reason
-Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_Assembly_Intructions.pdf	ec37b3c159aff5244c55030d05c4b66c525334ea	68074312		
-mohoyt/output_mixer	DIY_EDU_Output_Manual.pdf	bef7c779630876e0ca6c3addc3c9e27c82b47286	25525514	yes	d, 2026-12-27: keep it for now. Page 3 is a schematic and page 15 a board layout, and we have no way yet to save single pages
-vult-dsp/Vult-DIY-Resources	Vorg/Vorg Build Guide.pdf	6774194289b8ef91bab6c57dabebbf6f0dcfbd49	86020107		
+repo	path	fingerprint	bytes
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_Assembly_Intructions.pdf	ec37b3c159aff5244c55030d05c4b66c525334ea	68074312
+mohoyt/output_mixer	DIY_EDU_Output_Manual.pdf	bef7c779630876e0ca6c3addc3c9e27c82b47286	25525514
+vult-dsp/Vult-DIY-Resources	Vorg/Vorg Build Guide.pdf	6774194289b8ef91bab6c57dabebbf6f0dcfbd49	86020107

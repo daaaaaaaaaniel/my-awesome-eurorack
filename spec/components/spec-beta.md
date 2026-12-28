@@ -81,7 +81,7 @@ There are four different reasons why the program can lack information for a resu
 | Word | What it means | Example | Who can fix it | What the program does |
 |---|---|---|---|---|
 | missing | The file is on our saved list for that repo (the repo index), but there is no copy of it on this computer | `board.brd` | We can, by downloading it | It leaves the result blank and names the file |
-| left out | It's a PDF or a picture over 20 MB, so we don't keep a copy (d, 2026-12-27) | an illustrated build guide | We can, with an exception in `data/large-files.tsv` | It works without the file and names it |
+| left out | It's a PDF or a picture over 20 MB, so we don't keep a copy (d, 2026-12-27) | an illustrated build guide | Nobody. That is our rule | It works without the file and names it |
 | unreadable | There is a copy, but the program can't open it | an Altium board | We can, by improving the program, unless the file is damaged | It uses the next best document and names the file |
 | incomplete | The program can read the document, but the document doesn't say enough for this result | a BOM without packages | Usually only the maker | It gives a result only if the result is the same in every possible case |
 | not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |

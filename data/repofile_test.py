@@ -32,16 +32,12 @@ ok += [("only what is here: a copy is used", R.here("o/r", REF, "board.kicad_pcb
 q = f"{R.STORE}/blobs/{R.blob_hash(b'z')[:2]}/{R.blob_hash(b'z')}"; R._add(q, b"other"); ok.append(("stored file never replaced", open(q, "rb").read() == b"z"))
 put(q, b"damaged"); ok.append(("damaged stored file stops the run", fails("small.zip", R.Failed)))
 # ---------- PDFs and pictures over 20 MB (d 2026-12-27) ----------
-R.LARGE_LIST = T + "/large.tsv"; big = R.blob_hash(b"big")
+R.LARGE_LIST = T + "/large.tsv"
 def listed(*L): put(R.LARGE_LIST, "".join("\t".join(l) + "\n" for l in [R.LARGE_COLS, *L]).encode()); R._large.clear()
-listed(["o/r", "keep.pdf", big, "30000000", "yes", "why"], ["o/r", "front.jpg", R.blob_hash(b"photo"), "30000000", "", ""])
+listed(["o/r", "front.jpg", R.blob_hash(b"photo"), "30000000"])
 ok += [("over the limit: PDFs and pictures only", R.left_out("o/r", "a.PDF", 20_000_001) and R.left_out("o/r", "a.png", 20_000_001) and not R.left_out("o/r", "a.pdf", 20_000_000) and not R.left_out("o/r", "a.gbr", 90_000_000)),
-       ("an exception stays", not R.left_out("o/r", "keep.pdf", 30_000_000)), ("without a size, the list decides", R.left_out("o/r", "front.jpg") and not R.left_out("o/r", "other.jpg")),
+       ("without a size, the list decides", R.left_out("o/r", "front.jpg") and not R.left_out("o/r", "other.jpg")),
        ("another version of the file is another file", not R.left_out("o/r", "front.jpg", None, "0" * 40)), ("get() refuses one on the list", fails("front.jpg", R.LeftOut))]
-listed(["o/r", "keep.pdf", big, "1", "yes", ""]); bad = False
-try: R.large_files()
-except SystemExit: bad = True
-ok.append(("an exception without a reason stops the run", bad)); listed(["o/r", "keep.pdf", big, "30000000", "yes", "why"])
 import subprocess; real = subprocess.run; calls = []
 def curl(size, code=63, said=b""):
     def run(cmd, **k):
@@ -54,7 +50,7 @@ def download(p, size, *how):
     except R.LeftOut: return "left out"
     finally: subprocess.run = real
 ok += [("a download of a large PDF stops, without a second try", download("x.pdf", 30_000_000) == "left out" and len(calls) == 1), ("... also with the code that curl has on macOS", download("x.pdf", 30_000_000, 56, b"curl: (56) Maximum file size exceeded") == "left out" and len(calls) == 1), ("a small one comes", download("x.pdf", 1000) == b"data"),
-       ("a large gerber comes", download("x.gbr", 30_000_000) == b"data"), ("an exception comes", download("keep.pdf", 30_000_000) == b"data")]
+       ("a large gerber comes", download("x.gbr", 30_000_000) == b"data")]
 listed()
 def broken(*a): raise R.Failed("no network")
 R._download = broken; os.unlink(q); ok.append(("failed download is an error and is not stored", fails("small.zip", R.Failed) and not os.path.exists(q)))

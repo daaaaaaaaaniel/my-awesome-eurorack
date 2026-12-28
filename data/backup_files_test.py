@@ -46,11 +46,11 @@ F["pic.png"], F["deep.png"] = b"pic", b"deep"; R._trees.clear(); os.unlink(f"{R.
 later = [["pic.png"], ["deep.png"], []]
 def again(): x = s(*later.pop(0)); x["miss"] = {k: ("referenced", *v[1:]) for k, v in x["miss"].items()}; return x
 ok.append(("--add repeats itself until nothing new is found", quiet(B.add, s("pic.png") | {"miss": {}}, ["all"], 0, again) is True and had("pic.png") and had("deep.png") and not later))
-R.LARGE = 5; R.LARGE_LIST = T + "/large.tsv"; F.update({"huge.pdf": b"123456", "kept.pdf": b"1234567", "huge.gbr": b"12345678", "big.jpg": b"123456789"}); R._trees.clear()
+R.LARGE = 5; R.LARGE_LIST = T + "/large.tsv"; F.update({"huge.pdf": b"123456", "huge.gbr": b"12345678", "big.jpg": b"123456789"}); R._trees.clear()
 os.unlink(f"{R.STORE}/trees/o/r@{PIN[:7]}"); put(f"{R.STORE}/trees/o/r@{PIN[:7]}", (f"# {PIN}\n" + "".join(f"{R.blob_hash(d)}\t{p}\n" for p, d in F.items())).encode())
-put(R.LARGE_LIST, ("\t".join(R.LARGE_COLS) + "\no/r\tkept.pdf\t-\t7\tyes\td wants it\n").encode())
+put(R.LARGE_LIST, ("\t".join(R.LARGE_COLS) + "\no/r\told.pdf\t-\t7\n").encode())
 ok.append(("a PDF over the limit is never added", quiet(B.add, s("huge.pdf"), ["all"], 1) == "stopped" and not had("huge.pdf")))
-ok.append(("other large files are added, and an exception too", quiet(B.add, s("huge.gbr", "kept.pdf"), ["all"], 2) is True and had("huge.gbr") and had("kept.pdf")))
+ok.append(("other large files are added", quiet(B.add, s("huge.gbr"), ["all"], 1) is True and had("huge.gbr")))
 import contextlib, io
 def said(f, *a):
     e = io.StringIO()
@@ -59,7 +59,7 @@ def said(f, *a):
 big = s("huge.pdf")["miss"]; x, e = said(B.check, {"miss": s("huge.gbr")["miss"], "big": big, "have": {"o/r": {"huge.pdf": 1}}, "evidence": {("o/r", "huge.pdf"): {"p1"}}})
 ok.append(("--check names large files, and one that is left out isn't missing", x and "LEFT OUT, over 20 MB" in e and "It's still in the backup" in e and "LARGE, will be added" in e and "missing from the backup: 0" in e))
 said(B.remember_large, {"big": big}); L = open(R.LARGE_LIST).read().splitlines()
-ok.append(("a newly found one is written down, people's lines stay", len(L) == 3 and L[2].endswith("yes\td wants it") and L[1].startswith("o/r\thuge.pdf\t") and R.left_out("o/r", "huge.pdf") and not R.left_out("o/r", "kept.pdf")))
+ok.append(("a newly found one is written down, the others stay", len(L) == 3 and L[2] == "o/r\told.pdf\t-\t7" and L[1].startswith("o/r\thuge.pdf\t") and R.left_out("o/r", "huge.pdf")))
 ok.append(("... only once", said(B.remember_large, {"big": big})[1] == "")); R.LARGE = 20_000_000
 n = len(M()); ok.append(("a download that does not match the maker's hash is refused and reported", quiet(B.add, s("bad.brd"), ["all"], 1) is False and not had("bad.brd") and len(M()) == n))
 ok.append(("a name that differs only in capitals from a folder is not written", quiet(B.add, s("SUB"), ["all"], 1) is True and len(M()) == n))

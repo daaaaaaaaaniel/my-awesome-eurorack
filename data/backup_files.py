@@ -8,7 +8,7 @@
   python3 data/backup_files.py --add GROUP ... NUMBER   download and add these groups (or: all). Ask d first, with the number and
                                                 size; NUMBER is the number of files d said yes to, and any other number stops the run
                                                 Large files are named: PDFs and pictures over 20 MB are left out, others
-                                                are added (repofile.py has the rule, data/large-files.tsv the names and exceptions)
+                                                are added (repofile.py has the rule, data/large-files.tsv the names)
   python3 data/backup_files.py --verify         every file of the backup against its recorded hash (about a minute)
 
 THE RULE. Every file of every table repo, at its pinned commit, is judged one by one, so a repo that is already in the backup
@@ -363,10 +363,10 @@ def name_large(s):
     for (r, p), v in sorted(s["miss"].items()):
         if v[1] > RF.LARGE: print(f"LARGE, will be added: {v[1] / 1e6:.1f} MB {r}/{p}  ({v[0]})")
 def remember_large(s):
-    """data/large-files.tsv gets each newly found one, for the scripts that don't know the size. People's lines stay as they are"""
+    """data/large-files.tsv gets each newly found one, for the scripts that don't know the size"""
     old = RF.large_files(); new = {k: v for k, v in s["big"].items() if old.get(k, {}).get("fingerprint") != v[2]}
     if not new: return
-    L = {**{k: [x[c] for c in RF.LARGE_COLS] for k, x in old.items()}, **{k: [*k, v[2], str(v[1]), "", ""] for k, v in new.items()}}
+    L = {**{k: [x[c] for c in RF.LARGE_COLS] for k, x in old.items()}, **{k: [*k, v[2], str(v[1])] for k, v in new.items()}}
     with open(RF.LARGE_LIST, "w", encoding="utf-8") as f: f.write("".join("\t".join(l) + "\n" for l in [RF.LARGE_COLS] + [L[k] for k in sorted(L)]))
     RF._large.clear(); print(f"data/large-files.tsv: {len(new)} new. Commit it, then {results.RUN}")
 def check(s):

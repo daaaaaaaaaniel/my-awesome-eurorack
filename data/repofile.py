@@ -47,26 +47,25 @@ def for_agents(path):
 
 # d, 2026-12-27: 'PDFs and images over 20 MB should be excluded and announced as such in the output of the code that an agent would read, and other
 # files over 20 MB such as gerbers should still be included, but the file output should indicate that they are large.' This is the only place with
-# the rule. Whoever knows the size gives it. Without a size, data/large-files.tsv decides: backup_files.py writes the files there that our tables
-# would need, and a 'yes' in its column 'keep' is an exception, with the reason. get() needs neither: the download stops when the file is too big.
+# the rule, and it has no exceptions. Whoever knows the size gives it. Without a size, data/large-files.tsv decides: backup_files.py writes the
+# files there that our tables would need. get() needs neither: the download stops when the file is too big.
 LARGE = 20_000_000
 PICTURES = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff", ".heic")
-LARGE_LIST = os.path.join(HERE, "large-files.tsv"); LARGE_COLS = ["repo", "path", "fingerprint", "bytes", "keep", "reason"]; _large = {}
+LARGE_LIST = os.path.join(HERE, "large-files.tsv"); LARGE_COLS = ["repo", "path", "fingerprint", "bytes"]; _large = {}
 def large_files():
     """(repo, path) -> its line in data/large-files.tsv"""
     if LARGE_LIST not in _large:
         L = [l.split("\t") for l in (_read(LARGE_LIST) or b"").decode("utf-8").splitlines()[1:]]
-        bad = [l[:2] for l in L if len(l) != len(LARGE_COLS) or l[4] not in ("", "yes") or l[4] and not l[5].strip()]
-        if bad: raise SystemExit(f"repofile.py: STOPPED, data/large-files.tsv needs {len(LARGE_COLS)} columns, and a reason for each 'yes': {bad[:3]}")
+        if any(len(l) != len(LARGE_COLS) for l in L): raise SystemExit(f"repofile.py: STOPPED, each line of data/large-files.tsv needs {len(LARGE_COLS)} columns")
         _large[LARGE_LIST] = {(l[0], l[1]): dict(zip(LARGE_COLS, l)) for l in L}
     return _large[LARGE_LIST]
-def may_be_left_out(repo, path): return path.lower().endswith((".pdf",) + PICTURES) and large_files().get((repo, path), {}).get("keep") != "yes"
+def may_be_left_out(path): return path.lower().endswith((".pdf",) + PICTURES)
 def left_out(repo, path, size=None, h=None):
-    """is this a PDF or picture over 20 MB, and no exception? h: the file's hash, if known, because another version can be smaller"""
-    if not may_be_left_out(repo, path): return False
+    """is this a PDF or picture over 20 MB? h: the file's hash, if known, because another version can be smaller"""
+    if not may_be_left_out(path): return False
     if size is not None: return size > LARGE
     x = large_files().get((repo, path)); return bool(x) and (h is None or x["fingerprint"] == h)
-def _leave_out(repo, path): return LeftOut(f"{repo} {path}: a PDF or picture over 20 MB (exceptions: data/large-files.tsv)")
+def _leave_out(repo, path): return LeftOut(f"{repo} {path}: a PDF or picture over 20 MB")
 
 _lost = [None]   # a worktree whose main checkout cannot be reached
 def _main_checkout():
@@ -213,7 +212,7 @@ def _url(repo, ref, path):
     return f"https://raw.githubusercontent.com/{repo}/{ref}/{urllib.parse.quote(path)}"
 def _download(repo, ref, path):
     import subprocess, time
-    u = _url(repo, ref, path); why = ""; limit = ["--max-filesize", str(LARGE)] if may_be_left_out(repo, path) else []
+    u = _url(repo, ref, path); why = ""; limit = ["--max-filesize", str(LARGE)] if may_be_left_out(path) else []
     for n in range(4):
         if n: time.sleep(2 ** n)
         try: r = subprocess.run(["curl", "-sS", "-m", "120", *limit, "-w", "\n%{http_code}", u], stdin=subprocess.DEVNULL, capture_output=True)

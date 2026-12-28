@@ -14,8 +14,7 @@ It is still needed if the crawler keeps a Git clone of each repo. [The notes on 
 - **It doesn't depend on the component program.** d, 2026-12-23: 'I think ideally, features like caching and backups would be mostly independent from the spec.' But `backup` could be the same program as the download (d, 2026-12-24).
 - **What belongs in it:** the design files, the iBOMs, and every file that one of our answers was read from (d, 2026-12-22).
 - **Firmware stays out.** If a maker's repo goes down, we try to save the firmware from other people's copies (d, 2026-12-20).
-- **PDFs and pictures over 20 MB stay out** (d, 2026-12-27). No script downloads them, and each run names them. Other large files, such as gerbers, are saved and named as large. `data/large-files.tsv` lists the files that were left out, and the exceptions with their reasons.
-- **To do later: save single pages of a PDF.** The manual of p383 (25.5 MB) is an exception for now, because page 3 is a schematic and page 15 shows the board.
+- **PDFs and pictures over 20 MB stay out** (d, 2026-12-27). No script downloads them, and each run names them. Other large files, such as gerbers, are saved and named as large. `data/large-files.tsv` lists the files that were left out.
 - **Files that are addressed to AI agents stay out.** [The notes on the crawler](../crawler/spec.md#what-d-has-decided) have the rule.
 
 ## What isn't solved
