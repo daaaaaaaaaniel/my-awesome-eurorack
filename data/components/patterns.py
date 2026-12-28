@@ -891,7 +891,7 @@ def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref
 
 
-# crutch-beta.md: Sizes of packages
+# spec-full.md: Sizes of packages
 SIZE = re.compile(r'(?<!\d)(?:0201|0402|0603|0805|1206|1210|1812|2010|2512)(?!\d)')
 
 

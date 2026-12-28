@@ -183,7 +183,7 @@ def grade_without_board(module,docs,placed,parts,excluded,helping=()):
                            placement_files=join(d['document'] for d in sources if d['kind']=='placement file')),lines=grouped(lines))
 
 
-# spec-beta.md: What if the documents contradict each other? (Components that only a BOM or an iBOM names)
+# spec-full.md: What if the documents contradict each other? (Components that only a BOM or an iBOM names)
 def only_in_bom(module,docs,parts,smaller):
     boards=[d for d in docs if d['kind']=='board']
     if not boards or any(d['status']!='readable' for d in boards):
