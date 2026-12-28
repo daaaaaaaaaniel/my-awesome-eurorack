@@ -54,6 +54,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a schematic and a board name the same parts differently, such as `Pi` and `Pi1`, the module gets two nearly equal BOMs (seen in p181 and p182).
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these. It is corrected in [spec-post-beta.md](spec-post-beta.md#what-if-the-program-cant-read-any-board-of-the-module).
+- In a few KiCad boards, the word `locked` stands before the reference of a component. The program then takes `locked` for the reference. In p219, six components are called `locked`, and four of them are SMD, so the board gets `needs-cleanup`, probably without a reason. In p396, it is one component. The cause is `kicad.py`, which always takes the word after `reference`.
+- Some placement files only have references and positions, and no other document of the module says which parts these are. The module still gets `cpl-ready`, because the grade only asks for the positions (seen in p714 to p720 and p722 to p728, among others). d hasn't decided whether this is right.
 - An iBOM shows where each component sits, but the program only uses its list of components. So a module that has nothing but an iBOM gets `parts-identified` and not `cpl-ready`.
 
 *What our saved list can't show*
