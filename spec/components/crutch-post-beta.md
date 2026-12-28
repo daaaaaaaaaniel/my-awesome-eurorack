@@ -455,7 +455,7 @@ We tested this on all modules that have gerbers and a board that the program can
 
 # Step 3: Build the parts table
 
-The first four patterns help with [choosing the documents of a module](spec-post-beta.md#which-documents-does-the-program-use-for-a-module).
+The first five patterns help with [choosing the documents of a module](spec-post-beta.md#which-documents-does-the-program-use-for-a-module).
 
 ## Solder stencils and front panels
 
@@ -622,13 +622,18 @@ Behind each file name are the references, and their value if there is one.
 - **Values:** the program ignores spaces, capitals, stars, a `$` right behind a value and everything in brackets. So `100k`, `100 K`, `100k *`, `100k$` and `100k (Linear)` are the same. A `$` that stands alone or in front belongs to the text.
 - **Values that say nothing:** a value that is only `~`, or only the one or two letters of its reference, such as `R` for `R1`, counts as blank. KiCad writes `~` for an empty value, and it uses the letters until the maker has given the component a value.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
+- **Underscores:** they count as spaces, because KiCad writes `_` instead of a space into its placement files (seen in p392). So `Fuse 2A` is the same as `Fuse_2A`.
+- **Commas between two digits:** they count as a decimal point, also in the middle of a name (seen in p949). So `LM4040AIM3-5,0` is the same as `LM4040AIM3-5.0`.
+- **Symbols that were saved in the wrong encoding:** if a maker opens a UTF-8 file as Windows-1252 and saves it again, `µ` turns into `Âµ` (seen in p681). If the value can be written in Windows-1252, and the bytes are valid UTF-8, the program compares the text that these bytes stand for. It does this before it ignores capitals, because `Â` would otherwise turn into `â`. The parts table keeps what the maker wrote.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
 - **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the part of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
 
 **What it gets wrong:**
 
+- `TL084` and `TL084D` count as two values. If a document names no footprint, the [grade](spec-post-beta.md#what-if-the-documents-contradict-each-other) records this as a contradiction, although it can be the same chip (seen in p780).
 - `10k lin` and `10k` count as two values, even if both mean the same pot.
+- `1,000` counts as `1`, and `4,700p` as `4.7p`, because a comma always counts as a decimal point. The BOM of p361 has `4,700p` for the 4.7n on the board. It names no reference there, so it does no harm.
 - `1M` and `1m` count as the same value, because capitals don't matter.
 
 ### Examples: `same_value(first, second)`
@@ -647,6 +652,27 @@ Behind each file name are the references, and their value if there is one.
 | `10u bipolar` | 10u | |
 | 1N4001 | 1N4004 | |
 | 100n | 100p | |
+| Fuse 2A | Fuse_2A | yes |
+| `LM4040AIM3-5.0/NOPB` | `LM4040AIM3-5,0/NOPB` | yes |
+| 10µF | 10ÂµF | yes |
+
+## Sizes of packages
+
+**Gap:** a number doesn't count for a component if the other document names [another package](spec-post-beta.md#what-if-the-documents-contradict-each-other). But makers write the names of packages in very different ways. For example, `SO-8` and `SOIC-8` are the same package.
+
+**Pattern:** the program only compares the sizes `0201`, `0402`, `0603`, `0805`, `1206`, `1210`, `1812`, `2010` and `2512`, without the name of the library. Another digit must not stand directly before or behind them. Two packages are different if both footprints contain exactly one of these sizes, and it isn't the same one.
+
+**What it gets wrong:** all other differences go unnoticed, for example between `SOIC-8` and `TSSOP-8`, or if one document writes the metric name `1608` instead of `0603`.
+
+### Examples: `another_package(first, second)`
+
+| first | second | result | Remark |
+|---|---|---|---|
+| R0603 | R0402 | yes | seen in p284 |
+| `Resistor_SMD:R_0603_1608Metric` | R0603 | | |
+| `Resistor_SMD:R_0603_1608Metric` | | | the other document names no footprint |
+| SO-8 | SOIC-8 | | |
+| `LED_0603` | `D_SOD-123` | | only one of them is a size |
 
 ## Things that aren't components
 
@@ -655,6 +681,7 @@ Behind each file name are the references, and their value if there is one.
 **Pattern:** something is `not a component` if one of these is true:
 
 - The document shows fewer than two pads for it.
+- It is a solder jumper: the name of its footprint contains the word `jumper`, and it has only flat pads, such as `JUMPER-3` (seen in p273). These are bare pads that somebody can connect with solder, so nobody has to buy or place anything. A pin header for a jumper has drilled pads.
 - Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
 - Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
@@ -669,7 +696,8 @@ Behind each file name are the references, and their value if there is one.
 - Something that has to be soldered, but is only called 'LED panel', for example, counts as `not a component`. We haven't seen this in any module.
 - If a note beside the bare board only says 'pre-soldered' or 'pre-assembled', nobody knows what is on the board. The program then leaves out the row, and the answer can be wrongly `THT`.
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
-- Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
+- Pads for soldering wires, and solder jumpers whose footprint has another name, such as `SJ_2S-NO`, count as components if they have two or more pads and the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
+- An SMD pin header whose footprint is called `jumper` would be left out. We haven't seen this in any module.
 
 ### Examples: `not_a_component(reference, description, marks, connected, component)`
 
@@ -704,6 +732,14 @@ The column `component` contains what the names and pads say. All of these have a
 | Main PCB | | pre-assembled | not a component | the note doesn't say what is on it |
 
 These examples are for rows without a reference.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result | Remark |
+|---|---|---|---|---|---|---|
+| JUMPER-3 | JUMPER-3 | JP1 | 3 | 0 | not a component | a solder jumper |
+| `PAD-JUMPER-2-NC_BY_TRACE_NO_SILK` | | A->B | 2 | 0 | not a component | |
+| `parts:Jumper_1x02` | | JP2 | 0 | 2 | panel hardware THT | a pin header |
 
 ## Marks that are meant for the factory
 
@@ -1123,6 +1159,8 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **Pattern:** a placement file belongs to the board that has the most of its components, if that is more than half of them. Otherwise, the placement file of a board that we don't have would end up with another board.
 
+**The side of a component:** makers write it in different ways, such as `top`, `Top`, `T`, `bottom` or `B`. The program only looks at the first letter: `T` and `F` stand for the front, and `B` stands for the back. If a file writes something else or nothing, its side isn't known, and it [can't contradict the board](spec-post-beta.md#what-if-the-documents-contradict-each-other).
+
 **What it gets wrong:**
 
 - When a module has two similar boards, a placement file can be given to the wrong one.
@@ -1146,9 +1184,9 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 ## General names of parts
 
-**Gap:** the grade needs [the number of each part](spec-post-beta.md#assembly-grade), but the BOM and the board often call the same part by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
+**Gap:** for the grade, the program has to know [whether another document means the same component as the board](spec-post-beta.md#what-does-the-factory-need-to-know-about-each-component), but the two often call the same part by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
 
-**Pattern:** a number from another document counts for a component of the board, although the values differ, if all of these are true:
+**Pattern:** another document means the same component as the board, although the values differ, if all of these are true:
 
 - The reference is the same, and so is the name of the footprint. The library, capital letters and punctuation marks don't matter.
 - One of the two values contains the other, or one of them is blank or has no digit, such as `Schottky`. Capital letters don't matter. `LM3930` doesn't contain `LM393`, because another digit follows.
@@ -1157,7 +1195,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 This only holds for the grade. Everywhere else, [two values have to be the same](#spelling-of-values-and-references).
 
-**What it gets wrong:** a general name can contradict the exact one. In p188, the board says `D_Schottky`, and the BOM says `1N4148`, which isn't a Schottky diode. The number counts, although one of the two must be wrong.
+**What it gets wrong:** a general name can contradict the exact one. In p188, the board says `D_Schottky`, and the BOM says `1N4148`, which isn't a Schottky diode. The number counts, and nothing is recorded as a contradiction, although one of the two must be wrong.
 
 ### Examples: `same_part(first, second)`
 

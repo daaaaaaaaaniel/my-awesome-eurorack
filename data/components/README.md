@@ -1,8 +1,8 @@
-# Component program (beta, in progress)
+# Component program (post-beta, in progress)
 
-This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-beta.md](../../spec/components/spec-beta.md) says what it does and why, [crutch-beta.md](../../spec/components/crutch-beta.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the work stands and lists the known shortcomings.
+This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-post-beta.md](../../spec/components/spec-post-beta.md) says what it does and why, [crutch-post-beta.md](../../spec/components/crutch-post-beta.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the work stands and lists the known shortcomings.
 
-An external agent wrote the first version, the alpha, from `spec-alpha.md` and `crutch-alpha.md`, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The program now follows `spec-beta.md` and `crutch-beta.md`, not the pages of the alpha. New in the rules: gerbers can settle an answer that another document leaves open, descriptions can show that something is panel hardware, and modules that only differ in their firmware share all components.
+An external agent wrote the first version, the alpha, from `spec-alpha.md` and `crutch-alpha.md`, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The program now follows `spec-beta.md` and `crutch-beta.md`, not the pages of the alpha. Since 28 December 2026, it follows `spec-post-beta.md` and `crutch-post-beta.md`, which began as copies of the beta pages. Most comments in the code still name the beta pages. The headings there are the same. New in the rules: gerbers can settle an answer that another document leaves open, descriptions can show that something is panel hardware, and modules that only differ in their firmware share all components.
 
 `compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
 
@@ -65,7 +65,7 @@ The component program needs the files below, although they aren't in `data/compo
 
 | File | What needs it |
 |---|---|
-| `spec/components/spec-beta.md` and `spec/components/crutch-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows. For the assembly grade, `spec/components/assembly-grade-after-beta.md` counts instead |
+| `spec/components/spec-post-beta.md` and `spec/components/crutch-post-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows |
 | `spec/components/spec_test.py` | tries these examples on the program |
 
 **Not in git:**
@@ -124,7 +124,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 ## Start with these results
 
-All of these are in `data/components/current/`. The main table only copies its results about components from here, and what each step makes stands in [spec-beta.md](../../spec/components/spec-beta.md#the-four-steps), 'The four steps'.
+All of these are in `data/components/current/`. The main table only copies its results about components from here, and what each step makes stands in [spec-post-beta.md](../../spec/components/spec-post-beta.md#the-four-steps), 'The four steps'.
 
 | File or folder | What one line stands for | What is in it | Where it is |
 |---|---|---|---|
@@ -143,7 +143,7 @@ All of these are in `data/components/current/`. The main table only copies its r
 
 What you need to know when you use them:
 
-- `answers.tsv`: [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
+- `answers.tsv`: [spec-post-beta.md](../../spec/components/spec-post-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
 - `generated-boms.tsv`: check the comparison warnings of the BOMs. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv`: the grade is always about all parts in `smd` (and in `unclear`, if there is no board). `lacking` names the parts that keep the grade from being higher and says why. `contradictions` says where the board and its placement files differ. Shop counts can overlap.
 - `module-documents.tsv` also says which board each placement file belongs to. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
