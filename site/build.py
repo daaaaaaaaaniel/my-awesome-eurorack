@@ -5,8 +5,9 @@
 
 Raw data only: every value shown comes straight from data/modules.tsv or, for everything about components (mounting, part
 counts, assembly grades, which BOMs, boards and schematics a module has, generated BOMs), from the results of the component
-program in data/components/current/, read through data/component_results.py. The four old columns of modules.tsv about
-components (components, comp_basis, comp_conf, detector_version) are out of date and are not read here (2026-12-27).
+program in data/components/current/, read through data/component_results.py, or from data/components-by-hand.tsv.
+Which column is for visitors and which for us: data/public_text.py. Visitors never see for_developers. Developer mode shows it:
+site/developer.py.
 Nothing is normalised or guessed here; a blank cell renders as "not determined" and gets its own filter bucket. The mapping
 tables (type -> category, license -> family) are a later layer.
 
@@ -20,7 +21,8 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "data"))
-import component_results as results
+import component_results as results, public_text
+sys.path.insert(0, os.path.join(ROOT, "site")); import developer
 TSV = os.path.join(ROOT, "data", "modules.tsv")
 TYPEMAP = os.path.join(ROOT, "data", "type-categories.tsv")
 ALIASES = os.path.join(ROOT, "data", "maker-aliases.tsv")   # site-side only: alias -> maker
@@ -48,6 +50,7 @@ def url_maker(r):
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
 
+HAND = developer.by_hand()                               # module id -> its line in components-by-hand.tsv
 ANSWERS, GRADES, GENERATED, DOCUMENTS = {}, {}, {}, {}   # module id -> results of the component program, filled by load()
 
 def load():
@@ -67,7 +70,7 @@ def load():
         sys.exit("site/build.py: STOPPED, the results of the component program don't fit data/modules.tsv:\n  " + "\n  ".join(bad[:10]))
     ANSWERS.update(results.answers()); GRADES.update(results.grades()); GENERATED.update(results.boms()); DOCUMENTS.update(results.documents())
     for r in rows:
-        r["components"] = ANSWERS[r["id"]]["answer"]      # the column in modules.tsv is the old script's answer
+        r["components"] = ANSWERS[r["id"]]["answer"]
     return rows
 
 def load_typemap():
@@ -144,17 +147,20 @@ def source_text(r):
         return "looked up by hand" + (" (see Evidence)" if a["reason_by_hand"] else "")
     return a["source"].replace(" | ", " and ") if a["answer"] else ""
 
-def answer_text(r):
-    """the Evidence line for the mounting, made from the columns of answers.tsv"""
+def answer_text(r, own=False):
+    """the Evidence line for the mounting, made from the columns of answers.tsv. An answer by hand has its own reason and documents: what
+    the program says instead rests on other documents, so only developer mode shows it (own=True)"""
     a = ANSWERS[r["id"]]; out = []
     docs = results.parts(a["documents"]); src = a["source"].replace(" | ", " and ")
     if a["by"] == "program":
         out.append(f"{a['answer']}, read from the {src}: {', '.join(docs)}" if a["answer"] else f"no answer: {a['reason'] or 'no reason given'}")
         if not a["answer"] and docs:
             out.append(f"documents looked at ({src}): {', '.join(docs)}")
+    elif not own:
+        L = results.parts(HAND.get(r["id"], {}).get("documents"))
+        return "\n".join([f"{a['answer'] or 'no answer'}, looked up by hand: {a['reason_by_hand']}"] + ([f"document{'s' * (len(L) > 1)}: {', '.join(L)}"] if L else []))
     else:
-        out.append(f"{a['answer'] or 'no answer'}, looked up by hand: {a['reason_by_hand']}")
-        out.append(f"the program's own answer: {a['program_answer'] or 'none'}" + (f" ({a['reason']})" if a["reason"] else "") + (f", from the {src}: {', '.join(docs)}" if docs else ""))
+        out.append((a["program_answer"] or "no answer") + (f": {a['reason']}" if a["reason"] else "") + (f". From the {src}: {', '.join(docs)}" if docs else ""))
     if a["smd"]:
         out.append(f"counted: {a['smd']} SMD ({a['smd_chips']} of them chips), {a['tht']} THT ({a['tht_chips']} of them chips), "
                    f"{a['panel_hardware']} panel parts, {a['unclear']} unclear")
@@ -297,9 +303,10 @@ dl.spec dt{color:var(--mute)}dl.spec dd{margin:0;overflow-wrap:anywhere}
 #photos details{margin-top:8px}td.nw{white-space:nowrap}.kcbtn{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--chip);color:var(--fg);font:inherit;font-size:14px;cursor:pointer;margin:2px 0 8px}.kcbtn:hover{border-color:var(--fg)}.kcview{margin-top:10px}.kcview kicanvas-embed{display:block;width:100%;height:min(78vh,720px);border-radius:6px;overflow:hidden}.kcfiles{margin:4px 0 6px;padding-left:18px}.kcfiles li{margin:2px 0}.kcfile.on{font-weight:600;color:var(--acc)}.kcfile.bad{text-decoration:line-through;color:var(--mute)}.kcerr{color:var(--acc)}.kcgh{text-decoration:none;margin-left:2px}.kcstatus:empty{display:none}.stlbtn{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg);font:inherit;font-size:13px;cursor:pointer;overflow-wrap:anywhere}.stlbtn.on{border-color:currentColor}.stlview{margin-top:6px;border-radius:6px;overflow:hidden;background:linear-gradient(#f3f1ec,#e3e0d8);touch-action:none}.stlview canvas{display:block}.stlstatus:empty{display:none}.stlhint{margin:6px 0 0}
 details.evbox>summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);font-weight:600}
 details.evbox>summary::-webkit-details-marker{display:none}details.evbox>summary::before{content:"▸";text-transform:none}details.evbox[open]>summary::before{content:"▾"}details.evbox[open]>summary::after{content:none}
-details.evbox>summary .small{text-transform:none;letter-spacing:0;font-weight:400}details.evbox .fu,details.evbox .ev{margin-top:12px}details.evbox .fu+.ev{border-top:1px solid var(--line);padding-top:10px}.schem .url{word-break:break-all;margin:0 0 8px}.schem .view{background:#fff;border-radius:4px;overflow:hidden}
+details.evbox>summary .small{text-transform:none;letter-spacing:0;font-weight:400}details.evbox .ev{margin-top:12px}.schem .url{word-break:break-all;margin:0 0 8px}.schem .view{background:#fff;border-radius:4px;overflow:hidden}
 .schem img{display:block;max-width:100%;height:auto;margin:0 auto}.pdfpage{background:#fff}.pdfpage+.pdfpage{border-top:1px solid #d8d4ca}
 .pdfpage canvas{display:block;width:100%;height:auto}.pdfframe{display:block;width:100%;height:min(85vh,1100px);min-height:480px;border:0;background:#525659}.pdfstatus{margin:0;padding:10px 12px;color:#6b6862;font-size:13px}
+.box.bn{border-left:3px solid var(--acc)}
 .notice{border-left:3px solid var(--acc);padding:8px 12px;font-size:13px;color:var(--mute);margin:20px 0}
 footer{padding:24px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;text-align:center}
 """
@@ -309,7 +316,7 @@ BUILT = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
 def _h(text):
     """Short content hash for cache-busting asset URLs (site.css?v=..., site.js?v=...)."""
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
-CSS_V = _h(CSS)
+CSS_V = _h(CSS + developer.CSS)
 
 # Module pages, layout D (d 2026-09-28 10:17): its own stylesheet, so the index and about pages are untouched.
 MODULE_CSS = r"""
@@ -447,6 +454,7 @@ def page(title, body, rel, desc="", stamp=False, head=""):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="stylesheet" href="{rel}site.css?v={CSS_V}">{head}
+<script src="{rel}developer.js?v={_h(developer.JS)}"></script>
 </head><body>
 <header class="top"><h1><a href="{rel or "./"}">{SITE_TITLE}</a></h1>
 <span class="sub">a reference table of buildable DIY modules, every cell traced to a file in its repo</span>
@@ -457,6 +465,10 @@ def page(title, body, rel, desc="", stamp=False, head=""):
 
 def e(s):
     return html.escape(s)
+
+def linked(s):
+    """a text for visitors, with its web addresses as links"""
+    return re.sub(r"https?://[^\s<>()]*[^\s<>().,;:'\"]", lambda m: f'<a href="{m.group(0)}">{m.group(0)}</a>', html.escape(s, quote=False))
 
 def nd(s, fallback="not determined"):
     return e(s) if s else f'<span class="nd">{fallback}</span>'
@@ -1436,7 +1448,7 @@ if($("#f-tags"))facet("tags","tags",G.tags);if($("#f-lic"))facet("lic","lic",G.l
 $("#maker-q").addEventListener("input",ev=>{const q=ev.target.value.toLowerCase();$$("#f-maker label").forEach(l=>l.style.display=l.textContent.toLowerCase().includes(q)?"":"none");});
 // --- filter
 function match(r,ignoreProto,skip){
- if(state.q){const q=state.q.toLowerCase();if(!(r.name+" "+r.creator+" "+r.type+" "+r.notes+" "+r.license).toLowerCase().includes(q))return false;}
+ if(state.q){const q=state.q.toLowerCase();if(!(r.name+" "+r.creator+" "+r.type+" "+r.notes+" "+(r.bn||"")+" "+r.license).toLowerCase().includes(q))return false;}
  if(state.panelOnly&&!r.pnl&&skip!=="panel")return false;
  if(!ignoreProto&&skip!=="proto"&&!state.proto.size&&state.pmode==="hide"&&r.proto)return false;
  for(const k of FACETS){if(k!==skip&&state[k].size){const vs=G[k](r);const ok=state.mode[k]==="all"?[...state[k]].every(v=>vs.includes(v)):vs.some(v=>state[k].has(v));if(!ok)return false;}}
@@ -1539,10 +1551,6 @@ def left_out():
         with open(os.path.join(ROOT, "data", "components-skips.tsv"), encoding="utf-8", newline="") as f: _left_out = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
     return _left_out
 
-def for_readers(text):
-    """a reason or a piece of evidence without d's own words: they stand at its end, and a visitor doesn't know who d is. Evidence has all of it"""
-    return re.split(r"(?:^|(?:;|(?<=[.'])) )(?=d(?:'s)? )", text, maxsplit=1)[0].rstrip(". ")
-
 def smt_why_not(r):
     """[(key of SMT_NOT, names)] for a module without a grade: one for each reason, because two boards can lack a grade for different ones"""
     w = ANSWERS[r["id"]]["grade_reason"]; L = DOCUMENTS.get(r["id"], []); used = [d for d in L if d["used"] == "yes"]
@@ -1587,7 +1595,7 @@ def smt(r):
         a = ANSWERS[r["id"]]; g, n = a["grade"], int(a["smd"] or 0); G = [b for b in GRADES.get(r["id"], []) if b["grade"]]
         optional = ""
         if r["components"] == "THT" and (n or any(int(b["smd"] or 0) for b in G)):
-            why = for_readers(a["reason_by_hand"])       # it says how to do without the SMD parts
+            why = a["reason_by_hand"].rstrip(". ")       # it says how to do without the SMD parts
             optional = (SMT_OPTIONAL.format(n=n, s="s" if n > 1 else "") if n else SMT_OPTIONAL_0) + (f". {why}" if why else "")
         if optional and g in ("", "no-smd"):
             _smt[r["id"]] = dict(label="SMD parts optional", says=optional, src="", basis="")
@@ -1653,7 +1661,7 @@ def build_index(rows, typemap, licmap):
         licchips=" ".join(grant_chip(g) for g in grants_of(r, licmap)) if licmap else "",   # spaces: wrap between chips (d 21:24)
         id=r["id"], slug=r["slug"], name=r["module_name"], creator=r["creator"], type=r["type"],
         license=r["license"], components=r["components"], mount=bucket_components(r["components"]),
-        files=files_of(r), proto=r["prototype"], date="" if is_web(r) else r["date"], notes=r["notes"],
+        files=files_of(r), proto=r["prototype"], date="" if is_web(r) else r["date"], notes=r["notes"], **({"bn": r["build_notes"]} if r["build_notes"] else {}),
         **({"pg": r["date"]} if is_web(r) else {}),   # web page: the day it was fetched says nothing about the design
         hp=hp_of(r)[0], hpt=hp_of(r)[1], pnl=bool(panel_sources(r)),   # ships panel files; a bare "0HP" (d 08:24) has none
         ph=front_raw(r),
@@ -1706,6 +1714,7 @@ def build_index(rows, typemap, licmap):
 
 BASIS = [("type_basis", "Type"),
          ("creator_basis", "Creator"), ("license_basis", "License"), ("prototype_basis", "Prototype mark"),
+         ("schematic_basis", "Schematic"), ("layout_basis", "Layout files"),
          ("panel_basis", "Panel / HP"), ("photos_basis", "Photos"), ("build_basis", "Build guide")]
 
 def hp_cell(r):
@@ -1722,7 +1731,7 @@ def build_status(r):
     says = {"X": "<span class='chip warn'>prototype</span> — the maker's files show that it is a prototype, untested or unfinished",
             "?": "<span class='chip warn'>prototype?</span> — the maker's files leave open whether this version works, or name a known fault"}.get(r["prototype"])
     if not says: return "no prototype mark"
-    why = for_readers(r["prototype_basis"])
+    why = r["prototype_basis"].rstrip(". ")
     return says + (f":<br>{e(why)}" if why else "")
 
 def panel_links(r):
@@ -1815,7 +1824,7 @@ FRONT_MINUS = {"back": 10, "rear": 10, "bottom": 8, "side": 8, "pcb": 6, "board"
 
 def front_photo(urls, name="", basis=""):
     # photos picked by hand (data/photo-includes.tsv, first in the list) are used as given (d, 2026-09-28 01:45)
-    if "photo-includes" in basis:
+    if "added by hand: " in basis:
         return urls[0]
     return _front_photo(urls, name)
 
@@ -2083,18 +2092,17 @@ def build_detail(r, by_maker, typemap, licmap):
         sc = schematic_cell(r)      # "" when the viewer above already lists every schematic file (d 21:47)
         schem = f'<div class="box schem" id="schematic"><h2>Schematic</h2><p>{sc}</p></div>' if sc else ""
 
-    ev = f"<dt>Components (mounting)</dt><dd>{e(answer_text(r))}</dd>" + "".join(f"<dt>{lab}</dt><dd>{e(r[k])}</dd>" for k, lab in BASIS if r[k])
+    ev = f"<dt>Components (mounting)</dt><dd>{e(answer_text(r))}</dd>" + "".join(f"<dt>{lab}</dt><dd>{e(r[k].replace(" | ", chr(10)))}</dd>" for k, lab in BASIS if r[k])
     ev_box = f'<div class="ev"><h2>Evidence — why the cells say what they say</h2><dl>{ev}</dl></div>' if ev else ""
     lic_box, src_word = "", "web page" if web else "repository"
     if grants:
         trs = "".join(f'<tr><td>{e("web page (scope not stated)" if web and g["scope"] == "unstated" else SCOPE_LABEL.get(g["scope"], g["scope"]))}</td><td>{e(family_label(g))}{(" " + e(version_label(g))) if g["version"] else ""}</td><td>{e(TERMS_LABEL.get(g["terms"], g["terms"]))}</td><td class="mute">{e(no_lic if web and not r["license"] else g["note"].replace("qualifier: ", "").replace("scope text: ", ""))}{(" <b>source: " + e(g["source"]) + "</b>") if g.get("source") and g["source"] != "repo" else ""}</td></tr>' for g in grants)
         draft = ' <span class="count">(draft categorisation)</span>' if any(g["status"] != "ok" for g in grants) else ""
         lic_box = f'<div class="box"><h2>License{draft}</h2><table class="grants"><tr><th>covers</th><th>license</th><th>terms</th><th></th></tr>{trs}</table><p class="small mute" style="margin:8px 0 0">Terms describe the license family, not this {src_word}. Check the {src_word} before relying on any of it.</p></div>'
-    notes = f'<div class="box"><h2>Notes</h2>{e(r["notes"])}</div>' if r["notes"] else ""
-    follow = f'<div class="fu"><h2>Open follow-up</h2>{e(r["followup"])}</div>' if r["followup"] else ""
-    label = " and open follow-up".join(["Evidence", ""]) if (follow and ev_box) else ("Evidence" if ev_box else "Open follow-up")
-    more_box = (f'<details class="box evbox"><summary><span>{label}</span><span class="mute small">why the cells say what they say</span></summary>'
-                f'{follow}{ev_box}</details>') if (follow or ev_box) else ""
+    notes = (f'<div class="box bn"><h2>Build notes</h2>{linked(r["build_notes"])}</div>' if r["build_notes"] else "") \
+        + (f'<div class="box"><h2>Notes</h2>{linked(r["notes"])}</div>' if r["notes"] else "")
+    more_box = (f'<details class="box evbox"><summary><span>Evidence</span><span class="mute small">why the cells say what they say</span></summary>'
+                f'{ev_box}</details>') if ev_box else ""
     more = ""
     for m in makers_of(r):
         others = [o for o in by_maker[m] if o["id"] != r["id"]]
@@ -2104,7 +2112,7 @@ def build_detail(r, by_maker, typemap, licmap):
         if len(others) > 12:
             more += f'<p class="small"><a href="{e(maker_href(m, "../../"))}">all {len(others)+1} by {e(m)}</a></p>'
     typ = nd(r["type"]) + (f' <span class="mute small">· tags (draft): {e(", ".join(tags))}</span>' if tags else "")
-    body = f"""<div class="detail dpage"><aside class="dside"><p class="small"><a href="../../">← all modules</a></p>
+    body = f"""<div class="detail dpage" data-module="{e(r["id"])}"><aside class="dside"><p class="small"><a href="../../">← all modules</a></p>
 <h1>{e(r["module_name"])}</h1><div class="maker">{" + ".join(f'<a href="{e(maker_href(m, "../../"))}">{e(m)}</a>' for m in makers_of(r))}</div>
 <p class="type">{typ}</p>
 {f'<div class="dpkg">{pic}</div>' if pic else ""}
@@ -2146,7 +2154,9 @@ The table behind this site is <a href="{REPO_URL}/blob/website/data/modules.tsv"
 <dt>Files in repo</dt><dd>Which design files exist: a schematic (linked when it's a PDF or a picture), KiCad / Eagle / other layout sources, gerbers, a BOM.</dd>
 <dt>License</dt><dd>The raw statement is kept as recorded. On top of it, <a href="{REPO_URL}/blob/website/data/license-map.tsv">data/license-map.tsv</a> splits each statement into <b>grants</b> — a module can carry one license for hardware and another for firmware — each with a version-free family (filterable by <code>?lic=</code> in the URL) and a <b>terms</b> class that describes the license family, never the module (the <b>License terms</b> filter). Versions are shown only when the repo states one. A blank cell means <b>no license found</b> in the files checked, which is not the same as the repo saying there is none. Rules in <a href="{REPO_URL}/blob/website/data/licenses.md">data/licenses.md</a>.</dd>
 <dt>Build status</dt><dd><b>prototype</b> when the maker's files show that the module is a prototype, untested or unfinished; <b>prototype?</b> when they leave open whether this version works, or name a known fault. The module page shows what the mark rests on. Never inferred from a version number.</dd>
-<dt>Evidence</dt><dd>Each module page quotes the file path or README line every non-blank cell came from.</dd>
+<dt>Build notes</dt><dd>What you should know before you build or buy the module: known faults, traps, and parts that you need from elsewhere. Most modules have none. It doesn't mean that a module has no faults.</dd>
+<dt>Notes</dt><dd>The relatives of a module: what it is based on, its other versions, the system it belongs to, expanders, and firmware in another repository.</dd>
+<dt>Evidence</dt><dd>Each module page quotes the file path or README line that a value rests on, or says why a cell is blank. For schematic and layout, it names the files. Where no document shows something, but the editor of this table knows it, the page says so.</dd>
 </dl>
 <h2>Rules the data follows</h2>
 <ul><li>Never invent a value. A blank cell is correct; a plausible guess would be acted on when ordering parts.</li>
@@ -2163,6 +2173,9 @@ def main():
     if bad: sys.exit("site/build.py: STOPPED, nothing was built. SMT_TEXTS and SMT_NOT have no sentence for these cases:\n  " + "\n  ".join(bad[:10]))
     typemap = load_typemap()
     licmap = load_licmap()
+    bad = [s for r in rows for s in public_text.check_module(r)] + [s for L in licmap.values() for g in L for s in public_text.sentence(f"license-map.tsv, {g['license']}", "note", g["note"])]
+    if bad: sys.exit("site/build.py: STOPPED, nothing was built. Visitors would read our internal wording:\n  " + "\n  ".join(bad[:10]))
+    dev = developer.dump(developer.entries(rows, ANSWERS, lambda r: answer_text(r, own=True)))
     by_maker = defaultdict(list)
     for r in rows:
         for m in makers_of(r):
@@ -2178,9 +2191,13 @@ def main():
         os.makedirs(os.path.join(OUT, "drawings"))
         for u in DRAWING_COPY.values():
             shutil.copyfile(os.path.join(DRAWINGS, u.rsplit("/", 1)[1]), os.path.join(OUT, "drawings", u.rsplit("/", 1)[1]))
-    with open(os.path.join(OUT, "site.css"), "w", encoding="utf-8") as f: f.write(CSS.strip() + "\n")
+    with open(os.path.join(OUT, "site.css"), "w", encoding="utf-8") as f: f.write(CSS.strip() + "\n" + developer.CSS + "\n")
     with open(os.path.join(OUT, "module.css"), "w", encoding="utf-8") as f: f.write(MODULE_CSS.strip() + "\n")
     with open(os.path.join(OUT, "site.js"), "w", encoding="utf-8") as f: f.write(JS.strip() + "\n")
+    with open(os.path.join(OUT, "developer.js"), "w", encoding="utf-8") as f: f.write(developer.JS.strip() + "\n")
+    with open(os.path.join(OUT, "developer.json"), "w", encoding="utf-8") as f: f.write(dev)
+    with open(os.path.join(OUT, "developer.html"), "w", encoding="utf-8") as f:
+        f.write(page("Everything to look at — " + SITE_TITLE, developer.list_body(rows), "", "For developers.", stamp=True, head='<meta name="robots" content="noindex">'))
     with open(os.path.join(OUT, "schem.js"), "w", encoding="utf-8") as f: f.write(SCHEM_JS.strip() + "\n")
     with open(os.path.join(OUT, "stl.js"), "w", encoding="utf-8") as f: f.write(STL_JS.strip() + "\n")
     with open(os.path.join(OUT, "photos.js"), "w", encoding="utf-8") as f: f.write(PHOTOS_JS.strip() + "\n")

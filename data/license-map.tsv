@@ -51,9 +51,9 @@ none granted (all rights Thomas Henry, per README)	1	1	not-open			unstated	not-o
 not open source (board files, firmware - per README)	1	1	not-open		board files, firmware - per README	hardware+software	not-open	draft	scope text: board files, firmware - per README	repo
 open source, no licence named (firmware) / closed source (hardware, per README)	1	1	none-named		firmware	software	none-named	draft		repo
 open source, no licence named (firmware) / closed source (hardware, per README)	1	2	not-open		hardware, per README	hardware	not-open	draft	scope text: hardware, per README	repo
-open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	1	none-named		hardware, OSHWA UK000005	hardware	none-named	ok	"README: hardware ""released under the Open Source Hardware Association (UID UK000005)""; explicitly open source hardware, no licence named (d 2026-09-26 13:59). OSHWA record lists hardware licence ""Other""."	repo
-open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	2	MIT		software	software	permissive	ok	"README says ""Creative Commons / MIT""; the maker's OSHWA certification record UK000005 lists Software: MIT (d 2026-09-26 14:15)"	OSHWA UK000005
-open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	3	CC-BY-SA		documentation	docs	copyleft	ok	"OSHWA certification record UK000005 lists Documentation: CC BY-SA; the README's ""Creative Commons"" (d 2026-09-26 14:15)"	OSHWA UK000005
+open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	1	none-named		hardware, OSHWA UK000005	hardware	none-named	ok	"README: hardware ""released under the Open Source Hardware Association (UID UK000005)""; explicitly open source hardware, no licence named. OSHWA record lists hardware licence ""Other""."	repo
+open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	2	MIT		software	software	permissive	ok	"README says ""Creative Commons / MIT""; the maker's OSHWA certification record UK000005 lists Software: MIT"	OSHWA UK000005
+open source, no licence named (hardware, OSHWA UK000005) / Creative Commons or MIT (software)	1	3	CC-BY-SA		documentation	docs	copyleft	ok	"OSHWA certification record UK000005 lists Documentation: CC BY-SA; the README's ""Creative Commons"""	OSHWA UK000005
 custom (schematics for non-commercial use only)	10	1	custom			unstated	custom	draft	qualifier: schematics for non-commercial use only	repo
 CC BY-NC 3.0 US	6	1	CC-BY-NC	3.0		unstated	non-commercial	draft	jurisdiction port: US	repo
 CC BY-NC-SA	10	1	CC-BY-NC-SA			unstated	non-commercial	draft		repo
@@ -81,12 +81,12 @@ proprietary (default, per README)	1	1	not-open			unstated	not-open	draft	qualifi
 open source, no licence named (hardware, OSHWA UK000002)	3	1	none-named		hardware, OSHWA UK000002	hardware	none-named	draft	scope text: hardware, OSHWA UK000002	repo
 CC BY-SA 4.0 (hardware) / MIT (repo)	8	1	CC-BY-SA	4.0	hardware	hardware	copyleft	draft		repo
 CC BY-SA 4.0 (hardware) / MIT (repo)	8	2	MIT			unstated	permissive	draft	qualifier: repo	repo
-AGPL v3	1	1	AGPL	3		unstated	copyleft	draft	set by hand 2026-12-19	repo
+AGPL v3	1	1	AGPL	3		unstated	copyleft	draft	set by hand	repo
 CC BY-NC 4.0 (schematic) / MIT (code)	1	1	CC-BY-NC	4.0	schematic	hardware	non-commercial	draft	scope text: schematic	repo
 CC BY-NC 4.0 (schematic) / MIT (code)	1	2	MIT		code	software	permissive	draft		repo
 CC BY-SA 4.0 (hardware, documentation) / MIT (firmware)	1	1	CC-BY-SA	4.0	hardware, documentation	hardware	copyleft	draft	scope text: hardware, documentation	repo
 CC BY-SA 4.0 (hardware, documentation) / MIT (firmware)	1	2	MIT		firmware	software	permissive	draft		repo
-CC0 1.0	1	1	CC0	1.0		unstated	public-domain	draft	set by hand 2026-12-19	repo
+CC0 1.0	1	1	CC0	1.0		unstated	public-domain	draft	set by hand	repo
 CERN-OHL-S	1	1	CERN-OHL-S			unstated	copyleft	draft		repo
 MIT (hardware) / GPL v3 or later (VCV plugin)	1	1	MIT		hardware	hardware	permissive	draft		repo
 MIT (hardware) / GPL v3 or later (VCV plugin)	1	2	GPL	3	VCV plugin	software	copyleft	draft	or any later version	repo

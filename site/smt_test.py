@@ -97,7 +97,7 @@ for B, D in boards():
     partly = [b for b in graded if b["board"] and b["placement_files"] and 0 < int(b["not_in_placement"]) < int(b["smd"])]
     placed = [b for b in graded if b["board"] and b["placement_files"] and int(b["not_in_placement"]) < int(b["smd"])]
     missing = sum(int(b["not_in_placement"]) for b in placed); all_ = sum(int(b["smd"]) for b in placed)
-    for answer, n, reason in itertools.product(ANSWERS, ("", "0", "1", "9"), ("", "The maker says so. d's rule: 'yes'")):
+    for answer, n, reason in itertools.product(ANSWERS, ("", "0", "1", "9"), ("", "The maker says so.")):
         if (D or len(B) > 2) and (n not in ("", "1") or reason): continue       # they only matter for the reason and for the names
         cases += 1; tried[g, answer] += 1
         build._smt.clear(); build._docs.clear()
@@ -116,7 +116,6 @@ for B, D in boards():
                           (optional != (s["label"] == "SMD parts optional"), "SMD parts of a THT module: hidden, or invented"),
                           (optional and "can be built without SMD soldering" not in text, "doesn't say that the module needs no SMD soldering"),
                           (answer == "THT" and "needs some SMD" in text, "says that a THT module needs SMD soldering"),
-                          ("d's rule" in text, "shows d's words to visitors"),
                           (optional and reason and "The maker says so" not in text, "leaves out how the SMD parts are avoided"),
                           (g and graded and not any(build.smt_placed(b) for b in graded) and "designer's placement file" in text, "names a placement file that doesn't help"),
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
