@@ -17,10 +17,11 @@
 
 - **Evidence belongs on the pages for visitors, our own remarks don't** (d, 2026-12-28). `data/public_text.py` says which text belongs where, and `site/build.py` stops if a visitor would read our internal wording.
 - **There is one website, with a developer mode.** d, 2026-12-28: 'a developer version that includes information for me to look at, like a debug interface to help me spot issues', and 'maybe there's just one live version of the website, and if i add something special to the URL or if I flip a toggle box i can enter developer view mode?' `?developer` at the end of any address turns it on. It then shows `for_developers`, what our programs couldn't settle, and a list of everything to look at. The top of `site/developer.py` on the branch `website` explains how it works. `site/developer_test.py` makes sure that no page for visitors contains such a text.
+- **Visitors see only the name of the maker, not how we know it.** d, 2026-12-28: 'this doesn’t need to be displayed on the website at all. just display the name without repeating the justification', and 'or it can remain in the developer view. that’s fine too.' So `creator_basis` is shown only in developer mode.
 
 ## What isn't done yet
 
-- **Visitors see only the name of the maker, not how we know it.** d, 2026-12-28: 'this doesn’t need to be displayed on the website at all. just display the name without repeating the justification.' The text can stay in developer mode (d: 'that’s fine too').
+- **Nothing checks whether a panel drawing shows the whole panel.** The page of a module without photos shows the first drawing from `data/panel-files.tsv`. For ltrooney's Sequencer (p70), the picture is only a small part of the drawing, and in Passive Multiple (p69) the title is cut off. Whether the maker's files or the way we shrink the pictures causes this isn't known yet.
 
 ## What isn't decided
 

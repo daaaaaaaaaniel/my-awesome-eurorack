@@ -137,6 +137,7 @@ This is only a list. d decides which issues are closed or changed.
 | `recheck.py`, `recheck_test.py`, `rechecks.tsv`, `recheck-done.tsv` | look for changes in repos that we have left out for now | `crawler` finds the changes, `modules` reports them | `generate.py` can stop without a recheck | not yet |
 | `web_fetch.py`, `web-sources.tsv`, `web-links.tsv` | save web pages that modules rest on, and what they link to | not decided. The [notes on the crawler](crawler/spec.md#what-isnt-decided) have the question | `generate.py` | not yet |
 | **Details of the modules** | | | | |
+| `panel_files.py`, `panel_files_test.py`, `panel-files.tsv` | the list of all panel files, one line for each file, and the program that reads and writes it. It isn't old, but new since 2026-12-28 | `details` | `panel_photos.py --save-files` writes the list. `generate.py`, `backup_files.py` and the website read it | not yet |
 | `panel_photos.py`, `panel_shared_test.py`, `panel_svg_test.py` | find panels, HP, photos and build guides | probably `details` | `commit_chunk.py` | not yet |
 | `panel-includes.tsv`, `panel-excludes.tsv`, `panel-sizes.tsv` | decisions about single panels, made by hand | probably `details`. No page mentions these tables yet | `panel_photos.py`, `backup_files.py` | not yet |
 | `photo-includes.tsv`, `photo-excludes.tsv` | decisions about single photos, made by hand | probably `details`. No page mentions these tables yet | `panel_photos.py`, `generate.py`, `backup_files.py` | not yet |
