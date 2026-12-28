@@ -223,6 +223,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	VikingCube/VC-PCB-Midi	.	1	1	done
 1	VoltageFoundryMod/ForgeSeries	.	1	0	skip
 1	VoltageFoundryMod/ForgeSeries-Hardware	.	1	13	skip
+1	VoltageFoundryMod/IRONMix	.	1	7	skip
 1	westlicht/performer-hardware	.	1	1	done
 1	wgd-modular/chambord	.	1	1	done
 1	wgd-modular/utf-8-samplified	.	1	1	done
@@ -493,9 +494,6 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	vaeinoe/moraydular	my_little_euro	4	1	done
 2	vaeinoe/moraydular	powerbus	4	2	done
 2	vaeinoe/moraydular	virta	4	1	done
-2	VoltageFoundryMod/IRONMix	.	3	3	skip
-2	VoltageFoundryMod/IRONMix	V1	3	2	done
-2	VoltageFoundryMod/IRONMix	V1/jlcpcb	3	0	done
 2	vonkonow/LEET-Modular	.	2	0	done
 2	vonkonow/LEET-Modular	build_pcb	2	0	skip
 2	vult-dsp/Vult-DIY-Resources	Fuser	3	0	done
