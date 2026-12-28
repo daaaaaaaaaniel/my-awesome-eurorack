@@ -286,17 +286,17 @@ def references(have, trees, take):
     return out
 
 def companion_repos(rows):
-    """hardware kept in a repo of its own that a row only names (ForgeSeries-Hardware, git submodules): repo -> pin, row id -> repos.
-    Pins come from inventory.tsv; repos named in notes but triaged OUT (firmware only) are not taken"""
-    inv = {l["repo"]: l for l in tsv("inventory.tsv")}; out = {l["repo"] for l in tsv("triage.tsv") if l["bucket"] == "OUT"}
-    table = {r["repo"] for r in rows}; pins = {}; by = collections.defaultdict(set)
-    def add(repo, i):
-        if repo in inv and repo not in table and RF._pinned(inv[repo]["head_sha"] or ""): pins[repo] = inv[repo]["head_sha"]; by[i].add(repo)
-    for r in rows:
-        for u in re.findall(r"github\.com/([\w.-]+/[\w.-]*\w)", r["notes"]):
-            if u not in out: add(u, r["id"])
-        for x, l in inv.items():
-            if l["description"] == "git submodule of " + r["repo"]: add(x, r["id"])
+    """hardware that is in another repo than the module's own (the Forge modules, p29 with its git submodules): repo -> pin, module -> repos.
+    Which repos these are stands only in data/module-files.tsv, never in a sentence such as `notes` (d 2026-12-28). Their pins come from
+    inventory.tsv. A repo that is also in the table has its pin from there"""
+    own = {r["id"]: r["repo"] for r in rows}; table = set(own.values()); inv = {l["repo"]: l["head_sha"] or "" for l in tsv("inventory.tsv")}; pins = {}; by = collections.defaultdict(set)
+    for l in tsv("module-files.tsv"):
+        i, repo = l["module"], l["repo"]
+        if i not in own or repo == own[i]: continue
+        by[i].add(repo)
+        if repo in table: continue
+        if not RF._pinned(inv.get(repo, "")): raise SystemExit(f"data/module-files.tsv has files of {i} in {repo}, but data/inventory.tsv has no commit for this repo")
+        pins[repo] = inv[repo]
     return pins, by
 def settled(p, size, h):
     """contents already opened on an earlier run (they stay in the local store) that turned out not to be a design: False"""
