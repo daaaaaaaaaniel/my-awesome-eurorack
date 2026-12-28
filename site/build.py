@@ -1484,7 +1484,7 @@ render();
 # "assembly-ready"; no-smd is neutral; rows the program could not read are "not checked", never a negative.
 # Every sentence about the assembly comes from the tables below, chosen by everything that decides whether it is true: the grade, the
 # THT/SMD answer, and what the grade rests on. A case that isn't in them stops the build (smt_problems) and never gets a general
-# sentence (d, 2026-12-27: 'why is so much of the text wrong?'). What each grade means: spec-beta.md, 'Assembly grade'.
+# sentence (d, 2026-12-27: 'why is so much of the text wrong?'). What each grade means: spec-post-beta.md, 'Assembly grade'.
 # site/smt_test.py goes through all situations that the component program allows, also those that no module has today.
 SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No parts for a factory", "SMD parts optional", "No SMD parts", "Not checked"]
 SMT_WHERE = {   # what the grade rests on -> how the positions are known. {b}, {p}: 's' if there are several board or placement files
@@ -1536,7 +1536,7 @@ SMT_NOT = {     # why there is no grade -> sentence
     "empty board": "the board file has no components on it",
     "not usable": "the program found no board file or placement file that it can use for this module",
     "nothing": "no board file, gerbers or placement file found"}
-# THT although SMD parts were counted: the module can be built without them (spec-beta.md, 'What if the SMD components are optional?')
+# THT although SMD parts were counted: the module can be built without them (spec-post-beta.md, 'What if the SMD components are optional?')
 SMT_OPTIONAL = "the maker lists {n} SMD part{s}, but the module can be built without SMD soldering"
 SMT_OPTIONAL_0 = "the maker's files have SMD parts for a factory, but the module can be built without SMD soldering"     # the program's own THT doesn't count optional parts
 DESIGN = (".fzz", ".pcbdoc", ".schdoc", ".epro", ".dip", ".dch", ".lay6")     # formats that the program can't open
