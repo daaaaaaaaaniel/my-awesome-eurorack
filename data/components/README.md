@@ -124,21 +124,37 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 ## Start with these results
 
-All of these are in `data/components/current/`.
+All of these are in `data/components/current/`. The main table only copies its results about components from here, and what each step makes stands in [spec-beta.md](../../spec/components/spec-beta.md#the-four-steps), 'The four steps'.
 
-- `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
-- `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
-- `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The grade is always about all parts in `smd` (and in `unclear`, if there is no board). `lacking` names the parts that keep the grade from being higher and says why. `contradictions` says where the board and its placement files differ. Shop counts can overlap.
-- `factory-parts.tsv` shows what each grade is made from: for each SMD part where its position comes from, every number with its documents, and every contradiction between the documents. It isn't in git (d decides first if another result may become public).
-- `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
+| File or folder | What one line stands for | What is in it | Where it is |
+|---|---|---|---|
+| `answers.tsv` | a module | the THT/SMD answer, the numbers of components, and one grade for the whole module | GitHub |
+| `grades.tsv` | a board, or a module without a readable board | the assembly grade, and what is missing for a better one | GitHub |
+| `generated-boms.tsv` | a module | which BOMs the program has made for it, or why there are none | GitHub |
+| `generated-boms/` | a group of equal components | the generated BOMs, with one folder for each module | GitHub |
+| `module-documents.tsv` | a document of a module | whether the program uses the document for this module, and why not if it doesn't | GitHub |
+| `saved/` | a group of equal components in a document, or a row of a BOM | what the program has read from the documents, with one file for each maker's repo | GitHub |
+| `parts-table.tsv` | a group of equal components in a document of a module | all components of each module, with their kind and whether they are SMD or THT | only on this Mac |
+| `factory-parts.tsv` | a group of equal SMD components of a board | what each grade is made from: positions, numbers and contradictions, with the documents that name them | only on this Mac |
+| `part-numbers.tsv` | a part number or an order number | everything that the documents of all modules say about this number | only on this Mac |
+| `documents.tsv` | a document | what step 1 has found, and which modules the document belongs to | only on this Mac |
+| `extraction-report.tsv` | a document | whether the program could read it, and what it left out | only on this Mac |
+| `report.tsv` | one thing that somebody may have to look at | for example new boards, unknown file extensions, and repos on which the program failed | only on this Mac |
+
+What you need to know when you use them:
+
+- `answers.tsv`: [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
+- `generated-boms.tsv`: check the comparison warnings of the BOMs. Separate drawings can cover the same parts. Do not add the quantities across files.
+- `grades.tsv`: the grade is always about all parts in `smd` (and in `unclear`, if there is no board). `lacking` names the parts that keep the grade from being higher and says why. `contradictions` says where the board and its placement files differ. Shop counts can overlap.
+- `module-documents.tsv` also says which board each placement file belongs to. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
 - `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
 ## Check the source readings
 
-- `documents.tsv` records what Step 1 found. The files column is a JSON list. A document can have several modules. A workbook can have two entries.
-- `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
-- `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
-- `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
+- `documents.tsv`: the files column is a JSON list. A document can have several modules. A workbook can have two entries.
+- `report.tsv` also lists skips and blocked paths. Step 3 removes excluded drawings from the new drawing list.
+- `extraction-report.tsv` only has the documents that belong to a module. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
+- `saved/`: a BOM row can cover many parts. A shared board appears once.
 - `.state/` holds the information used to avoid rereading files and the last good readings. Its files are JSON, compressed with zlib to save disk space (d, 2026-12-26). `read_state` in `common.py` reads them. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.
