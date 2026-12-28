@@ -34,8 +34,6 @@ A saved list doesn't show everything that a maker has published. The [known shor
 
 Until a program does this: at each star-list top-up, look at IRONMix again until the maker reports the first build of version 3.0. Its row is marked as a prototype until then.
 
-**The reminder about new stars can miss a repo** (found on 2026-12-28, d agreed to the repair). `data/recheck.py` saves only the number of starred repos in `data/recheck-done.tsv`, and `data/generate.py` compares this number. If one repo is removed from the list and another one is added, nobody notices. The script should save the names. Until it's repaired, run `recheck.py` after every line that is removed from `data/inventory.tsv`.
-
 ## What isn't decided
 
 - How often to look for changes.

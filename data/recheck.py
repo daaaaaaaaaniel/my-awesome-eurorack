@@ -12,9 +12,10 @@ Remembered in data/rechecks.tsv: repo, folder, the commit last looked at ('gone'
 marked line is added by itself, starting from its inventory commit, with no date.
 For a folder ('.' = whole repo) only changes inside that folder count. Reads file names only: nothing from the repos is
 opened or run. Files kept off GitHub (Dropbox, maker sites) are not seen and need a look by hand.
-A run that ends in 'nothing changed' is noted in data/recheck-done.tsv. After new starred repos enter the inventory,
-data/generate.py refuses to write until that has happened again (--skip-recheck lets one run through). So a change it lists
-blocks until it is recorded with --looked and recheck.py is run once more.
+A run that ends in 'nothing changed' is noted in data/recheck-done.tsv: its date, and the names of all starred repos at that time. If the
+inventory has a starred repo that isn't among these names, data/generate.py refuses to write until recheck.py has ended that way again
+(--skip-recheck lets one run through). So a change it lists blocks until it is recorded with --looked and recheck.py is run once more.
+Until 2026-12-28 only the number of repos was saved, so nobody noticed if one was removed and another one added.
 Exit status: 0 nothing changed, 1 something to look at, 2 a check failed (network) - that repo's record is left alone."""
 import csv, os, re, subprocess, sys, tempfile
 from datetime import date
@@ -28,6 +29,24 @@ HARDWARE = re.compile(r"\.(kicad_(pcb|sch)|sch|brd|pdf|zip|gbr|dch|diy|csv|xlsx|
 def read(name):
     with open(os.path.join(HERE, name), newline="", encoding="utf-8") as f:
         return [l.rstrip("\r\n").split("\t") for l in f if l.strip()]
+
+def starred(inventory=os.path.join(HERE, "inventory.tsv")):
+    """the names of the starred repos in the inventory. Those that somebody added by hand ('user-added') don't count"""
+    with open(inventory, encoding="utf-8") as f: return {l.split("\t")[1] for l in f if l.split("\t")[0].isdigit()}
+
+def last_run(done=DONE):
+    """(date, names of the starred repos) of the last run that ended in 'nothing changed'; ('never', no names) without one"""
+    if not os.path.exists(done): return "never", set()
+    with open(done, encoding="utf-8") as f: L = f.read().splitlines()
+    if len(L) < 2 or not re.fullmatch(r"# last recheck: \d{4}-\d\d-\d\d", L[0]) or L[1] != "repo": sys.exit("recheck.py: STOPPED, data/recheck-done.tsv has to begin with '# last recheck: DATE' and the line 'repo'")
+    return L[0].rsplit(" ", 1)[1], set(L[2:])
+
+def new_stars(inventory=os.path.join(HERE, "inventory.tsv"), done=DONE):
+    """(names of the starred repos that came in since the last run, date of that run). generate.py asks this"""
+    day, known = last_run(done); return sorted(starred(inventory) - known), day
+
+def note_run(day, inventory=os.path.join(HERE, "inventory.tsv"), done=DONE):
+    with open(done, "w", encoding="utf-8") as f: f.write(f"# last recheck: {day}\nrepo\n" + "".join(n + "\n" for n in sorted(starred(inventory), key=str.lower)))
 
 def git(*a):
     r = subprocess.run(["git", *a], capture_output=True, text=True, env=ENV, timeout=300)
@@ -95,8 +114,7 @@ def main():
         for s, p in show: print(f"              {({'A': 'new', 'M': 'edited', 'D': 'removed'}).get(s[0], s)}: {p}")
     save(store)
     if not found and not failed:                     # nothing left open: generate.py may go on (it refuses after new stars)
-        stars = sum(r[0].isdigit() for r in read("inventory.tsv"))
-        with open(DONE, "w", encoding="utf-8") as f: f.write(f"date\tstarred_repos\n{today}\t{stars}\n")
+        note_run(today)
     print(f"{len(m)} waiting, {found} to look at" + (f", {failed} could not be checked" if failed else "") if found or failed else f"nothing changed ({len(m)} waiting)")
     return 2 if failed else 1 if found else 0
 
