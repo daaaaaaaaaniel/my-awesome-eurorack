@@ -65,7 +65,7 @@ The component program needs the files below, although they aren't in `data/compo
 
 | File | What needs it |
 |---|---|
-| `spec/components/spec-beta.md` and `spec/components/crutch-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows |
+| `spec/components/spec-beta.md` and `spec/components/crutch-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows. For the assembly grade, `spec/components/assembly-grade-after-beta.md` counts instead |
 | `spec/components/spec_test.py` | tries these examples on the program |
 
 **Not in git:**
