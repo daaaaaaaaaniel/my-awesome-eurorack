@@ -401,6 +401,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   exactly the commit that was checked, and the website is then updated from `main`: the branch `website` moves to the
   commit that was checked in FOLDER. A push to `website` publishes at once. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
+  After a push to `main` or `website` on GitHub, update the copies of these two branches on this Mac too: `git fetch origin main:main website:website`. If Git refuses, find out why, and never force it.
 - **The private backup is topped up with `data/backup_files.py`** (d, 2026-12-22): it decides which files belong there. `generate.py` prints how many are missing; that is
   a reminder and never holds up other work. Every download needs d's yes, with the number of files and the size.
 - **Read spreadsheets only through `data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'). A file that cannot be read
