@@ -226,7 +226,7 @@ FOLDER is the folder with the branch `website`. With `--no-site`, the website is
 3. **Table:** everything is committed, and the table in the repo is exactly what `generate.py` builds.
 4. **Changes:** it names what has changed in the table since `main`. A lost answer, a lost module, or an answer by hand that somebody has to look at counts as a fault. Somebody still has to explain the other changes.
 5. **Private things:** there are none in the commits that aren't on GitHub yet.
-6. **Website:** it is built from the same data and has a page for each module. No link inside it is dead, and its own tests (`site/*_test.py`) and its browser tests pass.
+6. **Website:** it is built from the same data and has a page for each module. No link inside it is dead, and its own tests (`site/*_test.py`) and its browser tests pass. The test of the KiCad viewer runs only if the viewer's code differs from the published website: the folder `site/kicanvas/` and the viewer's part of `site/build.py` (d, 2026-12-28: 'we can run it when we change the code for the viewer'). Otherwise, the report says that it was left out.
 
 A part that couldn't run counts as wrong, never as fine.
 

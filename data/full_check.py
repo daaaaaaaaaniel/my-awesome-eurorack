@@ -140,6 +140,18 @@ def private_part(say):
         if p.wait(): raise RuntimeError("git log ended with an error")
     return [f"{n} times: {w}" for w, n in found.items()], f"{len(new)} commits aren't on GitHub yet, nothing private in them"
 
+def viewer_code(build):
+    """the part of site/build.py that belongs to the KiCad viewer (its box on the page and kc-embed.js), or None if it can't be found"""
+    found = re.search(r"^# ---- KiCanvas.*?(?=^# ----)", build, re.M | re.S)
+    return found and found[0]
+
+def viewer_changes(S, published="origin/website"):
+    """what has changed in the viewer's code since the published website. Its test runs only then (d, 2026-12-28: 'i don't think we need to
+    run it every time, but we can run it when we change the code for the viewer'). If this can't be told, that counts as a change"""
+    changed = git("diff", "--name-only", published, "--", "site/kicanvas", cwd=S).split("\n")[:-1]
+    old, new = viewer_code(git("show", published + ":site/build.py", cwd=S)), viewer_code(open(os.path.join(S, "site/build.py"), encoding="utf-8").read())
+    return changed + (["the viewer's part of site/build.py"] if not old or old != new else [])
+
 def site_part(say):
     """6. the website: its own tests, a page for each module, no dead link inside it, and its browser tests"""
     S = args.site or ROOT; D = os.path.join(S, "docs"); wrong = []
@@ -170,10 +182,13 @@ def site_part(say):
     kinds = sorted({k for _, t in P for k in re.findall(r'class="bomfile"[^>]*data-kind="(\w+)"', t)})
     lib = os.environ.get("NODE_PATH") or os.path.join(os.path.dirname(os.path.abspath(git("rev-parse", "--git-common-dir").strip())), ".measure/playwright/node_modules")
     if not os.path.isdir(os.path.join(lib, "playwright")): return wrong + ["the browser tests couldn't run: no Playwright (NODE_PATH)"], ""
-    for t, L in (("site/bomtest/bom.test.js", list(dict.fromkeys(s for k in kinds if k != "pdf" for s in pick(f'data-kind="{k}"', 5)))), ("site/bomtest/pdf.test.js", pick('data-kind="pdf"', 3)), ("site/kicanvas/test/viewer.test.js", pick('id="kicanvas"', 10))):
+    viewer = viewer_changes(S); say("the viewer's code: " + ("changed: " + names(viewer) if viewer else "the same as on the published website, so viewer.test.js was left out"))
+    tests = (("site/bomtest/bom.test.js", list(dict.fromkeys(s for k in kinds if k != "pdf" for s in pick(f'data-kind="{k}"', 5)))), ("site/bomtest/pdf.test.js", pick('data-kind="pdf"', 3)))
+    if viewer: tests += (("site/kicanvas/test/viewer.test.js", pick('id="kicanvas"', 10)),)
+    for t, L in tests:
         code, out = run("node", t, *L, cwd=S, env={"NODE_PATH": lib, "CHANNEL": os.environ.get("CHANNEL", "chrome")}); say(f"--- {t}: exit code {code}\n{out}")
         if code or not L or not re.search(r"^ok ", out, re.M): wrong.append(f"{os.path.basename(t)} failed: {names(re.findall(r'^FAIL (.{1,60})', out, re.M) or [out.strip()[-120:]], 3)}")
-    return wrong, f"{len(pages)} pages, {n} links inside it, {len(kinds)} kinds of BOMs and the viewer tried in the browser"
+    return wrong, f"{len(pages)} pages, {n} links inside it, {len(kinds)} kinds of BOMs tried in the browser, " + ("and the KiCad viewer too" if viewer else "the KiCad viewer left out because its code hasn't changed")
 
 PARTS = [("1 results", results_part), ("2 tests", tests_part), ("3 table", table_part), ("4 changes", changes_part), ("5 private things", private_part), ("6 website", site_part)]
 p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
