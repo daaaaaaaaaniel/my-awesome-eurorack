@@ -6,11 +6,11 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); CODE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "..", "data", "components")
 
 def examples(text):
-    """(name, inputs, result) of every example"""
+    """(name, inputs, result) of every example. If there are several columns with results in front of the remark, ' | ' stands between them"""
     for name, inputs, table in re.findall(r"^### Examples: `(\w+)\((.*?)\)`\n\n((?:\|.*\n)+)", text, re.M):
-        for row in table.strip().split("\n")[2:]:
-            cells = [c.strip().strip("`") for c in row.strip("|").split("|")]; n = len(inputs.split(","))
-            yield name, cells[:n], cells[n]
+        head, _, *rows = [[c.strip().strip("`") for c in row.strip("|").split("|")] for row in table.strip().split("\n")]
+        n = len(inputs.split(",")); end = head.index("Remark") if "Remark" in head else len(head)
+        for cells in rows: yield name, cells[:n], " | ".join(cells[n:end])
 
 page, crutches = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in ("spec-beta.md", "crutch-beta.md"))
 wrong, tried = [], [*examples(page), *examples(crutches)]

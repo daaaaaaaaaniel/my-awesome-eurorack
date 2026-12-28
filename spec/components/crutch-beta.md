@@ -624,7 +624,7 @@ Behind each file name are the references, and their value if there is one.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
 - **Underscores:** they count as spaces, because KiCad writes `_` instead of a space into its placement files (seen in p392). So `Fuse 2A` is the same as `Fuse_2A`.
 - **Commas between two digits:** they count as a decimal point, also in the middle of a name (seen in p949). So `LM4040AIM3-5,0` is the same as `LM4040AIM3-5.0`.
-- **Symbols that were saved in the wrong encoding:** if a maker opens a UTF-8 file as Windows-1252 and saves it again, `µ` turns into `Âµ` (seen in p681). If the value can be written in Windows-1252, and the bytes are valid UTF-8, the program compares the text that these bytes stand for. The parts table keeps what the maker wrote.
+- **Symbols that were saved in the wrong encoding:** if a maker opens a UTF-8 file as Windows-1252 and saves it again, `µ` turns into `Âµ` (seen in p681). If the value can be written in Windows-1252, and the bytes are valid UTF-8, the program compares the text that these bytes stand for. It does this before it ignores capitals, because `Â` would otherwise turn into `â`. The parts table keeps what the maker wrote.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
 - **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the part of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
@@ -633,6 +633,7 @@ Behind each file name are the references, and their value if there is one.
 
 - `TL084` and `TL084D` count as two values. If a document names no footprint, the [grade](spec-beta.md#what-if-the-documents-contradict-each-other) records this as a contradiction, although it can be the same chip (seen in p780).
 - `10k lin` and `10k` count as two values, even if both mean the same pot.
+- `1,000` counts as `1`, and `4,700p` as `4.7p`, because a comma always counts as a decimal point. The BOM of p361 has `4,700p` for the 4.7n on the board. It names no reference there, so it does no harm.
 - `1M` and `1m` count as the same value, because capitals don't matter.
 
 ### Examples: `same_value(first, second)`
@@ -654,6 +655,24 @@ Behind each file name are the references, and their value if there is one.
 | Fuse 2A | Fuse_2A | yes |
 | `LM4040AIM3-5.0/NOPB` | `LM4040AIM3-5,0/NOPB` | yes |
 | 10µF | 10ÂµF | yes |
+
+## Sizes of packages
+
+**Gap:** a number doesn't count for a component if the other document names [another package](spec-beta.md#what-if-the-documents-contradict-each-other). But makers write the names of packages in very different ways. For example, `SO-8` and `SOIC-8` are the same package.
+
+**Pattern:** the program only compares the sizes `0201`, `0402`, `0603`, `0805`, `1206`, `1210`, `1812`, `2010` and `2512`, without the name of the library. Another digit must not stand directly before or behind them. Two packages are different if both footprints contain exactly one of these sizes, and it isn't the same one.
+
+**What it gets wrong:** all other differences go unnoticed, for example between `SOIC-8` and `TSSOP-8`, or if one document writes the metric name `1608` instead of `0603`.
+
+### Examples: `another_package(first, second)`
+
+| first | second | result | Remark |
+|---|---|---|---|
+| R0603 | R0402 | yes | seen in p284 |
+| `Resistor_SMD:R_0603_1608Metric` | R0603 | | |
+| `Resistor_SMD:R_0603_1608Metric` | | | the other document names no footprint |
+| SO-8 | SOIC-8 | | |
+| `LED_0603` | `D_SOD-123` | | only one of them is a size |
 
 ## Things that aren't components
 
