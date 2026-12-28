@@ -18,6 +18,16 @@ Two pages help with the work on all of these functions:
 - **Why:** if two functions work out the same fact, they can disagree. For example, the website could show a BOM from version 2 of a module next to a schematic from version 1.
 - **What it costs:** a mistake reaches every function that reads the fact. But it has to be corrected in one place only.
 
+## A second rule: routine updates run without an agent
+
+**A routine update is every update that neither corrects a bug nor adds a feature,** for example when a maker has changed a board. d, 2026-12-28: 'I want the updated programs to aim for minimal agent reliance.' And on the same day: 'Agents are meant to work as developers and debuggers, but not meant to be a part of the long term operation of the site.'
+
+- **A program never waits for an agent.** If it can't work something out, it leaves the field blank, records the reason, and goes on.
+- **Texts on the website come from fields that a program fills in.** Nobody has to write or correct a sentence for each module.
+- **Agents develop the programs and look for bugs.** If the same work by hand is needed in every update, something is missing in a program.
+
+**What people still do:** they [decide what counts as a module](modules/spec.md#what-is-settled). Downloads and publishing need d's yes.
+
 ## The functions
 
 | Function | What it does | Page |

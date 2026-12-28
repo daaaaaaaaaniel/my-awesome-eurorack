@@ -37,6 +37,13 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
 - **What it doesn't solve:** it doesn't make sure that the files fit together. If a maker changes only the board, the panel of version 1 is still the right one for the board of version 2.
 - **What it costs:** `components` would then depend on `modules`, which needs a specification of its own first. The alpha doesn't depend on this proposal.
 
+## Proposals for updates without an agent, not decided
+
+These follow from [the second rule for all functions](../README.md#a-second-rule-routine-updates-run-without-an-agent) (2026-12-28).
+
+- **The program collects what somebody needs for the decision, and people only decide.** [The notes on `checking`](../checking/spec.md#proposals-not-decided) say how such a question is shown, and which ones come first.
+- **`crawler` reports each completely new repo to `modules`.** The component program can't do this: it only reads repos that already have a module in our list, so it never sees a new one.
+
 ## What isn't solved
 
 - **Some folders in makers' repos were never looked at,** and no list says so. [Issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) has the folders found so far. One cause is that the search for modules only knows certain file types and ignores all others without a message. Another is that two of our lists of file types have drifted apart. By [the rule for all functions](../README.md#one-rule-for-all-functions), there should be only one such list.
