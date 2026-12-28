@@ -67,8 +67,8 @@ def kinds():
     for g in sorted(GRADES):
         smd = 0 if g == "no-smd" else 4
         yield lambda n, g=g, smd=smd: board(n, g, smd=smd)
-        yield lambda n, g=g, smd=smd: board(n, g, smd=smd, covered=0)          # the file names none of them
-        if g != "needs-cleanup": yield lambda n, g=g, smd=smd: board(n, g, smd=smd, covered=smd)
+        for c in {0: [0]}.get(smd, [0] if g == "needs-cleanup" else [0, 1, smd - 1, smd]):     # the file names none, one, all but one or all of them
+            yield lambda n, g=g, smd=smd, c=c: board(n, g, smd=smd, covered=c)
     for s in sorted(OF_A_BOARD): yield lambda n, s=s: board(n, reason=s)
 def boards():
     K = list(kinds())
@@ -93,6 +93,10 @@ seen, cases, tried = {}, 0, collections.Counter()
 for B, D in boards():
     g, why = program_answers.module_grade(B)
     has_smd = any(b["grade"] and int(b["smd"] or 0) for b in B); graded = [b for b in B if b["grade"] not in ("", "no-smd")]
+    # boards with a placement file that names some of their SMD parts, but not all
+    partly = [b for b in graded if b["board"] and b["placement_files"] and 0 < int(b["not_in_placement"]) < int(b["smd"])]
+    placed = [b for b in graded if b["board"] and b["placement_files"] and int(b["not_in_placement"]) < int(b["smd"])]
+    missing = sum(int(b["not_in_placement"]) for b in placed); all_ = sum(int(b["smd"]) for b in placed)
     for answer, n, reason in itertools.product(ANSWERS, ("", "0", "1", "9"), ("", "The maker says so. d's rule: 'yes'")):
         if (D or len(B) > 2) and (n not in ("", "1") or reason): continue       # they only matter for the reason and for the names
         cases += 1; tried[g, answer] += 1
@@ -116,9 +120,13 @@ for B, D in boards():
                           (optional and reason and "The maker says so" not in text, "leaves out how the SMD parts are avoided"),
                           (g and graded and not any(build.smt_placed(b) for b in graded) and "designer's placement file" in text, "names a placement file that doesn't help"),
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
-                          (g and g != "no-smd" and ("every part for the factory has" in text) != (g == "parts-identified"), "the wrong grade")]:
+                          (g in ("parts-identified", "cpl-ready") and partly and (re.search("every part for the factory|shows? where", text) or f"finds {all_ - missing} of " not in text
+                              or f" {all_} SMD parts" not in text or not re.search(f"Check the (other )?{'one' if missing == 1 else missing}\\b", text)), "hides that a placement file names only some of the SMD parts"),
+                          (not partly and "the program finds" in text, "says that a placement file lacks parts, but it doesn't"),
+                          (g and g != "no-smd" and bool(re.search("(every part.*|these \\d+|it) has a part number", text)) != (g == "parts-identified"), "the wrong grade")]:
             if bad: fail(f"{what}: {name} -> {text}")
-        build.smt_cell(r); build.smt_box(r)
+        build.smt_cell(r); box = build.smt_box(r)
+        if partly and len(B) > 1 and box.count("of its 4 SMD parts in a placement file<") != len(partly): fail(f"the list of boards hides that a placement file names only some of the SMD parts: {name}")
 for g, a in itertools.product(GRADES | {""}, ANSWERS):
     if not tried[g, a]: fail(f"never tried: grade {g or 'none'}, answer {a or 'blank'}")
 if "--show" in sys.argv:
