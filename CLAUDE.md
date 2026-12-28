@@ -44,9 +44,7 @@ older decisions stand between the lines. So don't read all of it, and search it 
 **What a file in `data/` is, and whether something still needs it:** `spec/old-scripts.md` has a line for each old script and table. The new programs are
 explained at the top of each script, and in `data/components/README.md`.
 
-**What belongs in this file** (d, 2026-12-27): instructions. Before you move an explanation out of it, check that it is right in the place where it will stand,
-and name that place here, unless the rule itself is shorter. A file that is only kept as a record gets its line in `spec/old-scripts.md`, until it is
-deleted. No counts that can go stale: not of rows, modules, columns, tokens or minutes.
+**Before you change this file, read `claude-md-rules.md`.** Only what every session needs belongs here, whatever its job is.
 
 **Ideas and plans that are set aside or not started live in GitHub Issues** (d, 2026-12-21), one issue each, never in `STATE.md`:
 `gh issue list`. Look there before proposing new work, and close an issue when it is done. Set aside means: don't start it unasked.

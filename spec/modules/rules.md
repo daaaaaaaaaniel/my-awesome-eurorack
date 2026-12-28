@@ -81,7 +81,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
 ## When you add modules
 
 - **A new module, or a newer version of a module that we already have:** `spec/components/switch.md`, 'A new module' and 'A newer version of a module', has the steps in
-  order. Don't skip the first one, `data/extract.sh`. Without it, a new module gets the evidence 'no LICENSE file', although nobody has looked. If modules share a
+  order. Don't skip any of them. If modules share a
   folder, name the files of each one, or the program counts the wrong boards.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the script does not recognise (modules under

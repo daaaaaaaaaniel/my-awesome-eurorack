@@ -1,6 +1,6 @@
 # Plan for CLAUDE.md
 
-d's aims, 2026-12-27: `CLAUDE.md` keeps only what all agents have to read, and points to other files for the rest. First a small repair of the worst faults, 'rather than getting stuck chasing perfection'. A complete revision comes later. This plan replaces step 2 of issue 15, 'Move it without changing what it says': much of the old text isn't true any more.
+d's aims, 2026-12-27: `CLAUDE.md` keeps only what all agents have to read, and points to other files for the rest. **What belongs in it, with d's words and reasons, is in `claude-md-rules.md`.** First a small repair of the worst faults, 'rather than getting stuck chasing perfection'. A complete revision comes later. This plan replaces step 2 of issue 15, 'Move it without changing what it says': much of the old text isn't true any more.
 
 ## Step 1: the small repair
 
