@@ -223,6 +223,7 @@ def from_placement(components):
 def factory_row(text,kind,document='',**extra):
     ref,value,size,back,mark = re.fullmatch(r'(\S+) (\S+)(?: (\d{4}))?( back)?(?: (not .*))?',text).groups()
     unmarked = mark=='not marked as SMD'
+    value = '' if value=='-' else value
     return dict(dict(document=document or kind,kind=kind,references=json.dumps([ref]),value=value,footprint='R_'+(size or '0805'),side='bottom' if back else 'top',
                      marks='' if unmarked or not mark else mark,mounting='' if unmarked else 'SMD',component_kind='other',soldered='SMD'),
                 **dict(dict.fromkeys(NUMBERS,''),**extra))

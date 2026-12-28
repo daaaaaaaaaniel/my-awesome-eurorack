@@ -846,7 +846,7 @@ It needs the position and the number of each component. Both can come from anoth
 - `same reference twice`: another one of these components has the same reference.
 - `not marked as SMD`: it is a KiCad board, and the field `mounting` doesn't say `SMD` for this component. KiCad can then leave it out.
 
-A placement file of the maker can fill this gap, but only if it belongs to this board and names the same component on the same side. If several components have the same reference and value, one file has to name them as often as the board. Otherwise, the position stays uncertain. The program works this out for each component by itself. So one placement file can fill the gap for some components, and leave it open for others.
+A placement file of the maker can fill this gap, but only if it belongs to this board and names the same component on the same side. If a row of the file can mean several components of the board, because they have the same reference and nothing in the row tells them apart, one file has to name them as often as the board. Otherwise, the position stays uncertain. The program works this out for each component by itself. So one placement file can fill the gap for some components, and leave it open for others.
 
 **Its number.** This is a part number or an order number.
 
@@ -906,6 +906,10 @@ The program can't tell which document is right. So it saves what each of them sa
 | `R1 10k, R1 10k` | | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | |
 | `R1 10k, R1 10k` | `R1 10k, R1 10k` | `R1 10k` | parts-identified | | |
 | `R1 10k, R1 10k` | `R1 10k / R1 10k` | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | two placement files, and each names only one |
+| `R1 10k, R1 47k` | `R1 -` | `R1 10k, R1 47k` | needs-cleanup | R1 (2x): same reference twice | the row can mean either of them |
+| `R1 10k, R1 47k` | `R1 -, R1 -` | `R1 10k, R1 47k` | parts-identified | | |
+| `R1 10k, R1 47k` | `R1 10k, R1 47k` | `R1 10k, R1 47k` | parts-identified | | |
+| `R1 10k, R1 10k back` | `R1 10k, R1 10k back` | `R1 10k` | parts-identified | | the side tells them apart |
 | `R1 10k, R3 1R` | `R1 10k, R3 10R` | `R1 10k, R3 1R` | parts-identified | | another value, as in p447, but it doesn't matter for the grade |
 | `R1 10k, R4 4.8k` | | `R1 10k, R4 2.4k` | cpl-ready | R4: no number · another value | the number belongs to another part (seen in p71) |
 | `R1 10k, R4 1k 0603` | | `R1 10k, R4 1k 0402` | cpl-ready | R4: no number · another package | as `R45` in p284 |
@@ -913,7 +917,7 @@ The program can't tell which document is right. So it saves what each of them sa
 | `R1 10k, R26 400k not fitted` | `R1 10k, R26 400k` | `R1 10k` | parts-identified | | the mark on the board counts |
 | `R1 10k not fitted` | `R1 10k` | | no-smd | | |
 
-All components are SMD components on the front of a KiCad board, unless they say something else. `with_number` is a BOM with a number for each of its components. ` / ` separates two placement files.
+All components are SMD components on the front of a KiCad board, unless they say something else. `with_number` is a BOM with a number for each of its components. A `-` means that there is no value. ` / ` separates two placement files.
 
 ### Examples: `contradictions(board, placement_file, BOM, other_board)`
 

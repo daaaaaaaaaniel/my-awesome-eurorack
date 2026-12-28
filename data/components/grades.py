@@ -151,15 +151,26 @@ def numbers_of(row,fitting):
     return tuple((field,number,tuple(documents)) for (field,number),documents in result.items())
 
 
-def position(ref,row,refs,equal,kicad,fitting):
-    """`board`, the path of a placement file, or why the position isn't certain. `equal`: how many components of the board have this reference and value"""
+def enough(ref,row,same,rows):
+    """Does this placement file name each component that its rows for this one can mean? `same`: the components of the board with this reference"""
+    named=rows.named(ref)
+    def meant(r):
+        fits={id(x) for x in rows.fits(ref,r) if same_side(r['side'],x['side'])}
+        return {i for i,x in enumerate(named) if id(x) in fits}
+    own,each=meant(row),[meant(r) for r in same]
+    others=[e for e in each if e & own]
+    return bool(own) and len(own)>=sum(e<=own for e in others) and len(set().union(*others))>=len(others)
+
+
+def position(ref,row,same,kicad,placement):
+    """`board`, the path of a placement file, or why the position isn't certain. `same`: the components of the board with this reference"""
     if placeholder(ref):
         return NO_REFERENCE
-    reason=TWICE if refs[refkey(ref)]>1 else NOT_MARKED if kicad and row['mounting']!='SMD' else ''
+    reason=TWICE if len(same)>1 else NOT_MARKED if kicad and row['mounting']!='SMD' else ''
     if not reason:
         return 'board'
-    for (document,kind),rows in fitting.items():
-        if kind=='placement file' and sum(same_side(row['side'],r['side']) for r in rows)>=equal:
+    for (document,_),rows in placement:
+        if enough(ref,row,same,rows):
             return document
     return reason
 
@@ -167,8 +178,9 @@ def position(ref,row,refs,equal,kicad,fitting):
 def lines_of(module,board,smd,placement,others,elsewhere,kicad=False):
     """One line for each SMD component in `smd`, a list of (reference, row). Without a `board`, the rows come from placement files."""
     counted=[(ref,r) for ref,r in smd if eligible(r)]
-    refs=Counter(refkey(ref) for ref,_ in counted)
-    equal=Counter((refkey(ref),valkey(r['value'])) for ref,r in counted)
+    same=defaultdict(list)
+    for ref,r in counted:
+        same[refkey(ref)].append(r)
     result=[]
     for ref,row in smd:
         fitting,contradictions=compare(ref,row,placement,others,elsewhere)
@@ -176,7 +188,7 @@ def lines_of(module,board,smd,placement,others,elsewhere,kicad=False):
         if not counts and not contradictions:
             continue
         result.append(dict(module=module,board=board,reference=ref,row=row,counts=counts,contradictions=contradictions,
-                           position=('' if not counts else position(ref,row,refs,equal[refkey(ref),valkey(row['value'])],kicad,fitting)
+                           position=('' if not counts else position(ref,row,same[refkey(ref)],kicad,placement)
                                      if board else row['document']),
                            numbers=numbers_of(row,fitting)))
     return result
