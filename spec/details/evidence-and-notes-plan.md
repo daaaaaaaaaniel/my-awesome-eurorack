@@ -89,7 +89,7 @@ Cases that are hard to sort:
 - **A bar at the top of each page says that it is on.** It has the switch to turn it off, and a link to the list of everything to look at. Visitors don't see a switch.
 - **The word is then removed from the address.** So d can copy a link for somebody else, and that person sees the normal page.
 
-**It fits the filters of the list page.** I read `site/build.py`: `writeURL()` builds the address anew after each change, and only from the filters that it knows. So it drops `?developer` by itself, and the filters stay. The new script only has to read the address before `site.js` does. On the other pages, it removes the word itself. Links on the page, for example to a maker, also build new addresses. They work too, because the browser remembers the mode.
+**It fits the filters of the list page.** I read `site/build.py`: `writeURL()` builds the address anew after each change, and only from the filters that it knows. So the new address no longer contains `?developer`, and it keeps the filters. The new script only has to read the address before `site.js` does. On the other pages, it removes the word itself. Links on the page, for example to a maker, also build new addresses. They work too, because the browser remembers the mode.
 
 **If the browser doesn't allow it to remember** (some private windows), the mode is on for that one page only.
 
@@ -151,7 +151,7 @@ A new script, `data/public_text.py`, has the rules in one place. It is used by `
 
 **Ordinary words of builders are allowed:** 'user manual', 'two rows of pins', 'envelope detector'.
 
-**Text between quotation marks is left out,** because makers may write all of this. A maker's README says 'designed for a single row', for example. An opening mark only counts at the start of a word, and a closing mark only at its end. Otherwise, the apostrophes in 'the maker's drawing was chosen; d ruled it in, and it's fine' would hide the middle.
+**The check doesn't look at text between quotation marks,** because makers may write all of this. A maker's README says 'designed for a single row', for example. An opening mark only counts at the start of a word, and a closing mark only at its end. Otherwise, the apostrophes in 'the maker's drawing was chosen; d ruled it in, and it's fine' would hide the middle.
 
 **Tried out with a draft:**
 
@@ -239,7 +239,7 @@ The program's rule and its results don't change.
 
 ## Where this meets other sessions
 
-1. **Answers by hand** (`claude/answers-by-hand`) changes `by_hand.py`, its test, `switch.md` and `answers.tsv`. This work should start after that branch is merged, because it moves sentences out of the same `reason` texts.
+1. **Answers by hand** (`claude/answers-by-hand`) changes `by_hand.py`, its test, `switch.md` and `answers.tsv`. This work should start after that branch is merged, because it moves sentences from the same `reason` texts into `for_developers`.
 2. **Assembly grades** (`claude/all-documents-rule-bf3ad4` and `claude/placement-files-website`) change `smt()` in `site/build.py`. I change only the one line there that calls `for_readers()`. In `spec-beta.md`, I add one paragraph in another section.
 3. **`data/components/current/answers.tsv`** contains the reasons by hand. Whoever is merged second runs `generate.py` again.
 4. **The number of circuit boards** may become a new column of the main table too. Both columns are added by `generate.py`, in the same place in the code.

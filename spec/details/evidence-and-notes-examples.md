@@ -11,7 +11,7 @@
 | **Evidence** | which file or sentence a value comes from, or why a cell is blank | everybody: in a closed box near the bottom of the module's page |
 | **For developers** (new) | your decisions in your words, what nobody has checked, what our program says | you and the agents: on the website, but only in developer mode |
 
-'Open follow-up', where most of this stands today, is removed from the page.
+The box 'Open follow-up', where most of this stands today, is deleted. Each of its texts moves into one of these four places. If a text is out of date or already stands somewhere else, it is deleted.
 
 ## Developer mode
 
