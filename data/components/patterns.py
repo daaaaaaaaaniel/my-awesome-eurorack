@@ -435,10 +435,20 @@ AMOUNT = re.compile(r'(?!\d+/\d+\s*w)([0-9]*)([.,][0-9]+)?\s*(?:([pnuμmkg])(\d{
 POWERS = dict(p=-12,n=-9,u=-6,μ=-6,k=3,m=6,g=9)
 
 
+def right_encoding(text):
+    """`µ` for `Âµ`: the maker has opened a UTF-8 file as Windows-1252 and saved it again."""
+    if text.isascii():
+        return text
+    try:
+        return text.encode('cp1252').decode('utf-8')
+    except UnicodeError:
+        return text
+
+
 @lru_cache(maxsize=65536)
 def valkey(value):
     """The same text for every spelling of a value."""
-    text = value.casefold().strip()
+    text = re.sub(r'(?<=\d),(?=\d)','.',right_encoding(value).replace('_',' ')).casefold().strip()
     plain = re.sub(r'(?<=\w)\$(?!\S)','',re.sub(r'\([^)]*\)|\[[^]]*\]|\*',' ',text)).strip()
     m = AMOUNT.fullmatch(plain)
     if m and (m[1] or m[2]):
@@ -879,3 +889,19 @@ def pot_letter(value):
 # crutch-beta.md: Placeholders for references
 def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref
+
+
+# crutch-beta.md: Sizes of packages
+SIZE = re.compile(r'(?<!\d)(?:0201|0402|0603|0805|1206|1210|1812|2010|2512)(?!\d)')
+
+
+def another_package(first,second):
+    a,b = (set(SIZE.findall(footprint_name(f))) for f in (first,second))
+    return len(a)==len(b)==1 and a!=b
+
+
+# crutch-beta.md: Boards and their placement files (The side of a component)
+def same_side(first,second):
+    """Also if one of the two isn't known"""
+    a,b = ({'t':'front','f':'front','b':'back'}.get(s.strip()[:1].casefold()) for s in (first,second))
+    return not a or not b or a==b

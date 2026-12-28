@@ -60,7 +60,7 @@ If something changes, the program makes only those things again that are made fr
 | 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `skips.tsv`, `agent-paths.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `part-numbers.tsv`, `module-documents.tsv` |
-| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv`, `by-hand.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
+| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv`, `by-hand.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`, `factory-parts.tsv`) |
 
 The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/current/`. Every run uses this folder and brings it up to date.
 
@@ -821,24 +821,160 @@ A generated BOM can only contain what is on the board or in the schematic. Knobs
 
 A factory that solders SMD components by machine needs to know two things about each of them: where it sits on the board, and which part it is. The assembly grade says how much of this is in the maker's documents.
 
-The program gives each board that it uses a grade of its own (d, 2026-12-24), because a factory order is made for a board and not for a module. It looks only at the SMD components that the factory has to place. It leaves out everything of the kinds `accessory` and `not a component`, and everything that is marked `not fitted`, `not in BOM` or `not in placement file`. If a placement file belongs to the board, the program looks only at the components that this file names. If the file names no SMD component of the board, for example because it lists only the jacks, the program grades the board as if the file weren't there.
+The program gives each board that it uses a grade of its own (d, 2026-12-24), because a factory order is made for a board and not for a module. For this, it uses what all documents of the module say. The BOM, the board and the placement file can 'contain different bits of information that together form the most comprehensive picture. We should use all of them' (d, 2026-12-28). So the program first brings together what each document says about each SMD component, then it records where they contradict each other, and only then it works out the grade.
+
+### Which components does the grade count?
+
+It counts all SMD components that are on the board and that the factory has to place. The number of SMD components in `grades.tsv` is always the number that the grade is about.
+
+- **What the program leaves out:** everything of the kinds `accessory` and `not a component`, and everything that the board marks as `not fitted`, `not in BOM` or `not in placement file`.
+- **Components that are `SMD or THT`** only count if the board also has other SMD components for the factory. Otherwise, the builder can use THT parts for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
+- **If the placement file doesn't name a component of the board,** the component counts all the same. The maker can have left it out on purpose, the file can belong to an older version of the board, or the design file contains several circuit boards and the placement file is only for one of them (seen in p188, p189, p191, p192 and p193). The program can't tell which of these is true.
+- **If the placement file names a component that the board doesn't have,** it doesn't count, because the factory can't solder something for which the board has no pads. In most cases, the file then belongs to another version of the board (seen in p1237). If nothing shows what kind of component it is, the program doesn't record it, because it can be a heading or a row that isn't a component (seen in p503 and p1225).
+- It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
+
+### What does the factory need to know about each component?
+
+**Its position.** The board has the position of every component, so a placement file can be made from it. But in three cases, this file can leave out the component, or nobody can tell which component it means. Then the position isn't certain:
+
+- `no reference`: the component has none, or only [a placeholder](crutch-beta.md#placeholders-for-references).
+- `same reference twice`: another one of these components has the same reference.
+- `not marked as SMD`: it is a KiCad board, and the field `mounting` doesn't say `SMD` for this component. KiCad can then leave it out.
+
+A placement file of the maker can fill this gap, but only if it belongs to this board and names [the same component](#when-do-two-documents-name-the-same-component) on the same side. If several components have the same reference and value, one file has to name them as often as the board. Otherwise, the position stays uncertain. The program works this out for each component by itself. So one placement file can fill the gap for some components, and leave it open for others.
+
+**Its number.** This is a part number or an order number.
+
+- It can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24).
+- It counts for the component of the board that is the same (see step 3). Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-beta.md#general-names-of-parts) says when such a number counts too. A number that stands beside another value or [another package](crutch-beta.md#sizes-of-packages) doesn't count, because it belongs to another part.
+- If two documents give different numbers, that doesn't change the grade, because one number is enough. The program saves both.
+- It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
+
+### How does the program work out the grade?
 
 | What the program finds | Grade |
 |---|---|
 | The board has no SMD components that a factory has to place | `no-smd` |
-| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only [a placeholder](crutch-beta.md#placeholders-for-references), if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
-| The positions are known, but at least one component has no part number or order number | `cpl-ready` |
-| The positions are known, and every component has a part number or an order number | `parts-identified` |
+| A placement file made from the board can leave out at least one component, or nobody can tell which component it means, and no placement file of the maker fills this gap | `needs-cleanup` |
+| All positions are certain, but at least one component has no number | `cpl-ready` |
+| All positions are certain, and every component has a number | `parts-identified` |
 
-- The number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-beta.md#general-names-of-parts) says when such a number counts too. If two documents give different numbers, that doesn't change the grade, because one number is enough.
-- It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
-- It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
-- Components that are `SMD or THT` only count here if the board also has other SMD components for the factory. Otherwise, the builder can use THT parts for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
-- If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
-- **If the program can't read any board of the module, but there is a placement file,** the module gets one grade from the placement files, because a factory can work with them. The program then looks at the components that they name, and takes from the other documents which of them are SMD and which have a number. Often, no document says how a component is soldered. Unless it is panel hardware, it then needs a number for the grade `parts-identified`, just like an SMD component, because it could be one. But `grades.tsv` counts it separately as unclear, and not as SMD. If two placement files both name an `R1`, these are two components, because each file belongs to another board or to another side of it. If the program doesn't know of any component that it is SMD, there is no grade, unless all of them are THT, which leads to `no-smd`. The reason is then that nothing says whether the components are SMD.
-- If a module has neither a readable board with components nor a placement file, there is nothing to grade. The reason is then `not available`, or that the board is missing or unreadable.
+**What is missing:** for each component that keeps the grade from being higher, the program saves what is missing, and its contradictions if it has any, such as `R2: no number · not in the placement file`. If several of them have the same reference, the list says how many, such as `R1 (2x)`. The list also names the missing numbers if the grade is `needs-cleanup`. It shows what the maker would have to add, and whether the grade depends on contradictions. For example, p191 gets `cpl-ready`, because 14 components have no number, and its placement files name none of these 14.
 
-`grades.tsv` has one line for each board, and one for each module without a board that the program can read. It contains the name of the board, the grade or the reason why there is none, whether the board is new, the number of SMD components, the number of components that are unclear, how many of them the placement file doesn't name, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
+If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
+
+### What if the documents contradict each other?
+
+The program can't tell which document is right. So it saves what each of them says, with its source, and doesn't choose. d said about this: 'if the program can't tell, the confusion/ambiguity should be recorded' (2026-12-28). There are six kinds of contradictions:
+
+| Contradiction | Example | What it means for the grade |
+|---|---|---|
+| `not in the placement file`: the board has the component, but none of the board's placement files names its reference | 14 of 68 SMD components in p191 | It counts |
+| `not on the board`: a placement file names a component that the board doesn't have, or a BOM or an iBOM names an SMD component that no board of the module has | `C9` in p453 | It doesn't count |
+| `another value`: a document names the same reference with another value | four resistors in p447 are `1R` on the board and `10R` in the placement file | It counts. The document gives it neither a position nor a number |
+| `another package`: a document names the same reference and value, but a package of [another size](crutch-beta.md#sizes-of-packages) | `R45` in p284 is `0603` on the board and `0402` in the BOM | It counts. The document gives it neither a position nor a number |
+| `another side`: a placement file has the component on the other side of the board | `C4` and `U3` in p191 | It counts. The file gives it no position |
+| `another mark`: a document names a component although the mark on the board says that it isn't there, or another document marks a component that the board doesn't mark | `R26` in p376 is `not fitted` on the board, but the placement file names it. `C2` in p189 is only marked in a BOM | The mark on the board decides whether it counts |
+
+- **Placement files:** if several belong to the board, the program compares each of them with it. A component is only `not in the placement file` if none of them names it, because one file can be for the front and another one for the back.
+- **BOMs, iBOMs and schematics:** they can cover several boards, and each board can have its own `R1`. So another value or another package is only a contradiction if no other board of the module has this component. It isn't a contradiction either if [one value is only a more general name](crutch-beta.md#general-names-of-parts) for the other. If such a document doesn't name a component at all, the program doesn't call that a contradiction, because many BOMs only list a part of the components.
+- **Components that only a BOM or an iBOM names:** if an SMD component has a reference there that no board of the module has, the document is probably for another version of the board, or for another board (in p888, this concerns 92 components). The program records the component, but this doesn't change the grade. Everything else that only a BOM names isn't a contradiction, because BOMs also list things such as knobs. The program records nothing if a board of the module is missing or unreadable, or if the BOM belongs to several modules with different hardware (as in p429), because the component can then be on one of these boards. For schematics, [the generated BOMs](#generated-bom) warn about such components.
+- **Marks:** the mark on the board counts even if a placement file names the component, because a placement file only says where it is. `not fitted` contradicts a placement file that names the component, and a BOM or an iBOM that lists it without a mark. `not in BOM` only contradicts a BOM or an iBOM, and `not in placement file` only a placement file. If only another document has a mark, the component counts, because this document can belong to another version of the board.
+
+**The lower grade counts** (proposal). If the components with a contradiction count, the grade can only become lower and never higher. So the program doesn't promise more than all documents together show. [The list of what is missing](#how-does-the-program-work-out-the-grade) shows whether the grade depends on them.
+
+### Examples: `board_grade(board, placement_file, with_number)`
+
+| board | placement_file | with_number | result | missing | Remark |
+|---|---|---|---|---|---|
+| `R1 10k, R2 10k` | | `R1 10k, R2 10k` | parts-identified | | a placement file can be made from the board |
+| `R1 10k, R2 10k` | | `R1 10k` | cpl-ready | R2: no number | |
+| `R1 10k, R2 10k` | `R1 10k` | `R1 10k` | cpl-ready | R2: no number · not in the placement file | as in p191 |
+| `R1 10k, R2 10k` | `R1 10k` | `R1 10k, R2 10k` | parts-identified | | the contradiction doesn't matter for the grade |
+| `R1 10k, R2 10k, R3 10k` | `R1 10k` | `R1 10k` | cpl-ready | R2, R3: no number · not in the placement file | |
+| `R1 10k, Q1 J112 not marked as SMD` | | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD | |
+| `R1 10k, Q1 J112 not marked as SMD` | `R1 10k, Q1 J112` | `R1 10k, Q1 J112` | parts-identified | | the placement file has the position |
+| `R1 10k, Q1 J112 not marked as SMD` | `R1 10k` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · not in the placement file | |
+| `R1 10k, R2 10k, Q1 J112 not marked as SMD` | `R1 10k` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · not in the placement file; R2: no number · not in the placement file | as in p363 |
+| `R1 10k, Q1 J112 not marked as SMD` | `R1 10k, Q1 BC847` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · another value | the position belongs to another part |
+| `R1 10k, Q1 J112 not marked as SMD` | `R1 10k, Q1 J112 back` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · another side | |
+| `R1 10k, R1 10k` | | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | |
+| `R1 10k, R1 10k` | `R1 10k, R1 10k` | `R1 10k` | parts-identified | | |
+| `R1 10k, R1 10k` | `R1 10k / R1 10k` | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | two placement files, and each names only one |
+| `R1 10k, R3 1R` | `R1 10k, R3 10R` | `R1 10k, R3 1R` | parts-identified | | another value, as in p447, but it doesn't matter for the grade |
+| `R1 10k, R4 4.8k` | | `R1 10k, R4 2.4k` | cpl-ready | R4: no number · another value | the number belongs to another part (seen in p71) |
+| `R1 10k, R4 1k 0603` | | `R1 10k, R4 1k 0402` | cpl-ready | R4: no number · another package | as `R45` in p284 |
+| `R1 10k` | `R1 10k, C9 300pF` | `R1 10k` | parts-identified | | `C9` isn't on the board |
+| `R1 10k, R26 400k not fitted` | `R1 10k, R26 400k` | `R1 10k` | parts-identified | | the mark on the board counts |
+| `R1 10k not fitted` | `R1 10k` | | no-smd | | |
+
+All components are SMD components on the front of a KiCad board, unless they say something else. `with_number` is a BOM with a number for each of its components. ` / ` separates two placement files.
+
+### Examples: `contradictions(board, placement_file, BOM, other_board)`
+
+| board | placement_file | BOM | other_board | result | Remark |
+|---|---|---|---|---|---|
+| `R1 10k, R2 10k` | `R1 10k` | | | R2 not in the placement file | |
+| `R1 10k` | `R1 10k, C9 300pF` | | | C9 not on the board | |
+| `R3 1R` | `R3 10R` | | | R3 another value | |
+| `R3 100n` | `R3 0.1uF` | | | | two spellings of the same value |
+| `C4 100n back` | `C4 100n` | | | C4 another side | |
+| `C4 100n back` | `C4 1u` | | | C4 another value, C4 another side | |
+| `R26 400k not fitted` | `R26 400k` | | | R26 another mark | |
+| `R4 4.8k` | | `R4 2.4k` | | R4 another value | |
+| `R4 4.8k` | | `R4 2.4k` | `R4 2.4k` | | the BOM means the component on the other board |
+| `R4 4.8k` | | `R5 1k` | | R5 not on the board | |
+| `R4 4.8k` | | `R5 1k` | `R5 1k` | | |
+| `R45 0R 0603` | | `R45 0R 0402` | | R45 another package | |
+| `C2 10p` | | `C2 10p not fitted` | | C2 another mark | |
+| `C2 10p not fitted` | | `C2 10p` | | C2 another mark | |
+| `C2 10p not in BOM` | `C2 10p` | | | | a placement file doesn't contradict this mark |
+
+### What if the program can't read any board of the module?
+
+If there is a placement file, the module gets one grade from the placement files, because a factory can work with them. The program then looks at the components that they name, and takes from the other documents which of them are SMD and which have a number.
+
+- **Components of which nobody knows whether they are SMD:** often, no document says how a component is soldered. Unless it is panel hardware, it then needs a number for the grade `parts-identified`, just like an SMD component, because it could be one. But `grades.tsv` counts it separately as unclear, and not as SMD.
+- **The same reference in two placement files:** these are two components, because each file belongs to another board or to another side of it.
+- **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same board (seen in p218). The program records them as `not in the placement file`, but not as missing.
+- **If the program doesn't know of any component that it is SMD,** there is no grade, unless all of them are THT, which leads to `no-smd`. The reason is then that nothing says whether the components are SMD.
+
+If a module has neither a readable board with components nor a placement file, there is nothing to grade. The reason is then `not available`, or that the board is missing or unreadable.
+
+### Examples: `grade_from_placement(components)`
+
+| components | result | Remark |
+|---|---|---|
+| `40 SMD with number` | parts-identified | |
+| `40 SMD with number, 2 unclear with number` | parts-identified | |
+| `40 SMD with number, 2 unclear` | cpl-ready | the unclear ones could be SMD, and they have no number |
+| `40 SMD with number, 2 SMD` | cpl-ready | |
+| `42 unclear with number` | | nothing says whether they are SMD |
+| `42 THT` | no-smd | |
+
+These examples are for a module without a readable board. `unclear` means that no document says how the component is soldered.
+
+### What is in `factory-parts.tsv` and `grades.tsv`?
+
+**`factory-parts.tsv` shows what the grade is made from.** It has the components that the grade counts, and also those that it doesn't count because of a contradiction. Components of a board that are equal in everything except their references share one line. Each line contains:
+
+- the module, the board, the references and their number, and what the board says: value, footprint, side and marks. If the component isn't on a board, the line has what the other document says
+- whether the component counts for the grade
+- where its position comes from: the board, or the path of a placement file. If the position isn't certain, the reason stands here: `no reference`, `same reference twice` or `not marked as SMD`
+- every part number and order number that counts for it, each with the document that names it
+- every contradiction, with the document and what it says, such as `another value: 10R [pos.csv]`
+
+`factory-parts.tsv` stays on this computer, like `parts-table.tsv`. The website only uses `grades.tsv`. The program makes both from the same lines, so they can't disagree.
+
+**`grades.tsv` has one line for each board,** and one for each module without a board that the program can read. It contains:
+
+- the name of the board, the grade or the reason why there is none, and whether the board is new
+- the number of SMD components, the number of components that are unclear, and how many of them have a number and from which shop
+- the placement files that belong to the board
+- `contradictions`: the contradictions between the board and its placement files, with the references of the components and what each file says
+- `lacking`: [what is missing](#how-does-the-program-work-out-the-grade) for a better grade. The field `missing` has the missing files, as in all other results
+
+The contradictions with BOMs, iBOMs and schematics are only in `factory-parts.tsv`, unless they concern a component in the list of what is missing. There are so many of them that nobody would read them in `grades.tsv`.
 
 ### Which grade does the whole module get?
 
@@ -857,19 +993,6 @@ Somebody who looks for modules that a factory can assemble needs one grade for e
 | `main: cpl-ready, control: needs-cleanup` | needs-cleanup | |
 | `main: no-smd, control: no-smd` | no-smd | |
 | `main: parts-identified, control: missing` | | `grade_reason` is `control: missing` |
-
-### Examples: `grade_from_placement(components)`
-
-| components | result | Remark |
-|---|---|---|
-| `40 SMD with number` | parts-identified | |
-| `40 SMD with number, 2 unclear with number` | parts-identified | |
-| `40 SMD with number, 2 unclear` | cpl-ready | the unclear ones could be SMD, and they have no number |
-| `40 SMD with number, 2 SMD` | cpl-ready | |
-| `42 unclear with number` | | nothing says whether they are SMD |
-| `42 THT` | no-smd | |
-
-These examples are for a module without a readable board. `unclear` means that no document says how the component is soldered.
 
 # When the program runs again
 

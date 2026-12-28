@@ -131,6 +131,9 @@ class Classifier:
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
         if flat!='' and drilled!='' and int(flat)+int(drilled)<2:
             return True
+        # a solder jumper
+        if flat!='' and int(flat) and drilled!='' and not int(drilled) and 'jumper' in word_tokens(footprint_name(row.get('footprint',''))):
+            return True
         if row.get('description','').strip().casefold().startswith('mounting hole'):
             return True
         if ref.strip().startswith('#'):
