@@ -7,7 +7,8 @@ page. A bar at the top says so, with the switch to turn it off and a link to dev
 so a copied link shows the normal page to somebody else. If the browser doesn't allow it to remember, the mode is on for that page only.
 developer.js runs before site.js, which builds the address of the list page anew from the filters that it knows.
 
-WHAT IT SHOWS: on a module's page, a box 'For developers' with the entries of for_developers (modules.tsv and components-by-hand.tsv),
+WHAT IT SHOWS: on a module's page, a box 'For developers' with how we know the name of the maker (creator_basis; d 2026-12-28: 'this doesn't
+need to be displayed on the website at all', 'or it can remain in the developer view'), the entries of for_developers (modules.tsv and components-by-hand.tsv),
 who worked out an answer by hand and what the program says instead, and the lines of data/to-look-at.tsv about this module.
 developer.html lists all of data/to-look-at.tsv by kind. generate.py makes that table: the website works nothing out itself.
 
@@ -19,6 +20,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
 ONLY_LIST = ("nobody has checked it", "the program says something else than the answer by hand")      # the module's box shows these in another way
+MAKER = "how we know the maker"
 # what the kinds of data/to-look-at.tsv mean, for the list
 EXPLAIN = {"waits for d's decision": "From data/needs-ruling.tsv. Most of these questions are about possible new modules.",
            "nobody has checked it": "Entries with 'open' in the column for_developers.",
@@ -77,6 +79,7 @@ def entries(rows, answers, program_text):
             used = a["by"] != "program"          # False: the program has taken over, and the answer by hand is only a test
             L.append(["answer by hand", f"{h['answer']}, by {h['by']}, {h['date']}" + ("" if used else f". The program now finds the same, so its own evidence is on the page. The reason by hand: {h['reason']}")])
             if used: L.append(["what the program says", program_text(r)])
+        if r["creator_basis"]: L.append([MAKER, r["creator_basis"]])
         if L: out[i] = L
     return out
 

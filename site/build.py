@@ -1781,8 +1781,9 @@ def build_index(rows, typemap, licmap):
 
 # ---------------------------------------------------------------- detail
 
-BASIS = [("type_basis", "Type"),
-         ("creator_basis", "Creator"), ("license_basis", "License"), ("prototype_basis", "Prototype mark"),
+# not creator_basis: visitors see only the maker's name, not how we know it (d 2026-12-28: 'just display the name without repeating the
+# justification'). It is in developer mode, see developer.py
+BASIS = [("type_basis", "Type"), ("license_basis", "License"), ("prototype_basis", "Prototype mark"),
          ("schematic_basis", "Schematic"), ("layout_basis", "Layout files"),
          ("panel_basis", "Panel / HP"), ("photos_basis", "Photos"), ("build_basis", "Build guide")]
 
