@@ -11,8 +11,8 @@ results of the component program.
 What is about components comes only from the program (data/component_results.py): the columns components, assembly grade and
 generated BOM. Everything else is a projection of modules.tsv: the columns of the table, the evidence (type_basis, layout_basis ...) for
 the audit and the website, and for_developers, which only we need. data/public_text.py says which text belongs where, and refuses our
-internal wording in every column that visitors read. data/file_evidence.py writes the evidence for layout and schematic; this script only
-says when it is out of date. data/to-look-at.tsv lists everything that d or an agent should look at. The website shows it in developer
+internal wording in every column that visitors read. data/file_evidence.py writes the evidence for layout and schematic into
+modules.tsv, and this script starts it in every run. data/to-look-at.tsv lists everything that d or an agent should look at. The website shows it in developer
 mode. The first 13 columns of the header and legend are copied as bytes
 from data/handwritten-origin.csv, the archive of the 26 rows the table started with (retired d 2026-10-24).
 """
@@ -207,6 +207,11 @@ _bad = results.problems(mods, ANSWERS)
 if _bad:
     raise SystemExit(f"generate.py: STOPPED, the table wasn't changed. The results of the component program don't fit our tables ({len(_bad)}), so {results.RUN}\n  "
                      + "\n  ".join(_bad[:20]) + ("\n  ..." if len(_bad) > 20 else ""))
+_new, _wrong = file_evidence.update()      # the evidence for layout and schematic belongs to this script, so nobody has to write it
+for m in mods:
+    m.update({c: _new[m["id"], c] for c in ("layout_basis", "schematic_basis") if (m["id"], c) in _new})
+_refused = [s for m in mods for s in public_text.check_module(m)]
+if _refused: raise SystemExit("generate.py: STOPPED, the table wasn't changed. file_evidence.py wrote internal wording:\n  " + "\n  ".join(_refused[:10]))
 for m in mods:
     a = ANSWERS[m["id"]]
     m.update(components=a["answer"], grade=results.grade_cell(GRADES.get(m["id"], [])), generated_bom=results.bom_link(BOMS[m["id"]]))
@@ -287,7 +292,6 @@ for i,m in enumerate(mods, start=n_frozen+1):
 open("enrichment-audit.md","w").write("\n".join(lines)+"\n")
 
 # --- everything that d or an agent should look at. The website only shows it, in developer mode (d 2026-12-28) ---
-_new, _wrong = file_evidence.find(mods)
 look = []                 # (kind, module, repo, folder, text). A question about possible new modules has no module
 with open("data/needs-ruling.tsv", encoding="utf-8", newline="") as f:
     for q in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
@@ -301,6 +305,9 @@ for m in mods:
     for k, kind in (("unreadable", "the program can't read a document"), ("missing", "a document of which we have no copy"), ("new", "a new board or schematic that nobody has assigned")):
         if named(a[k]): look.append((kind, *w, blank + named(a[k], 20)))
 _by = {m["id"]: m for m in mods}
+_known = {i for i, _, _ in _wrong}
+_wrong += [(m["id"], c, f"nothing shows what the value in {n} rests on") for m in mods if m["id"] not in _known
+           for c, n, v in (("layout_basis", "layout", m["layout"]), ("schematic_basis", "schematic?", m["schematic"] == "x")) if v and not m[c]]
 look += [("a value and the maker's files don't fit together", i, _by[i]["repo"], _by[i]["module_dir"], t) for i, _, t in _wrong]
 KINDS = ["waits for d's decision", "nobody has checked it", "the program says something else than the answer by hand", "a value and the maker's files don't fit together",
          "the program can't read a document", "a document of which we have no copy", "a new board or schematic that nobody has assigned"]
@@ -308,9 +315,7 @@ look.sort(key=lambda l: (KINDS.index(l[0]), not l[1], not l[4].startswith("The T
 with open("data/to-look-at.tsv", "w", encoding="utf-8") as f:
     f.write("kind\tmodule\trepo\tmodule_dir\ttext\n" + "".join("\t".join(re.sub(r"\s+", " ", x).replace('"', "'") for x in l) + "\n" for l in look))
 print(f"to look at: {len(look)} (data/to-look-at.tsv)")
-if _new: print(f"REMINDER: the evidence for layout or schematic is missing or out of date for {len({i for i, _ in _new})} modules: python3 data/file_evidence.py --write, then this script again")
-_bare = [m["id"] for m in mods if (m["layout"] and not m["layout_basis"] or m["schematic"] == "x" and not m["schematic_basis"]) and m["id"] not in {i for i, _, _ in _wrong}]
-if _bare: print(f"REMINDER: {len(_bare)} modules have a layout or schematic without evidence: {', '.join(_bare[:20])}. Write a sentence into layout_basis or schematic_basis")
+if _new: print(f"evidence for layout or schematic: {len(_new)} cells of data/modules.tsv brought up to date (file_evidence.py)")
 print(f"header + legend from {ARCHIVE}; generated: {len(mods)} (of which replace handwritten rows: {len(_hw)})")
 # What this run has changed in the three columns that come from the component program
 def key(r): return r["link"], r["Module Name"]

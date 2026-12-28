@@ -55,5 +55,12 @@ def main():
     if F.find([names], {"p1": D})[0]: bad.append("evidence: files are named twice")
     if [w[1] for w in F.find([mod], {"p1": D[:1] + D[3:]})[1]] != ["layout_basis"]: bad.append("evidence: missing gerbers aren't reported")
     if [w[1] for w in F.find([dict(mod, layout="")], {"p1": D})[1]] != ["layout_basis"]: bad.append("evidence: a board without a value in layout isn't reported")
-    print("\n".join(bad) or f"public_text_test.py: all {len(REFUSED) + len(ALLOWED) + 11} checks passed"); return bool(bad)
+    blank, keep = dict(mod, layout="", schematic=""), F.files_of      # blank cells get a sentence too, and it stays the same in the next run
+    for files, lay, sch in ((["README.md"], F.NO_LAYOUT, "No schematic file was found for this module."), (["a.pdf", "b.pcb"], "contain a board: b.pcb", "shows the schematic: a.pdf")):
+        F.files_of = lambda m: files
+        got = F.find([blank], {"p1": []})[0]
+        if not got["p1", "layout_basis"].endswith(lay) or not got["p1", "schematic_basis"].endswith(sch): bad.append(f"evidence for blank cells: {got}")
+        if F.find([dict(blank, **{c: t for (_, c), t in got.items()})], {"p1": []})[0]: bad.append("evidence for blank cells: a second run changes something")
+    F.files_of = keep
+    print("\n".join(bad) or f"public_text_test.py: all {len(REFUSED) + len(ALLOWED) + 15} checks passed"); return bool(bad)
 if __name__ == "__main__": raise SystemExit(main())

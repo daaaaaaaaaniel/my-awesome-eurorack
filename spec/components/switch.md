@@ -179,7 +179,7 @@ Until now, `commit_chunk.py` started an old script to get the answer. Now:
 2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files in the decision, with `files`. If the folder belonged to one older module until now, the command asks for the files of that module too. If something is missing or wrong, it writes nothing. Nobody has to edit two tables by hand.
 3. The command below brings the table up to date and finds out which documents the module has.
 4. `python3 data/get_documents.py p1268` says how many of these documents have no copy here, and how big they are. With d's yes, `--get` and the number, it downloads them. Then the command below runs once more. The component program never downloads anything itself. This small script is only needed until the function `download` exists.
-5. `python3 data/file_evidence.py --write` writes which files the values in `layout` and `schematic?` rest on. It takes them from the results of the component program, so it can only run after it. Then run `python3 data/generate.py --table-only`. If a value and the files don't fit together, the module is on the list `data/to-look-at.tsv`.
+5. Nothing else is needed. The same command also writes which files the values in `layout` and `schematic?` rest on, or why the cell is blank. If a value and the files don't fit together, the module is on the list `data/to-look-at.tsv`.
 
 The command is `docker/run.sh python3 data/generate.py`.
 
@@ -198,7 +198,7 @@ These steps come from the first module that was done this way (p355, 2026-12-27)
 5. Enter the old version's folder in `data/skips.tsv`, with the reason.
 6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.
 7. Run `skip_panels.py`, `runlist.py` and `readme_links.py`. Give `panel_photos.py` one line with the module's number, repo and folder, separated by tabs. It only prints its results, so copy them into the row. Leave out `--checks` for a single module.
-8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there, and then `file_evidence.py --write`, as in step 5.
+8. Run the command from 'A new module', then `get_documents.py`, as in step 4 there.
 
 ## What is a full check?
 
