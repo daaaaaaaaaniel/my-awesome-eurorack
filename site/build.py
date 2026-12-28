@@ -1619,13 +1619,18 @@ def smt_differs(words, files):
     if kind == "another side": w.update({k: "back" if w[k][:1].lower() == "b" else "front" for k in ("own", "theirs")})
     return SMT_DIFFERS["another mark, file" if kind == "another mark" and w["own"] == "none" else kind].format(**w)
 
-def smt_lists(b, files):
-    """the parts that a factory can't place or order yet, and the differences between the placement files and the board file: all by name"""
+def smt_lists(b, files, several):
+    """the parts that a factory can't place or order yet, and the differences between the placement files and the board file: all by name.
+    If no part of the board has a part number, one sentence says so, and the list only has the parts with something else wrong too. several: the page has several boards"""
     def names(refs):
         return e(", ".join(refs)) if len(refs) <= 15 else f'<details style="display:inline"><summary style="display:inline;cursor:pointer">{e(", ".join(refs[:10]))} and {len(refs) - 10} more</summary> {e(", ".join(refs[10:]))}</details>'
     lack = smt_entries(b["lacking"]); shown = {x for refs, words in lack if "not in the placement file" in words for x in refs}
     differ = [([x for x in refs if words[0] != "not in the placement file" or x not in shown], words) for refs, words in smt_entries(b["contradictions"])]
-    out = ""
+    out = ""; n = int(b["smd"] or 0) + (0 if b["board"] else int(b["unclear"] or 0))
+    if n and not int(b["identified"] or 0):
+        lack = [(refs, words) for refs, words in lack if words != ["no number"]]
+        # with a single board, the sentence at the top already says it
+        if several: out += '<p class="small mute" style="margin:4px 0 0">' + ("The only SMD part has no part number." if n == 1 else f"None of the {n} SMD parts has a part number.") + "</p>"
     for title, L in (("Missing for machine assembly:", [(refs, "; ".join(SMT_LACKING[w] for w in words)) for refs, words in lack]),
                      ("Differences between the placement files and the board file:", [(refs, smt_differs(words, files)) for refs, words in differ if refs])):
         if L: out += f'<p class="small mute" style="margin:4px 0 0">{title}</p><ul class="links small">' + "".join(f"<li>{names(refs)}: <span class=\"mute\">{e(t)}</span></li>" for refs, t in L) + "</ul>"
@@ -1688,8 +1693,8 @@ def smt_box(r):
         out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} that a factory could place, ' + ("in these files; the program has no board file that it can use" if alone else f'in {len(B)} board file{"s" if len(B) != 1 else ""}') + unclear + '.</p>')
     files = [d["document"] for d in DOCUMENTS.get(r["id"], []) if d["kind"] == "placement file" and d["used"] != "no"]
     say = lambda b: e(SMT_BOARD[b["grade"]]) if b["grade"] else nd(b["reason"])
-    li = [f'<li>{e(b["board"])}: {say(b)}{smt_lists(b, files)}</li>' for b in boards] if len(boards) > 1 else []
-    if not li: out.append(smt_lists(boards[0], files))
+    li = [f'<li>{e(b["board"])}: {say(b)}{smt_lists(b, files, True)}</li>' for b in boards] if len(boards) > 1 else []
+    if not li: out.append(smt_lists(boards[0], files, False))
     if li:
         out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
     if pl:

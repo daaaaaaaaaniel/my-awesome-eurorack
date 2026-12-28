@@ -162,7 +162,13 @@ for B, D in boards():
         build.smt_cell(r); box = build.smt_box(r)
         if re.search(r"\d boards?\b(?! files?\b)|board's \d", re.sub("<[^>]+>", "", box) + text): fail(f"speaks of a number of boards, but one file can hold several: {name} -> {text}")
         for b in B if box else []:
+            total = int(b["smd"] or 0) + (0 if b["board"] else int(b["unclear"] or 0)); none = total and b["without"] == total
+            if len(B) > 1 and bool(none) != any(x in box.partition(build.e(b["board"]) + ": ")[2].partition(".kicad_pcb: ")[0] for x in (f"None of the {total} SMD parts has", "The only SMD part has")):
+                fail(f"doesn't say of the right board that no part has a number: {name}")
             for refs, words in build.smt_entries(b["lacking"]) + build.smt_entries(b["contradictions"]):
+                if none and words == ["no number"]:       # the sentence says it for all of them
+                    if len(B) == 1 and any(build.e(x) + ":" in box or build.e(x) + ", " in box for x in refs): fail(f"lists parts although no part has a number: {name}")
+                    continue
                 if any(build.e(x) not in box for x in refs): fail(f"the box doesn't name {refs}: {words}: {name}")
         if re.search(r"[{}]|\bNone\b| · |board file, in | in \.", re.sub("<[^>]+>", "", box).replace(" · details", "")): fail(f"a gap in the box: {name} -> {re.sub('<[^>]+>', ' ', box)[:400]}")
         for x in re.findall(r'<span class="mute">([^<]*)</span></li>', box): told[x] = name
