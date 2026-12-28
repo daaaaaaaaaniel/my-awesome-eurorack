@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Bring the table up to date: eurorack-open-source.csv and enrichment-audit.md, from data/modules.tsv and the results of the
-component program.
+"""Bring the table up to date: eurorack-open-source.csv, enrichment-audit.md and data/to-look-at.tsv, from data/modules.tsv and the
+results of the component program.
 
   docker/run.sh python3 data/generate.py     fill the input of the component program, run it, then build the table (about 4 minutes
                                              if nothing has changed, 11 from nothing), and say what has changed
@@ -9,7 +9,11 @@ component program.
   --skip-recheck                             go on although new starred repos came in since the last recheck (this run only)
 
 What is about components comes only from the program (data/component_results.py): the columns components, assembly grade and
-generated BOM. Everything else is a projection of modules.tsv. The first 13 columns of the header and legend are copied as bytes
+generated BOM. Everything else is a projection of modules.tsv: the columns of the table, the evidence (type_basis, layout_basis ...) for
+the audit and the website, and for_developers, which only we need. data/public_text.py says which text belongs where, and refuses our
+internal wording in every column that visitors read. data/file_evidence.py writes the evidence for layout and schematic; this script only
+says when it is out of date. data/to-look-at.tsv lists everything that d or an agent should look at. The website shows it in developer
+mode. The first 13 columns of the header and legend are copied as bytes
 from data/handwritten-origin.csv, the archive of the 26 rows the table started with (retired d 2026-10-24).
 """
 import csv, io, re, shutil, subprocess, sys, os
@@ -35,7 +39,7 @@ if _due:
         raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
                          "  (to go on without it, for this run only: python3 data/generate.py --skip-recheck)")
     print(f"REMINDER: recheck skipped for this run - {_msg}; still to do: python3 data/recheck.py")
-sys.path.insert(0, os.path.join(REPO, "data")); import backup_files, component_results as results
+sys.path.insert(0, os.path.join(REPO, "data")); import backup_files, component_results as results, file_evidence, public_text
 COLS = ["creator","module_name","type","license","schematic","layout","components","link","notes","prototype","panel","photos","build"]
 # 10th column (user, 2026-09-26): "prototype" - X when the repo clearly labels the build a prototype /
 # untested, ? when the wording is ambiguous, blank otherwise. The legend row reads "X | ?".
@@ -45,7 +49,9 @@ PROTO_LEGEND = "X | ?"
 # space-separated /blob/ links to photos and renders. Filled by data/panel_photos.py for every row.
 EXTRA_HEAD = ["Panel", "photo", "build guide"]   # "build guide": d 2026-09-26 17:11
 EXTRA_LEGEND = ["NHP · kicad | eagle | easyeda | gerbers | svg | dxf | ai | pdf | fpd | 3D", "links", "links"]
-# 14th and 15th columns (d 2026-12-24, names and places 2026-12-25 'ok'): the assembly grade of each board, and one link to the
+# 14th column (d 2026-12-28): what somebody who builds or buys the module has to know, such as known faults. Empty for most modules
+NOTE_HEAD, NOTE_LEGEND = ["build notes"], ["known faults, traps, parts that you need from elsewhere"]
+# 15th and 16th columns (d 2026-12-24, names and places 2026-12-25 'ok'): the assembly grade of each board, and one link to the
 # BOMs that the component program made. The archive has no header for them, so they are added here.
 PROGRAM_HEAD = ["assembly grade", "generated BOM"]
 PROGRAM_LEGEND = ["parts-identified | cpl-ready | needs-cleanup | no-smd", "link"]
@@ -112,7 +118,7 @@ def validate(mods):
         head_sha = {r["repo"]: r["head_sha"] for r in csv.DictReader(f, delimiter="\t")}
     with open("data/inventory.tsv") as f:
         inv_month = {r["repo"]: _month(r["updated"]) for r in csv.DictReader(f, delimiter="\t")}
-    errs = []
+    errs = [s for m in mods for s in public_text.check_module(m)]
     seen_id, seen_key = {}, {}
     for m in mods:
         i = m["id"]
@@ -161,7 +167,7 @@ def validate(mods):
                 errs.append(f"{i}: photo link outside the row's repo: {u[:80]}")
         for u in (m.get("build") or "").split():
             if not is_web(m) and not re.match(rf"https://github\.com/{re.escape(m['repo'])}/(blob|tree)/", u): errs.append(f"{i}: build-guide link outside the row's repo: {u[:80]}")
-        for c in COLS:
+        for c in COLS + ["build_notes", "for_developers"]:
             if "\t" in (m.get(c) or "") or "\n" in (m.get(c) or ""):
                 errs.append(f"{i}: field {c} contains a tab or newline")
     ids = {m["id"] for m in mods}
@@ -180,7 +186,7 @@ if len(_hl) != 2 or _hl[0][:2] != ["creator", "Module Name"] or len(_hl[0]) != l
 n_frozen = 2
 def _line(row):
     b = io.StringIO(); csv.writer(b, lineterminator="\n").writerow(row); return b.getvalue()
-head = "".join(l + "," + _line(x) for l, x in zip(head.splitlines(), (PROGRAM_HEAD, PROGRAM_LEGEND)))
+head = "".join(l + "," + _line(x) for l, x in zip(head.splitlines(), (NOTE_HEAD + PROGRAM_HEAD, NOTE_LEGEND + PROGRAM_LEGEND)))
 
 with open("data/modules.tsv") as f:
     mods = list(csv.DictReader(f, delimiter="\t"))
@@ -213,7 +219,7 @@ if _unknown: raise SystemExit(f"generate.py: handwritten-map.tsv names ids not i
 # --- CSV: header and legend verbatim, then generated rows ---
 TABLE = "eurorack-open-source.csv"
 with open(TABLE, encoding="utf-8", newline="") as f: before = list(csv.DictReader(f))
-new = head + "".join(_line([m.get(c) or "" for c in COLS + ["grade", "generated_bom"]]) for m in mods)
+new = head + "".join(_line([m.get(c) or "" for c in COLS + ["build_notes", "grade", "generated_bom"]]) for m in mods)
 open(TABLE, "w", encoding="utf-8", newline="").write(new)
 
 # --- audit table, same source ---
@@ -234,16 +240,18 @@ lines = [
  "Generated from `data/modules.tsv` and the results of the component program — the same sources as the CSV rows, so the two cannot disagree.",
  "Row numbers continue the CSV's own numbering. Every non-blank cell traces to a file path or a quoted line.","",
  "`components` comes from the component program (`data/components/`), or from somebody who worked it out by hand (`data/components-by-hand.tsv`). The cell says which. The numbers are those that the program's own answer rests on.","",
- "| # | Module | Repo @ commit (date) | Type — basis | Layout / schematic | License — basis | Components — call · basis · who | Blanks & why | Follow-up | Panel — basis |",
+ "'For developers' is what only d and agents need: the column `for_developers`, and what the programs couldn't settle. Warnings for builders are in the table itself, in `build notes`.","",
+ "| # | Module | Repo @ commit (date) | Type — basis | Layout / schematic | License — basis | Components — call · basis · who | Blanks & why | For developers | Panel — basis |",
  "|---|---|---|---|---|---|---|---|---|---|",
 ]
 for i,m in enumerate(mods, start=n_frozen+1):
     blanks=[]; a = ANSWERS[m["id"]]
     if not m["license"]:    blanks.append(f'`License` — {m["license_basis"] or "not stated"}')
     if not m["components"]: blanks.append(f'`components` — {a["reason_by_hand"] or a["reason"]}')
-    if not m["layout"]:     blanks.append("`layout` — no EDA source identified")
+    if not m["layout"]:     blanks.append(f'`layout` — {m["layout_basis"] or "nobody has written down why"}')
+    if not m["schematic"]:  blanks.append(f'`schematic?` — {m["schematic_basis"] or "nobody has written down why"}')
     if not m["notes"]:      pass
-    fu = m["followup"] or ""
+    fu = m["for_developers"].replace(" | ", "; ")
     # What the component program couldn't use, or what somebody has to look at
     for k, w in (("new", "new board or schematic, nobody has checked that it belongs to the module"), ("unreadable", "the program can't read"), ("missing", "we have no copy of")):
         if named(a[k]): fu = (f"**{w}**: {named(a[k])}. " + fu).strip()
@@ -270,13 +278,39 @@ for i,m in enumerate(mods, start=n_frozen+1):
     has_source = bool(m["schematic"]) or bool(m["layout"])
     if m["bom"] != "y" and not has_source:
         fu = ("**no BOM and no schematic/EDA source** — nothing to derive a BOM from. " + fu).strip()
-    lines.append("| {} | {} · {} | `{}` @ `{}` ({}) | {} | `{}` / sch={} | {} | **{}** · {} · **{}** | {} | {} | {} |".format(
+    lines.append("| {} | {} · {} | `{}` @ `{}` ({}) | {} | {} / sch={} | {} | **{}** · {} · **{}** | {} | {} | {} |".format(
         i, cell(m["creator"]), cell(m["module_name"]), m["repo"], m["sha"], m["date"],
-        cell(m["type_basis"]), cell(m["layout"] or "—"), m["schematic"] or "—",
+        cell(m["type_basis"]), cell((m["layout"] or "—") + (f" ({m['layout_basis']})" if m["layout"] and m["layout_basis"] else "")), cell((m["schematic"] or "—") + (f" ({m['schematic_basis']})" if m["schematic"] and m["schematic_basis"] else "")),
         cell(m["license_basis"] or "—"), cell(m["components"] or "blank"), cell(basis(a)), a["by"],
         cell("; ".join(blanks) if blanks else "none"), cell(fu),
         cell(((m.get("panel") or "") + " — " + (m.get("panel_basis") or "")) if m.get("panel") else "—")))
 open("enrichment-audit.md","w").write("\n".join(lines)+"\n")
+
+# --- everything that d or an agent should look at. The website only shows it, in developer mode (d 2026-12-28) ---
+_new, _wrong = file_evidence.find(mods)
+look = []                 # (kind, module, repo, folder, text). A question about possible new modules has no module
+with open("data/needs-ruling.tsv", encoding="utf-8", newline="") as f:
+    for q in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+        n = re.match(r"(?:Row )?((?:p\d+[ ,]*)+)", q["question"]); by_id = [i for i in re.findall(r"p\d+", n.group(1) if n else "") if i in ANSWERS] or [""]
+        look += [("waits for d's decision", i, q["repo"], q["module_dir"], f"{q['question']} ({q['date']})") for i in by_id]
+for m in mods:
+    a, w = ANSWERS[m["id"]], (m["id"], m["repo"], m["module_dir"])
+    look += [("nobody has checked it", *w, e[len("open "):]) for e in public_text.entries(m["for_developers"]) if e.startswith("open ")]
+    if a["look"]: look.append(("the program says something else than the answer by hand", *w, a["look"]))
+    blank = "" if a["answer"] else "The THT/SMD answer is blank. "
+    for k, kind in (("unreadable", "the program can't read a document"), ("missing", "a document of which we have no copy"), ("new", "a new board or schematic that nobody has assigned")):
+        if named(a[k]): look.append((kind, *w, blank + named(a[k], 20)))
+_by = {m["id"]: m for m in mods}
+look += [("a value and the maker's files don't fit together", i, _by[i]["repo"], _by[i]["module_dir"], t) for i, _, t in _wrong]
+KINDS = ["waits for d's decision", "nobody has checked it", "the program says something else than the answer by hand", "a value and the maker's files don't fit together",
+         "the program can't read a document", "a document of which we have no copy", "a new board or schematic that nobody has assigned"]
+look.sort(key=lambda l: (KINDS.index(l[0]), not l[1], not l[4].startswith("The THT/SMD answer is blank")))      # a document could settle a blank, so these come first
+with open("data/to-look-at.tsv", "w", encoding="utf-8") as f:
+    f.write("kind\tmodule\trepo\tmodule_dir\ttext\n" + "".join("\t".join(re.sub(r"\s+", " ", x).replace('"', "'") for x in l) + "\n" for l in look))
+print(f"to look at: {len(look)} (data/to-look-at.tsv)")
+if _new: print(f"REMINDER: the evidence for layout or schematic is missing or out of date for {len({i for i, _ in _new})} modules: python3 data/file_evidence.py --write, then this script again")
+_bare = [m["id"] for m in mods if (m["layout"] and not m["layout_basis"] or m["schematic"] == "x" and not m["schematic_basis"]) and m["id"] not in {i for i, _, _ in _wrong}]
+if _bare: print(f"REMINDER: {len(_bare)} modules have a layout or schematic without evidence: {', '.join(_bare[:20])}. Write a sentence into layout_basis or schematic_basis")
 print(f"header + legend from {ARCHIVE}; generated: {len(mods)} (of which replace handwritten rows: {len(_hw)})")
 # What this run has changed in the three columns that come from the component program
 def key(r): return r["link"], r["Module Name"]

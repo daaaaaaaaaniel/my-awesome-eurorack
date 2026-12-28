@@ -13,12 +13,14 @@ One JSON object per line, keyed by the card number "k":
   {"k":2, "do":"skip", "reason":"firmware only, no hardware"}          # -> data/skips.tsv
   {"k":3, "do":"ruling", "q":"IN or OUT?", "evidence":"..."}             # -> data/needs-ruling.tsv
 A card with no decision line is left for the next chunk. Rows get the next free p-ids.
+Which text belongs in notes, build_notes, the columns ending in _basis and for_developers: at the top of data/public_text.py. Any other
+key is refused, so that no text gets lost, and so is our internal wording in a column that visitors read.
 "files" go into data/module-files.tsv (module_files.py). The THT/SMD answer isn't written here: it comes from the component program,
 see the commands that are printed at the end.
 """
 import csv, json, os, re, subprocess, sys
 from datetime import date
-import module_files, repofile
+import module_files, public_text, repofile
 from find_boms import BOMDIR, BOMF
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,8 +53,9 @@ for x in dec:
     row.update({k: v for k, v in d.items() if k in cols})
     for k in ("filter", "pool"):
         if k in x: bad.append(f"k={x['k']}: '{k}' is no longer used. Name the files of the module in 'files'")
-    for k in x.keys() & {"components", "comp_basis", "comp_conf", "detector_version"}:
-        bad.append(f"k={x['k']}: '{k}' comes from the component program. An answer worked out by hand goes into data/components-by-hand.tsv")
+    for k in sorted(x.keys() - set(cols) - {"k", "do", "filter", "pool"} - set(module_files.FIELDS)):
+        bad.append(f"k={x['k']}: '{k}' is no column of modules.tsv. " + {"components": "The THT/SMD answer comes from the component program. An answer worked out by hand goes into data/components-by-hand.tsv",
+                   "followup": "It was split up: data/public_text.py says which text belongs where"}.get(k, "See the top of data/public_text.py"))
     row.update({k: v for k, v in x.items() if k in cols})
     if "module_dir" in x and "link" not in x and x["module_dir"] not in (".", ""):   # moved row -> link its folder
         import urllib.parse
@@ -65,6 +68,7 @@ for x in dec:
     for need in ("module_name", "type", "type_basis", "creator"):
         if not row[need].strip(): bad.append(f"k={x['k']}: {need} empty")
     row["id"] = f"p{nid}"; nid += 1
+    bad += public_text.check_module(row)
     new.append(row)
     if any(x.get(k) for k in module_files.FIELDS): said[row["id"]] = x
 with open(os.path.join(HERE, "components-skips.tsv"), encoding="utf-8", newline="") as f: ruled_out = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -110,4 +114,6 @@ print(f"rows +{len(new)} ({new[0]['id']}..{new[-1]['id']})" if new else "rows +0
 if new:
     ids = ",".join(r["id"] for r in new)
     print(f"next: 1. docker/run.sh python3 data/generate.py\n      2. python3 data/get_documents.py {ids}   (which documents have no copy here yet. Downloading them needs d's yes)\n"
-          "      3. if something was downloaded, the first command again")
+          "      3. if something was downloaded, the first command again\n"
+          "      4. python3 data/file_evidence.py --write   (the evidence for layout and schematic, from the files that the component program found)\n"
+          "      5. python3 data/generate.py --table-only")
