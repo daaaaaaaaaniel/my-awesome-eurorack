@@ -127,14 +127,14 @@ This is only a list. d decides which issues are closed or changed.
 | `runlist.py`, `runlist.tsv` | list the folders that nobody has looked at yet | probably `modules`, with its report | `commit_chunk.py`, `prefetch.sh`, `cards.py` | not yet |
 | `prefetch.sh`, `components-out.tsv` | collect everything about new folders in advance | probably `modules` and `components` | `multiboard.py`, `blanks.py`, which nobody uses either | ask d |
 | `multiboard.py`, `multiboard.tsv` | guess why a folder has several boards | probably `modules` | nobody (checked on 2026-12-28) | ask d |
-| `file_evidence.py` | writes which files the values in `layout` and `schematic?` rest on. It isn't old, but new since 2026-12-28 | `details`, which takes the files from `components` in the same way | `generate.py`, in every run | not yet |
+| `file_evidence.py`, `file_evidence_test.py` | writes which files the values in `layout` and `schematic?` rest on, and says which links `schematic?` may hold. It isn't old, but new since 2026-12-28 | `details`, which takes the files from `components` in the same way | `generate.py`, in every run | not yet |
 | `extract.sh`, `readme-extracts/` | take licence, maker and similar lines out of READMEs | `details` for the licences (d, 2026-12-26), probably also for the rest | `prefetch.sh`, `cards.py`, by hand | not yet |
 | `cards.py`, `commit_chunk.py`, `drafts/current.json` | prepare the row of a new module, and write it after somebody has decided | probably `modules` and `details`. How they share this work isn't planned | by hand, for new modules | not yet |
 | `deferred.tsv` | folders that were postponed. It is empty now | probably `modules`, with the kind `set aside` | `cards.py`, `commit_chunk.py` | not yet |
 | other files in `drafts/` | decisions from September and October that are already in the main table | nothing planned, and nothing needed | nobody | ask d |
 | **Changes and copies of the makers' files** | | | | |
 | `backup_files.py`, `backup_files_test.py` | decide which files belong in the private backup, and add them | `backup` | `generate.py`, and by hand | not yet |
-| `recheck.py`, `rechecks.tsv`, `recheck-done.tsv` | look for changes in repos that we have left out for now | `crawler` finds the changes, `modules` reports them | `generate.py` can stop without a recheck | not yet |
+| `recheck.py`, `recheck_test.py`, `rechecks.tsv`, `recheck-done.tsv` | look for changes in repos that we have left out for now | `crawler` finds the changes, `modules` reports them | `generate.py` can stop without a recheck | not yet |
 | `web_fetch.py`, `web-sources.tsv`, `web-links.tsv` | save web pages that modules rest on, and what they link to | not decided. The [notes on the crawler](crawler/spec.md#what-isnt-decided) have the question | `generate.py` | not yet |
 | **Details of the modules** | | | | |
 | `panel_photos.py`, `panel_shared_test.py`, `panel_svg_test.py` | find panels, HP, photos and build guides | probably `details` | `commit_chunk.py` | not yet |

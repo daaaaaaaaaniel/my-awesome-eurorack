@@ -18,6 +18,7 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
 
   In the alpha, the component program reports both. Its specification says how, in step 1.
 - **Whether a module goes into the main table or into the list of commercial modules isn't something that a program can work out.** d called it 'a wholistic decision' (2026-10-23). The licence counts, and also whether there are production files, and whether the module is only available noncommercially. A program can only collect these facts for d. The exact policy is still open (`STATE.md`).
+- **A new repo is a duplicate only if its latest commit is contained in a repo that we already take** (d, 2026-12-28). A fork that somebody has developed further isn't one. d: 'if the new repo has a latest commit that isn't contained in the other repo, its not a duplicate.'
 - **If several modules share a folder, whoever adds such a module names its files.** d found this complex and asked whether our current practice has a precedent (2026-12-23). It does: this is already done today.
 
 ## Proposal, not decided
@@ -48,6 +49,7 @@ These follow from [the second rule for all functions](../README.md#a-second-rule
 - **Some folders in makers' repos were never looked at,** and no list says so. [Issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) has the folders found so far. One cause is that the search for modules only knows certain file types and ignores all others without a message. Another is that two of our lists of file types have drifted apart. By [the rule for all functions](../README.md#one-rule-for-all-functions), there should be only one such list.
 - **Some modules have their boards in another repo than the one in our list of modules,** and one module has them in two other repos ([issue 16](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/16)). `places.tsv` has only one local repo for each module.
 
+- **Four scripts find out from an agent's sentence which module a folder belongs to.** For example, they search 'part of the LittleBen row' for the name of the module, and they can come to different answers. `modules` will work it out instead ([overview](../README.md#scripts-that-still-read-sentences-by-agents)). In a trial on 2026-12-28 with the 121 folders in `data/skip-panels.tsv`, `data/module-files.tsv` gave the same module for 81, and the position of the folder for 38 more. **Still missing:** a rule that recognises old versions and backups, because neither of the two shows that.
 - `data/skip_panels.py` passes over too many lines of `data/skips.tsv`. `NOT_CURRENT` in line 15 looks for `older` without a word boundary, so it also finds it in 'folder'. At least 9 lines that name a panel folder are affected (found on 2026-12-28 with 695e1ca37). The correction changes `data/skip-panels.tsv`, which the component program reads, so it needs a complete run.
 
 ## What isn't decided

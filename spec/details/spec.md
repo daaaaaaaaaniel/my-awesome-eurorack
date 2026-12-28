@@ -22,6 +22,15 @@ It reads two things from other functions:
 
 d has already made rules about how to read licences. They stand in `CLAUDE.md`, under 'Table conventions'. One example is that the nearest statement counts, so a licence in the module's own folder comes before one in the main folder of the repo.
 
+**`details` makes the spelling of a license uniform, but never guesses which license the maker meant** (d, 2026-12-28: 'We should never speculate about the license that the author intended to use, but we should also standardize language in cases where there is a clear and unambiguous answer.'). d's examples:
+
+| The maker writes | `details` saves |
+|---|---|
+| `CC-BY-SA 4.0` or `CC BY-SA 4.0` | `CC BY-SA 4.0` |
+| `CC-BY-SA` or `CC BY-SA` | `CC BY-SA` |
+
+A license without a version and the same license with a version stay two different entries (d: '`CC-BY-SA 4.0` and `CC-BY-SA` should not be collapsed/conflated together'). d didn't say which spelling to use. `CC BY-SA` is the one that `data/modules.tsv` already uses.
+
 ## What is settled
 
 - **No value is invented.** Each value comes from a file or a quoted line, and a blank is better than a guess (`CLAUDE.md`, 'Hard rules').
@@ -52,8 +61,9 @@ d, 2026-12-28: 'I want the updated programs to aim for minimal agent reliance.' 
 - **Panels:** the same panel is often there in several file types, and panels that are drawn inside the file of the main board aren't found ([issue 17](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/17)). For some modules, we name the type of a panel file but don't record the file itself ([issue 26](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/26)).
 - **Pictures that aren't photos:** drawings made with the program Fritzing are listed as photos, and the way to build the module that they show isn't recorded ([issue 2](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/2)).
 - **Licences that their evidence doesn't show:** nothing compares a saved licence with the sentence that was saved as its evidence. On 2026-12-26, we found four modules with the version 4.0 whose READMEs only say 'cc-by-sa'. d: 'if the repo that contains a module doesn't say `4.0` and there is no other reason given to assign `4.0`, then it seems likely that the earlier `4.0` designation was an error.' For six other modules, the saved sentence wasn't about the licence at all.
-- **60 values and the files of their modules don't fit together** (2026-12-28). `data/to-look-at.tsv` names them, with the kind 'a value and the maker's files don't fit together'. Most have 'gerbers' in `layout`, but the component program lists no gerbers for the module. 24 of them belong to GroundGrown (p778 to p801): their modules share one folder, and the word 'gerbers' seems to come from the archives of other modules there. Nobody has looked at the others one by one yet.
+- **53 values and the files of their modules don't fit together** (2026-12-28). `data/to-look-at.tsv` names them, with the kind 'a value and the maker's files don't fit together'. Most have 'gerbers' in `layout`, but the component program lists no gerbers for the module. 24 of them belong to GroundGrown (p778 to p801): their modules share one folder, and the word 'gerbers' seems to come from the archives of other modules there. Nobody has looked at the others one by one yet.
 - **Evidence for the maker and the type can still say too little.** The check only finds internal wording. It can't find a sentence that doesn't show the value.
+- **The same license is spelled in two ways today** (2026-12-28). `data/modules.tsv` has `CC0-1.0` for 13 modules and `CC0 1.0` for one. The versions of the CERN licenses are also written differently, for example `CERN-OHL-W-2.0` and `CERN-OHL-P v2`.
 - **Licences of part libraries:** a design file can also contain the licence of a library that its parts come from, for example SparkFun's. That isn't the licence of the module.
 
 ## What isn't decided

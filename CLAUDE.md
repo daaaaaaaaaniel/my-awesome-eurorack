@@ -343,6 +343,8 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
 `triage.tsv`; d, 2026-09-26): GitHub's TSV viewer stops with "Illegal quoting" on a `"` inside an
 unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 
+- **Agents' sentences are only for people.** Never make a program read a fact from one. The program works out the fact from the makers' files and saves it in a field.
+  If it can't, it leaves the field blank and records why. (d, 2026-12-28)
 - **Technical questions don't go to d** (d, 2026-12-25: 'It shouldn't ask me for feedback'). How a program works, how a file is read or how something is
   tested is decided by the session that reviews the work, or by yourself if there is none. Write the reason where the rule stands. If a program can't tell
   something, it leaves a blank with the reason. It doesn't make a list of questions for people.

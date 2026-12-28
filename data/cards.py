@@ -120,7 +120,7 @@ def license_of(sec):
 
 EASYEDA = re.compile(r"(^|/)(easy ?eda|pcb-?data)|easyeda|(^|[/_ -])(sch|pcb)[_ .-]", re.I)
 SCH = re.compile(r"(sch|schem|circuit)[^/]*\.(pdf|png|jpe?g|svg)$", re.I)
-EDA = re.compile(r"\.(kicad_pcb|kicad_sch|kicad_pro|pro|sch|brd|dch|dip|fzz|json|epro)$", re.I)
+IN_SOURCES = re.compile(r"\.(kicad_sch|sch|dch|fzz|epro)$", re.I)      # these can hold a schematic. A board file never does (p392, p402)
 GERB = re.compile(r"gerber|\.(gbr|gtl|gbl|gko|gm1|drl)$|(gerb|fab|pcb|jlc|seeed|pcbway|oshpark|board|panel)[^/]*\.zip$", re.I)
 
 # a schematic in such a folder belongs to a test circuit (p621, p900); a board so named is the smaller one of a module with several (p217)
@@ -156,9 +156,8 @@ for i, r in enumerate(pick):
             or (re.search(r"schem", os.path.dirname(p), re.I) and re.search(r"\.(pdf|png|jpe?g|svg)$", p, re.I))]
     schs = [p for p in schs if not re.search(r"bom|parts|layout|placement|panel|silk", os.path.basename(p), re.I)]
     easyeda = [p for p in files if p.lower().endswith(".json") and EASYEDA.search(p if d == "." else p[len(d) + 1:])]   # a guess from names: open one
-    has_eda = any(EDA.search(p) for p in files if not p.lower().endswith(".json")) or bool(easyeda)
     own = schematic_of(schs, d)
-    sch = f"https://github.com/{repo}/blob/{br}/{quote(own, safe='/')}" if own else ("x" if has_eda else "")
+    sch = f"https://github.com/{repo}/blob/{br}/{quote(own, safe='/')}" if own else ("x" if easyeda or any(IN_SOURCES.search(p) for p in files) else "")
     lay = []
     if ext["kicad_pcb"] or ext["kicad_sch"] or ext["kicad_pro"]: lay.append("kicad")
     elif (ext["brd"] and not ext["pro"]): lay.append("eagle")
