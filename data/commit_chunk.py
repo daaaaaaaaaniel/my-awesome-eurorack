@@ -114,6 +114,4 @@ print(f"rows +{len(new)} ({new[0]['id']}..{new[-1]['id']})" if new else "rows +0
 if new:
     ids = ",".join(r["id"] for r in new)
     print(f"next: 1. docker/run.sh python3 data/generate.py\n      2. python3 data/get_documents.py {ids}   (which documents have no copy here yet. Downloading them needs d's yes)\n"
-          "      3. if something was downloaded, the first command again\n"
-          "      4. python3 data/file_evidence.py --write   (the evidence for layout and schematic, from the files that the component program found)\n"
-          "      5. python3 data/generate.py --table-only")
+          "      3. if something was downloaded, the first command again. It also writes the evidence for layout and schematic")

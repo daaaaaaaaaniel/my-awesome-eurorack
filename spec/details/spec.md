@@ -30,7 +30,22 @@ d has already made rules about how to read licences. They stand in `CLAUDE.md`, 
 - **Each kind of text has its own place** (d, 2026-12-28: 'there seem to be 3 different kinds of things mixed together: info about the genealogy of a module + tips for builders + notes for developers'). The relatives of a module are in `notes`, warnings in `build_notes`, evidence in the columns ending in `_basis`, and our own remarks in `for_developers`. The top of `data/public_text.py` has the rules. That `build_notes` is empty for most modules is right (d: 'These are notes for extenuating circumstances. Most modules shouldn't have them.').
 - **Every value has a column for its evidence, and a program may overwrite its own evidence,** because the remarks of people stand in `for_developers`, which no program writes. For layout and schematic, the evidence comes from the results of `components` (`data/file_evidence.py`).
 
+## What still needs an agent or a person for a new module
+
+d, 2026-12-28: 'I want the updated programs to aim for minimal agent reliance.' So nothing stops if `build_notes` or `for_developers` is empty, and nothing asks for them. Today, these steps aren't done by a program:
+
+| Step | Who does it today | Why no program does it |
+|---|---|---|
+| maker, type, licence, prototype mark, and the evidence for them | an agent, from the card that `cards.py` prepares | they come from sentences in READMEs. `cards.py` already proposes some of them. The program `details` could take over the clear cases |
+| the values in `layout` and `schematic?` | an agent, who takes over what the card proposes | the component program already knows most of the files, but nobody has built the step from the files to the value yet. The evidence for both is written by `data/file_evidence.py` in every run of `generate.py` |
+| relatives of the module (`notes`) | an agent | they stand in free text, often at the end of a README |
+| warnings for builders (`build_notes`) | an agent, only if there is one | no program can see that a sentence in a README is a warning. Without an agent, the cell stays empty, which is right for most modules |
+| our own remarks (`for_developers`) | whoever has something to record | they are about decisions by people |
+| the list of everything to look at | nobody. `generate.py` makes it | |
+
 ## What isn't solved
+
+- **No program notices when a text by hand may be out of date** (2026-12-28). `notes`, `build_notes` and the columns ending in `_basis` can name a file that the maker changes later. For answers by hand, this works already: they have fingerprints. A way to build it: a table written by `generate.py` has the fingerprint of each text and of each file that it names. If the file has changed and the text hasn't, the module is on the list `data/to-look-at.tsv`. Until then, whoever takes in a newer version of a module checks its texts ([step 4](../components/switch.md#a-newer-version-of-a-module)).
 
 - **`cards.py` misses a CC licence without a version** (found on 2026-12-27 with p1058). For 'Panels and PCBs licensed cc-by-sa', the card says 'unclear - see card' and doesn't show the sentence. Until it's corrected, read the README's text in `data/readme-extracts/`, and never add a version that the maker doesn't state.
 - **Versions:** `details` needs the same decision as `components` about which version counts. The [overview](../README.md#where-functions-still-overlap) lists this as an overlap.

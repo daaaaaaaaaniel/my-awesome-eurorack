@@ -4,15 +4,16 @@
   python3 data/file_evidence.py            say whose evidence is missing or out of date, and which values don't fit the files. Changes nothing
   python3 data/file_evidence.py --write    write it. Only the part that begins with 'Files: ' belongs to this script
 
-Run it after the component program, because it takes the files from there (module-documents.tsv): which boards, gerbers and schematics
+generate.py does this by itself in every run, also with --table-only, so nobody has to think of it (d 2026-12-28: 'I want the updated
+programs to aim for minimal agent reliance'). It takes the files from the component program (module-documents.tsv): which boards, gerbers and schematics
 belong to a module, and which of them are older versions. So the evidence can't contradict the THT/SMD answer. It reads no file of a
-maker and downloads nothing. generate.py says when something is out of date.
+maker and downloads nothing.
 
 A cell can have two parts, separated by ' | ': a sentence that somebody wrote ('The photo X shows the module built on perfboard.'),
 and after it 'Files: ...' from here. If the sentence already names all the files, there is no second part.
 If a value doesn't fit the files, nothing is written about it. find() returns these cases, and generate.py puts them into
 data/to-look-at.tsv. A blank `layout` only gets 'no board file and no gerbers' if that is certain: no such file, no archive and no file
-of a type that this script doesn't know (p324: its boards are for DesignSpark PCB, and the component program doesn't list them)."""
+of a type that this script doesn't know. Otherwise the sentence names the files that leave it open (p324: its boards are for DesignSpark PCB, and the component program doesn't list them)."""
 import csv, os, re, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import component_results as results, layouts
 csv.field_size_limit(10**9)
@@ -21,7 +22,7 @@ MARK, SEP, MOST = "Files: ", " | ", 8
 FORMATS = (("kicad", "KiCad", r"\.kicad_(pcb|sch)$"), ("eagle", "Eagle", r"\.(brd|sch)$"), ("easyeda", "EasyEDA", r"\.(json|epro)$"),
            ("diptrace", "DipTrace", r"\.(dip|dch)$"), ("fritzing", "Fritzing", r"\.fzz?$"))
 DRAWN = ("stripboard", "protoboard", "breadboard")
-OURS = re.compile(r"Files: |The maker's files for this module include no board file|The board files? .* no components\.$")      # what this script writes
+OURS = re.compile(r"Files: |The maker's files for this module include no board file|No (?:board|schematic) file |The board files? .* no components\.$")      # what this script writes
 NO_LAYOUT = "The maker's files for this module include no board file and no gerbers."
 # Types of files that can't be a circuit board. If a module without a layout has any other type, nothing is written
 HARMLESS = set("md txt pdf png jpg jpeg gif svg webp bmp tif tiff psd ai heic mov mp4 wav mp3 csv tsv xls xlsx ods numbers doc docx odt rtf html htm css js ts jsx tsx vue "
@@ -56,9 +57,9 @@ def layout(module, D):
         empty = once(name(d, module) for d in D if d["kind"] == "board" and d["why"] == "no components")
         if empty and all(d["why"] in ("no components", "backup", "identical copy") for d in D if d["kind"] in ("board", "gerbers", "archive")):
             return f"The board file{'s' * (len(empty) > 1)} {listed(empty)} {'have' if len(empty) > 1 else 'has'} no components.", ""
-        if F is None or not F or any(d["kind"] in ("board", "gerbers", "archive") for d in D): return "", ""
-        if {os.path.splitext(f)[1].lower().lstrip(".") or "license" for f in F} - HARMLESS: return "", ""
-        return NO_LAYOUT, ""
+        if not F: return "", ""
+        open_ = once([name(d, module) for d in D if d["kind"] in ("board", "gerbers", "archive")] + [f for f in F if (os.path.splitext(f)[1].lower().lstrip(".") or "license") not in HARMLESS])
+        return (f"No board file or gerbers were found for this module. It isn't clear whether these files belong to it or contain a board: {listed(open_)}" if open_ else NO_LAYOUT), ""
     out, wrong = [], []
     for word, label, rx in FORMATS:
         if word not in value: continue
@@ -90,6 +91,9 @@ def schematic(module, D):
     L = once(name(d, module) for d in D if d["kind"] == "schematic" and d["used"] != "no")
     if module["schematic"] == "x": return (listed(L), "") if L else ("", "schematic? says x, but the component program found no schematic")
     if not module["schematic"] and L: return "", f"schematic? is blank, but there is {listed(L)}"
+    if not module["schematic"] and (F := files_of(module)):
+        pdfs = [f for f in F if f.lower().endswith(".pdf")]
+        return "No schematic file was found for this module." + (f" It isn't clear whether one of these PDFs shows the schematic: {listed(pdfs)}" if pdfs else ""), ""
     return "", ""
 
 def split(cell):
@@ -117,18 +121,22 @@ def find(modules, documents=None):
             if bad and not own: wrong.append((m["id"], column, bad))
     return new, wrong
 
-def main(a):
-    if a not in ([], ["--write"]): sys.exit(__doc__)
-    path = os.path.join(HERE, "modules.tsv")
+def update(write=True, path=os.path.join(HERE, "modules.tsv")):
+    """bring the two columns of modules.tsv up to date. Returns the same as find()"""
     with open(path, encoding="utf-8", newline="") as f: r = csv.DictReader(f, delimiter="\t"); cols = r.fieldnames; M = list(r)
     new, wrong = find(M)
-    if a and new:
+    if write and new:
         for m in M:
             for c in ("layout_basis", "schematic_basis"): m[c] = new.get((m["id"], c), m[c])
         with tempfile.NamedTemporaryFile("w", encoding="utf-8", newline="", dir=HERE, delete=False) as f:
             w = csv.DictWriter(f, fieldnames=cols, delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(M)
         os.chmod(f.name, 0o644); os.replace(f.name, path)
-    else:
+    return new, wrong
+
+def main(a):
+    if a not in ([], ["--write"]): sys.exit(__doc__)
+    new, wrong = update(write=bool(a))
+    if not a:
         for (i, c), t in list(new.items())[:20]: print(f"{i} {c}: {t or 'nothing'}")
     print(f"{len(new)} cells {'written' if a else 'missing or out of date'}, {len(wrong)} values that don't fit the files")
 if __name__ == "__main__": main(sys.argv[1:])
