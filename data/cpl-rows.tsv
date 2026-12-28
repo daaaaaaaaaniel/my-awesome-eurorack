@@ -120,7 +120,6 @@ p232	bmoren/attenuated-nearness	Attenuated nearness	cpl-ready	board		cpl-ready
 p233	breakfastelectroacoustics/basic-bipolar-input-eurorack-power-supply	Basic Bipolar Input Eurorack Power Supply	no-smd	board		no-smd		
 p234	breakfastelectroacoustics/basic-eurorack-power-supply	Basic Eurorack Power Supply	no-smd	board		no-smd		
 p235	butchwarns/Eurorack_Bus_Board	Eurorack Bus Board	no-smd	board		no-smd		
-p236	caseyjholmes/ADSR	ADSR	cpl-ready	board		cpl-ready		
 p238	caseyjholmes/HMLFO	HMLFO	cpl-ready	shipped files			cpl-ready	
 p240	caseyjholmes/MMPV3	MMPV3	cpl-ready	shipped files			cpl-ready	
 p243	chairaudio/ILSE	ILSE	no-smd	board		no-smd		
