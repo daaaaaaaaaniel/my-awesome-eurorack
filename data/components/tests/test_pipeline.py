@@ -12,6 +12,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import common
 import extract
 import find
+import results
 import sources
 
 
@@ -148,6 +149,20 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(d['bad.zip'],('archive','unreadable'))
         self.assertEqual(d['stuff.json'][0],'not a document')
         self.assertNotIn('x.jpg',d)
+        self.assertEqual([r['references'] for r in self.parts],['R1'])
+
+    def test_left_out_because_of_its_size(self):
+        self.add('guide.pdf',None)
+        self.add('bom.csv',b'Ref,Value\nR1,10k\n')
+        self.run_both()
+        self.assertEqual({r['document']:r['status'] for r in self.docs}['guide.pdf'],'missing')
+        index = self.root/'repo-index/maker/synth.tsv'
+        index.write_text(index.read_text().replace('guide.pdf\tmissing\t','guide.pdf\tmissing\t'+common.LEFT_OUT))
+        self.run_both(write=False)
+        self.assertEqual({r['document']:(r['status'],r['reason']) for r in self.docs}['guide.pdf'],('left out','over 20 MB'))
+        self.assertEqual({r['document']:r['status'] for r in self.reports}['guide.pdf'],'left out')
+        info = results.evidence(self.docs,[],'panel.zip')
+        self.assertEqual((info['missing'],info['left_out']),('','panel.zip | guide.pdf (over 20 MB)'))
         self.assertEqual([r['references'] for r in self.parts],['R1'])
 
     def test_nested_and_blocked(self):

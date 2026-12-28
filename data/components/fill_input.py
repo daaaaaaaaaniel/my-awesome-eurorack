@@ -31,6 +31,7 @@ DATA = HERE.parent
 sys.path.insert(0, str(DATA))
 import by_hand
 import repofile
+from common import LEFT_OUT
 
 BAD_NAME = re.compile(r'[\t\r\n]')
 SEPARATOR = ' | '
@@ -395,6 +396,10 @@ def main():
             if repofile.for_agents(path):
                 counts['addressed to AI agents'] += 1
                 report.append((name, 'copy left out', path, 'addressed to AI agents', ''))
+            elif types.document(path) and repofile.left_out(name, path, h=fingerprint):
+                copy = LEFT_OUT
+                counts['too large'] += 1
+                report.append((name, 'copy left out', path, 'a PDF or picture over 20 MB', ''))
             elif types.document(path):
                 copy = found[path]
                 counts['copy' if copy else 'no copy'] += 1

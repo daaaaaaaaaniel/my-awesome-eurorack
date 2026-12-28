@@ -54,6 +54,12 @@ Eight4aWish/eurorack_electronics	docs/lpg_bom.csv	BOM	P3, P7	2	500K log (A)					
 Eight4aWish/eurorack_electronics	docs/lpg_bom.csv	BOM	XS1-XS8	8	Switched mono 3.5mm																PJ-301M (Kobiconn) or equivalent					
 Eight4aWish/eurorack_electronics	docs/lpg_bom.csv	BOM	XS9	1	Switched mono 3.5mm																PJ-301M (Kobiconn) or equivalent					
 Eight4aWish/eurorack_electronics	docs/lpg_bom.csv	BOM	XP1	1	2x5 IDC																Eurorack power 16-pin compatible					
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P1		100K lin															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P2		100K lin															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P3		500K log, rheostat															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P5		100K lin															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P6		100K lin															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
+Eight4aWish/eurorack_electronics	docs/lpg_breadboard_placement.md	BOM	P7		500K log, rheostat															Pots (6 total — 9mm PCB rotary; the three legs land on a/b/c control positions)						
 Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/analogue_board_pico_revb.kicad_sch	schematic	A101	1	Raspberry Pi Pico 2	analogue_board:Pico2_Socket								SC1631 on 2x20 female headers								hand-soldered				
 Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/analogue_board_pico_revb.kicad_sch	schematic	J101	1	RUN	analogue_board:WiringHoles_1x02_G2					not in BOM											bare holes				
 Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/analogue_board_pico_revb.kicad_sch	schematic	J102	1	ESP32-P4 own I2C	analogue_board:WiringHoles_1x02					not in BOM											bare holes				

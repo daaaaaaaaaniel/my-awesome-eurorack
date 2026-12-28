@@ -27,6 +27,7 @@ NOT_KNOWN = '?'                  # the quantity of a row that only says how many
 MISSED = 'components missed'
 TIME_RAN_OUT = 'the time ran out'     # it says nothing about the document itself
 NOTHING_FOUND = 'no components found'
+LEFT_OUT = 'left out'      # instead of a copy: a PDF or picture over 20 MB, see data/repofile.py
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "

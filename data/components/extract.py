@@ -12,7 +12,7 @@ import ibom
 import kicad
 import tables
 from common import archive_parts
-from common import (DOCS, EXTRACT, MISSED, REPORT, SAVED, Problem, Reading, Words,
+from common import (DOCS, EXTRACT, LEFT_OUT, MISSED, REPORT, SAVED, Problem, Reading, Words,
                     code_stamp, digest, index, inputs, message, options, parallel,
                     pending, read_state, read_table, saved_name, state_dir, tsv, write_state)
 from sources import exclusion, extension, load_member
@@ -127,7 +127,7 @@ class Reader:
     def attempt(self,doc,last):
         # spec-beta.md: What if a document that was read before is now missing or unreadable?
         path,kind,fp = doc['document'],doc['kind'],doc['fingerprint']
-        if kind=='unknown' and last.get('saved'):
+        if kind=='unknown' and last.get('saved') and doc['status']!=LEFT_OUT:
             kind = last['saved']['kind']
         stamp = self.stamps[family(kind,path)]
         key = digest([doc['status'],doc['reason'],fp,stamp,doc['files'],kind])

@@ -9,7 +9,7 @@ import re
 
 from answers import (DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
                      module_grade, tally, with_entry)
-from common import (NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, digest, message, options,
+from common import (LEFT_OUT, NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, digest, message, options,
                     parallel, read_state, read_table, state_dir, tsv, write_state)
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
@@ -39,7 +39,8 @@ def evidence(docs,selected,excluded):
         return join(d['document'] for d in group if test(d))
     return dict(missing=paths(docs,lambda d:d['status']=='missing'),
                 unreadable=paths(docs,lambda d:d['status']=='unreadable'),
-                new=paths(selected,lambda d:d['new']=='yes'),left_out=excluded,
+                new=paths(selected,lambda d:d['new']=='yes'),
+                left_out=join([excluded]*bool(excluded)+[d['document']+' (over 20 MB)' for d in docs if d['status']==LEFT_OUT]),
                 previous=paths(selected,lambda d:d['previous']=='yes'),
                 out_of_date=paths(selected,lambda d:d['out_of_date']=='yes'))
 

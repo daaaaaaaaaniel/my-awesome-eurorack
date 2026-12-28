@@ -317,7 +317,7 @@ page	repo	description	language	updated	head_sha	default_branch
 11	diyelectromusic/sdemp_pcbs	PCB designs for SDEMProjects	NONE	Sep 4, 2026	5cd803a	main
 11	VikingCube/VC-PCB-Midi	VC-Midi-PCB	NONE	Dec 6, 2022	0dfe013	main
 11	jortigoso/output_1	Simple Eurorack compatible output module with headphone driver.	NONE	Jul 3, 2023	c8fafe8	main
-11	VoltageFoundryMod/IRONMix	Eurorack Line-level mixer and Headphone Output module in 4HP	NONE	Jul 23, 2026	ea158fb	main
+11	VoltageFoundryMod/IRONMix	Eurorack Line-level mixer and Headphone Output module in 4HP	C++	Dec 16, 2026	9fb3384	main
 11	fablabnk/EuroTubeScreamer	NONE	NONE	Apr 6, 2024	ab21543	main
 11	samjkent/modular-mixer	NONE	HTML	Sep 10, 2021	ea3fa94	main
 11	Testbild-synth/headphone	"passive 3HP eurorack headphone output module made as a commission from ""Krach der Roboter"""	NONE	Aug 18, 2023	2c2f494	main

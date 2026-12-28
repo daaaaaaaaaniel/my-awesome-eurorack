@@ -14,6 +14,7 @@ from collections import Counter
 from datetime import datetime
 from urllib.parse import quote
 from find_boms import BOMDIR, BOMF, find
+import layouts, repofile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 15
@@ -166,6 +167,7 @@ for i, r in enumerate(pick):
     if ext["dip"] or ext["dch"]: lay.append("diptrace")
     if ext["fzz"]: lay.append("fritzing")
     if any(GERB.search(p) for p in files): lay.append("gerbers")
+    by_hand = layouts.found(files, d, lambda p: repofile.get_or_none(repo, iv.get("sha") or br, p)); lay += [k for k, _ in layouts.BOARDS if k in by_hand]
     bomf = [p for p in files if BOMF.search(os.path.basename(p)) or BOMDIR.search(p)]
     link = f"https://github.com/{repo}" if d == "." else f"https://github.com/{repo}/tree/{br}/{quote(d, safe='/')}"
     drafts.append({
@@ -193,7 +195,7 @@ for i, r in enumerate(pick):
     br_sig = [l for l in sec.get("brand/creator signals", []) if l.strip()][:2]
     for l in ([] if same else br_sig): print(f"   brand: {re.sub(r'^[0-9]+:', '', l).strip()[:140]}")
     print(f"   sch: {sch.split('/blob/'+br+'/')[-1][:80] if sch.startswith('http') else sch or '-'}"
-          + (f" (of {len(schs)})" if len(schs) > 1 else "") + f" | layout: {' + '.join(lay) or '-'} | bom: {len(bomf)}")
+          + (f" (of {len(schs)})" if len(schs) > 1 else "") + f" | layout: {' + '.join(lay) or '-'}{' (OPEN THESE LAYOUTS: ' + ', '.join(p.split('/')[-1] for L in by_hand.values() for p in L[:2]) + ')' if by_hand else ''} | bom: {len(bomf)}")
     if bomf: print(f"   BOMS ({len(bomf)}, of this module? If the folder holds several modules, name this one's BOM in 'files'): {'; '.join(p if d == '.' else p[len(d) + 1:] for p in bomf[:6])[:260]}")
     # d 2026-12-22 (issue 22): no BOM file in the folder - the places where the designer may give one. Open them; a real one
     # goes in data/bom-links.tsv once the row has its id
