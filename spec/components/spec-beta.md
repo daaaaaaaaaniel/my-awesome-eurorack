@@ -859,7 +859,7 @@ A placement file of the maker can fill this gap, but only if it belongs to this 
 | All positions are certain, but at least one component has no number | `cpl-ready` |
 | All positions are certain, and every component has a number | `parts-identified` |
 
-**What is missing:** for each component that keeps the grade from being higher, the program saves what is missing, and its contradictions if it has any, such as `R2: no number · not in the placement file`. The list also names the missing numbers if the grade is `needs-cleanup`. It shows what the maker would have to add, and whether the grade depends on contradictions. For example, p191 gets `cpl-ready`, because 14 components have no number, and its placement files name none of these 14.
+**What is missing:** for each component that keeps the grade from being higher, the program saves what is missing, and its contradictions if it has any, such as `R2: no number · not in the placement file`. If several of them have the same reference, the list says how many, such as `R1 (2x)`. The list also names the missing numbers if the grade is `needs-cleanup`. It shows what the maker would have to add, and whether the grade depends on contradictions. For example, p191 gets `cpl-ready`, because 14 components have no number, and its placement files name none of these 14.
 
 If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 
@@ -898,9 +898,9 @@ The program can't tell which document is right. So it saves what each of them sa
 | `R1 10k, R2 10k, Q1 J112 not marked as SMD` | `R1 10k` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · not in the placement file; R2: no number · not in the placement file | as in p363 |
 | `R1 10k, Q1 J112 not marked as SMD` | `R1 10k, Q1 BC847` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · another value | the position belongs to another part |
 | `R1 10k, Q1 J112 not marked as SMD` | `R1 10k, Q1 J112 back` | `R1 10k, Q1 J112` | needs-cleanup | Q1: not marked as SMD · another side | |
-| `R1 10k, R1 10k` | | `R1 10k` | needs-cleanup | R1: same reference twice | |
+| `R1 10k, R1 10k` | | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | |
 | `R1 10k, R1 10k` | `R1 10k, R1 10k` | `R1 10k` | parts-identified | | |
-| `R1 10k, R1 10k` | `R1 10k / R1 10k` | `R1 10k` | needs-cleanup | R1: same reference twice | two placement files, and each names only one |
+| `R1 10k, R1 10k` | `R1 10k / R1 10k` | `R1 10k` | needs-cleanup | R1 (2x): same reference twice | two placement files, and each names only one |
 | `R1 10k, R3 1R` | `R1 10k, R3 10R` | `R1 10k, R3 1R` | parts-identified | | another value, as in p447, but it doesn't matter for the grade |
 | `R1 10k, R4 4.8k` | | `R1 10k, R4 2.4k` | cpl-ready | R4: no number · another value | the number belongs to another part (seen in p71) |
 | `R1 10k, R4 1k 0603` | | `R1 10k, R4 1k 0402` | cpl-ready | R4: no number · another package | as `R45` in p284 |

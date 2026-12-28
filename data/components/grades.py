@@ -208,11 +208,11 @@ def grouped(lines):
 
 
 def listed(items):
-    """`items`: (reference, text). `R2, R3: no number; Q1: …`"""
-    by={}
+    """`items`: (reference, text). `R2, R3: no number; Q1 (2x): …`"""
+    by=defaultdict(Counter)
     for ref,text in items:
-        by.setdefault(text,{})[ref.strip() or '(no reference)']=None
-    return '; '.join(', '.join(refs)+': '+text for text,refs in by.items())
+        by[text][ref.strip() or '(no reference)']+=1
+    return '; '.join(', '.join(ref+f' ({n}x)'*(n>1) for ref,n in refs.items())+': '+text for text,refs in by.items())
 
 
 # spec-beta.md: How does the program work out the grade?
