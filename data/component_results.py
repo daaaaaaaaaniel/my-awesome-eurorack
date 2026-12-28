@@ -24,7 +24,7 @@ def _lists(name):
     for r in _rows(name): out[r["module"]].append(r)
     return dict(out)
 def answers():
-    """module -> its line. What the fields mean: spec/components/spec-beta.md, 'What is in answers.tsv?'"""
+    """module -> its line. What the fields mean: spec/components/spec-post-beta.md, 'What is in answers.tsv?'"""
     return {r["module"]: r for r in _rows("answers.tsv")}
 def grades(): return _lists("grades.tsv")            # module -> its boards
 def boms(): return {r["module"]: r for r in _rows("generated-boms.tsv")}

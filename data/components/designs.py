@@ -4,7 +4,7 @@ import re
 
 from common import Problem, pads, xml
 
-# spec-beta.md: How does the program read boards, schematics and iBOMs?
+# spec-post-beta.md: How does the program read boards, schematics and iBOMs?
 def eagle(data,kind,out):
     if data.lstrip().startswith(b'PCBNEW-BOARD'):
         raise Problem('legacy PCBNEW-BOARD KiCad format is unsupported')
@@ -66,7 +66,7 @@ def eagle(data,kind,out):
         out.add(row,out.custom(attrs.items()),marks)
 
 
-# spec-beta.md: How does the program read boards, schematics and iBOMs? (Files of DIY Layout Creator)
+# spec-post-beta.md: How does the program read boards, schematics and iBOMs? (Files of DIY Layout Creator)
 DRAWN_ON = {'VeroBoard':'stripboard','PerfBoard':'perfboard','Breadboard':'breadboard'}
 
 

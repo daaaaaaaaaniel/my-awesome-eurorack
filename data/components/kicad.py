@@ -6,7 +6,7 @@ from patterns import decode_text
 from common import archive_tail
 from common import Problem, norm, pads
 
-# spec-beta.md: How does the program read boards, schematics and iBOMs?
+# spec-post-beta.md: How does the program read boards, schematics and iBOMs?
 # A bracket without brackets or strings inside, such as (xy 1 2), is one token. Most of a board consists of these. The last
 # choice is a string without an end. The corners of an area, (pts (xy 1 2) (xy 3 4) ...), are left out: nothing uses them.
 CORNERS = re.compile(r'\(pts\s*+(?:\(xy [^()"]*+\)\s*+)++\)')
@@ -126,7 +126,7 @@ def linked(path, file):
 
 
 def sheet_names(data, path):
-    # spec-beta.md: How does the program notice that a document is missing or unreadable?
+    # spec-post-beta.md: How does the program notice that a document is missing or unreadable?
     if data.startswith(b'EESchema'):
         text,_ = decode_text(data)
         return [linked(path,unescape(m[1])) for m in re.finditer(r'^F1\s+'+QUOTED, text,re.M)]

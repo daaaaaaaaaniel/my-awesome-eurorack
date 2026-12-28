@@ -16,7 +16,7 @@ This page helps to decide whether a specification in this folder is good enough 
 
 ## What belongs in the spec, and what in the crutch?
 
-A spec says what counts, and why. A page of patterns, such as [crutch-beta.md](components/crutch-beta.md), says how the program recognises it. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
+A spec says what counts, and why. A page of patterns, such as [crutch-post-beta.md](components/crutch-post-beta.md), says how the program recognises it. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
 
 - **A good first question:** Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
 - **A shortcut:** does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch: it is quick to use and right most of the time, but sometimes wrong. For example, `dnp` is a specific symbol and still belongs in the spec.

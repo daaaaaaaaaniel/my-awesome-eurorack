@@ -51,7 +51,7 @@ def parts_of(group,parts):
     return [row for d in group for row in parts[key(d)]]
 
 
-# spec-beta.md: Generated BOM
+# spec-post-beta.md: Generated BOM
 def listed(rows):
     """The rows of one document that a generated BOM lists. `last`: the builder may not need them."""
     factory=factory_marks(rows)
@@ -73,7 +73,7 @@ def warning(items):
                 for ref,row in items)
 
 
-# crutch-beta.md: BOMs that name only a few components
+# crutch-post-beta.md: BOMs that name only a few components
 def usable(named,unnamed,drawn):
     """`named`: references in the maker's BOMs. `unnamed`: components without one. `drawn`: references on the boards."""
     return 2*(unnamed+sum(ref in named for ref in drawn))>=len(drawn)
@@ -151,7 +151,7 @@ def generate(module,docs,parts,excluded,smaller=()):
     return dict(index=index,files=made)
 
 
-# spec-beta.md: Assembly grade
+# spec-post-beta.md: Assembly grade
 def number_sources(board,docs):
     """The documents beside the board. A placement file only counts if it belongs to this board."""
     return [d for d in docs if d['status']=='readable' and (d['kind'] in ('BOM','schematic','iBOM')
@@ -192,7 +192,7 @@ def only_in_bom(module,docs,parts,smaller):
     return grouped(only_elsewhere(module,'',parts_of(boms,parts),Rows(parts_of(boards,parts)+list(smaller)),NOT_ON_BOARD,eligible_smd))
 
 
-# spec-beta.md: When the program runs again
+# spec-post-beta.md: When the program runs again
 def calculate(module,all_docs,all_parts,old,stamps):
     docs=[d for d in all_docs if d['used']=='yes']
     # A smaller BOM isn't counted, but it completes the larger one, and its order numbers count.

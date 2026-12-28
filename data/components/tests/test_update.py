@@ -272,7 +272,7 @@ class Update(unittest.TestCase):
         self.compare()
 
     def test_answers_by_hand_and_the_program(self):
-        """Every row of the rule in spec-beta.md, 'What if somebody has worked out the answer by hand?'"""
+        """Every row of the rule in spec-post-beta.md, 'What if somebody has worked out the answer by hand?'"""
         def result(answer,documents,module='p1'):
             self.entries([module,answer,documents,'why','d',''])
             self.update()

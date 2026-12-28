@@ -12,7 +12,7 @@ LOOK = 'answer by hand to look at'
 DOES_NOT_FIT = "numbers don't fit the answer"
 
 
-# spec-beta.md: What if somebody has worked out the answer by hand?
+# spec-post-beta.md: What if somebody has worked out the answer by hand?
 def by_hand(root):
     """module -> its entry"""
     entries = {}
@@ -52,7 +52,7 @@ def with_entry(program_answer,documents,entry):
                 look='changed or not there any more: '+entry['changed'] if entry['changed'] else '')
 
 
-# spec-beta.md: What is in answers.tsv? (The numbers of components)
+# spec-post-beta.md: What is in answers.tsv? (The numbers of components)
 def field_of(kind,solder,needed,answer):
     if solder=='SMD or THT':
         solder = {'THT':'THT','SMD':'SMD','both':'SMD'}.get(answer,'unknown')
@@ -123,7 +123,7 @@ def fits(answer,total):
     return answer!='both' or n['smd']>0 and n['tht']>0
 
 
-# spec-beta.md: Which grade does the whole module get?
+# spec-post-beta.md: Which grade does the whole module get?
 def module_grade(boards):
     """`boards`: the module's lines in grades.tsv. Returns the grade, and the reason if there is none."""
     without = [': '.join(filter(None,[b.get('board',''),b.get('reason','')])) for b in boards if not b.get('grade')]

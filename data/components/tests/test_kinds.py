@@ -1,6 +1,6 @@
 """Components that are easy to misread, each with its module.
 
-The old script once misread them (data/part_class_test.py, 61 cases). They are tests of the kinds in spec-beta.md: What kind of component is it?"""
+The old script once misread them (data/part_class_test.py, 61 cases). They are tests of the kinds in spec-post-beta.md: What kind of component is it?"""
 from pathlib import Path
 import sys
 import unittest

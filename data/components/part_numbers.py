@@ -1,5 +1,5 @@
 """Step 3, last part. What the documents of all modules show about part numbers, footprints and chips.
-spec-beta.md: What can other modules show?"""
+spec-post-beta.md: What can other modules show?"""
 import sys
 sys.dont_write_bytecode = True
 
@@ -19,7 +19,7 @@ def plain(text):
     return ''.join(text.split()).upper()
 
 
-# crutch-beta.md: Full part numbers
+# crutch-post-beta.md: Full part numbers
 def full(number):
     return len(number)>=6 and bool(re.search(r'[^\W\d_]',number) and re.search(r'\d',number))
 
@@ -31,7 +31,7 @@ def numbers_of(row):
             yield field,number
 
 
-# spec-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
+# spec-post-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
 def highest(row):
     """The quantity. If nobody knows it, it can be more than five, and six then stands for all of these numbers."""
     return 6 if row['quantity']==NOT_KNOWN else int(row['quantity'] or row['count'])
@@ -59,7 +59,7 @@ def said(row):
             yield field,row[field]
 
 
-# crutch-beta.md: Names of footprints on other boards
+# crutch-post-beta.md: Names of footprints on other boards
 class Footprints:
     def __init__(self):
         self.flat = defaultdict(set)            # name -> do the pads of a component have a flat one?
@@ -80,7 +80,7 @@ class Footprints:
         return 'SMD' if True in self.flat[name] else 'THT'
 
 
-# crutch-beta.md: Sockets of chips (Which chip a socket belongs to)
+# crutch-post-beta.md: Sockets of chips (Which chip a socket belongs to)
 SOCKET_PINS = re.compile(r'(?<![\d.])(?:6|8|14|16|18|20|22|24|28|32|40)(?![\d.])')
 
 
@@ -114,7 +114,7 @@ def maker(repo):
     return repo.split('/')[0].casefold()
 
 
-# crutch-beta.md: Numbers that don't fit the value
+# crutch-post-beta.md: Numbers that don't fit the value
 def own_value(row):
     refs = json.loads(row['references']) if isinstance(row['references'],str) else row['references']
     return measure(row['value'],refs[0] if refs else '')
