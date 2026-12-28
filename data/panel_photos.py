@@ -10,11 +10,14 @@ panel   "12HP · kicad + gerbers" | "1U 12HP · kicad" | "HP ? · svg" | "" (no 
         front plate / front panel, by type: kicad, eagle, easyeda, gerbers, svg, dxf, ai, pdf,
         fpd (Front Panel Designer), 3D (stl/step/scad/f3d/FreeCAD). Images are not panel sources.
         HP is MEASURED from a panel outline (KiCad Edge.Cuts, gerber outline layer, Eagle
-        dimension layer, DXF, SVG page or the outline drawn on it, PDF MediaBox) and accepted only when the outline is
+        dimension layer, DXF, SVG or PDF page or the outline drawn on it) and accepted only when the outline is
         3U (127.5-129.5 mm high) or 1U (38.5-44 mm high) and the width is HP x 5.08 mm minus
         0-1 mm (Doepfer: 12HP = 60.6 mm). Otherwise HP is STATED: "12HP" in a panel file or
         folder name, or exactly one HP value in the module's own README. Measured wins over
         stated; a disagreement is written into panel_basis.
+        Without panel files the width stands alone ("30HP"), if a text states it (d, 2026-12-28: 'yes to recording HP for
+        modules with no panel files'): the module's name, its folder, or the README (stated_width below). A width that
+        only another text states, such as a build guide, is entered in data/panel-sizes.tsv.
         If you run it for a module that is already in modules.tsv, keep sentences that somebody wrote in panel_basis or
         build_basis ('It is a tool for the workbench and has no eurorack panel.'): this script doesn't know them.
 photos  space-separated /blob/ links to raster images in the module's scope that are photos or
@@ -33,7 +36,7 @@ Module scope comes from data/modulefiles.sh. When the module folder is a generic
 (pcb, hardware, kicad, eagle, electronics, board, ...) its parent folder is searched too,
 because panels and photos usually sit beside it.
 """
-import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile
+import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); import component_results, find_boms, repofile, scope as SCOPE
@@ -91,9 +94,25 @@ PANEL_DRAW = re.compile(r"panel|face[_ -]?plate|front[_ -]?plate", re.I)
 # row id -> module name, for HP stated in the name (read once; empty when modules.tsv is not beside this script)
 try:
     MODS = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modules.tsv"), newline="", encoding="utf-8"), delimiter="\t"))
-    NAMES = {r["id"]: r["module_name"] for r in MODS}; OLD_PHOTOS = {r["id"]: set((r["photos"] or "").split()) for r in MODS}
+    NAMES = {r["id"]: r["module_name"] for r in MODS}; LAYOUT = {r["id"]: r["layout"] for r in MODS}; OLD_PHOTOS = {r["id"]: set((r["photos"] or "").split()) for r in MODS}
 except OSError:
-    MODS = []; NAMES = {}; OLD_PHOTOS = {}
+    MODS = []; NAMES = {}; LAYOUT = {}; OLD_PHOTOS = {}
+# A folder in skips.tsv whose reason only says whose panel it is: 'panel PCB for ERD/POPULUS (p1082)', or 'Multibus panel PCB', where the name is
+# exactly that of one module (2026-12-28, five panels were overlooked). It stands here and not in skip_panels.py, because the component program
+# reads skip-panels.tsv too, and front panels don't matter to it.
+def panel_of(why, mods):
+    """the id of the module that this reason calls the owner of the panel, or None"""
+    plain = lambda s: re.sub(r"[^a-z0-9]", "", s.lower()); ids = set(re.findall(r"\bp\d+\b", why)) & {r["id"] for r in mods}
+    if re.search(r"supersed|\bolder\b|\bold\b|backup|previous|obsolete|earlier|exclud|not a eurorack", why, re.I): return None
+    if re.match(r"(front )?panel\b", why, re.I) and len(ids) == 1: return ids.pop()
+    m = re.fullmatch(r"(.+?) (?:front )?panel(?: PCB)?", why, re.I); c = [r["id"] for r in mods if m and plain(r["module_name"]) == plain(m.group(1))]
+    return c[0] if len(c) == 1 else None
+if MODS and os.path.exists(os.path.join(HERE, "skips.tsv")):
+    _of = {}
+    for _r in MODS: _of.setdefault(_r["repo"], []).append(_r)
+    for _s in csv.DictReader(open(os.path.join(HERE, "skips.tsv"), newline="", encoding="utf-8"), delimiter="\t"):
+        _i = panel_of(_s["reason"], _of.get(_s["repo"], []))
+        if _i and (_s["repo"], _s["module_dir"].strip("/")) not in SKIPP.get(_i, []): SKIPP.setdefault(_i, []).append((_s["repo"], _s["module_dir"].strip("/")))
 ZERO_HP = re.compile(r"(?<![0-9a-z.])0\s?[-_]?hp(?![a-z])", re.I)   # "0HP", not "10HP" / "20HP"
 HP_NAME = re.compile(r"(?<![0-9a-z])(\d{1,2})\s?[-_]?hp(?![a-z])", re.I)
 HP_TEXT = re.compile(r"(?<![0-9.])(\d{1,2})\s?(?:-\s?)?hp\b", re.I)
@@ -331,22 +350,57 @@ def svg_drawn(t):
         for ch in e: walk(ch, M)
     root = ET.fromstring(t.encode("utf-8") if not t.lstrip().startswith("<?xml") else re.sub(r"^\s*<\?xml[^>]*\?>", "", t).encode("utf-8"))
     for ch in root: walk(ch, (1, 0, 0, 1, 0, 0))
+    return drawn_3u(boxes)
+
+def drawn_3u(boxes):
+    """the 3U outline among the shapes drawn on a page: (x0, y0, x1, y1) in mm -> [(w, h)]; [] if there is none, or more than one HP width"""
     out = [(x1 - x0, y1 - y0) for x0, y0, x1, y1 in boxes]
     for turn in (0, 1):                                    # long sides drawn as separate lines: same ends, two places
         side = {}
         for b in boxes:
             x0, y0, x1, y1 = b if not turn else (b[1], b[0], b[3], b[2])
             if x1 - x0 < 0.05 and 127.5 <= y1 - y0 <= 129.5: side.setdefault(round(y0), []).append((x0, y1 - y0))
-        for v in side.values():
-            if max(v)[0] - min(v)[0] > 4: out.append((max(v)[0] - min(v)[0], v[0][1]))
+        for v in side.values():                            # exactly two places: with more, there is a second panel on the page (p574, 2026-12-28)
+            at = sorted(x for x, _ in v); places = 1 + sum(b - a > 0.6 for a, b in zip(at, at[1:]))
+            if places == 2 and at[-1] - at[0] > 4: out.append((at[-1] - at[0], v[0][1]))
     hit = {}
     for w, h in out:
         r = to_hp(w, h)
         if r and r[0] == "3U": hit.setdefault(r[1], (min(w, h) if r[1] < 26 else w, max(w, h) if r[1] < 26 else h))
     return list(hit.values()) if len(hit) == 1 else []
 
+def pdf_drawn(b):
+    """Outlines drawn in a PDF whose page is bigger than the panel (RebelTechnology's Panels/FP_*.pdf, 2026-12-28), as svg_drawn"""
+    boxes = []; end = 0
+    def mul(a, c): return (a[0]*c[0]+a[1]*c[2], a[0]*c[1]+a[1]*c[3], a[2]*c[0]+a[3]*c[2], a[2]*c[1]+a[3]*c[3], a[4]*c[0]+a[5]*c[2]+c[4], a[4]*c[1]+a[5]*c[3]+c[5])
+    for s in re.finditer(rb"stream\r?\n", b):
+        if s.start() < end: continue                                                 # "stream" inside compressed data
+        z = zlib.decompressobj()
+        try: t = z.decompress(b[s.end():], 20_000_000)
+        except zlib.error: continue
+        end = len(b) - len(z.unused_data) if z.eof else 0
+        if b"\0" in t[:2000] or not re.search(rb"[\d.]\s+(re|l)\s", t): continue         # a font or picture, not a page
+        M = (1, 0, 0, 1, 0, 0); stack = []; n = []; cur = []
+        def at(x, y): return ((M[0]*x + M[2]*y + M[4]) * 25.4 / 72, (M[1]*x + M[3]*y + M[5]) * 25.4 / 72)
+        path = []                                                                    # counts only when it is painted: frames for clipping aren't visible (p491)
+        def done():
+            if len(cur) > 1: xs, ys = [p[0] for p in cur], [p[1] for p in cur]; path.append((min(xs), min(ys), max(xs), max(ys)))
+            cur.clear()
+        for w in t.decode("latin-1").split():
+            if re.fullmatch(r"[-+]?(\d+\.?\d*|\.\d+)", w): n.append(float(w)); continue
+            if w == "cm" and len(n) >= 6: M = mul(n[-6:], M)
+            elif w == "q": stack.append(M)
+            elif w == "Q" and stack: M = stack.pop()
+            elif w == "re" and len(n) >= 4: done(); x, y, dx, dy = n[-4:]; cur += [at(x, y), at(x + dx, y), at(x, y + dy), at(x + dx, y + dy)]; done()
+            elif w == "m" and len(n) >= 2: done(); cur.append(at(*n[-2:]))
+            elif w in ("l", "c", "v", "y") and len(n) >= 2: cur.append(at(*n[-2:]))
+            elif w in ("S", "s", "f", "F", "f*", "B", "B*", "b", "b*"): done(); boxes += path; path.clear()
+            elif w == "n": cur.clear(); path.clear()
+            n = []
+    return drawn_3u(boxes)
+
 def measure_drawn(name, data):
-    try: return svg_drawn(data.decode("utf-8", "replace"))
+    try: return pdf_drawn(data) if name.lower().endswith(".pdf") else svg_drawn(data.decode("utf-8", "replace"))
     except Exception as e:
         print(f"panel_photos.py: outline not read in {name}: {e}", file=sys.stderr); return []
 
@@ -372,6 +426,9 @@ def scope_files(repo, md):
                 files = sorted(set(files) | {f for f in tree})
         else:
             files = sorted(set(files) | {f for f in tree if f.startswith(parent + "/")})
+    # the repo's only module, in a subfolder that scope.py found by itself: its panel can lie at the top of the repo (p886, 2026-12-28)
+    if (md or ".") == "." and scope not in (".", ""):
+        files = sorted(set(files) | {f for f in tree if "/" not in f and PANELW.search(f) and kind(f)})
     return scope, files
 
 def is_guide(path):
@@ -412,8 +469,16 @@ def match(f, stem, is_name):
     if b.startswith(a) and (len(a) >= 4 or stem[:len(f)] == f): return len(a)                 # 234-1.0-4HP-panel, 234_sync_clock_divider
     return 0
 
+def nameless(f): return bool(PANELW.search(f.rsplit("/", 1)[-1]) and kind(f)) and not [w for w in words(f.rsplit("/", 1)[-1].rsplit(".", 1)[0]) if not w.isdigit()]
+def one_circuit(mods):
+    by_hand = [bool(re.fullmatch(r"(stripboard|protoboard|breadboard)( \+ (stripboard|protoboard|breadboard))*", LAYOUT.get(i, ""))) for i, _, _ in mods]
+    return by_hand.count(False) <= 1 and len({re.sub(r"\s*\(.*?\)", "", name).lower() for _, name, _ in mods}) == 1
+
 def own_files(rid, repo, md, files, alone=None):
-    """`alone`, a set, receives the files that go to this module only"""
+    """`alone`, a set, receives the files that go to this module only.
+    A panel file that names nobody ('faceplate.dxf') goes to all of them if they are versions of one circuit: the same name except for
+    the part in brackets, and only one has a printed board while the others are wired by hand (util LFO, p525 and p526, 2026-12-28).
+    With several printed boards nobody knows which one it fits: nameless() names it, and row() says so in panel_basis"""
     mods = SHARED.get((repo, (md or ".").strip("/") or "."), [])
     if len(mods) < 2 or rid not in [m[0] for m in mods]: return files
     if mods[0][2] and len({m[2] for m in mods}) == 1: return files                              # one board that holds all of them
@@ -422,7 +487,7 @@ def own_files(rid, repo, md, files, alone=None):
     for f in files:
         w = words(f.rsplit("/", 1)[-1].rsplit(".", 1)[0])
         score = {i: max(match(w, st, nm) for st, nm in v) for i, v in stems.items()}
-        if score[rid] and score[rid] == max(score.values()):
+        if score[rid] and score[rid] == max(score.values()) or one_circuit(mods) and nameless(f):
             out.append(f)
             if alone is not None and list(score.values()).count(score[rid]) == 1: alone.add(f)
     return out
@@ -437,6 +502,27 @@ if os.path.exists(os.path.join(HERE, "panel-sizes.tsv")):
     for _l in open(os.path.join(HERE, "panel-sizes.tsv"), encoding="utf-8").read().splitlines()[1:]:
         if _l.strip() and not _l.startswith("#"): _f = _l.split("\t"); SIZES[_f[0]] = (_f[1], _f[2])
 
+# The width that a README states, for a module without panel files. The README lies in the module's folder, or at the top of the repo if the
+# table has no other module of that repo. It has to state exactly one value. Not counted: addresses (a shop's page for another product, p636) and lines
+# about a case or skiff (p463: 'fits into a Moog 60 HP skiff'). Look at each new hit once: a README can state the width of another module.
+NOT_WIDTH = re.compile(r"\b(skiff|case|enclosure)s?\b", re.I)
+def stated_width(repo, md, base, files):
+    """(label, what panel_basis says) or ("", "")"""
+    is_readme = lambda f: re.match(r"(?i)(readme|index)(\.(md|txt|rst|markdown))?$", f.rsplit("/", 1)[-1])
+    own = [f for f in files if is_readme(f) and (f.rsplit("/", 1)[0] + "/" if "/" in f else "") == base]
+    if not own and len({(r["repo"], r["id"]) for r in MODS if r["repo"] == repo}) == 1:
+        own = [f for f in open(os.path.join(HERE, "trees", repo.replace("/", "_") + ".txt"), encoding="utf-8", errors="replace").read().splitlines() if "/" not in f and is_readme(f)]
+    for f in own[:1]:
+        lines = [re.sub(r"\s+", " ", re.sub(r"https?://\S+", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", l))).strip(" #*->|") for l in (fetch(repo, f) or b"").decode("utf-8", "replace").splitlines()]
+        lines = [l for l in lines if HP_TEXT.search(l) and not NOT_WIDTH.search(l)]
+        vals = {int(v) for l in lines for v in HP_TEXT.findall(l) if 1 <= int(v) <= 104}
+        if len(vals) == 1:
+            l = lines[0]; m = HP_TEXT.search(l); a = max(0, m.start() - 60); a = l.find(" ", a) + 1 if a else 0
+            b = l if len(l) - a <= 130 else l[:l.rfind(" ", 0, a + 130)] + " ..."
+            quote = ("... " if a else "") + b[a:]; one_u = any(re.search(r"\b1u\b", l, re.I) for l in lines)
+            return ("1U " if one_u else "") + f"{vals.pop()}HP", f"No panel files were found. The README says: '{quote}'"
+    return "", ""
+
 def blob_link(repo, br, f): return f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}"
 def row(rid, repo, md, hint=""):
     if repo not in INV: return [rid, "", "repo not in inventory", "", "", "", ""]
@@ -449,7 +535,7 @@ def row(rid, repo, md, hint=""):
     stems = [norm(h) for h in hint.split("|") if norm(h)] if hint else []
     if stems:
         files = [f for f in files if any(norm(f).startswith(st) or st.startswith(norm(f)) and len(norm(f)) >= 4 for st in stems)]
-    alone = set()
+    alone = set(); every = files
     if not stems: files = own_files(rid, repo, md, files, alone)
     # ---- panel ----
     pf = [f for f in files if PANELW.search(rel(f)) and kind(f)]
@@ -474,14 +560,14 @@ def row(rid, repo, md, hint=""):
     kinds = sorted({"kicad" if f.lower().endswith(".brd") and (fetch(repo, f) or b"").startswith(OLD_KICAD) else kind(f) for f in pf}, key=ORDER.index)
     panel = basis = ""
     if pf:
-        meas = []
+        meas = []; no_copy = []
         cand = [f for f in pf if re.search(r"\.(kicad_pcb|brd|dxf|svg|pdf|zip|ai)$", f, re.I) or OUTLINE_GERB.search(f.rsplit("/", 1)[-1])]
         cand = sorted(cand, key=lambda f: ("backup" in f.lower(), not f.lower().endswith((".kicad_pcb", ".brd")), f))[:6]   # backup copies last (p851: they took all six places)
         for f in cand:
             data = fetch(repo, f)
-            if not data: continue
+            if not data: no_copy.append(f); continue
             size = measure(f, data)
-            if f.lower().endswith(".svg"):                  # the outline drawn on the page beats the page (p225: 6HP on a 12HP page)
+            if f.lower().endswith((".svg", ".pdf")):        # the outline drawn on the page beats the page (p225: 6HP on a 12HP page)
                 page = {to_hp(w, h) for w, h in size} - {None}; drawn = measure_drawn(f, data)
                 if drawn and not page & {to_hp(w, h) for w, h in drawn}: size = drawn
             for w, h in size:
@@ -499,6 +585,9 @@ def row(rid, repo, md, hint=""):
         else:
             src = "file/folder name"
         hps = sorted({(r[0][0], r[0][1]) for r in meas})
+        if not stated and not meas:                             # a panel that can't be measured, but the module is called "... (2HP)" (p1047)
+            v = {int(x) for x in HP_NAME.findall(NAMES.get(rid, ""))}
+            if len(v) == 1: stated, src = sorted(v), f"module name '{NAMES[rid]}'"
         if len(hps) == 1:
             (fmt, hp) = hps[0]; f, w, h = meas[0][1], meas[0][2], meas[0][3]
             label = (f"1U {hp}HP" if fmt == "1U" else f"{hp}HP")
@@ -511,7 +600,7 @@ def row(rid, repo, md, hint=""):
         elif len(stated) == 1:
             label = f"{stated[0]}HP"; basis = f"stated in {src}" + (" (" + ", ".join(f for f in pf if HP_NAME.search(f))[:200] + ")" if src == "file/folder name" else "")
         else:
-            label = "HP ?"; basis = "no measurable outline" + (f"; {src}" if src else "") + (f"; names state {stated}" if len(stated) > 1 else "")
+            label = "HP ?"; basis = ("not measured, there is no copy of " + ", ".join(no_copy) if no_copy else "no measurable outline") + (f"; {src}" if src else "") + (f"; names state {stated}" if len(stated) > 1 else "")
         if rid in SIZES:
             if not label.startswith("HP ?") and label != SIZES[rid][0]: print(f"panel_photos.py: {rid} measures {label}, but data/panel-sizes.tsv says {SIZES[rid][0]}: look again", file=sys.stderr)
             label, basis = SIZES[rid]
@@ -528,6 +617,11 @@ def row(rid, repo, md, hint=""):
             if len(v) == 1:
                 panel = f"{v[0]}HP"; basis = f'stated in {src_name} "{txt}"'
                 break
+        if rid in SIZES: panel, basis = SIZES[rid]
+        elif not panel: panel, basis = stated_width(repo, md, base, every)
+        given = {f for l in INCLID.values() for f in l}
+        unclear = [f for f in every if nameless(f) and f not in files and f not in given]
+        if unclear: basis = (basis + " | " if basis else "") + "It isn't clear for which of the modules in this folder these panel files are: " + ", ".join(unclear[:8])
     # 0HP modules (d, 2026-09-28 08:24): a module whose folder says "0HP" (not 10HP / 20HP) is 0 HP - it has no
     # panel of its own, so there is nothing to measure. Overrides whatever was found above.
     if ZERO_HP.search(md):

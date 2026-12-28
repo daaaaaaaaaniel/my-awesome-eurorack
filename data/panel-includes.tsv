@@ -19,3 +19,54 @@ RebelTechnology/RebelTechnology	Chronos/drawings/ChronosMk2.svg	2026-12-23: mkII
 RebelTechnology/RebelTechnology	Chronos/drawings/Chronos.svg	2026-12-23: the same holes, other artwork; 30.00 x 128.50 mm = 6HP on an A4 page	p1266
 RebelTechnology/RebelTechnology	Chronos/drawings/TapTempo.svg	2026-12-23: the same holes, no artwork; 30.00 x 128.50 mm = 6HP on an A4 page	p1266
 VoltageFoundryMod/IRONMix	Panel/IRONMix-Panel.svg	Readme.md 'Panel/IRONMix-Panel.svg: front panel source' - the panel of V3.0, outside the row's folder; Panel/IRONMix-Panel-V1.0 is the old one (2026-12-27)	p355
+pixiemars/GMSNPure	GMSN_Pure_ADSR_Panel_20160820.dxf	2026-12-28: the file name names the module; the folder of the module only has the boards	p119
+pixiemars/GMSNPure	GMSN_Pure_LFO_Panel_20160820.dxf	2026-12-28: the file name names the module; the folder of the module only has the boards	p120
+pixiemars/GMSNPure	GMSN_Pure_S_H_Panel_20160820.dxf	2026-12-28: the file name names the module; the folder of the module only has the boards	p122
+pixiemars/GMSNPure	GMSN_Pure_VCA_Panel_20160820.dxf	2026-12-28: the file name names the module; the folder of the module only has the boards	p123
+pixiemars/GMSNPure	GMSN_Pure_VCF_Panel_20160820.dxf	2026-12-28: the file name names the module; the folder of the module only has the boards	p124
+barnabywalters/Schraeg	Schraeg Panel Graphics 40.64 x 128.5.dxf	2026-12-28: the repo's only module; the panel files lie at the top of the repo, the row's folder is Schraeg	p228
+barnabywalters/Schraeg	Schraeg Panel Graphics 40.64 x 128.5.svg	2026-12-28: the repo's only module; the panel files lie at the top of the repo, the row's folder is Schraeg	p228
+barnabywalters/Schraeg	Schraeg Panel Graphics Inkscape.svg	2026-12-28: the repo's only module; the panel files lie at the top of the repo, the row's folder is Schraeg	p228
+barnabywalters/Schraeg	Schraeg Panel Graphics.dxf	2026-12-28: the repo's only module; the panel files lie at the top of the repo, the row's folder is Schraeg	p228
+Allen-Synthesis/EuroPi	hardware/europi-panel.kicad_pcb	2026-12-28: the only panel in the repo, beside the folders of the two versions with boards	p323
+Allen-Synthesis/EuroPi	hardware/europi-panel.kicad_pcb	2026-12-28: the only panel in the repo, beside the folders of the two versions with boards	p324
+PoloAudiovisual/Quatro	Front panel/Quatro.fpd	2026-12-28: README: 'Front panel, gerbers, BOM and schematics for Quatro'; the row's folder is Quatro_rev1.1	p343
+PoloAudiovisual/Quatro	Front panel/Quatro_CNC.dxf	2026-12-28: README: 'Front panel, gerbers, BOM and schematics for Quatro'; the row's folder is Quatro_rev1.1	p343
+PoloAudiovisual/Quatro	Front panel/Quatro_GRAPHICS.pdf	2026-12-28: README: 'Front panel, gerbers, BOM and schematics for Quatro'; the row's folder is Quatro_rev1.1	p343
+rheslip/2HPico-Eurorack-Module-Hardware	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/Pico 2HP Front Panel.kicad_pcb	2026-12-28: the folder is called 2HPico KiCad Panel	p531
+rheslip/2HPico-Eurorack-Module-Hardware	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/gerber_to_order/Pico 2HP Front Panel_10.075x128.575mm_for_JLCPCB.zip	2026-12-28: the folder is called 2HPico KiCad Panel	p531
+rheslip/2HPico-Eurorack-Module-Hardware	Panels/2HPico STL file for 3d Printing/2HPico Panel.stl	2026-12-28: the folder is called 2HPico KiCad Panel	p531
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vco.dxf	2026-12-28: the file name names the module	p536
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vco.step	2026-12-28: the file name names the module	p536
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-sidechain-mixer.dxf	2026-12-28: the file name names the module	p537
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-sidechain-mixer.step	2026-12-28: the file name names the module	p537
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vcf.dxf	2026-12-28: the file name names the module	p538
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vcf.step	2026-12-28: the file name names the module	p538
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-envelope-vca.dxf	2026-12-28: the file name names the module	p539
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-envelope-vca.step	2026-12-28: the file name names the module	p539
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-crush-lfo-output.dxf	2026-12-28: the module's README: 'Combined analog bitcrusher, LFO and an output interface'	p540
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-crush-lfo-output.step	2026-12-28: the module's README: 'Combined analog bitcrusher, LFO and an output interface'	p540
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-brain.dxf	2026-12-28: the file name names the module	p541
+shmoergh/moduleur	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-brain.step	2026-12-28: the file name names the module	p541
+PierreIsCoding/sdiy	MasterClock/3D-print/12HP_Clock_Panel.stl	2026-12-28: beside the row's folder MasterClock/pdfs	p579
+VoltageFoundryMod/ForgeSeries	panel-src/ClockForge.svg	2026-12-28: the file name names the module	p904
+VoltageFoundryMod/ForgeSeries	panel-src/NoteForge.svg	2026-12-28: the file name names the module	p905
+VoltageFoundryMod/ForgeSeries	panel-src/GravityForge.svg	2026-12-28: the file name names the module	p906
+VoltageFoundryMod/ForgeSeries	panel-src/ForgeView.svg	2026-12-28: the file name names the module	p907
+VoltageFoundryMod/ForgeSeries	panel-src/ChaosForge.svg	2026-12-28: the file name names the module	p908
+VoltageFoundryMod/ForgeSeries	panel-src/WeaveForge.svg	2026-12-28: the file name names the module	p909
+VoltageFoundryMod/ForgeSeries	panel-src/Forge_Exp1.svg	2026-12-28: the file name names the module	p910
+RebelTechnology/RebelTechnology	Panels/FP_CLK.pdf	2026-12-28: the file name names the module	p594
+RebelTechnology/RebelTechnology	Panels/FP_Klasmata.pdf	2026-12-28: the file name names the module	p923
+RebelTechnology/RebelTechnology	Panels/FP_Phoreo.pdf	2026-12-28: the file name names the module	p926
+RebelTechnology/RebelTechnology	Panels/FP_Gonies.pdf	2026-12-28: the file name names the module	p1087
+yorkmodular-cc/resonant-filters	2hp-bpf-panel.kicad_pcb	2026-12-28: the panel of the band-pass filter (see panel_basis)	p890
+yorkmodular-cc/resonant-filters	rhpf.kicad_pcb	2026-12-28: the panel of the high-pass filter: no parts, only text (see panel_basis)	p1047
+nickajeglin/Eurorack-pcbs	Mixer/faceplate.dxf	2026-12-28: its holes for the pots are 15.24 mm apart, as on simplemixsmall.kicad_pcb; on mix (18.5 mm) and simplemix (13.3 mm) they are not	p897
+nickajeglin/Eurorack-pcbs	Mixer/faceplate.pdf	2026-12-28: its holes for the pots are 15.24 mm apart, as on simplemixsmall.kicad_pcb; on mix (18.5 mm) and simplemix (13.3 mm) they are not	p897
+rheslip/2HPico-Eurorack-Module-Hardware	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/Pico 2HP Front Panel.kicad_pcb	2026-12-28: README 'added Version 1.0 2HPico DSP PCB design files and FR4 front panel design files and gerbers'	p530
+rheslip/2HPico-Eurorack-Module-Hardware	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/gerber_to_order/Pico 2HP Front Panel_10.075x128.575mm_for_JLCPCB.zip	2026-12-28: README 'added Version 1.0 2HPico DSP PCB design files and FR4 front panel design files and gerbers'	p530
+wntrblm/Castor_and_Pollux	hardware/expander-faceplate/faceplate.kicad_pcb	2026-12-28: a folder of its own in skips.tsv ('faceplate (panel) - no row'), so the module's files don't include it	p11
+wntrblm/Castor_and_Pollux	hardware/faceplate-1/faceplate.kicad_pcb	2026-12-28: a folder of its own in skips.tsv ('faceplate (panel) - no row'), so the module's files don't include it	p11
+wntrblm/Castor_and_Pollux	hardware/faceplate-2/faceplate.kicad_pcb	2026-12-28: a folder of its own in skips.tsv ('faceplate (panel) - no row'), so the module's files don't include it	p11
+ErikOostveen/Fronttalk	PCB_FRONTPANEL/PCB_FullColour_FrontPanel_Gerber/Gerber_PCB2_2025-08-04.zip	2026-12-28: the front panel as a circuit board; skips.tsv says 'part of the repo-root row'	p1182
