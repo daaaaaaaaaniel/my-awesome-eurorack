@@ -329,7 +329,7 @@ def answers_by_hand(entries, modules, web):
     moved = collections.defaultdict(list)
     for e, document, _ in by_hand.changed(entries, modules, web):
         moved[e['module']].append(document)
-    return [(e['module'], e['answer'], e['rejected'], e['reason'], e['by'], SEPARATOR.join(moved[e['module']])) for e in entries]
+    return [(e['module'], e['answer'], e['documents'], e['reason'], e['by'], SEPARATOR.join(moved[e['module']])) for e in entries]
 
 
 def write(path, data):
@@ -415,7 +415,7 @@ def main():
         sys.exit('fill_input.py: STOPPED, no module has a saved list. Nothing was written to places.tsv')
     # The documents of these modules are only on a web page. The program can't read them, but they need a line in its results.
     places += [(m['id'], '', '', '', '', '') for m in all_modules if m['id'] not in known]
-    write(a.input/'by-hand.tsv', lines(('module', 'answer', 'rejected', 'reason', 'by', 'changed'), entries))
+    write(a.input/'by-hand.tsv', lines(('module', 'answer', 'documents', 'reason', 'by', 'changed'), entries))
     write(a.input/'places.tsv', lines(('module', 'repo', 'commit', 'folder', 'files', 'same_hardware'), places))
     write(a.input/'skips.tsv', lines(('repo', 'path', 'reason'), skips))
     write(a.input/'agent-paths.tsv', lines(('kind', 'text'), agent_paths()))

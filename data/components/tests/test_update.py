@@ -52,7 +52,7 @@ class Update(unittest.TestCase):
             shutil.copyfile(file,target/file.name)
 
     def entries(self,*lines):
-        (self.input/'by-hand.tsv').write_text('module\tanswer\trejected\treason\tby\tchanged\n'+''.join('\t'.join(r)+'\n' for r in lines))
+        (self.input/'by-hand.tsv').write_text('module\tanswer\tdocuments\treason\tby\tchanged\n'+''.join('\t'.join(r)+'\n' for r in lines))
 
     def refresh(self):
         lines=['path\tfingerprint\tcopy']
@@ -265,10 +265,35 @@ class Update(unittest.TestCase):
         self.assertEqual({k for k,v in snapshot().items() if v!=before[k]},{'answers.tsv','report.tsv'})
         now={r['module']:r for r in self.rows('answers')}
         self.assertEqual({m for m in now if now[m]!=answers[m]},{'p1'})
-        look='the program says SMD | changed or not there any more: BOM.pdf'
-        self.assertEqual((now['p1']['answer'],now['p1']['program_answer'],now['p1']['look']),('THT','SMD',look))
+        look='changed or not there any more: BOM.pdf'
+        self.assertEqual([now['p1'][k] for k in ('answer','by','program_answer','compared','look')],['THT','d','SMD','another answer',look])
         self.assertEqual([(r['path'],r['detail']) for r in self.rows('report') if 'by hand' in r['issue']],
                          [('p9','the module has no line in the results'),('p1',look)])
+        self.compare()
+
+    def test_answers_by_hand_and_the_program(self):
+        """Every row of the rule in spec-beta.md, 'What if somebody has worked out the answer by hand?'"""
+        def result(answer,documents,module='p1'):
+            self.entries([module,answer,documents,'why','d',''])
+            self.update()
+            line,=[r for r in self.rows('answers') if r['module']==module]
+            return line['answer'],line['by'],line['program_answer'],line['compared'],line['look']
+        self.update()
+        self.assertEqual([(r['answer'],r['by'],r['compared']) for r in self.rows('answers')][0],('SMD','program',''))
+        self.assertEqual(result('THT','a drawing.pdf','p2'),('THT','d','','no answer',''))
+        self.assertEqual(result('SMD','unit/a.kicad_pcb'),('SMD','program','SMD','only a test',''))
+        self.assertEqual(result('SMD','photo.jpg | unit/a.kicad_pcb'),('SMD','program','SMD','only a test',''))
+        self.assertEqual(result('SMD','README.md'),('SMD','d','SMD','other evidence',''))
+        self.assertEqual(result('SMD',''),('SMD','d','SMD','other evidence',''))
+        self.assertEqual(result('THT','unit/a.kicad_pcb'),('THT','d','SMD','another answer',''))
+        self.assertEqual(result('blank','unit/a.kicad_pcb'),('','d','SMD','another answer',''))
+        self.assertEqual(self.rows('report'),[])
+        # The program had taken over, and then finds another answer in the same document: the answer by hand counts again.
+        self.assertEqual(result('SMD','unit/a.kicad_pcb')[1],'program')
+        self.files['unit/a.kicad_pcb']=BOARD.replace('(attr smd)','(attr through_hole)').replace(' smd rect',' thru_hole circle').replace('R_0603','R_Axial_DIN0207')
+        self.files['unit/BOM.csv']='Ref,Value,MPN\nR1,4k7,\n'
+        self.refresh()
+        self.assertEqual(result('SMD','unit/a.kicad_pcb'),('SMD','d','THT','another answer',''))
         self.compare()
 
     def test_quotation_marks_in_generated_boms(self):
