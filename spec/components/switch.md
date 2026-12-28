@@ -22,7 +22,7 @@
 |---|---|---|
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
-| `rejected` | `SMD` | the program's answer, if somebody has checked it and found it wrong. Otherwise empty |
+| `rejected` | `SMD` | the program's answer, if it's another one than ours: because somebody has checked it and found it wrong, or because d has decided it. Otherwise empty. If it's missing, the full check names the entry |
 | `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so |
 | `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
 | `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
@@ -162,6 +162,8 @@ On this branch and on `website`, these scripts read the four old columns too:
 3. It builds the main table and says what has changed: answers, grades and generated BOMs.
 4. It says which files are missing in the backup.
 
+A run can also change the saved results of other modules, for example when a document has reached the shared file store since the last run. Look at which modules changed, and name them in the commit.
+
 With `--table-only`, it skips the first two steps. That is for changes that have nothing to do with components, such as a new type. The website is built from the same files when they reach the branch `website`.
 
 **Two things still need d's yes:** downloading files, and publishing.
@@ -171,6 +173,7 @@ With `--table-only`, it skips the first two steps. That is for changes that have
 Until now, `commit_chunk.py` started an old script to get the answer. Now:
 
 1. Whoever adds the module gets its texts and its card first, and then writes its row with `commit_chunk.py`, without anything about components.
+   - A new repo first needs its line in `data/inventory.tsv` and its list of files in `data/trees/`, from `data/clone_all.sh`. The main folder of a repo is written as a dot.
    - `data/extract.sh` saves what the README and the licence say. It reads lines with `owner/repo`, a tab and the folder. It can download these files, so it needs d's yes. Without this step, `cards.py` writes 'no LICENSE file, no README statement', although nobody has looked.
    - `docker/run.sh python3 data/cards.py N` shows the next N folders. For certain folders, or a folder that already belongs to a module, list them in a file inside this project, one `owner/repo|folder` per line, and run `docker/run.sh env KEYS=FILE python3 data/cards.py`.
 2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files in the decision, with `files`. If the folder belonged to one older module until now, the command asks for the files of that module too. If something is missing or wrong, it writes nothing. Nobody has to edit two tables by hand.
