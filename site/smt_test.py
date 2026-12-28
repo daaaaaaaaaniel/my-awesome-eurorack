@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Does the website have exactly one true sentence about the assembly for every situation that the component program allows?
 
-  python3 site/smt_test.py          go through all of them (some seconds). Exit code 1 if something is wrong
+  python3 site/smt_test.py          go through all of them (about a minute). Exit code 1 if something is wrong
   python3 site/smt_test.py --show   also print each different sentence once, with an example, to read them
 
 d, 2026-12-27: 'A complete system would preemptively account for all possible permutations to prevent later failure.' So this doesn't look
@@ -75,7 +75,7 @@ def board(name, parts, placed=None, numbers=()):
     found, _ = program.grade_board("test", name, factory_rows(", ".join(parts), "board"), factory_rows(", ".join(placed or []), "placement file"), factory_rows(", ".join(numbers), "BOM", lcsc="C1"), [])
     b = line(board=name, placement_files="placement file 0" if placed is not None else "", **found)
     b["absent"] = sum(p.split()[0] not in {x.split()[0] for x in placed} for p in parts if "not fitted" not in p and "?" not in p) if placed else 0     # counted without the program
-    b["without"] = sum(p not in numbers for p in parts if "not fitted" not in p)
+    b["without"] = sum(p.replace(" not marked as SMD", "") not in numbers for p in parts if "not fitted" not in p)
     return b
 def kinds():
     """boards that differ in the grade, in the number of parts without a number, and in what the placement file says. (how to make it, is it one of the main kinds?)"""
@@ -85,7 +85,7 @@ def kinds():
         for have in {0, 1, len(parts)}:
             for names in (None, *sorted({0, 1, len(parts) - 1, len(parts)})):        # there is no file, or it names none (only a jack), one, all but one or all of the parts
                 placed = None if names is None else [x.replace(" not marked as SMD", "") for x in parts[:names]] or ["J9 jack"]
-                yield lambda n, a=parts, b=placed, c=parts[:have]: board(n, a, b, [x.replace(" not marked as SMD", "") for x in c]), main and have != 1 and names in (None, 1, len(parts))
+                yield lambda n, a=parts, b=placed, c=parts[:have]: board(n, a, b, [x.replace(" not marked as SMD", "") for x in c]), main and have != 1 and names in (None, 1)
     for more, says in (("R5 1R", "R5 10R"), ("R5 1k 0603", "R5 1k 0402"), ("R5 1k", "R5 1k back"), ("R5 1k back", "R5 1k"), ("R5 1k not fitted", "R5 1k"), ("R5 1k", "R5 1k not fitted"), ("R5 1k", "R5 1k, C9 1u"), ("Q5 J1 not marked as SMD", "Q5 J2")):
         for have in (P, P + [more.replace(" not marked as SMD", "").replace(" not fitted", "")]): yield lambda n, m=more, s=says, h=have: board(n, P + [m], P + s.split(", "), h), False
     for reason in sorted(OF_A_BOARD): yield lambda n, s=reason: line(board=n, reason=s), True
@@ -123,7 +123,7 @@ for B, D in boards():
     all_ = sum(int(b["smd"]) + (0 if b["board"] else int(b["unclear"] or 0)) for b in graded); without = sum(b["without"] for b in graded)
     absent = sum(b["absent"] for b in graded); of = sum(int(b["smd"]) for b in graded if b["board"] and b["placement_files"])
     for answer, n, reason in itertools.product(ANSWERS, ("", "0", "1", "9"), ("", "The maker says so. d's rule: 'yes'")):
-        if (D or len(B) > 2) and (n not in ("", "1") or reason): continue       # they only matter for the reason and for the names
+        if (D or len(B) > 1) and (n not in ("", "1") or reason): continue       # they only matter for the reason and for the names
         cases += 1; tried[g, answer] += 1
         build._smt.clear(); build._docs.clear()
         build.ANSWERS["test"] = dict(grade=g, grade_reason=why, smd=n, reason_by_hand=reason, source="BOM", by="d" if reason else "program", answer=answer)
@@ -147,7 +147,7 @@ for B, D in boards():
                           (not g and answer != "THT" and any(b["reason"] in OF_A_BOARD and b["board"] not in text for b in B), "doesn't name every board without a grade"),
                           (g and g != "no-smd" and bool(absent) != ("name" in text and "SMD parts in the board file" in text), "hides that a placement file doesn't name all SMD parts, or invents it"),
                           (g and g != "no-smd" and 0 < absent < of and f"name {absent} of the {of} SMD parts" not in text, "a wrong number of parts that aren't in the placement file"),
-                          (g and g != "no-smd" and absent and re.search("because|circuit board|by hand|on purpose|older|mistake|wrong", text), "gives a reason that nobody knows"),
+                          (g and g != "no-smd" and absent and re.search(r"because|circuit board|by hand|on purpose|\bolder|mistake|wrong", text), "gives a reason that nobody knows"),
                           (g in ("parts-identified", "cpl-ready") and absent and re.search("^[^.]*(?<!together )shows? where", text.replace("SMD soldering. ", "")), "says that the placement file alone shows where the parts go"),
                           (g == "cpl-ready" and all_ > 1 and (f"{without} of the {all_} parts" if without < all_ else f"none of the {all_} parts") not in text, "a wrong number of parts without a part number"),
                           (g and g != "no-smd" and bool(re.search("every part.* has a part number", text)) != (g == "parts-identified"), "the wrong grade")]:
@@ -162,7 +162,7 @@ for B, D in boards():
 for g, a in itertools.product(GRADES | {""}, ANSWERS):
     if not tried[g, a]: fail(f"never tried: grade {g or 'none'}, answer {a or 'blank'}")
 for w in [build.SMT_LACKING[k] for k in LACKING]:
-    if not any(w in x for x in told): fail(f"never shown beside a part: {w}")
+    if not any(build.e(w) in x for x in told): fail(f"never shown beside a part: {w}")
 if "--show" in sys.argv:
     for x in sorted(told): print(f"  beside parts: {x}")
     for t, name in sorted(seen.items()): print(f"{t}\n      for example: {name}")
