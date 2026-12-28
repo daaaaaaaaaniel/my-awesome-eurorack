@@ -365,6 +365,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   ask for comments on a text, quote it word for word or link the exact line (d, 2026-12-27).
   A question or a remark isn't an order, and only a plain yes to exactly this counts as a yes.
   Say what happens to something: it is deleted, moved to a place that you name, or replaced by something that you name. Don't write that it 'goes'.
+  When you mention a file on this Mac, give its real name at least once in the message, as a link that d can click, for example `[data/module-files.tsv](data/module-files.tsv)`, or in another worktree `[data/module-files.tsv](/full/path/of/the/worktree/data/module-files.tsv)`. A nickname is fine beside it. This isn't about files in other people's GitHub repos. When you mention a field of a table, use its real name once too, for example `schematic?` (d, 2026-12-28).
 - **One session is the coordinator; d says which one** (d, 2026-12-23).
   - The coordinator keeps track of the work and starts a session for each new job. Its instructions to that session contain what d asked for; the
     coordinator's own ideas go to d as questions.
@@ -401,6 +402,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   exactly the commit that was checked, and the website is then updated from `main`: the branch `website` moves to the
   commit that was checked in FOLDER. A push to `website` publishes at once. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
+  After a push to `main` or `website` on GitHub, update the copies of these two branches on this Mac too: `git fetch origin main:main website:website`. If Git refuses, find out why, and never force it.
 - **The private backup is topped up with `data/backup_files.py`** (d, 2026-12-22): it decides which files belong there. `generate.py` prints how many are missing; that is
   a reminder and never holds up other work. Every download needs d's yes, with the number of files and the size.
 - **Read spreadsheets only through `data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'). A file that cannot be read
