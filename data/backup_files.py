@@ -34,7 +34,7 @@ import collections, concurrent.futures as cf, csv, hashlib, json, os, posixpath,
 from urllib.parse import unquote, urlsplit
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(1, os.path.join(sys.path[0], "components"))
-import repofile as RF, scope, component_results as results, by_hand, fill_input
+import repofile as RF, scope, component_results as results, by_hand, fill_input, panel_files
 csv.field_size_limit(10**9); HERE = RF.HERE
 
 SKIP = re.compile(r"(^|/)(\.git|node_modules|__pycache__|[^/]*[-_]?backups?([-_][^/]*)?|firmware|software|releases|build|\.pio|vendor|examples|tests?|"
@@ -68,7 +68,7 @@ POOL = re.compile(r"librar|footprint|symbol|\.pretty$|custom parts|schemati|inst
 OTHER_MODULES = False   # also take the designs of modules that are not in the table? They are judged again when one joins the table
 SOUNDS = re.compile(r"wave?forms?|wavetable|samples|_signed_int_", re.I)   # tested on the names of archives only
 # TEMPORARY (d 2026-12-22: 'just do a simple solution temporarily and flag that we need to revisit it', 'exclude kicad panels that are
-# separate files'): of panels, only the files the table names are taken (they are evidence). Other panel drawings and 3D models, and KiCad
+# separate files'): of panels, only the files in panel-files.tsv are taken (they are evidence). Other panel drawings and 3D models, and KiCad
 # panels in a file of their own, wait for GitHub issue #17. Gerbers and Eagle panels are not told apart from circuit boards and are taken.
 PANELS_WAIT = "panels the table does not name (temporary, issue #17)"
 PANELBOARD = re.compile(r"(panel(?!i[sz])|face[-_ ]?plate|front[-_ ]?plate|(^|[^a-z])plate)[^/]*$|panel/[^/]*$", re.I)   # not a bare 'front': stacked designs have circuit boards called that
@@ -173,10 +173,10 @@ def evidence(rows, trees, companions):
     for l in tsv("photo-includes.tsv"):
         if l["id"] in R and "://" not in l["path"]: path(R[l["id"]]["repo"], l["path"], l["id"], "photo")
     for l in tsv("panel-includes.tsv"): path(l["repo"], l["file"], l["id"] or "", "panel")
+    panels = panel_files.read()
     for r in rows:
         for k in ("schematic", "photos", "build"): [url(u, r["id"], k) for u in URL.findall(r[k])]
-        m = re.search(r"panel files \(\d+\): (.*)", r["panel_basis"])
-        for f in m.group(1).split(" | ")[0].removesuffix(" ...").split(", ") if m else (): path(r["repo"], f, r["id"], "panel")
+        for f in panels.get(r["id"], ()): path(r["repo"], f, r["id"], "panel")
     return E, W, lost
 
 # ---------- the rule for one file ----------

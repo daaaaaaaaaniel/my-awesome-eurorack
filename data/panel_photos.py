@@ -4,6 +4,8 @@
   python3 data/panel_photos.py < rows.tsv > out.tsv
   rows.tsv: id<TAB>repo<TAB>module_dir   (module_dir "." = the repo's root module)
   out.tsv:  id, panel, panel_basis, photos, photos_basis, build, build_basis
+  --save-files  also save all panel files of these modules in data/panel-files.tsv, where the website and the backup read them
+                (panel_files.py). panel_basis only names the first eight. Without it, for example in a comparison, nothing is saved
 
 panel   "12HP · kicad + gerbers" | "1U 12HP · kicad" | "HP ? · svg" | "" (no panel files)
         Panel files are files whose path (inside the module's scope) says panel / faceplate /
@@ -39,12 +41,14 @@ because panels and photos usually sit beside it.
 import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); import component_results, find_boms, repofile, scope as SCOPE
+sys.path.insert(0, HERE); import component_results, find_boms, panel_files, repofile, scope as SCOPE
 CHECK = "--no-content-check" not in sys.argv
 if CHECK:
     try: import photo_check as PC
     except ImportError as e:   # a missing tool stops the run (d 2026-12-21); until 2026-12-22 the check was skipped without a word
         sys.exit(f"panel_photos.py: {e.name} is not installed, so photos cannot be checked. Nothing written. Use docker/run.sh, or --no-content-check on purpose")
+FILES = {}    # row -> all its panel files, for data/panel-files.tsv
+OLD_FILES = panel_files.read() if os.path.exists(panel_files.LIST) else {}
 CHECKS = []   # (row, file, keep|drop, measurements) -> data/photo-checks.tsv
 EXCL = set()
 if os.path.exists(os.path.join(HERE, "photo-excludes.tsv")):
@@ -569,6 +573,8 @@ def row(rid, repo, md, hint=""):
     NOT_PANEL_SVG = re.compile(r"vcv|(^|/)(res|web|assets)/|pcb|card|schem|manual|diagram|annotat|logo|icon", re.I)
     for f in [f for f in files if f.lower().endswith(".svg") and f not in pf and not NOT_PANEL_SVG.search(f) and (repo, f) not in PEXCL]:
         data = fetch(repo, f)
+        if data is None and f in OLD_FILES.get(rid, ()):      # nobody can measure it now, so the list keeps what it says (p1172, 2026-12-28)
+            pf.append(f); svg_outline_hits.append(f); print(f"{rid} {f}: NOT MEASURED, no copy: stays a panel file", file=sys.stderr); continue
         if data and any(to_hp(w, h) for w, h in measure(f, data)):
             pf.append(f); svg_outline_hits.append(f)
     kinds = sorted({"kicad" if f.lower().endswith(".brd") and (fetch(repo, f) or b"").startswith(OLD_KICAD) else kind(f) for f in pf}, key=ORDER.index)
@@ -619,7 +625,7 @@ def row(rid, repo, md, hint=""):
             if not label.startswith("HP ?") and label != SIZES[rid][0]: print(f"panel_photos.py: {rid} measures {label}, but data/panel-sizes.tsv says {SIZES[rid][0]}: look again", file=sys.stderr)
             label, basis = SIZES[rid]
         panel = f"{label} · {' + '.join(kinds)}"
-        basis += f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) + (" ..." if len(pf) > 8 else "")
+        basis += " | " + panel_files.sentence(pf)
         if svg_outline_hits:
             basis += " | svg by panel outline: " + ", ".join(svg_outline_hits[:8]) + (" ..." if len(svg_outline_hits) > 8 else "")
     # HP in the module's NAME (d, 2026-09-28 09:06: "ADSR (4HP)" - "it should be marked as 4HP - its in the name"):
@@ -640,7 +646,8 @@ def row(rid, repo, md, hint=""):
     # panel of its own, so there is nothing to measure. Overrides whatever was found above.
     if ZERO_HP.search(md):
         panel = "0HP" + (f" · {' + '.join(kinds)}" if pf else "")
-        basis = f'stated in module folder "{md}" (0HP: mounted behind the panel)' + (f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) if pf else "")
+        basis = f'stated in module folder "{md}" (0HP: mounted behind the panel)' + (" | " + panel_files.sentence(pf) if pf else "")
+    FILES[rid] = pf
     # ---- build guides ----
     bdocs = [f for f in files if is_guide(rel(f))]
     named = guides_elsewhere(repo, md, NAMES.get(rid, ""), files)
@@ -696,6 +703,7 @@ if __name__ == "__main__":
     with cf.ThreadPoolExecutor(8) as ex:
         for out in ex.map(lambda r: row(*r[:4]), rows):
             print("\t".join(x.replace("\t", " ").replace("\n", " ") for x in out), flush=True)
+    if "--save-files" in sys.argv: panel_files.save(FILES)
     if ck:
         with open(ck[0], "w") as fh:
             fh.write("id\tfile\tresult\tmeasured\n" + "".join("\t".join(c) + "\n" for c in sorted(CHECKS)))

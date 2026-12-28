@@ -1,0 +1,2229 @@
+module	file
+p03	Hardware/Addatone Panel.kicad_pcb
+p03	Hardware/Gerbers/Panel/Addatone Panel-B_Cu.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-B_Mask.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-B_Silkscreen.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-Edge_Cuts.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-F_Cu.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-F_Mask.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-F_Silkscreen.gbr
+p03	Hardware/Gerbers/Panel/Addatone Panel-NPTH.drl
+p03	Hardware/Gerbers/Panel/Addatone Panel-PTH.drl
+p03	Hardware/Gerbers/panel.pdf
+p07	benjolin_panel 1.6.1.brd
+p07	benjolin_panel 1.8.brd
+p07	benjolin_panel.brd
+p07	benjolin_panel_2019-04-28.zip
+p09	Gerber_precision-adder-new-better-panel_2020-09-18_17-23-34.zip
+p10	design files/panel.kicad_pcb
+p10	design files/panel.svg
+p10	gerbers/panel.zip
+p11	hardware/expander-faceplate/faceplate.kicad_pcb
+p11	hardware/faceplate-1/faceplate.kicad_pcb
+p11	hardware/faceplate-2/faceplate.kicad_pcb
+p12	releases/45_bends/panels/page0_global.svg
+p12	releases/45_bends/panels/page1_chorus.svg
+p12	releases/45_bends/panels/page2_codec.svg
+p12	releases/45_bends/panels/page3_delay.svg
+p12	releases/45_bends/panels/page4_freeze.svg
+p12	releases/45_bends/panels/page4_glitcher.svg
+p12	releases/45_bends/panels/page5_filter.svg
+p12	releases/45_bends/panels/page6_reverb.svg
+p26	panel/TXb.ai
+p26	panel/TXb_lasercut.svg
+p26	panel/TXb_mp.zip
+p26	panel/metalphoto/TXb_Cut.pdf
+p26	panel/metalphoto/TXb_Mockup.pdf
+p26	panel/metalphoto/TXb_Panel.ai
+p26	panel/metalphoto/TXb_Print.pdf
+p27	hardware/panel/3d/panel.step
+p27	hardware/panel/fpd/panel.fpd
+p27	hardware/panel/fpd/panel.stp
+p27	hardware/panel/images/panel-front.svg
+p27	hardware/panel/panel.FCStd
+p27	hardware/images/teensy-eurorack.svg
+p47	src/4046/panel/panel.kicad_pcb
+p48	src/VCS/panel/panel.kicad_pcb
+p49	src/adsr/panel/panel.kicad_pcb
+p50	src/basspp/panel/panel.kicad_pcb
+p51	src/cp3/panel/panel.kicad_pcb
+p52	src/digital/panel/panel.kicad_pcb
+p53	src/echo/panel/panel.kicad_pcb
+p54	src/equalizer/panel/panel.kicad_pcb
+p55	src/funktion/panel/panel.kicad_pcb
+p56	src/hall/panel/panel.kicad_pcb
+p57	Modules/AxB/kicad/AxB_Panel.kicad_pcb
+p58	Modules/CVMod4/kicad/CVMod4_Panel.kicad_pcb
+p59	Modules/CVMod8/kicad/CVMod8_Panel.kicad_pcb
+p60	Modules/CVMod8_V2/kicad/CVMod8_V2_Panel.kicad_pcb
+p61	Modules/CVMod8_V2/kicad/CVMod8_V2_Panel.kicad_pcb
+p62	Modules/CVModH/kicad/CVModH_Panel.kicad_pcb
+p63	Modules/KickAid/kicad/KickAid_Panel.kicad_pcb
+p64	Modules/LOGx/kicad/LOGx_Panel.kicad_pcb
+p65	Modules/MiX/kicad/MiX_Panel.kicad_pcb
+p66	Modules/MiniDJ/kicad/MiniDJ_Panel.kicad_pcb
+p67	Modules/Nucleus/kicad/Nucleus_Panel.kicad_pcb
+p69	passive-multiple/panel_board/gerbers.zip
+p69	passive-multiple/panel_board/gerbers/panel_board-B_Cu.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-B_Mask.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-B_SilkS.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-Edge_Cuts.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-F_Cu.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-F_Mask.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-F_SilkS.gbr
+p69	passive-multiple/panel_board/gerbers/panel_board-NPTH.drl
+p69	passive-multiple/panel_board/gerbers/panel_board-PTH.drl
+p69	passive-multiple/panel_board/panel_board.kicad_pcb
+p69	passive-multiple/panel_design/panel_design.svg
+p69	passive-multiple/panel_design/panel_edge_cuts.dxf
+p69	passive-multiple/panel_design/pcb_edge_cuts.dxf
+p70	sequencer/panel_board/gerbers.zip
+p70	sequencer/panel_board/gerbers/panel_board-B_Cu.gbr
+p70	sequencer/panel_board/gerbers/panel_board-B_Mask.gbr
+p70	sequencer/panel_board/gerbers/panel_board-B_SilkS.gbr
+p70	sequencer/panel_board/gerbers/panel_board-Edge_Cuts.gbr
+p70	sequencer/panel_board/gerbers/panel_board-F_Cu.gbr
+p70	sequencer/panel_board/gerbers/panel_board-F_Mask.gbr
+p70	sequencer/panel_board/gerbers/panel_board-F_SilkS.gbr
+p70	sequencer/panel_board/gerbers/panel_board-NPTH.drl
+p70	sequencer/panel_board/gerbers/panel_board-PTH.drl
+p70	sequencer/panel_board/panel_board.kicad_pcb
+p70	sequencer/panel_design/panel_design.svg
+p70	sequencer/panel_design/panel_design_wide.svg
+p70	sequencer/panel_design/panel_edge_cuts.dxf
+p70	sequencer/panel_design/pcb_edge_cuts.dxf
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.DRL
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GBL
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GBO
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GBP
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GBS
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GKO
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GTL
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GTO
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GTP
+p76	DIY3.0_SMD/PCBPANEL/GERBER/orgone_3_PCBPANEL.GTS
+p77	Modules/iVCA/kicad/iVCA_Panel.kicad_pcb
+p78	Modules/kNOT/kicad/kNOT_Panel.kicad_pcb
+p79	Modules/PanVCA/kicad/PanVCA_Panel.kicad_pcb
+p80	Modules/Puff/kicad/Puff_Panel.kicad_pcb
+p81	Modules/Pulse/kicad/Pulse_Panel.kicad_pcb
+p82	Modules/R&F/kicad/R&F_Panel.kicad_pcb
+p83	Modules/S&S/kicad/S&S_Panel.kicad_pcb
+p84	Modules/VU/kicad/VU_Panel.kicad_pcb
+p85	Modules/VU/kicad/VU_Panel.kicad_pcb
+p86	Modules/WF/kicad/WF_Panel.kicad_pcb
+p87	Modules/X2/kicad/X2_Panel.kicad_pcb
+p106	src/kraft/panel/panel.kicad_pcb
+p107	src/pentode/panel/panel.kicad_pcb
+p108	src/polivoks/panel/panel.kicad_pcb
+p109	src/produkt/panel/panel.kicad_pcb
+p110	src/resonanz/panel/panel.kicad_pcb
+p111	src/ssg/panel/panel.kicad_pcb
+p113	src/summe/panel/panel.kicad_pcb
+p114	src/threeler/panel/panel.kicad_pcb
+p115	src/tiefpass/panel/panel.kicad_pcb
+p117	schematics/1-PCB_Panel.json
+p119	GMSN_Pure_ADSR_Panel_20160820.dxf
+p120	GMSN_Pure_LFO_Panel_20160820.dxf
+p122	GMSN_Pure_S_H_Panel_20160820.dxf
+p123	GMSN_Pure_VCA_Panel_20160820.dxf
+p124	GMSN_Pure_VCF_Panel_20160820.dxf
+p171	panels/16nx Top Panel Drawing.pdf
+p171	panels/16nx-bottom-panel.dxf
+p171	panels/16nx-top-panel.dxf
+p174	Gerber_bounce-sequencer-v3-pushbuttons-panel.zip
+p174	Gerber_bounce-sequencer-v4-panel-toggles.zip
+p175	Gerber_PCB_burst-panel-v1.0_2022-12-26.zip
+p176	Gerber_bouncer-mini-panel-final-staggered_2021-10-21.zip
+p177	Gerber_PCB_nemesis-reverb-eurorack-panel_2021-04-23.zip
+p178	Gerber_PCB_circuitpython-quantizer-1U-panel_2023-12-30.zip
+p178	Gerber_PCB_circuitpython-quantizer-3U-panel-v1.1_2024-01-18.zip
+p178	Gerber_PCB_circuitpython-quantizer-3U-panel_2023-12-30.zip
+p179	gerber/kompari-panel-gerber.zip
+p179	kicad/_autosave-kompari-panel.kicad_pcb
+p179	kicad/kompari-panel.kicad_pcb
+p179	panel/kompari-panel-meface.pdf
+p179	panel/kompari-panel-meface.svg
+p179	panel/kompari-panel.ai
+p180	kicad/europi_main/europi_main_frontpanel.kicad_pcb
+p180	kicad/europi_main_v2/europi_main_frontpanel.kicad_pcb
+p180	kicad/europi_main_v2/front panel gerbers/europi_main_frontpanel-Edge_Cuts.gbr
+p180	kicad/europi_main_v2/front panel gerbers/europi_main_frontpanel-F_Cu.gbr
+p180	kicad/europi_main_v2/front panel gerbers/europi_main_frontpanel-F_Mask.gbr
+p180	kicad/europi_main_v2/front panel gerbers/europi_main_frontpanel-NPTH.drl
+p181	kicad/minion/minion_frontpanel.kicad_pcb
+p182	kicad/midi_minion/midi_minion_frontpanel.kicad_pcb
+p183	hardware/waft_frontpanel.kicad_pcb
+p185	3D printed front panel/2399_delay.stl
+p187	GerbersVCApanel.zip
+p187	VCApanel.kicad_pcb
+p195	VCLFO-1.0-8HP-panel.svg
+p195	VCLFO-1.0-PCB-panel.brd
+p203	Gerber_PANEL_peaks $peaks pwm peaks_2022-10-28.zip
+p204	Gerber_MiaW-Grenar-a-MI-branches-clone-th_Branches_front_panel_2025-07-22.zip
+p204	Gerber_MiaW-Grenar-a-MI-branches-clone-th_Branches_front_panel_TWIGS_FW_2025-08-14.zip
+p205	v1.0/Gerber_for_JLCPCB/Panel/Passive_LPG_1U_panel.zip
+p206	v1.0/Gerber_for_JLCPCB/Panel/Vintage_Dual_VCA_panel.zip
+p207	Hardware/Gerbers/Front-Panel/Board.gbr
+p207	Hardware/Gerbers/Front-Panel/BoardOutline.gbr
+p207	Hardware/Gerbers/Front-Panel/Bottom.gbr
+p207	Hardware/Gerbers/Front-Panel/BottomMask.gbr
+p207	Hardware/Gerbers/Front-Panel/Through.drl
+p207	Hardware/Gerbers/Front-Panel/Top.gbr
+p207	Hardware/Gerbers/Front-Panel/TopMask.gbr
+p207	Hardware/Gerbers/Panel-Board/Board.gbr
+p207	Hardware/Gerbers/Panel-Board/BoardOutline.gbr
+p207	Hardware/Gerbers/Panel-Board/Bottom.gbr
+p207	Hardware/Gerbers/Panel-Board/BottomMask.gbr
+p207	Hardware/Gerbers/Panel-Board/BottomSilk.gbr
+p207	Hardware/Gerbers/Panel-Board/Through.drl
+p207	Hardware/Gerbers/Panel-Board/Top.gbr
+p207	Hardware/Gerbers/Panel-Board/TopMask.gbr
+p207	Hardware/Gerbers/Panel-Board/TopSilk.gbr
+p207	Hardware/Schematics/ADSR Panel Board v1.1.pdf
+p209	GerberFiles/Gerber_Panel.zip
+p210	GerberFiles/RAT_Panel.zip
+p211	GerberFiles/Gerber_Panel.zip
+p212	design files/panel/hagiwo_genseq.kicad_pcb
+p212	design files/panel/panel_design.svg
+p212	gerbers/panel_pcb.zip
+p213	design files/panel/hagiwo_double_quant.svg
+p213	gerbers/panel_pcb.zip
+p214	design files/panel/hagiwo_double_quant.svg
+p214	gerbers/panel_pcb.zip
+p215	design files/panel/hagiwo_double_seq.kicad_pcb
+p215	design files/panel/panel_design.svg
+p215	gerbers/panel_pcb.zip
+p216	design files/panel/hagiwo_double_seq.kicad_pcb
+p216	design files/panel/panel_design.svg
+p216	gerbers/panel_pcb.zip
+p217	gerbers/sigma_panel.zip
+p217	gerbers/sigma_squared_panel.zip
+p218	Hardware/time machine v1.4 panel gerbers.zip
+p222	Frontpanel Eurorack LMNC VCO Design.pdf
+p223	panel/Panel_Holes.fpd
+p223	panel/Tap-O-Matic.ai
+p223	panel/Tap-O-Matic.pdf
+p223	panel/Tap-O-Matic.svg
+p223	panel/TapOMatic_FrontPanel.kicad_pcb
+p223	panel/gerbers/TapOMaticDDV_FrontPanelV2.zip
+p223	panel/gerbers/TapOMatic_FrontPanel-B_Cu.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-B_Mask.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-B_Paste.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-B_Silkscreen.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-Edge_Cuts.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-F_Cu.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-F_Mask.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-F_Paste.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-F_Silkscreen.gbr
+p223	panel/gerbers/TapOMatic_FrontPanel-NPTH.drl
+p223	panel/gerbers/TapOMatic_FrontPanel-PTH.drl
+p223	panel/layers/edge_cuts.svg
+p223	panel/layers/f_mask.svg
+p223	panel/layers/f_silk.svg
+p224	VCO1-Panel_Board.ai
+p224	vco1_panel.brd
+p225	Frontpanel_Design/6hp_psu.svg
+p226	Frontpanel_Design/mHz oscillator.svg
+p226	Frontpanel_Design/mHz oscillator.svg.2022_04_04_12_12_26.0.svg
+p226	KiCad_Project/gerber_frontpanel.zip
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-Edge_Cuts.gbr
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-F_Cu.gbr
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-F_Mask.gbr
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-F_Silkscreen.gbr
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-NPTH.drl
+p226	KiCad_Project/gerber_frontpanel/mHz_oscillator-PTH.drl
+p227	Frontpanel_Design/strg+m.svg
+p228	Schraeg Panel Graphics 40.64 x 128.5.dxf
+p228	Schraeg Panel Graphics 40.64 x 128.5.svg
+p228	Schraeg Panel Graphics Inkscape.svg
+p228	Schraeg Panel Graphics.dxf
+p229	panel/citadel-panel-change-tool.stl
+p229	panel/citadel-panel-template.brd
+p231	03 Front Panel/Slew Limiter Front Panel.kicad_pcb
+p231	04 Graphics Files/Slew Limiter Panel Edge Cuts.ai
+p231	04 Graphics Files/Slew Limiter Panel Edge Cuts.dxf
+p231	04 Graphics Files/Slew Limiter Panel Full.ai
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-B_Cu.gbl
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-B_Mask.gbs
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-B_SilkS.gbo
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-Edge_Cuts.gm1
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-F_Cu.gtl
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-F_Mask.gts
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-F_SilkS.gto
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-NPTH.drl
+p231	05 Gerbers/Front Panel/Slew Limiter Front Panel-PTH.drl
+p231	05 Gerbers/Slew Limiter Front Panel.zip
+p232	panel/nearness_att_out.ai
+p232	panel/nearness_att_out_placement.ai
+p232	panel/nearness_att_panel/gerbs.zip
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-B.Cu.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-B.Mask.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-B.Paste.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-B.SilkS.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-Edge.Cuts.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-F.Cu.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-F.Mask.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-F.Paste.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel-F.SilkS.gbr
+p232	panel/nearness_att_panel/gerbs/nearness_att_panel.drl
+p232	panel/nearness_att_panel/nearness_att_panel.kicad_pcb
+p237	passive attenumixer PANEL 5-8-23.brd
+p237	passive_attenumixer_PANEL_GERBERS_5-8-23_2023-05-28.zip
+p238	HMLFO 3D panel.stl
+p238	HMLFO PANEL GERBERS.zip
+p238	HMLFOpanelV2.brd
+p238	HMLFOpanelV2.dxf
+p239	HMLPGVCA_PANEL.brd
+p239	HMLPGVCA_PANEL_GERBERS_2023-05-27.zip
+p240	PANSpanel.brd
+p240	PANSpanelGERBERS_2023-02-27.zip
+p241	hardware/panel/Cascadence_Final.ai
+p241	hardware/panel/panel-gerbers-2019-09-06.zip
+p241	hardware/panel/panel.brd
+p242	Panel/NEUZPANEL.brd
+p242	Panel/NEUZPANEL_V2.zip
+p242	Panel/panel.dxf
+p243	frontpanel/fabrication/frontpanel-Edge_Cuts.gbr
+p243	frontpanel/fabrication/frontpanel-F_Cu.gbr
+p243	frontpanel/fabrication/frontpanel-F_Mask.gbr
+p243	frontpanel/fabrication/frontpanel-F_Silkscreen.gbr
+p243	frontpanel/fabrication/frontpanel-NPTH-drl_map.gbr
+p243	frontpanel/fabrication/frontpanel-PTH-drl_map.gbr
+p243	frontpanel/frontpanel.kicad_pcb
+p243	frontpanel/mainboard.pretty/ilse.FCStd
+p243	frontpanel/mainboard.pretty/ilse.step
+p246	GIT/FV1 Panel.kicad_pcb
+p246	GIT/PANEL/FV1 Panel-B_Cu.gbr
+p246	GIT/PANEL/FV1 Panel-B_Mask.gbr
+p246	GIT/PANEL/FV1 Panel-B_Silkscreen.gbr
+p246	GIT/PANEL/FV1 Panel-Edge_Cuts.gbr
+p246	GIT/PANEL/FV1 Panel-F_Cu.gbr
+p246	GIT/PANEL/FV1 Panel-F_Mask.gbr
+p246	GIT/PANEL/FV1 Panel-F_Silkscreen.gbr
+p246	GIT/PANEL/FV1 Panel-NPTH.drl
+p246	GIT/PANEL/FV1 Panel-PTH.drl
+p246	GIT/PANEL/FV1 Panel.zip
+p247	panel/HEAR-panel-artwork-needs-updating.svg
+p247	panel/HEAR.crowspanel.dxf
+p247	panel/HEAR.crowspanel.json
+p248	hardware/antumbra/panel/strampler_panel_v2_2.brd
+p249	Hardware/3d_models/Ampelope_Panel.step
+p249	Hardware/Ampelope_Panel.kicad_pcb
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-B_Cu.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-B_Mask.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-B_Silkscreen.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-Edge_Cuts.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-F_Cu.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-F_Mask.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-F_Silkscreen.gbr
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-NPTH.drl
+p249	Hardware/Gerbers/Panel/Ampelope_Panel-PTH.drl
+p249	Hardware/Gerbers/Panel/Ampelope_Panel.zip
+p249	Hardware/Graphics/Panel_Layout.pdf
+p252	Headpho_Panel.kicad_pcb
+p252	production_panel/Headpho_Panel_LaserCut.svg
+p254	faceplates/Vulcan-DCO.ai
+p254	faceplates/Vulcan-DCO.pdf
+p254	faceplates/ioboard.dxf
+p255	Panel/1U_gerbers_v2/3attmix_panel_1U_gerbers_v2.zip
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-Edge.Cuts.gm1
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-F.Mask.gts
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-F.SilkS.gto
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-NPTH-drl_map.pdf
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-NPTH.drl
+p255	Panel/1U_gerbers_v2/active_3attMix_panel_v2_1U-Top.gtl
+p255	Panel/3U_gerbers_v2/3attmix_panel_3U_gerbers_v2.zip
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-Edge.Cuts.gm1
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-F.Mask.gts
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-F.SilkS.gto
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-NPTH-drl_map.pdf
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-NPTH.drl
+p255	Panel/3U_gerbers_v2/active_3attMix_panel_v2-Top.gtl
+p255	Panel/active_3attMix_panel_v2.kicad_pcb
+p255	Panel/active_3attMix_panel_v2_1U.kicad_pcb
+p256	panel/panel-outline.svg
+p256	panel/panel.brd
+p257	Panel Layout.pdf
+p258	production files/panel 303 v2/GERBER 303 panel v2.zip
+p258	production files/panel 303/GERBER.zip
+p258	production files/panel 303/PCB info.pdf
+p258	source files/panel 303 v2/Faceplate303.kicad_pcb
+p258	source files/panel 303/kicad/Faceplate303.kicad_pcb
+p258	source files/panel 303/panel.pdf
+p260	3D/wavefold_control_panel_v0.3.stl
+p261	frontpanel/Ratchet-O-Matic_frontpanel_23_zonder_profielen.svg
+p262	frontpanel/Stomp-Box-Adapt-O-Matic_v0.15.svg
+p263	ADSR-Panel.kicad_pcb
+p263	Gerbers/ADSR-Panel-B_Cu.gbr
+p263	Gerbers/ADSR-Panel-B_Mask.gbr
+p263	Gerbers/ADSR-Panel-B_Paste.gbr
+p263	Gerbers/ADSR-Panel-B_SilkS.gbr
+p263	Gerbers/ADSR-Panel-Edge_Cuts.gbr
+p263	Gerbers/ADSR-Panel-F_Cu.gbr
+p263	Gerbers/ADSR-Panel-F_Mask.gbr
+p263	Gerbers/ADSR-Panel-F_Paste.gbr
+p263	Gerbers/ADSR-Panel-F_SilkS.gbr
+p263	Gerbers/ADSR-Panel-NPTH.drl
+p263	Gerbers/ADSRPanel.zip
+p266	Gerbers/Panel/Skis - panel-B_Cu.gbr
+p266	Gerbers/Panel/Skis - panel-B_Mask.gbr
+p266	Gerbers/Panel/Skis - panel-B_Paste.gbr
+p266	Gerbers/Panel/Skis - panel-B_SilkS.gbr
+p266	Gerbers/Panel/Skis - panel-Edge_Cuts.gbr
+p266	Gerbers/Panel/Skis - panel-F_Cu.gbr
+p266	Gerbers/Panel/Skis - panel-F_Mask.gbr
+p266	Gerbers/Panel/Skis - panel-F_Paste.gbr
+p266	Gerbers/Panel/Skis - panel-F_SilkS.gbr
+p266	Gerbers/Panel/Skis - panel-NPTH.drl
+p266	Gerbers/Panel/SkisPanel.zip
+p266	Skis - panel.kicad_pcb
+p268	hardware/blank_frontpanel.pdf
+p268	hardware/original_frontpanel.pdf
+p270	uBraids_SE_Front_Panel.ai
+p270	uBraids_SE_Front_Panel.brd
+p271	uClouds_SE_Front_Panel.ai
+p271	uClouds_SE_Front_Panel.brd
+p272	uPlaits_SE_Front_Panel.brd
+p273	uRings_SE_Front_Panel.brd
+p274	uo_C_SE_Front_Panel.ai
+p274	uo_C_SE_Front_Panel.brd
+p275	Hardware/Panel/Strachey Panel.kicad_pcb
+p279	gamma_draft_panel.brd
+p280	Panel/JOVE panel.svg
+p280	Panel/Jove_panel_drill_holes.dxf
+p280	Panel/Jove_print.eps
+p282	Doc/User Manual/div-frontpanel-labels.svg
+p282	Frontpanel/div-outline.FCStd
+p282	Frontpanel/div-outline.dxf
+p282	Frontpanel/div-pcb-leds.kicad_pcb
+p282	Frontpanel/div-pcb-no-leds.kicad_pcb
+p282	Frontpanel/div-print.svg
+p283	panel/3340 VCO.stl
+p284	teletype-panel-cut.pdf
+p284	teletype-panel-graphic.pdf
+p285	panel.zip
+p286	hardware/cv2midi.svg
+p290	gerbers/QUAAD_V1_1_panel.zip
+p290	panel/Quaad_panel_V1_1.kicad_pcb
+p294	design files/panel/kicad/panel_design.kicad_pcb
+p294	design files/panel/panel_design.svg
+p294	gerbers/panel_pcb.zip
+p300	panel/exits panel.pdf
+p300	panel/exits panel.svg
+p305	panel/13_IPS2_usbC_frontpanel.STEP
+p308	EXIST-EAGLE FILES/EXIST_1U_Intellijel_Faceplate.brd
+p308	EXIST-EAGLE FILES/EXIST_1U_Pulplogic_Faceplate.brd
+p310	Gerber_BB8_Panel_2_0.zip
+p313	208_Timbre_Workshop_FrontPanel.kicad_pcb
+p313	Graphics/208_timbre_panel.ai
+p313	Graphics/panel_cut.dxf
+p314	frontpanel.kicad_pcb
+p314	frontpanel/frontpanel-cuts.pdf
+p314	frontpanel/frontpanel-production.ai
+p314	frontpanel/frontpanel-production.pdf
+p314	frontpanel/frontpanel.ai
+p314	gerbers/frontpanel-Edge.Cuts.gm1
+p314	gerbers/frontpanel-F.Mask.gts
+p314	gerbers/frontpanel-F.SilkS.gto
+p314	gerbers/frontpanel-NPTH.drl
+p323	hardware/europi-panel.kicad_pcb
+p324	hardware/europi-panel.kicad_pcb
+p325	Powerline-USB-C-Frontpanel/Powerline-USB-C-Frontpanel.kicad_pcb
+p326	gliss_faceplate/gliss_faceplate.kicad_pcb
+p326	gliss_faceplate/gliss_faceplate_1U_L.kicad_pcb
+p326	gliss_faceplate/gliss_faceplate_1U_R.kicad_pcb
+p326	gliss_faceplate/gliss_faceplate_inverted.kicad_pcb
+p327	3D printed front panel/2164_Quad_VCA.stl
+p328	3D printed front panel/VCDO.stl
+p329	Miasma_Panel/Gerbers/Miasma_Panel-B.Cu.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-B.Mask.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-B.SilkS.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-Edge.Cuts.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-F.Cu.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-F.Mask.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel-F.SilkS.gbr
+p329	Miasma_Panel/Gerbers/Miasma_Panel.drl
+p329	Miasma_Panel/Gerbers/Miasma_Panel_Gerbers.zip
+p329	Miasma_Panel/Miasma_Panel.kicad_pcb
+p336	1 2 3/panel.brd
+p337	I M smart/panel.brd
+p339	lets play together/panel.brd
+p341	Drum-K_MKII/Kicad/Front_panel/Front_panel.kicad_pcb
+p341	Drum-K_MKII/Kicad/Front_panel/knob.svg
+p343	Front panel/Quatro.fpd
+p343	Front panel/Quatro_CNC.dxf
+p343	Front panel/Quatro_GRAPHICS.pdf
+p344	Mixer/production/Mixer_panel/Mixer.zip
+p345	Multiple/production/Multiple_Panel/Multiple.zip
+p346	MultipleBuffered/production/MultipleBuffered_Panel/MultipleBuffered.zip
+p347	Switch/production/Switch_Panel/Switch.zip
+p348	LittleBenPanel.kicad_pcb
+p348	LittleBenPanelv2.kicad_pcb
+p348	Panel/panel-B_Cu.gbr
+p348	Panel/panel-B_Mask.gbr
+p348	Panel/panel-B_Paste.gbr
+p348	Panel/panel-B_Silkscreen.gbr
+p348	Panel/panel-Edge_Cuts.gbr
+p348	Panel/panel-F_Cu.gbr
+p348	Panel/panel-F_Mask.gbr
+p348	Panel/panel-F_Paste.gbr
+p348	Panel/panel-F_Silkscreen.gbr
+p348	Panel/panel-NPTH-drl_map.gbr
+p348	Panel/panel-NPTH.drl
+p348	Panel/panel-PTH-drl_map.gbr
+p348	Panel/panel-PTH.drl
+p348	panel.dxf
+p348	panel.fpd
+p348	panel.kicad_pcb
+p348	Panelv2/BenPanelv2.zip
+p348	Panelv2/LittleBenPanelv2-B_Cu.gbr
+p348	Panelv2/LittleBenPanelv2-B_Mask.gbr
+p348	Panelv2/LittleBenPanelv2-B_Paste.gbr
+p348	Panelv2/LittleBenPanelv2-B_Silkscreen.gbr
+p348	Panelv2/LittleBenPanelv2-Edge_Cuts.gbr
+p348	Panelv2/LittleBenPanelv2-F_Cu.gbr
+p348	Panelv2/LittleBenPanelv2-F_Mask.gbr
+p348	Panelv2/LittleBenPanelv2-F_Paste.gbr
+p348	Panelv2/LittleBenPanelv2-F_Silkscreen.gbr
+p348	Panelv2/LittleBenPanelv2-NPTH-drl_map.gbr
+p348	Panelv2/LittleBenPanelv2-NPTH.drl
+p348	Panelv2/LittleBenPanelv2-PTH-drl_map.gbr
+p348	Panelv2/LittleBenPanelv2-PTH.drl
+p349	Gerber/Euroscope_v2_PANEL.zip
+p349	Panel/Scope_Panel2.brd
+p350	Expander/Gerber/EuroScopeExpander_PANEL.zip
+p351	v1.1/Gerber_for_JLCPCB/Panel/Dual_Timbre_panel_v1.1.zip
+p352	v2.0/Gerber_for_JLCPCB/Panel/R2R_DAC_v2_panel.zip
+p353	v2.1/Gerber_for_JLCPCB/Panel/Toolbox_v2.1_panel.zip
+p354	Collateral/Panel Artwork/Turing_v2_Panel metal.pdf
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.boardoutline.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.bottomlayer.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.bottomsilkscreen.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.bottomsoldermask.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.drills.xln
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.tcream.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.toplayer.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.topsilkscreen.ger
+p354	Collateral/Turing Mk2 Gerbers/Panel/TuringPanel.topsoldermask.ger
+p354	Hardware/TuringPanel.brd
+p355	Panel/IRONMix-Panel.svg
+p356	hardware/hardware-MK2/eagle/panel.brd
+p356	hardware/hardware-MK2/gerber/panel.zip
+p358	MiniSNH v1.1/Inkscape Panel/MiniSNH v1.0.kicad_pcb
+p358	MiniSNH v1.1/MiniSNH v1.1.svg
+p359	PSO_panel_rev1/PSO_panel_rev1.kicad_pcb
+p359	PSO_panel_rev1/gerbs.zip
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-B.Cu.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-B.Mask.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-B.Paste.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-B.SilkS.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-Edge.Cuts.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-F.Cu.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-F.Mask.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-F.Paste.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1-F.SilkS.gbr
+p359	PSO_panel_rev1/gerbs/PSO_panel_rev1.drl
+p359	PSO_panel_rev2/PSO_panel_r2.kicad_pcb
+p360	rev2_panel_PCB/twotone_rev2_panel/twotone_rev2_panel.kicad_pcb
+p360	rev2_panel_PCB/gerbs.zip
+p360	rev2_panel_PCB/twotone_rev2_panel.ai
+p360	rev2_panel_PCB/twotone_rev2_panel.pdf
+p360	rev2_panel_FPE/twotone_rev2_alum.fpd
+p360	rev2_panel_FPE/twotone_rev2_gold.fpd
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-B.Cu.gbl
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-B.Mask.gbs
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-B.SilkS.gbo
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-Edge.Cuts.gm1
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-F.Cu.gtl
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-F.Mask.gts
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel-F.SilkS.gto
+p360	rev2_panel_PCB/gerbs/twotone_rev2_panel.drl
+p361	hardware/TELEXi/panel/TI-PANEL.ai
+p361	hardware/TELEXi/panel/TI-PANEL.zip
+p361	hardware/TELEXi/panel/TI-PANEL_Cut.pdf
+p361	hardware/TELEXi/panel/TI-PANEL_Mockup.pdf
+p361	hardware/TELEXi/panel/TI-PANEL_Print.pdf
+p362	hardware/TELEXo/panel/TO-PANEL.ai
+p362	hardware/TELEXo/panel/TO-PANEL_Cut.pdf
+p362	hardware/TELEXo/panel/TO-PANEL_Mockup.pdf
+p362	hardware/TELEXo/panel/TO-PANEL_Print.pdf
+p363	hw/frontplate/ctag-tbd-frontplate-public.svg
+p364	Hardware_v3.5/DisPhaze_Panel.kicad_pcb
+p364	Hardware_v3.5/Panel.pdf
+p365	Hardware/Combined_Controls_Components/Kishoof_Panel.kicad_pcb
+p366	Hardware_v3/Gerbers/Panel/Panel.zip
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-B_Cu.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-B_Mask.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-B_Silkscreen.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-Edge_Cuts.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-F_Cu.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-F_Mask.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-F_Silkscreen.gbr
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-NPTH.drl
+p366	Hardware_v3/Gerbers/Panel/oscar_panel-PTH.drl
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/Panel_No_USB_Variant.zip
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-B_Cu.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-B_Mask.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-B_Silkscreen.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-Edge_Cuts.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-F_Cu.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-F_Mask.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-F_Silkscreen.gbr
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-NPTH.drl
+p366	Hardware_v3/Gerbers/Panel_No_USB_Variant/oscar_panel_nousb_variant-PTH.drl
+p366	Hardware_v3/oscar_panel.kicad_pcb
+p366	Hardware_v3/oscar_panel_nousb_variant.kicad_pcb
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-B_Cu.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-B_Mask.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-B_Paste.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-B_Silkscreen.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-Edge_Cuts.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-F_Cu.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-F_Mask.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-F_Paste.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-F_Silkscreen.gbr
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-NPTH.drl
+p367	Hardware_v1_1/Gerbers/Panel/Punck_Panel-PTH.drl
+p367	Hardware_v1_1/Graphics/Panel.pdf
+p367	Hardware_v1_1/Punck_Panel.kicad_pcb
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-B_Cu.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-B_Mask.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-B_SilkS.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-Edge_Cuts.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-F_Cu.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-F_Mask.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-F_SilkS.gbr
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-NPTH.drl
+p368	Hardware/Gerbers/Panel/Retrospector_Panel-PTH.drl
+p368	Hardware/Retrospector_Panel.kicad_pcb
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-B_Cu.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-B_Mask.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-B_Silkscreen.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-Edge_Cuts.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-F_Cu.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-F_Mask.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-F_Silkscreen.gbr
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-NPTH.drl
+p369	Hardware/Gerbers/Spectralist_Panel/Spectralist_Panel-PTH.drl
+p369	Hardware/Spectralist_Panel.kicad_pcb
+p369	Hardware/Spectralist_Panel.step
+p370	Hardware/cheep4_panel/cheep4_panel.kicad_pcb
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-B_Cu.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-B_Mask.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-B_Paste.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-B_Silkscreen.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-Edge_Cuts.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-F_Cu.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-F_Mask.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-F_Paste.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-F_Silkscreen.gbr
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-NPTH.drl
+p371	Hardware/s3gta_panel/gerber/s3gta_panel-PTH.drl
+p371	Hardware/s3gta_panel/gerber/s3gta_panel_V0.1.zip
+p371	Hardware/s3gta_panel/s3gta_panel.kicad_pcb
+p372	Hardware/audio_panel/audio_panel.kicad_pcb
+p373	Hardware/v2.2 4HP/Gerber_ContourLine2.2-Panel_2025-09-24.zip
+p374	CNC Panel/uTides2_PCB.fpd
+p374	PCBPanel/PCBPanel.zip
+p374	PCBPanel/uTides_PCBpanel.DRL
+p374	PCBPanel/uTides_PCBpanel.GBL
+p374	PCBPanel/uTides_PCBpanel.GBO
+p374	PCBPanel/uTides_PCBpanel.GBP
+p374	PCBPanel/uTides_PCBpanel.GBS
+p374	PCBPanel/uTides_PCBpanel.GKO
+p374	PCBPanel/uTides_PCBpanel.GTL
+p374	PCBPanel/uTides_PCBpanel.GTO
+p374	PCBPanel/uTides_PCBpanel.GTP
+p374	PCBPanel/uTides_PCBpanel.GTS
+p375	kicad_frontpanel/kicad_frontpanel.kicad_pcb
+p376	hardware/panel final for public/production/gerber.zip
+p376	hardware/panel final for public/supra-expor-1-PANEL.kicad_pcb
+p377	MF-X1/Gerber/Gerber_mfx1_panel_v1.0_revB_2022-04-10.zip
+p378	MF-X2/Gerbers/Gerber_mfx2_panel_v1.1_revB.zip
+p379	MONOFA/Gerber/Gerber_monofa_panel_v001_revE_2022-04-25.zip
+p380	worm001_panel.brd
+p380	worm001_panel_revised.brd
+p380	worm001_panel_revised_reducing.brd
+p380	worm001_panel_revised_reducing002.brd
+p381	revival/new_worm3_panel.kicad_pcb
+p381	revival/worm001_panel.brd
+p381	revival/worm001_panel_revised.brd
+p381	revival/worm001_panel_revised_reducing.brd
+p381	revival/worm001_panel_revised_reducing002.brd
+p382	2600ish Panel/2600ish Panel.kicad_pcb
+p382	2600ish Panel/gerbers panel v0.1.zip
+p382	2600ish Panel/gerbers panel v0.2.zip
+p382	2600ish Panel/gerbers/2600ish Panel-B_Cu.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-B_Mask.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-B_Paste.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-B_Silkscreen.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-Edge_Cuts.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-F_Cu.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-F_Mask.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-F_Paste.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-F_Silkscreen.gbr
+p382	2600ish Panel/gerbers/2600ish Panel-NPTH.drl
+p382	2600ish Panel/gerbers/2600ish Panel-PTH.drl
+p383	panel/Output Mixer.stl
+p384	dSPLIT/PANEL/dSPLIT_fp_00.brd
+p384	dSPLIT/PANEL/dsplit_fp_gerber/dsplit_fp_gerber.zip
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GBL
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GBO
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GBP
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GBS
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GML
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GTL
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GTO
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GTP
+p385	zLINEIN/PANEL/GERBER/zLineIn_fp_00.GTS
+p385	zLINEIN/PANEL/zLineIn_fp_00.brd
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GBL
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GBO
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GBP
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GBS
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GML
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GTL
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GTO
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GTP
+p386	zOUT/PANEL/gerber/zOUT_fp_00a.GTS
+p386	zOUT/PANEL/zOUT_fp_00a.brd
+p387	zSUM-4/panel/zSUM_4_fp.ai
+p387	zSUM-4/panel/zSUM_4_fp.pdf
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers.zip
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-B_Cu.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-B_Mask.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-Edge_Cuts.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-F_Cu.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-F_Mask.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-F_SilkS.gbr
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-NPTH.drl
+p394	modules/3xVCA/panel/Production Gerbers/3xVCA_panel_gerbers/vca_panel-PTH.drl
+p394	modules/3xVCA/panel/vca_panel.kicad_pcb
+p395	hardware/spink0_adaption/060_spink0_MB/merge/pink0_FrontPanel.kicad_pcb
+p395	hardware/spink0_adaption/060_spink0_MB/pink0_FrontPanel.kicad_pcb
+p396	panel/fab/gerber/panel-Edge_Cuts.gbr
+p396	panel/fab/gerber/panel-F_Cu.gbr
+p396	panel/fab/gerber/panel-F_Mask.gbr
+p396	panel/fab/gerber/panel-F_Paste.gbr
+p396	panel/fab/gerber/panel-F_Silkscreen.gbr
+p396	panel/fab/gerber/panel-NPTH.drl
+p396	panel/fab/gerber/panel-PTH.drl
+p396	panel/panel.kicad_pcb
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/Benjolin_Gorga_Panel.zip
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-B_Cu.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-B_Mask.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-B_Paste.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-B_Silkscreen.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-Edge_Cuts.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-F_Cu.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-F_Mask.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-F_Paste.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel-F_Silkscreen.gbr
+p397	Benjolin Gorga/Benjolin_Gorga_Panel/benjolin_1.6_panel.drl
+p397	Benjolin Gorga/benjolin_1.6_panel-brd.svg
+p397	Benjolin Gorga/benjolin_1.6_panel.kicad_pcb
+p399	offsets/offsets-panel-pricing.pdf
+p399	offsets/offsets-panel.pdf
+p399	offsets/offsets_panel_2019-02-03.pdf
+p399	offsets/offsets.svg
+p405	build_pcb/Gerber_leet_single_panel.zip
+p406	hardware/faceplate/faceplate.kicad_pcb
+p406	hardware/faceplate/gerbers.zip
+p406	hardware/faceplate/design/design.svg
+p407	hardware/faceplate/faceplate.kicad_pcb
+p408	hardware/faceplate/faceplate.kicad_pcb
+p410	Distortion/DistortionPCBPanelGerber.zip
+p410	Distortion/DistortionV2/DistortionV2Panel.stl
+p411	HeadphoneOutV1/DoeiPanel2.stl
+p412	Tuner/TunerPanel.stl
+p412	Tuner/TunerPanelTest.stl
+p413	Betula/Panel/Inkscape/Blattwerk_Betula_Panel.svg
+p413	Betula/Panel/KiCad/Betula_Panel.kicad_pcb
+p414	Salix/Panel/SVG/Salix_copper.svg
+p414	Salix/Panel/SVG/Salix_panel.svg
+p414	Salix/Panel/SVG/Salix_silkscreen.svg
+p414	Salix/Panel/SVG/Salix_silkscreen_2.svg
+p414	Salix/Panel/SVG/Salix_soldermask.svg
+p414	Salix/Panel/panel.kicad_pcb
+p415	Transistor_Ladder_VCF/Panel/PANEL8HP.svg
+p415	Transistor_Ladder_VCF/Panel/panel.kicad_pcb
+p424	hardware/version1.0/fr4panel/fr4panel/fr4panel.kicad_pcb
+p424	hardware/version1.0/fr4panel/fr4panel/im/frontlayout/useq_1.0b/fr4panel-brd.svg
+p424	hardware/version1.0/fr4panel/fr4panel/im/frontlayout/useq_1.0b/useq_panel.svg
+p424	hardware/version1.0/fr4panel/fr4panel/im/frontlayout/useq_1.0c/fr4panel-brd.svg
+p431	hardware/14HP_panel_and_expanders/14HP_PANEL/14HP_PANEL.kicad_pcb
+p432	modules/Clock/PCBs/clock_faceplate_pcb/clock_faceplate_pcb.kicad_pcb
+p432	modules/Clock/docs/images/clock_faceplate_display.svg
+p433	modules/Envelope/PCBs/envelope_faceplate/envelope_faceplate.kicad_pcb
+p433	modules/Envelope/docs/images/envelope_faceplate_display.svg
+p434	modules/Logic/PCBs/logic_faceplate/logic_faceplate.kicad_pcb
+p434	modules/Logic/docs/images/logic.svg
+p435	modules/Mixer/PCBs/mixer_faceplate/mixer_faceplate.kicad_pcb
+p435	modules/Mixer/docs/images/mixer_faceplate_display.svg
+p436	modules/OffsetAtten/PCBs/offset_atten_faceplate/offset_atten_faceplate.kicad_pcb
+p436	modules/OffsetAtten/docs/images/offset_atten_faceplate.svg
+p437	modules/Quantizer/PCBs/quantizer_faceplate/quantizer_faceplate.kicad_pcb
+p437	modules/Quantizer/docs/images/quantizer.svg
+p438	modules/RNG/PCBs/rng_faceplate_pcb/rng_faceplate_pcb.kicad_pcb
+p438	modules/RNG/docs/images/rng_faceplate_display.svg
+p445	AJH_100_ADSR/AJH_100m_ADSR_panel_bSS_wSM_01.brd
+p445	AJH_100_ADSR/AJH_100m_ADSR_panel_bSS_wSM_01_2020-05-11.zip
+p445	AJH_100_ADSR/AJH_100m_ADSR_panel_wSS_bSM_01.brd
+p445	AJH_100_ADSR/AJH_100m_ADSR_panel_wSS_bSM_01_2020-05-11.zip
+p446	AJH_2V_VCA/AJH_2v_panel.brd
+p446	AJH_2V_VCA/AJH_2v_panel_bSS_wSM.brd
+p446	AJH_2V_VCA/AJH_2v_panel_bSS_wSM_2020-02-12.zip
+p446	AJH_2V_VCA/AJH_2v_panel_wSS_bSM.brd
+p446	AJH_2V_VCA/AJH_2v_panel_wSS_bSM_2020-02-12.zip
+p447	AJH_Headphone_Amp/AJH_HeadphoneAmp_Panel_01.brd
+p447	AJH_Headphone_Amp/AJH_HeadphoneAmp_Panel_01_2020-01-07.zip
+p448	AJH_LPG/lpg_panel_01.brd
+p448	AJH_LPG/lpg_panel_01_2020-01-07.zip
+p449	AJH_SSI2144/AJH_ssi2144_panel_01_bSS_wSM.brd
+p449	AJH_SSI2144/AJH_ssi2144_panel_01_bSS_wSM_2020-05-11.zip
+p449	AJH_SSI2144/AJH_ssi2144_panel_01_wSS_bSM.brd
+p449	AJH_SSI2144/AJH_ssi2144_panel_01_wSS_bSM_2020-05-11.zip
+p450	AJH_Wasp/AJH_Wasp_panel_bSS_wSM_01.brd
+p450	AJH_Wasp/AJH_Wasp_panel_bSS_wSM_01_2020-05-13.zip
+p450	AJH_Wasp/AJH_Wasp_panel_wSS_bSM_01.brd
+p450	AJH_Wasp/AJH_Wasp_panel_wSS_bSM_01_2020-05-11.zip
+p451	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_panel_bSM_wSS.brd
+p451	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_panel_bSM_wSS_2020-02-12.zip
+p451	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_panel_wSM_bSS.brd
+p451	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_panel_wSM_bSS_2020-02-12.zip
+p452	AJH_as3320_HPF/AJH_as3320_HPF_panel_01.brd
+p452	AJH_as3320_HPF/AJH_as3320_HPF_panel_01_2020-01-07.zip
+p453	AJH_as3320_LPF/AJH_as3320_panel_01.brd
+p453	AJH_as3320_LPF/AJH_as3320_panel_01_2019-11-13.zip
+p454	AJH_as3340_VCO/AJH_as3340_panel_01.brd
+p454	AJH_as3340_VCO/AJH_as3340_panel_01_2019-11-13.zip
+p455	AJH_module_tester/AJH_module_tester_panel_bSS_wSM_01.brd
+p455	AJH_module_tester/AJH_module_tester_panel_bSS_wSM_01_2020-05-11.zip
+p455	AJH_module_tester/AJH_module_tester_panel_wSS_bSM_01.brd
+p455	AJH_module_tester/AJH_module_tester_panel_wSS_bSM_01_2020-05-11.zip
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/1u_lpg_panel.kicad_pcb
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers.zip
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-B.Cu.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-B.Mask.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-B.Paste.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-B.SilkS.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-Edge.Cuts.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-F.Cu.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-F.Mask.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-F.Paste.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-F.SilkS.gbr
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/gerbers/1u_lpg_panel-NPTH.drl
+p459	1Utilities/1U_LPG/hardware/1u_lpg_panel/panel_art.pdf
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/1u_mult_panel.kicad_pcb
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers.zip
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-B.Cu.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-B.Mask.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-B.Paste.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-B.SilkS.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-Edge.Cuts.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-F.Cu.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-F.Mask.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-F.Paste.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-F.SilkS.gbr
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/gerbers/1u_mult_panel-NPTH.drl
+p460	1Utilities/1U_Mult/hardware/1u_mult_panel/panel_art.pdf
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/1u_mute_panel.kicad_pcb
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers.zip
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-B.Cu.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-B.Mask.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-B.Paste.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-B.SilkS.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-Edge.Cuts.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-F.Cu.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-F.Mask.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-F.Paste.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-F.SilkS.gbr
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/gerbers/1u_mute_panel-NPTH.drl
+p461	1Utilities/1U_Mute/hardware/1u_mute_panel/panel_art.pdf
+p464	3320 VCF (6HP)/Gerber Files/3320VcfPanel_GerberFiles.zip
+p465	BUFFERED MULTIPLE (3HP)/GERBER FILES/BuffMultiPANELGerberFiles.zip
+p466	CYCLING ENVELOPE GENERATOR (4HP)/GERBER FILES/CycEnvPANELGerberFiles.zip
+p467	DIGILFO (6HP)/Gerber Files/digilfoPanelGerberFiles.zip
+p468	LOOPING A-R/LOOPING A-R GERBER FILES/AR-ENV-PanelGerberFiles.zip
+p469	NOISE LAB (3HP)/GERBER FILES/3hpNoisePanel0323_GerberFiles.zip
+p470	OFFSET-GAIN UTILITY (4HP)/GERBER FILES/CVoffsetGain_PanelGerberFiles.zip
+p471	PASSIVE LOW PASS GATE (2HP)/Gerber Files/LPG2HP_PanelGerberFiles.zip
+p472	PSU (6HP)/GERBER FILES/PsuPANELGerberFiles.zip
+p473	hardware/EAGLE/panel.brd
+p473	hardware/graphics/panel.pdf
+p473	hardware/graphics/panel.svg
+p473	hardware/graphics/panelNew.pdf
+p474	PLLHO/gerbers/pllho_gerbers_panel.zip
+p487	MFOS 4ch Stereo Mixer/hardware/frontpanel.brd
+p488	Stereo EQ/hardware/frontpanel.brd
+p489	D100-Quad_VCA/D100-quad_VCA-panel_layout.pdf
+p490	D101-Dual_Envelope/D101-dual_envelope-panel_layout.pdf
+p491	D102-Output_Mixer/D102-output_mixer-panel_layout.pdf
+p492	D103-Reverb_Delay/D103-reverb_delay-panel_layout.pdf
+p493	D104-Four_Vs/D104-four_voltages-panel_layout.pdf
+p494	D105-Quad_CV_Proc/D105-quad_CV_proc-panel_layout.pdf
+p495	D106-Step_Sequencer/D106-step_sequencer-panel_layout.pdf
+p496	D107-Slew/D107-dual_slew-panel_layout.pdf
+p501	stereo_mix/hardware_design/panel/stereo_mix_panel_3dprint.scad
+p501	stereo_mix/hardware_design/panel/stereo_mix_panel_3dprint.stl
+p502	vca/hardware_design/panel/vca_panel.brd
+p502	vca/hardware_design/panel/vca_panel_2020-03-14.zip
+p503	vcf-20/hardware_design/panel/vcf20_panel_3dprint.scad
+p503	vcf-20/hardware_design/panel/vcf20_panel_3dprint.stl
+p504	vcf-leiter/hardware_design/panel/vcfleiter_panel_3dprint.scad
+p504	vcf-leiter/hardware_design/panel/vcfleiter_panel_3dprint.stl
+p510	kicad-panel/gerbers/kicad-panel-B_Cu.gbr
+p510	kicad-panel/gerbers/kicad-panel-B_Mask.gbr
+p510	kicad-panel/gerbers/kicad-panel-B_SilkS.gbr
+p510	kicad-panel/gerbers/kicad-panel-Edge_Cuts.gbr
+p510	kicad-panel/gerbers/kicad-panel-F_Cu.gbr
+p510	kicad-panel/gerbers/kicad-panel-F_Mask.gbr
+p510	kicad-panel/gerbers/kicad-panel-F_SilkS.gbr
+p510	kicad-panel/gerbers/kicad-panel-NPTH.drl
+p510	kicad-panel/gerbers/kicad-panel-PTH.drl
+p510	kicad-panel/kicad-panel.kicad_pcb
+p511	kicad-panel/gerbers/kicad-panel-B_Cu.gbr
+p511	kicad-panel/gerbers/kicad-panel-B_Mask.gbr
+p511	kicad-panel/gerbers/kicad-panel-B_SilkS.gbr
+p511	kicad-panel/gerbers/kicad-panel-Edge_Cuts.gbr
+p511	kicad-panel/gerbers/kicad-panel-F_Cu.gbr
+p511	kicad-panel/gerbers/kicad-panel-F_Mask.gbr
+p511	kicad-panel/gerbers/kicad-panel-F_SilkS.gbr
+p511	kicad-panel/gerbers/kicad-panel-NPTH.drl
+p511	kicad-panel/gerbers/kicad-panel-PTH.drl
+p511	kicad-panel/kicad-panel.kicad_pcb
+p519	Uksed/PCB Panel v3_2025-08-21.zip
+p520	Buf. Mult/front panel.dxf
+p522	VCA/faceplate.svg
+p522	VCA/faceplateink.pdf
+p522	VCA/panel layout.dxf
+p523	VCO/faceplate ink.pdf
+p523	VCO/faceplate.svg
+p524	analog logic module/faceplate/faceplate graphics.pdf
+p524	analog logic module/faceplate/faceplate graphics.svg
+p524	analog logic module/faceplate/faceplate.dxf
+p524	analog logic module/faceplate/faceplate.pdf
+p525	util_LFO/faceplate.dxf
+p526	util_LFO/faceplate.dxf
+p528	Sluisbrinkie Herford/kicad/herford_frontpanel/herford_frontpanel.kicad_pcb
+p530	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/Pico 2HP Front Panel.kicad_pcb
+p530	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/gerber_to_order/Pico 2HP Front Panel_10.075x128.575mm_for_JLCPCB.zip
+p531	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/Pico 2HP Front Panel.kicad_pcb
+p531	Panels/2HPico KiCad Panel/Pico 2HP Front Panel/gerber_to_order/Pico 2HP Front Panel_10.075x128.575mm_for_JLCPCB.zip
+p531	Panels/2HPico STL file for 3d Printing/2HPico Panel.stl
+p532	4HPico DSP KiCad design files/Panel/4HP panel.kicad_pcb
+p532	4HPico DSP KiCad design files/Panel/4HP_panel_KiCad.zip
+p532	4HPico DSP KiCad design files/Panel/4HPico Panel.stl
+p532	4HPico DSP KiCad design files/production/4HPico panel_for_JLCPCB.zip
+p533	4HPico KiCad design files/Gerbers/4HPico panel_for_JLCPCB.zip
+p533	4HPico KiCad design files/Panel/4HP panel.kicad_pcb
+p533	4HPico KiCad design files/Panel/4HP_panel_KiCad.zip
+p533	4HPico KiCad design files/Panel/4HPico Panel.stl
+p536	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vco.dxf
+p536	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vco.step
+p537	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-sidechain-mixer.dxf
+p537	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-sidechain-mixer.step
+p538	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vcf.dxf
+p538	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-vcf.step
+p539	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-envelope-vca.dxf
+p539	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-envelope-vca.step
+p540	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-crush-lfo-output.dxf
+p540	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-crush-lfo-output.step
+p541	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-brain.dxf
+p541	eurorack/faceplates/eurorack-panel-shmoergh-moduleur-brain.step
+p542	Eurorack/Dual VCA/Gerbers/Panels/Gunpla-Infused/VFVCA_Panel_Gunpla.zip
+p542	Eurorack/Dual VCA/Gerbers/Panels/Vanilla/VFVCA_Panel_Vanilla.zip
+p544	Eurorack/Resistance Mixer/Panel Files/Gerber/VF_4Channel_ResistanceMixer_PANEL.zip
+p544	Eurorack/Resistance Mixer/Panel Files/VF_4Channel_ResistanceMixer_PANEL.brd
+p550	hardware/rev1/panel/curve.svg
+p550	hardware/rev1/panel/gerbers/panel-B_Cu.gbr
+p550	hardware/rev1/panel/gerbers/panel-B_Mask.gbr
+p550	hardware/rev1/panel/gerbers/panel-B_SilkS.gbr
+p550	hardware/rev1/panel/gerbers/panel-Edge_Cuts.gbr
+p550	hardware/rev1/panel/gerbers/panel-F_Cu.gbr
+p550	hardware/rev1/panel/gerbers/panel-F_Mask.gbr
+p550	hardware/rev1/panel/gerbers/panel-F_SilkS.gbr
+p550	hardware/rev1/panel/gerbers/panel.drl
+p550	hardware/rev1/panel/panel-exported.svg
+p550	hardware/rev1/panel/panel.kicad_pcb
+p550	hardware/rev1/panel/panel.step
+p550	hardware/rev1/panel/panel.svg
+p552	ModularSeries/EndingsACMixOutput/Panel/EndingsMJPanel.brd
+p552	ModularSeries/EndingsACMixOutput/Panel/EndingsNanaPanel.brd
+p553	ModularSeries/FieldsRingModulator/Panel/FieldsMJPanel.brd
+p553	ModularSeries/FieldsRingModulator/Panel/FieldsNanaPanel.brd
+p553	ModularSeries/FieldsRingModulator/Panel/FieldsNanaPanel.dxf
+p554	ModularSeries/FormulaWaveDistortion/OldVersions/Panel/Ffrydiau_Panel.brd
+p554	ModularSeries/FormulaWaveDistortion/Panel/nanaPanelA.brd
+p555	ModularSeries/KnivesDualLoopingARFG/Panel/KnivesPanel.brd
+p556	ModularSeries/MirrorsDualAttenuverter/Panel/Mirrors_Panel.brd
+p557	ModularSeries/PortalsDualExpVCA/Panel/PortalsMJPanel.brd
+p557	ModularSeries/PortalsDualExpVCA/Panel/PortalsNanaPanel.brd
+p558	ModularSeries/PrismTricoreVCO/Panel/PrismMJPanel.brd
+p558	ModularSeries/PrismTricoreVCO/Panel/PrismNanaPanel.brd
+p559	ModularSeries/SaltwatersVCEcho/Panel/SaltwatersNanaPanel.brd
+p560	ModularSeries/TimeSeedsVPClock/Panel/TimeSeed_Panel.brd
+p561	ModularSeries/TransientsVCFG/Panel/TransientsNanaPanel.brd
+p564	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_brd_frontpanel.pdf
+p567	Eurorack_RPi/Eurorack_RPi_faceplate_drawings.pdf
+p574	CEM3340_VCO/pdfs/front_panel.pdf
+p576	Digital_Sample_And_Hold/PDFS/Front_Panel.pdf
+p577	Dual_LFO/pdfs/Dual_LFO_Front_Panel_Dimensions.pdf
+p577	Dual_LFO/pdfs/FRONT_PANEL_LABELS.pdf
+p579	MasterClock/3D-print/12HP_Clock_Panel.stl
+p580	Quantizer/pdfs/Front_Panel_Dimensions.pdf
+p582	Sequential_Switch/pdfs/FRONT_PLATE.pdf
+p589	VCA_Ducker/pdfs/Front_Panel_Dimensions.pdf
+p590	Wavefolder/PDFs/Front_Panel_Dimensions.pdf
+p594	Panels/FP_CLK.pdf
+p615	VCO/Kassutronics - Avalanche VCO/AvalancheVCO_Frontpanel_v1.0.pdf
+p615	VCO/Kassutronics - Avalanche VCO/source/AvalanceVCO_Frontpanel_v1.0_Dimensions.ai
+p621	modules/clock-multiplier/Rev2/Bumm-Bumm-Garage-Clock-Multiplier-Rev2-Gerber-Panel.zip
+p623	modules/envelope-follower/Rev4/EDA Envelope Follower Rev4/Panel.json
+p624	modules/envelope-generator-0.1/Bumm Bumm Garage EnvGen 0.1 Panel.pdf
+p625	modules/envelope-generator-II-0.1/Bumm Bumm Garage EnvGen II V0.1 Panel.pdf
+p626	modules/envelope-generator-iii-0.1.1/Bumm-Bumm-Garage-Envelope-Generator-III-0.1.1-Panel.pdf
+p627	modules/exponential-converter-0.1/Bumm Bumm Garage Exponential Converter 0.1 Panel.pdf
+p628	modules/filter-0.2/Bumm-Bumm-Garage-Filter-0.2-Front-Panel.pdf
+p629	modules/gate-to-trigger-converter-0.1/Bumm Bumm Garage Gate to Trigger Converter Stripboard 0.1 Panel.pdf
+p630	modules/hihat/Rev2/Gerber_PCB_Hihat_Panel.zip
+p631	modules/mixer-0.1/Bumm Bumm Garage Mixer 0.1 Panel.pdf
+p632	modules/mixer-ii/Rev4/Bumm-Bumm-Garage-Mixer-II-Rev4-Panel-Gerber.zip
+p633	modules/noise-generator-0.2/Bumm Bumm Garage Noise Generator 0.2 Panel.pdf
+p635	modules/sequencer-0.1/Bumm Bumm Garage Sequencer 0.1 Panel.pdf
+p638	modules/vca-0.1/Bumm Bumm Garage VCA 0.1 Panel.pdf
+p639	modules/vca-0.2/Bumm Bumm Garage VCA 0.2 Panel.pdf
+p641	modules/vco-0.4/Bumm Bumm Garage VCO 0.4 Panel.pdf
+p642	modules/vco-II-0.2.3/Bumm Bumm Garage VCO II 0.2.3 Panel.pdf
+p643	modules/vco-iii-0.1.1/Bumm Bumm Garage VCO III Panel.pdf
+p644	modules/voltage-controlled-envelope-generator-vceg/REV-2/Bumm-Bumm-Garage-Voltage-Controlled-Envelope-Generator-REV-2-Gerber-Panel.zip
+p645	Clacktronics BYOM Attenuverter/BYOM_Attenuverter_panel/BYOM_Attenuverter_panel.kicad_pcb
+p646	Clacktronics BYOM Envelope/BYOM_Envelope_panel/BYOM_Envelope_panel.kicad_pcb
+p647	Clacktronics BYOM LFO/BYOM_LFO_panel/BYOM_LFO_panel.kicad_pcb
+p648	Clacktronics BYOM Micro/BYOM_Micro_panel/BYOM_Micro_panel.kicad_pcb
+p649	Clacktronics BYOM Mixer/BYOM_Mixer_panel/BYOM_Mixer_panel.kicad_pcb
+p649	Clacktronics BYOM Mixer/BYOM_Mixer_panel/BYOM_Mixer_panel.step
+p650	Clacktronics BYOM PSU/BYOM_PSU_panel/BYOM_PSU_panel.kicad_pcb
+p650	Clacktronics BYOM PSU/BYOM_PSU_panel/BYOM_PSU_panel.step
+p651	Clacktronics BYOM Passive mult/BYOM_Passive_mult_panel/BYOM_Passive_mult_panel.kicad_pcb
+p653	Clacktronics BYOM VCA/BYOM_VCA_panel/BYOM_VCA_panel.kicad_pcb
+p653	Clacktronics BYOM VCA/BYOM_VCA_panel/BYOM_VCA_panel.step
+p654	Clacktronics BYOM VCF/BYOM_VCF_panel/BYOM_VCF_panel.kicad_pcb
+p654	Clacktronics BYOM VCF/BYOM_VCF_panel/BYOM_VCF_panel.step
+p655	Clacktronics BYOM VCO/BYOM_VCO_panel/BYOM_VCO_panel.kicad_pcb
+p655	Clacktronics BYOM VCO/BYOM_VCO_panel/BYOM_VCO_panel.step
+p659	Modules/HAGIWO/Display/Electronics/Front by modulove/SCOPE-Panel.kicad_pcb
+p659	Modules/HAGIWO/Display/Gerber/Front by modulove/SCOPE-Panel_Gerber.zip
+p661	Modules/HAGIWO/Sync LFO/Mechanics/HAGIWO Sync LFO Front.svg
+p665	Modules/MFOS/Eight Stage Phase Shifter/Mechanics/MFOS Phaser Front.svg
+p670	Modules/Slim Line/Precision Adder/Mechanics/Slimline Precision Adder Front.svg
+p671	Modules/Slim Line/Rectifier/Mechanics/Slimline Rectifier Front.svg
+p672	Modules/Slim Line/Rectifier SMD/Mechanics/Slimline Rectifier Front.svg
+p674	Modules/Slim Line/Sample&Hold SMD/Documentation/Front.svg
+p676	Modules/Slim Line/VCA/Mechanics/Slimline VCA Front.svg
+p681	Modules/Standard Line/Classic ADSR/Mechanics/Classic ADSR Front.svg
+p683	Modules/Standard Line/Envelope Follower/Mechanics/Envelope Follower Front.svg
+p687	Modules/Standard Line/Vactrol VCF/Mechanics/Vactrol VCF Front.svg
+p689	blades/hardware_design/panel/blades.ai
+p690	blinds/hardware_design/panel/blinds.ai
+p691	braids/hardware_design/panel/braids.ai
+p692	branches/hardware_design/panel/branches.ai
+p693	clouds/hardware_design/panel/clouds.ai
+p694	ears/hardware_design/panel/ears_panel_v30.brd
+p695	edges/hardware_design/panel/edges.ai
+p696	elements/hardware_design/panel/elements.ai
+p697	frames/hardware_design/panel/frames.ai
+p698	grids/hardware_design/panel/grids.ai
+p699	kinks/hardware_design/panel/kinks.ai
+p700	links/hardware_design/panel/links.ai
+p701	marbles/hardware_design/panel/marbles_v70.ai
+p702	peaks/hardware_design/panel/peaks.ai
+p703	plaits/hardware_design/panel/plaits_v50.ai
+p704	rings/hardware_design/panel/rings.ai
+p705	ripples/hardware_design/panel/ripples.ai
+p705	ripples/hardware_design/panel/ripples2.ai
+p706	shades/hardware_design/panel/shades.ai
+p706	shades/hardware_design/panel/shades2.ai
+p707	shelves/hardware_design/panel/shelves.ai
+p707	shelves/hardware_design/panel/shelves_expander.ai
+p707	shelves/hardware_design/panel/shelves_mk2.ai
+p708	stages/hardware_design/panel/stages_v70.ai
+p709	streams/hardware_design/panel/streams.ai
+p710	tides/hardware_design/panel/sheep.ai
+p710	tides/hardware_design/panel/tides.ai
+p711	tides2/hardware_design/panel/tides2.ai
+p712	veils/hardware_design/panel/veils.ai
+p712	veils/hardware_design/panel/veils2.ai
+p713	Production Modules/2OPFM/2OPFM_REV5_PANEL.ai
+p713	Production Modules/2OPFM/diptrace/_archive/2OPFM_2022_PANEL.dxf
+p713	Production Modules/2OPFM/jlcpcb/2OPFM_2024_PANEL_NOBORDER_gerber.zip
+p713	Production Modules/2OPFM/jlcpcb/2OPFM_2024_PANEL_gerber.zip
+p713	Production Modules/2OPFM/jlcpcb/_archive/2OPFM_2022_PANEL_gerber.zip
+p714	Production Modules/CHORUS/jlcpcb/chorus_REV1_PANEL_NOBORDER_gerber.zip
+p714	Production Modules/CHORUS/jlcpcb/chorus_REV1_PANEL_gerber.zip
+p715	Production Modules/EG/EG_REV1_PANEL.ai
+p715	Production Modules/EG/jlcpcb/EG_REV1_2023_PANEL_NOBORDER_gerber.zip
+p715	Production Modules/EG/jlcpcb/EG_REV1_2023_PANEL_gerber.zip
+p716	Production Modules/SVFs/SVFs_REV3_PANEL.ai
+p716	Production Modules/SVFs/jlcpcb/SVFs_2164_2023_PANEL_NOBORDER_gerber.zip
+p716	Production Modules/SVFs/jlcpcb/SVFs_2164_2023_PANEL_gerber.zip
+p717	Production Modules/TVCA/TVCA_REV3_PANEL.ai
+p717	Production Modules/TVCA/jlcpcb/TVCA_2023_PANEL_NOBORDER_gerber.zip
+p717	Production Modules/TVCA/jlcpcb/TVCA_2023_PANEL_gerber.zip
+p718	Production Modules/VCAs/VCAs_REV2_PANEL.ai
+p718	Production Modules/VCAs/jlcpcb/VCAs_2023_PANEL_NOBORDER_gerber.zip
+p718	Production Modules/VCAs/jlcpcb/VCAs_2023_PANEL_gerber.zip
+p719	Unreleased/OTAVCAs/OTAVCAs_REV2_panel_gerber.zip
+p720	Unreleased/S&H/SNH_REV1_PCB_PANEL.ai
+p720	Unreleased/S&H/manufacturing/SnH_REV1_PANEL_gerber.zip
+p744	VCA/vca-panel.kicad_pcb
+p745	VCDO/vcvco-panel.kicad_pcb
+p748	drumfiend/impact-panel.kicad_pcb
+p751	logic/panel.kicad_pcb
+p752	lpg/lpg-panel.kicad_pcb
+p753	mix/mix-panel.kicad_pcb
+p754	multimult/multmult-panel.kicad_pcb
+p757	pentanoise/pentanoise-panel.kicad_pcb
+p759	slew-limiter/slew-limiter-panel.kicad_pcb
+p761	through/through-panel.kicad_pcb
+p763	vcadsr/vcadsr-panel.kicad_pcb
+p764	yarmplus/yarmplus-panel.kicad_pcb
+p766	Octaverter/Octaverter Rev 5 Panel.brd
+p769	modules/Biodata/PCBs/biodata_faceplate/biodata_faceplate.kicad_pcb
+p769	modules/Biodata/docs/images/biodata.svg
+p770	modules/Boost/PCBs/boost_faceplate/boost_faceplate.kicad_pcb
+p770	modules/Boost/docs/images/boost.svg
+p771	modules/Drift/PCBs/drift_faceplate/drift_faceplate.kicad_pcb
+p771	modules/Drift/docs/images/drift.svg
+p772	modules/Lights/PCBs/lights_faceplate/lights_faceplate.kicad_pcb
+p772	modules/Lights/docs/images/lights.svg
+p776	Dual Ears/Panel/PANEL4HP.dxf
+p776	Dual Ears/Panel/PANEL4HP.svg
+p776	Dual Ears/Panel/panel.kicad_pcb
+p777	SUB MODULATOR (6HP)/Gerber Files/SubModPanel_GerberFiles.zip
+p778	2PLUS Osc Breakout Euro PANEL.brd
+p779	 AC mixer v2 PANEL.brd
+p780	ADSR 7555 PANEL v1.brd
+p781	Angelo Dual Filter PANEL v1.1.brd
+p781	Angelo v2 Panel.zip
+p782	Attenuverting Mixer Slim Front Panel v1.brd
+p783	Attenuverting mixer mutes PANEL.brd
+p784	Buffered Mult PANEL.brd
+p784	buffered multiple 1U PANEL.brd
+p785	DLPG PANEL v1.1.brd
+p785	DLPG PANEL.brd
+p786	Delay.Chorus PT2399 PANEL.brd
+p787	Dual VCLFO PANEL.brd
+p788	Four Monks Expander 1 (mix lvl) PANEL.brd
+p789	Gate to Trig Converter PANEL V1.brd
+p790	Noise Percussion PANEL.brd
+p791	Output Mixer PANEL v1.brd
+p792	Passive Attn PANEL.brd
+p793	Passive Mult PANEL.brd
+p794	Quad VCA PANEL v1.brd
+p795	Quad VCA (no pots) PANEL v1.brd
+p796	Slew and Hold PANEL v1 .brd
+p797	Trig to Gate Converter PANEL V1.brd
+p798	VC Panning Mixer PANEL.brd
+p799	Wave Fold Osc PANEL V1.brd
+p800	gate delay v2 PANEL.brd
+p801	mixer 4x1 PANEL v1.brd
+p843	Andes/Hardware/andes_10hp/Gerber/FrontPlate.zip
+p845	Andes/Hardware/andes_8hp/frontpanel/frontpanel.kicad_pcb
+p845	Andes/Hardware/andes_8hp/frontpanel/frontpanel.step
+p845	Andes/Hardware/andes_8hp/frontpanel/production/backups/frontpanel_2024-09-19_15-21-06.zip
+p845	Andes/Hardware/andes_8hp/frontpanel/production/frontpanel.zip
+p846	Mutable Meta Module/Hardware/kicad/mmm_frontpanel/mmm_frontpanel.kicad_pcb
+p846	Mutable Meta Module/Hardware/kicad/mmm_frontpanel/production/backups/mmm_frontpanel_2025-05-23_20-56-24.zip
+p846	Mutable Meta Module/Hardware/kicad/mmm_frontpanel/production/mmm_frontpanel.zip
+p847	Sluisbrinkie Braun/Hardware/PI_SCOPE/frontpanel/pi_scope_frontpanel/pi_scope_frontpanel.kicad_pcb
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/files_SMC.STEP
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/production/backups/toepler_pro_frontpanel_2024-09-21_14-07-19.zip
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/production/backups/toepler_pro_frontpanel_2024-10-25_22-51-38.zip
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/production/backups/toepler_pro_frontpanel_2024-11-13_17-00-05.zip
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/production/backups/toepler_pro_frontpanel_2024-11-16_18-04-56.zip
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/production/toepler_pro_frontpanel.zip
+p850	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpanel/toepler_plus_frontpanel.kicad_pcb
+p851	Fjöl-v0.6/Hardware/3d og svg/frontpanel-Edge_Cuts.svg
+p851	Fjöl-v0.6/Hardware/3d og svg/frontpanel-F_SilkS.svg
+p851	Fjöl-v0.6/Hardware/fjol-backups/fjol-2022-05-10_095220/frontpanel/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/Archive.zip
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-B_Cu.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-B_Mask.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-B_Paste.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-B_Silkscreen.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-Edge_Cuts.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-F_Cu.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-F_Mask.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-F_Paste.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1)-F_Silkscreen.gbr
+p851	Fjöl-v0.6/Hardware/gerber/frontpanel/frontpanel(1).drl
+p852	Jump/hardware/frontpanel.brd
+p853	Polyg v2/hardware/Frontpanel.brd
+p854	Tvinna/Hardware/frontpanel.brd
+p856	ModularSeries/TheLeftHandPathFoC/Panel/LeftHandPath_Panel.brd
+p858	Production Modules/PHRSR/PHRSR_REV7_PANEL.ai
+p858	Production Modules/PHRSR/jlcpcb/PHRSR_2022_PANEL_gerber.zip
+p858	Production Modules/PHRSR/jlcpcb/PHRSR_2023_PANEL_NOBORDER_gerber.zip
+p859	Production Modules/ROOM/jlcpcb/room_REV1_PANEL_NOBORDER_gerber.zip
+p859	Production Modules/ROOM/jlcpcb/room_REV1_PANEL_gerber.zip
+p860	Production Modules/SCANNER/SCANNER_REV2_PANEL.ai
+p860	Production Modules/SCANNER/jlcpcb/scanner_2023_PANEL_NOBORDER_gerber.zip
+p860	Production Modules/SCANNER/jlcpcb/scanner_2023_PANEL_gerber.zip
+p861	Unreleased/PNGBL/PNGBL_V2_PANEL_gerber.zip
+p861	Unreleased/PNGBL/pngbl_v2_panel_nb_0801_gerber.zip
+p862	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_Panel.zip
+p863	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos_BlankPANEL+LED_2022-07-07.zip
+p863	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos_BlankPANEL.zip
+p863	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos_PANEL.zip
+p863	Eurorack/Fabrica/Panel Files/Blank w LED Holes/VF_FabricaDeUnicorniosMuertos_BlankPANEL+LED.brd
+p863	Eurorack/Fabrica/Panel Files/Blank/VF_FabricaDeUnicorniosMuertos_BlankPANEL.brd
+p863	Eurorack/Fabrica/Panel Files/Production/VF_FabricaDeUnicorniosMuertos_PANEL.brd
+p866	Modules/HAGIWO/Arduino VCO/Mechanics/HAGIWO Arduino VCO 2Op FM Front.svg
+p866	Modules/HAGIWO/Arduino VCO/Mechanics/HAGIWO Arduino VCO Additive Front.svg
+p866	Modules/HAGIWO/Arduino VCO/Mechanics/HAGIWO Arduino VCO Chord Front.svg
+p867	Modules/HAGIWO/Multiout/Mechanics/HAGIWO Quantizer Frontpanel.DXF
+p870	warps/hardware_design/panel/warps.ai
+p871	yarns/hardware_design/panel/yarns.ai
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers.zip
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-B_Cu.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-B_Mask.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-Edge_Cuts.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-F_Cu.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-F_Mask.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-F_SilkS.gbr
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-NPTH.drl
+p872	modules/anomaly/panel/Production Gerbers/anomaly_panel_gerbers/reaper_panel-PTH.drl
+p872	modules/anomaly/panel/reaper_panel.kicad_pcb
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers.zip
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-B_Cu.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-B_Mask.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-Edge_Cuts.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-F_Cu.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-F_Mask.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-F_SilkS.gbr
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-NPTH.drl
+p873	modules/foundation/panel/Production Gerbers/foundation_panel_gerbers/foundationPanel-PTH.drl
+p873	modules/foundation/panel/foundationPanel.kicad_pcb
+p874	modules/paradox/panel/gerbs/paradox_panel-B_Cu.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-B_Mask.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-B_SilkS.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-Edge_Cuts.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-F_Cu.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-F_Mask.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel-F_SilkS.gbr
+p874	modules/paradox/panel/gerbs/paradox_panel.drl
+p874	modules/paradox/panel/paradox_panel.kicad_pcb
+p874	modules/paradox/panel/px_v2_panel_gerbs.zip
+p875	BonkDaddy/BonkDaddy2HP_Panel/BonkDaddy2HP_Panel.kicad_pcb
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-Edge_Cuts.gbr
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-F_Cu.gbr
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-F_Mask.gbr
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-F_Paste.gbr
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-F_Silkscreen.gbr
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-NPTH.drl
+p875	BonkDaddy/BonkDaddy2HP_Panel/fab/gerber/BonkDaddy2HP_Panel-PTH.drl
+p876	BonkDaddy/BonkDaddyPanel/BonkDaddyPanel.kicad_pcb
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-Edge_Cuts.gbr
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-F_Cu.gbr
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-F_Mask.gbr
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-F_Paste.gbr
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-F_Silkscreen.gbr
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-NPTH.drl
+p876	BonkDaddy/BonkDaddyPanel/gerber/BonkDaddyPanel-PTH.drl
+p877	Corona/hardware/Panel/Corona_panel_16hp.kicad_pcb
+p877	Corona/hardware/Panel/collateral/mainboard.pdf
+p877	Corona/hardware/Panel/collateral/panelboard.pdf
+p877	Corona/hardware/Panel/collateral/tubeboard.pdf
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-B.Cu.gbl
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-B.Mask.gbs
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-B.Paste.gbp
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-B.SilkS.gbo
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-Edge.Cuts.gm1
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-F.Cu.gtl
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-F.Mask.gts
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-F.Paste.gtp
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-F.SilkS.gto
+p877	Corona/hardware/Panel/gerbers/Corona_panel_16hp-NPTH.drl
+p877	Corona/hardware/Panel/gerbers_panel.zip
+p877	Corona/hardware/Panel/panel.pdf
+p878	Multibus/hardware/Multibus_panel/Multibus_panel.kicad_pcb
+p878	Multibus/hardware/Multibus_panel/collateral/panel.pdf
+p878	Multibus/hardware/Multibus_panel/gerbers.zip
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-B.Cu.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-B.Mask.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-B.Paste.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-B.SilkS.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-Edge.Cuts.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-F.Cu.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-F.Mask.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-F.Paste.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-F.SilkS.gbr
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-NPTH.drl
+p878	Multibus/hardware/Multibus_panel/gerbers/Multibus_panel-PTH.drl
+p881	Omnitool/OmnitoolpanelV1.stl
+p882	Wesp/WesppanelV1.stl
+p884	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip
+p886	tgo faceplate template.pdf
+p890	2hp-bpf-panel.kicad_pcb
+p897	Mixer/faceplate.dxf
+p897	Mixer/faceplate.pdf
+p898	860_panelized.kicad_pcb
+p898	Gerbers/Back_panel/860_back_panel.zip
+p898	Gerbers/Back_panel/860_back_panel_artwork.svg
+p898	Gerbers/Back_panel/860_backplane-B.Cu.gbl
+p898	Gerbers/Back_panel/860_backplane-B.Mask.gbs
+p898	Gerbers/Back_panel/860_backplane-B.SilkS.gbo
+p898	Gerbers/Back_panel/860_backplane-Dwgs.User.pdf
+p898	Gerbers/Back_panel/860_backplane-Edge.Cuts.gm1
+p898	Gerbers/Back_panel/860_backplane-Edge.Cuts.gml
+p898	Gerbers/Back_panel/860_backplane-Edge.Cuts.pdf
+p898	Gerbers/Back_panel/860_backplane-F.Cu.gtl
+p898	Gerbers/Back_panel/860_backplane-F.Mask.gts
+p898	Gerbers/Back_panel/860_backplane-F.SilkS.gto
+p898	Gerbers/Back_panel/860_backplane.drl
+p898	Gerbers/Back_panel/860_backplane_2-B.Cu.gbl
+p898	Gerbers/Back_panel/860_backplane_2-B.Mask.gbs
+p898	Gerbers/Back_panel/860_backplane_2-B.SilkS.gbo
+p898	Gerbers/Back_panel/860_backplane_2-Edge.Cuts.gm1
+p898	Gerbers/Back_panel/860_backplane_2-F.Cu.gtl
+p898	Gerbers/Back_panel/860_backplane_2-F.Mask.gts
+p898	Gerbers/Back_panel/860_backplane_2-F.SilkS.gto
+p898	Gerbers/Back_panel/860_backplane_2.drl
+p898	Gerbers/Back_panel/860_backplane_cpu.zip
+p898	Gerbers/panelized/860_panelized-B.Cu.gbl
+p898	Gerbers/panelized/860_panelized-B.Mask.gbs
+p898	Gerbers/panelized/860_panelized-B.Paste.gbp
+p898	Gerbers/panelized/860_panelized-B.SilkS.gbo
+p898	Gerbers/panelized/860_panelized-Eco2.User.gbr
+p898	Gerbers/panelized/860_panelized-Edge.Cuts.gm1
+p898	Gerbers/panelized/860_panelized-F.Cu.gtl
+p898	Gerbers/panelized/860_panelized-F.Mask.gts
+p898	Gerbers/panelized/860_panelized-F.SilkS.gto
+p898	Gerbers/panelized/860_panelized.drl
+p898	Gerbers/panelized/860_panelized_r.zip
+p898	_autosave-860_panelized.kicad_pcb
+p899	erdsir_panel.brd
+p899	erdsir_panel_all.zip
+p900	hardware/touringmach3_frontpanel.brd
+p903	PassiveLPG-1.0-4HP-panel.svg
+p904	panel-src/ClockForge.svg
+p905	panel-src/NoteForge.svg
+p906	panel-src/GravityForge.svg
+p907	panel-src/ForgeView.svg
+p908	panel-src/ChaosForge.svg
+p909	panel-src/WeaveForge.svg
+p910	panel-src/Forge_Exp1.svg
+p912	docs/pcbs/amyboard/amyboard_front_panel.3mf
+p912	docs/pcbs/amyboard/amyboard_front_panel.dxf
+p912	docs/pcbs/amyboard/amyboard_front_panel.eps
+p912	docs/pcbs/amyboard/amyboard_front_panel.svg
+p920	BitReactor/drawings/BitReactorPanel.dxf
+p920	BitReactor/drawings/BitReactorPanel.eps
+p920	BitReactor/drawings/BitReactorPanel.svg
+p920	BitReactor/drawings/panel.dxf
+p920	BitReactor/drawings/panel.eps
+p920	BitReactor/drawings/panel.svg
+p922	Genius/schematics/GeniusPanel.brd
+p923	Panels/FP_Klasmata.pdf
+p925	OwlModular/drawings/OwlModularPanel.svg
+p926	Panels/FP_Phoreo.pdf
+p929	Stoicheia/drawings/FacePlateTrio.svg
+p929	Stoicheia/drawings/Faceplate.dxf
+p932	LMNC/safetyValve/Safety Valve PCB Panel.brd
+p933	Eurorack/24/Panel Files/VF_24Euro_PANEL.brd
+p934	Eurorack/GS/Gerbers/VF_GS_PANEL.zip
+p934	Eurorack/GS/Panel Files/Production/VF_GS_PANEL.brd
+p935	Eurorack/Menu de Secreciones/Panel Files/VF_MDS_Panel.brd
+p936	Eurorack/Ordovician Restraint/Panels/Eagle Files/Production/VF_OrdRes_Panel.brd
+p936	Eurorack/Ordovician Restraint/Panels/Gerbers/OrdRes_Production/VF_OrdRes_Panel_Production.zip
+p936	Eurorack/Ordovician Restraint/Panels/Gerbers/SVFGunpla/VF_SVF_Gunpla_panel.zip
+p946	ERDERDpanel.svg
+p948	Sluisbrinkie Müller/kicad/muller_frontplate/muller_frontplate.kicad_pcb
+p948	Sluisbrinkie Müller/kicad/muller_frontplate/production/backups/muller_frontplate_2026-02-03_13-58-59.zip
+p948	Sluisbrinkie Müller/kicad/muller_frontplate/production/muller_frontplate.zip
+p950	Paco/PacoPanelV1.stl
+p950	Paco/PacoPanelV2.stl
+p1047	rhpf.kicad_pcb
+p1048	Hardware/Panels/0x01-16HP-base-panel-holes-engraving.svg
+p1048	Hardware/Panels/0x01-16HP-panel-holes-engraving-to-ponoko.eps
+p1049	Hardware/Panels/0x02-8HP-base-panel-v2-holes-engraving.svg
+p1049	Hardware/Panels/P1-Ponoko-0x02-v2-5x-8HP-Panels.eps
+p1049	Hardware/Panels/P1-Ponoko-0x02-v2-5x-8HP-Panels.svg
+p1050	Hardware/Panels/0x03-6HP-base-panel-holes-engraving.svg
+p1050	Hardware/Panels/0x03_6HP_panel_PonokoP1.svg
+p1050	Hardware/Panels/0x03_6HP_panel_PonokoP1_with_LED_holes.svg
+p1051	1LFO-1.0-4HP-panel.svg
+p1051	1LFO_v2-1.0-4HP-panel.svg
+p1052	Panels/2xVCA-1.0-8HP-base-panel-holes-engraving.svg
+p1053	Panels/2xVCA_SMD_6HP_panel.svg
+p1054	3xCV-1.0-12HP-panel.svg
+p1055	ADSR2-1.0-6HP-panel.svg
+p1056	Bleep_Drum_Eurorack-1.0-12HP-panel.svg
+p1057	lofisampler-1.0-PCB-panel.brd
+p1058	4520-1.0-6HP-panel.svg
+p1059	234-1.0-4HP-panel.svg
+p1060	trigger-1.0-6HP-panel.svg
+p1061	MS20-1.0-8HP-PCB-panel.brd
+p1061	MS20-1.0-8HP-Panel.svg
+p1062	PolivoksVCF-1.0-8HP-PCB-panel.brd
+p1063	ToneControl-1.0-6HP-PCB-panel.brd
+p1064	XOR5-1.0-8HP-panel.svg
+p1068	Eurorack_passive_dist-1.0-6HP-panel.svg
+p1078	SR_segments/segments/segments_panel/segments_for_panelNEWEST.kicad_pcb
+p1078	SR_segments/segments/segments_panel/segments_liningup.kicad_pcb
+p1078	SR_segments/segments/segments_panel/segments_panel.kicad_pcb
+p1079	touch_toggle_final/touch_toggle_latest_panel/latest_panel_kicad/latest_panel_kicad.kicad_pcb
+p1079	touch_toggle_latest_panel/latest_panel_kicad/latest_panel_kicad.kicad_pcb
+p1080	comparator_v2/comparator_panel.kicad_pcb
+p1082	populus/POPULUS_kicad_old-panelnew/populus_panel/populus_panel.kicad_pcb
+p1086	Development/Eurorack Set 9/FrontPanels/KeyboardSidePanel.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/RectThing3.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/RectangularThing.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/cuboid.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/delayexperiments.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/lineout.dxf
+p1086	Development/Eurorack Set 9/FrontPanels/rectsoic.dxf
+p1086	Development/Eurorack Set 9/KeyboardSidepanel.brd
+p1086	Development/Eurorack Set 9/KeyboardSidepanel_stack2.brd
+p1086	Development/Eurorack Set 9/KeyboardSidepanel_stack2_r2.brd
+p1087	Panels/FP_Gonies.pdf
+p1090	pureModular/pureQuantiser/Pure Quantiser Panel.brd
+p1097	3340 VCO (4HP)/3340 VCO Gerber Files/3340VcoPANEL11-22GerberFiles.zip
+p1099	DUAL VCA/DUAL VCA GERBER FILES/EURO-VCA-PANEL-GerberFiles.zip
+p1108	front_panel/voltage_processor_panel.ai
+p1108	front_panel/voltage_processor_panel.pdf
+p1109	PCB_PCB_Trellice-Daisy-Submodule-v2-panel_2025-01-14.svg
+p1112	Hardware/MOF-BADIDEA1800-FRONTPANEL-v0.1-10.11.19.ai
+p1114	MOF-CLK-FRONTPANEL-4.24.17.ai
+p1115	Moffenzeef_Deviant_Front_Panel_v1.7_9.27.16.ai
+p1116	MOF-DIA-FRONTPANEL-v0.2-9.8.17.ai
+p1117	IllustratorFiles/BOBCATPANEL_expanded_printready.ai
+p1117	IllustratorFiles/BOBCAT_PANEL_VANILLA.ai
+p1117	IllustratorFiles/GMO_PANEL.ai
+p1117	IllustratorFiles/GMO_PANEL_VANILLA.ai
+p1117	IllustratorFiles/MONGRELALTPANEL_expanded_printready.ai
+p1117	IllustratorFiles/MONGREL_PANEL_VANILLA.ai
+p1118	MITO-FRONTPANEL.ai
+p1119	MUSKRAT_frontpanel.ai
+p1121	design-resources/panel.svg
+p1121	panel/panel.kicad_pcb
+p1121	design-resources/copper.svg
+p1121	design-resources/mask.svg
+p1121	design-resources/sil.svg
+p1121	design-resources/silk.svg
+p1122	design-resources/panel.svg
+p1122	panel/panel.kicad_pcb
+p1122	design-resources/copper.svg
+p1122	design-resources/mask.svg
+p1122	design-resources/silk.svg
+p1123	KiCad_SingleBoard/DaisyDelayHardware_Panel-Edge_Cuts.svg
+p1123	KiCad_SingleBoard/DaisyDelayHardware_Panel.kicad_pcb
+p1123	KiCad_SingleBoard/DaisyDelayHardware_Panel_Basic-F_Silkscreen.svg
+p1123	KiCad_SingleBoard/DaisyDelayHardware_Panel_Basic.kicad_pcb
+p1124	hardware/panel/Ogham Panel Graphics (JLCPCB) v2.svg
+p1124	hardware/panel/PanelPCB-v2/Ogham Panel Graphics (JLCPCB) v2.kicad_pcb
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0.zip
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-B_Cu.gbl
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-B_Mask.gbs
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-B_Paste.gbp
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-B_Silkscreen.gbo
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-Edge_Cuts.gm1
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-F_Cu.gtl
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-F_Mask.gts
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-F_Paste.gtp
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-F_Silkscreen.gto
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-NPTH-drl_map.gbr
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-NPTH.drl
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-PTH-drl_map.gbr
+p1124	hardware/panel/PanelPCB-v2/production/Ogham_Panel_2.0/Ogham Panel Graphics (JLCPCB) v2-PTH.drl
+p1125	panel/panel_pcb.svg
+p1125	panel/pcb/gerbers/kilter-v1.0.1_panel.zip
+p1125	panel/pcb/gerbers/panel_pcb-B_Cu.gbr
+p1125	panel/pcb/gerbers/panel_pcb-B_Mask.gbr
+p1125	panel/pcb/gerbers/panel_pcb-B_Silkscreen.gbr
+p1125	panel/pcb/gerbers/panel_pcb-Edge_Cuts.gbr
+p1125	panel/pcb/gerbers/panel_pcb-F_Cu.gbr
+p1125	panel/pcb/gerbers/panel_pcb-F_Mask.gbr
+p1125	panel/pcb/gerbers/panel_pcb-F_Silkscreen.gbr
+p1125	panel/pcb/gerbers/panel_pcb-NPTH-drl_map.gbr
+p1125	panel/pcb/gerbers/panel_pcb-NPTH.drl
+p1125	panel/pcb/gerbers/panel_pcb-PTH-drl_map.gbr
+p1125	panel/pcb/gerbers/panel_pcb-PTH.drl
+p1125	panel/pcb/panel_pcb.kicad_pcb
+p1127	230619_FG_Euro-Solar.stl
+p1128	src/GNOSIS_v2.1_panel.pdf
+p1128	src/GNOSIS_v2.1_panel.svg
+p1128	src/gerbers/GNOSIS_Panel.gerbers.zip
+p1129	hardware/panel/gerber_panel.zip
+p1129	hardware/panel/source/2HP_EXP_Panel.kicad_pcb
+p1129	hardware/panel/source/jack-pcb-outline-reference.svg
+p1129	hardware/panel/source/panel-artwork.ai
+p1129	hardware/panel/source/panel-artwork.svg
+p1130	hardware/hardware-MK2/eagle/panel.brd
+p1130	hardware/hardware-MK2/gerber/panel.zip
+p1131	Cha Cha - VCLFO/EasyEDA/panel_project.zip
+p1131	Cha Cha - VCLFO/Gerber Files/front_panel.zip
+p1132	KRA PAO - RESONANT LOW PASS GATE/EasyEDA/panel.zip
+p1132	KRA PAO - RESONANT LOW PASS GATE/Gerber Files/faceplate.zip
+p1133	LEO LEO - MATRIX STAGE PROGRAMMER/EasyEDA/panel_board_project.zip
+p1133	LEO LEO - MATRIX STAGE PROGRAMMER/Gerber Files/front_panel.zip
+p1134	Mak Mak - QUAD VCA-ATT-MIXER/EasyEDA/panel.zip
+p1134	Mak Mak - QUAD VCA-ATT-MIXER/Gerber Files/panel.zip
+p1135	Sigma - Function Generator/EasyEDA Files/panel_project.zip
+p1135	Sigma - Function Generator/Gerber Files/front_panel.zip
+p1136	TOM YUM - VCO/EasyEDA/panel.zip
+p1136	TOM YUM - VCO/Gerber Files/faceplate.zip
+p1138	yash/yash-panel.kicad_pcb
+p1140	Eurorack/Front Panel/Files/Flip Front Panel.kicad_pcb
+p1141	FrontPanel/encore.kicad_pcb
+p1143	FrontPanel/Sample & Hold.kicad_pcb
+p1148	beads/hardware_design/panel/beads.ai
+p1149	v1.0/Gerber_for_JLCPCB/Panel/SRSH_v1.0_panel.zip
+p1150	v3.0/Gerber_for_JLCPCB/Panel/Joystick_panel_v3.0.zip
+p1156	hardware/ComposerPanel/ComposerPanel-Edge_Cuts.svg
+p1156	hardware/ComposerPanel/ComposerPanel.kicad_pcb
+p1156	hardware/ComposerPanel/design/Composer_MIDI_CV_Panel_Silkscreen.ai
+p1156	hardware/ComposerPanel/design/Composer_MIDI_CV_Panel_Silkscreen.svg
+p1156	hardware/ComposerPanel/production/ComposerPanel.zip
+p1157	images/renders/panel-variant-A.svg
+p1157	images/renders/panel-variant-B.svg
+p1157	panel/variant-A/gerbers/algoradix-panel.DRL
+p1157	panel/variant-A/gerbers/algoradix-panel.GKO
+p1157	panel/variant-A/gerbers/algoradix-panel.GTL
+p1157	panel/variant-A/gerbers/algoradix-panel.GTS
+p1157	panel/variant-B/gerbers/algoradix-panel.DRL
+p1157	panel/variant-B/gerbers/algoradix-panel.GKO
+p1157	panel/variant-B/gerbers/algoradix-panel.GTL
+p1157	panel/variant-B/gerbers/algoradix-panel.GTS
+p1158	hardware/myriad 0.2 panel.stl
+p1158	hardware/myriad panel 0.2.svg
+p1158	hardware/myriad panel.scad
+p1158	hardware/myriad panel.stl
+p1158	hardware/myriad panel.svg
+p1158	hardware/myriad_svg_panel.scad
+p1158	hardware/panel/myriad2026run/myriad-all_layers-filled.ai
+p1158	hardware/panel/myriad2026run/myriad-all_layers.ai
+p1158	hardware/panel/myriad2026run/myriad-filled-dxf/myriad-all_layers-filled-cnc.dxf
+p1158	hardware/panel/myriad2026run/myriad-filled-dxf/myriad-all_layers-filled-pink.dxf
+p1158	hardware/panel/myriad2026run/myriad-filled-dxf/myriad-all_layers-filled-white.dxf
+p1158	hardware/panel/myriadPCBPanel/im/frontlayout/useq_1.0b/fr4panel-brd.svg
+p1158	hardware/panel/myriadPCBPanel/im/frontlayout/useq_1.0b/useq_panel.svg
+p1158	hardware/panel/myriadPCBPanel/im/frontlayout/useq_1.0c/fr4panel-brd.svg
+p1158	hardware/panel/myriadPCBPanel/myriadPCBPanel.kicad_pcb
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Adhesive.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Courtyard.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Cu.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Fab.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Mask.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Paste.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-B_Silkscreen.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-Edge_Cuts.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Adhesive.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Courtyard.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Cu.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Fab.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Mask.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Paste.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-F_Silkscreen.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-Margin.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_1.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_2.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_Comments.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_Drawings.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_Eco1.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-User_Eco2.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-brd - annotate 070225.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-brd - annotate.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3-brd.svg
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3.kicad_pcb
+p1158	hardware/panel/myriadPCBPanel_0.3/myriadPCBPanel_0.3.step
+p1158	hardware/panel/myriadPanel0_4/myriadPanel0_4-brd.svg
+p1158	hardware/panel/myriadPanel0_4/myriadPanel0_4.kicad_pcb
+p1158	hardware/panel/myriadPanel0_4/myriadPanel0_4.step
+p1159	panel.pdf
+p1159	typhoon_panel_gerb/Gerb_panel02.zip
+p1160	PCBpanel_gerb/uTest_PCBpanel.DRL
+p1160	PCBpanel_gerb/uTest_PCBpanel.GBL
+p1160	PCBpanel_gerb/uTest_PCBpanel.GBO
+p1160	PCBpanel_gerb/uTest_PCBpanel.GBP
+p1160	PCBpanel_gerb/uTest_PCBpanel.GBS
+p1160	PCBpanel_gerb/uTest_PCBpanel.GKO
+p1160	PCBpanel_gerb/uTest_PCBpanel.GTL
+p1160	PCBpanel_gerb/uTest_PCBpanel.GTO
+p1160	PCBpanel_gerb/uTest_PCBpanel.GTP
+p1160	PCBpanel_gerb/uTest_PCBpanel.GTS
+p1161	BeatsAndBarsFrontPanel.zip
+p1162	prototype/panel_tests.svg
+p1163	EuroClack_Mini_speaker_MKII_panel/#EuroClack_Mini_speaker_MKII_panel-Edge_Cuts.dxf
+p1163	EuroClack_Mini_speaker_MKII_panel/EuroClack_Mini_speaker_MKII_panel-Edge_Cuts.dxf
+p1163	EuroClack_Mini_speaker_MKII_panel/EuroClack_Mini_speaker_MKII_panel.kicad_pcb
+p1163	EuroClack_Mini_speaker_MKII_panel/EuroClack_Mini_speaker_MKII_panel.step
+p1163	EuroClack_Mini_speaker_MKII_panel/breadboard.svg
+p1163	EuroClack_Mini_speaker_MKII_panel/breadboard_alone.svg
+p1163	EuroClack_Mini_speaker_MKII_panel/clacktronics_panel_colours.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/demo_panel_1.stl
+p1163	EuroClack_Mini_speaker_MKII_panel/graphics.svg
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-CuBottom.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-CuTop.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-EdgeCuts.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-MaskBottom.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-MaskTop.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-NPTH-drl_map.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-NPTH.drl
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-PTH-drl_map.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-PTH.drl
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-PasteBottom.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-PasteTop.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-SilkBottom.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-SilkTop.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/gerber/EuroClack_Mini_speaker_MKII_panel-VScore.gbr
+p1163	EuroClack_Mini_speaker_MKII_panel/jlcpcb/production_files/GERBER-EuroClack_Mini_speaker_MKII_panel.zip
+p1163	EuroClack_Mini_speaker_MKII_panel/panel.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/panel_graphics.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/panel_measuerments.pdf
+p1163	EuroClack_Mini_speaker_MKII_panel/renderings/EuroClack_Mini_speaker_MKII_panel-brd.svg
+p1164	PCB Files/EuroClack_voltage_meter_panel/EuroClack_voltage_meter_panel.kicad_pcb
+p1165	EuroClack_Formant_LFO_panel/EuroClack_Formant_LFO_panel.kicad_pcb
+p1172	modules/combined-unit/prototype_sketches/cockpit/panel_sketch.svg
+p1172	modules/combined-unit/prototype_sketches/hud/panel_sketch.svg
+p1172	modules/combined-unit/prototype_sketches/hybrid/panel_sketch.svg
+p1172	modules/combined-unit/prototype_sketches/cockpit/front_silkscreen.svg
+p1172	modules/combined-unit/prototype_sketches/cockpit/front_soldermask.svg
+p1172	modules/combined-unit/prototype_sketches/hud/front_silkscreen.svg
+p1172	modules/combined-unit/prototype_sketches/hud/front_soldermask.svg
+p1172	modules/combined-unit/prototype_sketches/hybrid/front_silkscreen.svg
+p1172	modules/combined-unit/prototype_sketches/hybrid/front_soldermask.svg
+p1173	Gerbers/Panels/MOD1_Panel_Generic-BW.zip
+p1175	hardware/panel/MiniDiv - Panel.svg
+p1176	MiniDelay v1.0/Front Panel/MiniDelay-v1.0 - Labels Only.svg
+p1176	MiniDelay v1.0/Front Panel/MiniDelay-v1.0.svg
+p1177	hardware/panel/MiniOSC - Panel.svg
+p1178	Hardware/MiniVerb v1.1/Panel/MiniVerb - Labels Only.svg
+p1178	Hardware/MiniVerb v1.1/Panel/MiniVerb.svg
+p1179	Hardware/MiniVerb v2.1/Circuit/MiniVerb - Panel Back Graphics.svg
+p1179	Hardware/MiniVerb v2.1/Circuit/MiniVerb - Panel.svg
+p1180	gerbers/panel_gerber.zip
+p1180	TW_Panel_1V1/TW_Panel_1V1.kicad_pcb
+p1182	FrontPanel/FrontTalk_ArtWork.pdf
+p1182	FrontPanel/Fronttalk_CutOut.pdf
+p1182	FrontPanel/Fronttalk_CutOut.svg
+p1182	FrontPanel/Fronttalk_CutOut_FrontPanel_Designer_Software.fpd
+p1182	PCB_FRONTPANEL/PCB_FullColour_FrontPanel_Gerber/Gerber_PCB2_2025-08-04.zip
+p1183	5 - FrontPanel_ArtWork/EuroHiker_FrontPanel_Final_April_21_2024_with_3mm_margin.pdf
+p1183	6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024.fpd
+p1183	6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024.pdf
+p1183	6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024_with_ref_points.pdf
+p1184	Front_Panel_Cut_Out/DIMENSIONS_Front_Panel_CUTOUT_02_02_2021.fpd
+p1184	Front_Panels/Dimensions_Front_Panel_v14___04_02_2021_BLACK&WHITE___SCREEN_AND_SCREWHOLES_REMOVED.pdf
+p1184	Front_Panels/Dimensions_Front_Panel_v15___08_02_2021_PSYCHEDELIC___SCREEN_AND_SCREWHOLES_REMOVED_ADDED_2MM_ALL_ROUND.pdf
+p1185	GERBER/BITMAP_PANEL.zip
+p1186	hardware/panel/panel.kicad_pcb
+p1188	frontpanel/Envelope-O-Matic_v0.3_frontpaneel_v0.9.svg
+p1188	gerbers/v0.3/Gerber_PCB_Bissell_Bouten_Envelope_Follower_eurorack_front_panel_v0.3.zip
+p1189	docs/images/assembly-4-faceplate.svg
+p1189	docs/images/panel-plain.svg
+p1189	docs/images/panel.svg
+p1189	hardware/panel/4ch Mixer Faceplate.kicad_pcb
+p1189	hardware/panel/4ch Mixer Faceplate.step
+p1190	VCO_Maximus_use these Gerberfiles/VCO_Maximus_V2_PANEL_GERBERS.zip
+p1190	VCO_Maximus_PANEL/VCO_Maximus_PANEL.kicad_pcb
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-B_Cu.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-B_Mask.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-B_Paste.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-B_Silkscreen.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-Edge_Cuts.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-F_Cu.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-F_Mask.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-F_Paste.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-F_Silkscreen.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-NPTH-drl_map.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-NPTH.drl
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-PTH-drl_map.gbr
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_PANEL-PTH.drl
+p1190	VCO_Maximus_PANEL/VCO_Maximus_V1_PANEL_GERBERS/VCO_Maximus_V1_PANEL_GERBERS.zip
+p1193	hardware/output_panel/output_panel.kicad_pcb
+p1196	docs/assets/lpg_faceplate.svg
+p1196	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb
+p1197	docs/assets/images/svf-1-faceplate.svg
+p1197	hardware/svf-1-faceplate/svf-1-faceplate.kicad_pcb
+p1198	hardware/snh_faceplate/snh_faceplate.kicad_pcb
+p1200	modules/active-mixers/1-distored-daisy/panel/distored-daisy_rev-2_sm-led.stl
+p1200	modules/active-mixers/1-distored-daisy/panel/fp_distorted-daisy_rev2.stl
+p1201	modules/clones/1-storm [clouds]/kiCad/panel/wolkje-panel.kicad_pcb
+p1203	modules/clones/3-basari [basari]/kiCad/panel/panel.kicad_pcb
+p1203	modules/clones/3-basari [basari]/kiCad/panel/production/panel.zip
+p1204	modules/clones/4-cats_eye [marbles]/kiCad/panel/panel.kicad_pcb
+p1205	modules/clones/5-pattern_wheel [plaits]/kiCad/panel/panel.kicad_pcb
+p1205	modules/clones/5-pattern_wheel [plaits]/kiCad/panel/production/panel.zip
+p1206	modules/drums/1-kick/kiCad/panel/kicks-panel.kicad_pcb
+p1207	modules/drums/2-clap/kiCad/control/production/encore-panel.zip
+p1207	modules/drums/2-clap/kiCad/panel/encore-panel.kicad_pcb
+p1208	modules/drums/3-hats/kiCad/control/hats_panel.kicad_pcb
+p1209	modules/drums/4-toms/kiCad/panel/toms-panel.kicad_pcb
+p1210	modules/effects/1-ricochet/kiCad/panel/ricochet_panel.kicad_pcb
+p1211	modules/envelope-generator/1-scribble/panel/fp_scribble_rev2.stl
+p1211	modules/envelope-generator/1-scribble/panel/scribble_v1_001.stl
+p1212	modules/envelope-generator/2-7555/panel/fp_7555_rev1.stl
+p1213	modules/filters/1-3320/panel/fp_3320_rev1.stl
+p1214	modules/filters/2-low-orbit/panel/fp_low-orbit_rev1.stl
+p1214	modules/filters/2-low-orbit/panel/low-orbit_rev-2.stl
+p1216	modules/sequencers/1-sensei/panel/fp_sensei-mini_toggle.stl
+p1216	modules/sequencers/1-sensei/panel/fp_sensei_mini-toggle.stl
+p1216	modules/sequencers/1-sensei/panel/fp_sensei_rev2.stl
+p1216	modules/sequencers/1-sensei/panel/v1_sensei_002.stl
+p1217	modules/utility/1-midi-2-cv/kiCad/panel/midi-2-cv-panel.kicad_pcb
+p1220	modules/utility/2-quantizer/kiCad/quantizer_front-panel/production/quantizer_front-panel.zip
+p1220	modules/utility/2-quantizer/kiCad/quantizer_front-panel/quantizer_front-panel.kicad_pcb
+p1221	modules/utility/3-clock-divider/panel/fp_choro_rev1.stl
+p1222	modules/utility/4-active-mult/panel/fp_active-mult_rev1.stl
+p1223	modules/utility/5-passive-mult/panel/fp_passive-mult_rev1.stl
+p1224	modules/utility/6-wavefolder/kiCad/panel/wavefolder-panel.kicad_pcb
+p1225	modules/utility/7-compressor/kiCad/panel/panel.kicad_pcb
+p1225	modules/utility/7-compressor/kiCad/panel/production/panel.zip
+p1226	modules/utility/8-precision-adder/kiCad/panel/panel.kicad_pcb
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel.zip
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-B_Cu.gbl
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-B_Mask.gbs
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-B_Paste.gbp
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-B_Silkscreen.gbo
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-Edge_Cuts.gm1
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-F_Cu.gtl
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-F_Mask.gts
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-F_Paste.gtp
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-F_Silkscreen.gto
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-NPTH-drl_map.gbr
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-NPTH.drl
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-PTH-drl_map.gbr
+p1226	modules/utility/8-precision-adder/kiCad/panel/production/panel/panel-PTH.drl
+p1227	modules/utility/9-master-clock/kiCad/panel/panel.kicad_pcb
+p1227	modules/utility/9-master-clock/kiCad/panel/production/panel.zip
+p1228	modules/voltage-controlled-amplifiers/1-sparkle/panel/sparkle-rev2.stl
+p1229	modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/panel/panel.kicad_pcb
+p1229	modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/panel/production/panel.zip
+p1230	modules/voltage-controlled-oscillators/1-vixen/panel/fp_vixen_rev-2.stl
+p1231	modules/voltage-controlled-oscillators/2-3340/panel/fp_3340-rev1.stl
+p1232	modules/voltage-controlled-oscillators/3-lfo/panel/xof-rev-2.stl
+p1235	modules/12bit/jlcpcb/12bit-panel-gerbers.zip
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-B_Cu.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-B_Mask.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-B_Paste.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-B_Silkscreen.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-Edge_Cuts.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-F_Cu.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-F_Mask.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-F_Paste.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-F_Silkscreen.gbr
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-NPTH.drl
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-PTH.drl
+p1235	modules/12bit/jlcpcb/panel/12bit-panel-gerbers.zip
+p1235	modules/12bit/panels/front-cad/12bit-front-panel.FCStd
+p1235	modules/12bit/panels/front-cad/12bit-front-panel.step
+p1235	modules/12bit/panels/front-cad/12bit-front-panel.stl
+p1235	modules/12bit/panels/front-pcb/12bit-panel.kicad_pcb
+p1236	modules/16bit/jlcpcb/16bit-panel-gerbers.zip
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-B_Cu.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-B_Mask.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-B_Paste.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-B_Silkscreen.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-Edge_Cuts.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-F_Cu.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-F_Mask.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-F_Paste.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-F_Silkscreen.gbr
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-NPTH.drl
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-PTH.drl
+p1236	modules/16bit/jlcpcb/panel/16bit-panel-gerbers.zip
+p1236	modules/16bit/panels/front-cad/16bit-front-panel.FCStd
+p1236	modules/16bit/panels/front-cad/16bit-front-panel.step
+p1236	modules/16bit/panels/front-cad/16bit-front-panel.stl
+p1236	modules/16bit/panels/front-pcb/16bit-panel.kicad_pcb
+p1237	modules/32bit/jlcpcb/es1/32bit-es-panel-gerbers.zip
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-B_Cu.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-B_Mask.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-B_Paste.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-B_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-Edge_Cuts.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-F_Cu.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-F_Mask.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-F_Paste.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-F_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-NPTH.drl
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-PTH.drl
+p1237	modules/32bit/jlcpcb/es1/panel/32bit-es-panel-gerbers.zip
+p1237	modules/32bit/jlcpcb/s3/32bit-panel-gerbers.zip
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-B_Cu.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-B_Mask.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-B_Paste.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-B_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-Edge_Cuts.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-F_Cu.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-F_Mask.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-F_Paste.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-F_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-NPTH.drl
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-PTH.drl
+p1237	modules/32bit/jlcpcb/s3/panel/32bit-panel-gerbers.zip
+p1237	modules/32bit/jlcpcb/s4/main/32bit-panel-gerbers.zip
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-B_Cu.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-B_Mask.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-B_Paste.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-B_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-Edge_Cuts.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-F_Cu.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-F_Mask.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-F_Paste.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-F_Silkscreen.gbr
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-NPTH.drl
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-PTH.drl
+p1237	modules/32bit/jlcpcb/s4/main/panel/32bit-panel-gerbers.zip
+p1237	modules/32bit/panels/es1/front-cad/32bit-es-front-panel.FCStd
+p1237	modules/32bit/panels/es1/front-cad/32bit-es-front-panel.step
+p1237	modules/32bit/panels/es1/front-cad/32bit-es-front-panel.stl
+p1237	modules/32bit/panels/es1/front-pcb/32bit-es-panel.kicad_pcb
+p1237	modules/32bit/panels/s3/front-cad/32bit-front-panel.FCStd
+p1237	modules/32bit/panels/s3/front-cad/32bit-front-panel.step
+p1237	modules/32bit/panels/s3/front-cad/32bit-front-panel.stl
+p1237	modules/32bit/panels/s3/front-pcb/32bit-panel.kicad_pcb
+p1237	modules/32bit/panels/s4/front-cad/32bit-front-panel.FCStd
+p1237	modules/32bit/panels/s4/front-cad/32bit-front-panel.step
+p1237	modules/32bit/panels/s4/front-cad/32bit-front-panel.stl
+p1237	modules/32bit/panels/s4/front-pcb/32bit-panel.kicad_pcb
+p1238	modules/4mix/jlcpcb/4mix-panel-gerbers.zip
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-B_Cu.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-B_Mask.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-B_Paste.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-B_Silkscreen.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-Edge_Cuts.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-F_Cu.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-F_Mask.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-F_Paste.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-F_Silkscreen.gbr
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-NPTH.drl
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-PTH.drl
+p1238	modules/4mix/jlcpcb/panel/4mix-panel-gerbers.zip
+p1238	modules/4mix/panels/front-cad/4mix-front-panel.FCStd
+p1238	modules/4mix/panels/front-cad/4mix-front-panel.step
+p1238	modules/4mix/panels/front-cad/4mix-front-panel.stl
+p1238	modules/4mix/panels/front-pcb/4mix-panel.kicad_pcb
+p1239	modules/8bit/jlcpcb/8bit-lfo-4hp-panel-gerbers.zip
+p1239	modules/8bit/jlcpcb/8bit-lfo-panel-gerbers.zip
+p1239	modules/8bit/jlcpcb/8bit-panel-gerbers.zip
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-B_Cu.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-B_Mask.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-B_Paste.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-B_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-Edge_Cuts.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-F_Cu.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-F_Mask.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-F_Paste.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-F_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-NPTH.drl
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-PTH.drl
+p1239	modules/8bit/jlcpcb/lfo-4hp-panel/8bit-lfo-4hp-panel-gerbers.zip
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-B_Cu.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-B_Mask.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-B_Paste.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-B_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-Edge_Cuts.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-F_Cu.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-F_Mask.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-F_Paste.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-F_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-NPTH.drl
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-PTH.drl
+p1239	modules/8bit/jlcpcb/lfo-panel/8bit-lfo-panel-gerbers.zip
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-B_Cu.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-B_Mask.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-B_Paste.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-B_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-Edge_Cuts.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-F_Cu.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-F_Mask.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-F_Paste.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-F_Silkscreen.gbr
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-NPTH.drl
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-PTH.drl
+p1239	modules/8bit/jlcpcb/panel/8bit-panel-gerbers.zip
+p1239	modules/8bit/panels/button-actuator/8bit-button-actuator.step
+p1239	modules/8bit/panels/button-actuator/8bit-button-cap.stl
+p1239	modules/8bit/panels/front-cad/8bit-front-panel.FCStd
+p1239	modules/8bit/panels/front-cad/8bit-front-panel.step
+p1239	modules/8bit/panels/front-cad/8bit-front-panel.stl
+p1239	modules/8bit/panels/front-cad/8bit-lfo-4hp-front-panel.FCStd
+p1239	modules/8bit/panels/front-cad/8bit-lfo-4hp-front-panel.step
+p1239	modules/8bit/panels/front-cad/8bit-lfo-4hp-front-panel.stl
+p1239	modules/8bit/panels/front-cad/8bit-lfo-front-panel.FCStd
+p1239	modules/8bit/panels/front-cad/8bit-lfo-front-panel.step
+p1239	modules/8bit/panels/front-cad/8bit-lfo-front-panel.stl
+p1239	modules/8bit/panels/front-pcb/8bit-lfo-4hp-panel.kicad_pcb
+p1239	modules/8bit/panels/front-pcb/8bit-lfo-panel.kicad_pcb
+p1239	modules/8bit/panels/front-pcb/8bit-panel.kicad_pcb
+p1240	modules/acid/jlcpcb/acid-panel-gerbers.zip
+p1240	modules/acid/jlcpcb/panel/acid-panel-B_Cu.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-B_Mask.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-B_Paste.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-B_Silkscreen.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-Edge_Cuts.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-F_Cu.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-F_Mask.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-F_Paste.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-F_Silkscreen.gbr
+p1240	modules/acid/jlcpcb/panel/acid-panel-NPTH.drl
+p1240	modules/acid/jlcpcb/panel/acid-panel-PTH.drl
+p1240	modules/acid/jlcpcb/panel/acid-panel-gerbers.zip
+p1240	modules/acid/panels/front-cad/acid-front-panel.FCStd
+p1240	modules/acid/panels/front-cad/acid-front-panel.step
+p1240	modules/acid/panels/front-cad/acid-front-panel.stl
+p1240	modules/acid/panels/front-pcb/acid-panel.kicad_pcb
+p1241	modules/audio-out/jlcpcb/audio-out-panel-gerbers.zip
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-B_Cu.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-B_Mask.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-B_Paste.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-B_Silkscreen.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-Edge_Cuts.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-F_Cu.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-F_Mask.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-F_Paste.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-F_Silkscreen.gbr
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-NPTH.drl
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-PTH.drl
+p1241	modules/audio-out/jlcpcb/panel/audio-out-panel-gerbers.zip
+p1241	modules/audio-out/panels/front-cad/audio-out-front-panel.FCStd
+p1241	modules/audio-out/panels/front-cad/audio-out-front-panel.step
+p1241	modules/audio-out/panels/front-cad/audio-out-front-panel.stl
+p1241	modules/audio-out/panels/front-pcb/audio-out-panel.kicad_pcb
+p1243	modules/drive/jlcpcb/drive-panel-gerbers.zip
+p1243	modules/drive/jlcpcb/panel/drive-panel-B_Cu.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-B_Mask.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-B_Paste.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-B_Silkscreen.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-Edge_Cuts.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-F_Cu.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-F_Mask.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-F_Paste.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-F_Silkscreen.gbr
+p1243	modules/drive/jlcpcb/panel/drive-panel-NPTH.drl
+p1243	modules/drive/jlcpcb/panel/drive-panel-PTH.drl
+p1243	modules/drive/jlcpcb/panel/drive-panel-gerbers.zip
+p1243	modules/drive/panels/front-cad/drive-front-panel.FCStd
+p1243	modules/drive/panels/front-cad/drive-front-panel.step
+p1243	modules/drive/panels/front-cad/drive-front-panel.stl
+p1243	modules/drive/panels/front-pcb/drive-panel.kicad_pcb
+p1244	modules/env/jlcpcb/env-panel-gerbers.zip
+p1244	modules/env/jlcpcb/panel/env-panel-B_Cu.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-B_Mask.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-B_Paste.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-B_Silkscreen.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-Edge_Cuts.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-F_Cu.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-F_Mask.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-F_Paste.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-F_Silkscreen.gbr
+p1244	modules/env/jlcpcb/panel/env-panel-NPTH.drl
+p1244	modules/env/jlcpcb/panel/env-panel-PTH.drl
+p1244	modules/env/jlcpcb/panel/env-panel-gerbers.zip
+p1244	modules/env/panels/front-cad/env-front-panel.FCStd
+p1244	modules/env/panels/front-cad/env-front-panel.step
+p1244	modules/env/panels/front-cad/env-front-panel.stl
+p1244	modules/env/panels/front-pcb/env-panel.kicad_pcb
+p1245	modules/hats/jlcpcb/hats-panel-gerbers.zip
+p1245	modules/hats/jlcpcb/panel/hats-panel-B_Cu.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-B_Mask.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-B_Paste.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-B_Silkscreen.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-Edge_Cuts.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-F_Cu.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-F_Mask.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-F_Paste.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-F_Silkscreen.gbr
+p1245	modules/hats/jlcpcb/panel/hats-panel-NPTH.drl
+p1245	modules/hats/jlcpcb/panel/hats-panel-PTH.drl
+p1245	modules/hats/jlcpcb/panel/hats-panel-gerbers.zip
+p1245	modules/hats/panels/front-cad/hats-front-panel.FCStd
+p1245	modules/hats/panels/front-cad/hats-front-panel.step
+p1245	modules/hats/panels/front-cad/hats-front-panel.stl
+p1245	modules/hats/panels/front-pcb/hats-panel.kicad_pcb
+p1246	modules/imix/jlcpcb/imix-panel-gerbers.zip
+p1246	modules/imix/jlcpcb/panel/imix-panel-B_Cu.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-B_Mask.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-B_Paste.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-B_Silkscreen.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-Edge_Cuts.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-F_Cu.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-F_Mask.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-F_Paste.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-F_Silkscreen.gbr
+p1246	modules/imix/jlcpcb/panel/imix-panel-NPTH.drl
+p1246	modules/imix/jlcpcb/panel/imix-panel-PTH.drl
+p1246	modules/imix/jlcpcb/panel/imix-panel-gerbers.zip
+p1246	modules/imix/panels/front-cad/imix-front-panel.FCStd
+p1246	modules/imix/panels/front-cad/imix-front-panel.step
+p1246	modules/imix/panels/front-cad/imix-front-panel.stl
+p1246	modules/imix/panels/front-pcb/imix-panel.kicad_pcb
+p1247	modules/ladder/jlcpcb/ladder-panel-gerbers.zip
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-B_Cu.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-B_Mask.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-B_Paste.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-B_Silkscreen.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-Edge_Cuts.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-F_Cu.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-F_Mask.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-F_Paste.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-F_Silkscreen.gbr
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-NPTH.drl
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-PTH.drl
+p1247	modules/ladder/jlcpcb/panel/ladder-panel-gerbers.zip
+p1247	modules/ladder/panels/front-cad/ladder-front-panel.FCStd
+p1247	modules/ladder/panels/front-cad/ladder-front-panel.step
+p1247	modules/ladder/panels/front-cad/ladder-front-panel.stl
+p1247	modules/ladder/panels/front-pcb/ladder-panel.kicad_pcb
+p1248	modules/line-in/jlcpcb/line-in-panel-gerbers.zip
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-B_Cu.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-B_Mask.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-B_Paste.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-B_Silkscreen.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-Edge_Cuts.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-F_Cu.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-F_Mask.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-F_Paste.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-F_Silkscreen.gbr
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-NPTH.drl
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-PTH.drl
+p1248	modules/line-in/jlcpcb/panel/line-in-panel-gerbers.zip
+p1248	modules/line-in/panels/front-cad/line-in-front-panel.FCStd
+p1248	modules/line-in/panels/front-cad/line-in-front-panel.step
+p1248	modules/line-in/panels/front-cad/line-in-front-panel.stl
+p1248	modules/line-in/panels/front-pcb/line-in-panel.kicad_pcb
+p1249	modules/line-in-6/jlcpcb/line-in-6-panel-gerbers.zip
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-B_Cu.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-B_Mask.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-B_Paste.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-B_Silkscreen.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-Edge_Cuts.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-F_Cu.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-F_Mask.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-F_Paste.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-F_Silkscreen.gbr
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-NPTH.drl
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-PTH.drl
+p1249	modules/line-in-6/jlcpcb/panel/line-in-6-panel-gerbers.zip
+p1249	modules/line-in-6/panels/backer/line-in-6-backer.FCStd
+p1249	modules/line-in-6/panels/backer/line-in-6-backer.step
+p1249	modules/line-in-6/panels/backer/line-in-6-backer.stl
+p1249	modules/line-in-6/panels/front-cad/line-in-6-front-panel.FCStd
+p1249	modules/line-in-6/panels/front-cad/line-in-6-front-panel.step
+p1249	modules/line-in-6/panels/front-cad/line-in-6-front-panel.stl
+p1249	modules/line-in-6/panels/front-pcb/line-in-6-panel.kicad_pcb
+p1250	modules/low/jlcpcb/low-panel-gerbers.zip
+p1250	modules/low/jlcpcb/panel/low-panel-B_Cu.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-B_Mask.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-B_Paste.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-B_Silkscreen.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-Edge_Cuts.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-F_Cu.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-F_Mask.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-F_Paste.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-F_Silkscreen.gbr
+p1250	modules/low/jlcpcb/panel/low-panel-NPTH.drl
+p1250	modules/low/jlcpcb/panel/low-panel-PTH.drl
+p1250	modules/low/jlcpcb/panel/low-panel-gerbers.zip
+p1250	modules/low/panels/front-cad/low-front-panel.FCStd
+p1250	modules/low/panels/front-cad/low-front-panel.step
+p1250	modules/low/panels/front-cad/low-front-panel.stl
+p1250	modules/low/panels/front-pcb/low-panel.kicad_pcb
+p1251	modules/mcc/jlcpcb/mcc-panel-gerbers.zip
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-B_Cu.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-B_Mask.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-B_Paste.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-B_Silkscreen.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-Edge_Cuts.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-F_Cu.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-F_Mask.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-F_Paste.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-F_Silkscreen.gbr
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-NPTH.drl
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-PTH.drl
+p1251	modules/mcc/jlcpcb/panel/mcc-panel-gerbers.zip
+p1251	modules/mcc/panels/front-cad/mcc-front-panel.FCStd
+p1251	modules/mcc/panels/front-cad/mcc-front-panel.step
+p1251	modules/mcc/panels/front-cad/mcc-front-panel.stl
+p1251	modules/mcc/panels/front-pcb/mcc-panel.kicad_pcb
+p1252	modules/midi/jlcpcb/v1/midi-panel-gerbers.zip
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-B_Cu.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-B_Mask.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-B_Paste.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-B_Silkscreen.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-Edge_Cuts.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-F_Cu.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-F_Mask.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-F_Paste.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-F_Silkscreen.gbr
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-NPTH.drl
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-PTH.drl
+p1252	modules/midi/jlcpcb/v1/panel/midi-panel-gerbers.zip
+p1252	modules/midi/jlcpcb/v2/midi-panel-gerbers.zip
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-B_Cu.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-B_Mask.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-B_Paste.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-B_Silkscreen.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-Edge_Cuts.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-F_Cu.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-F_Mask.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-F_Paste.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-F_Silkscreen.gbr
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-NPTH.drl
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-PTH.drl
+p1252	modules/midi/jlcpcb/v2/panel/midi-panel-gerbers.zip
+p1252	modules/midi/panels/front-cad/midi-front-panel.FCStd
+p1252	modules/midi/panels/front-cad/midi-front-panel.step
+p1252	modules/midi/panels/front-cad/midi-front-panel.stl
+p1252	modules/midi/panels/front-pcb/midi-panel.kicad_pcb
+p1253	modules/motion/jlcpcb/motion-panel-gerbers.zip
+p1253	modules/motion/jlcpcb/panel/motion-panel-B_Cu.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-B_Mask.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-B_Paste.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-B_Silkscreen.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-Edge_Cuts.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-F_Cu.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-F_Mask.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-F_Paste.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-F_Silkscreen.gbr
+p1253	modules/motion/jlcpcb/panel/motion-panel-NPTH.drl
+p1253	modules/motion/jlcpcb/panel/motion-panel-PTH.drl
+p1253	modules/motion/jlcpcb/panel/motion-panel-gerbers.zip
+p1253	modules/motion/panels/front-cad/motion-front-panel.FCStd
+p1253	modules/motion/panels/front-cad/motion-front-panel.step
+p1253	modules/motion/panels/front-cad/motion-front-panel.stl
+p1253	modules/motion/panels/front-pcb/motion-panel.kicad_pcb
+p1253	modules/motion/panels/top-clip/motion-top-clip.FCStd
+p1253	modules/motion/panels/top-clip/motion-top-clip.step
+p1253	modules/motion/panels/top-clip/motion-top-clip.stl
+p1254	modules/multi-mix/jlcpcb/main/multi-mix-panel-gerbers.zip
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-B_Cu.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-B_Mask.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-B_Paste.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-B_Silkscreen.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-Edge_Cuts.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-F_Cu.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-F_Mask.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-F_Paste.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-F_Silkscreen.gbr
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-NPTH.drl
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-PTH.drl
+p1254	modules/multi-mix/jlcpcb/main/panel/multi-mix-panel-gerbers.zip
+p1254	modules/multi-mix/panels/front-cad/multi-mix-front-panel.FCStd
+p1254	modules/multi-mix/panels/front-cad/multi-mix-front-panel.step
+p1254	modules/multi-mix/panels/front-cad/multi-mix-front-panel.stl
+p1254	modules/multi-mix/panels/front-pcb/multi-mix-panel.kicad_pcb
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-B_Cu.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-B_Mask.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-B_Paste.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-B_Silkscreen.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-Edge_Cuts.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-F_Cu.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-F_Mask.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-F_Paste.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-F_Silkscreen.gbr
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-NPTH.drl
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-PTH.drl
+p1255	modules/usb-audio/jlcpcb/main/panel/usb-audio-panel-gerbers.zip
+p1255	modules/usb-audio/jlcpcb/main/usb-audio-panel-gerbers.zip
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-audio-front-panel-v4-print.stl
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-audio-front-panel.FCStd
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-audio-front-panel.step
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-audio-front-panel.stl
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-panel-top-test.stl
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop5.6.step
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop5.6.stl
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop5.8.step
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop5.8.stl
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop6.0.step
+p1255	modules/usb-audio/panels/front-cad/r3-brace/usb-brace-v5-stop6.0.stl
+p1255	modules/usb-audio/panels/front-cad/usb-audio-front-panel.FCStd
+p1255	modules/usb-audio/panels/front-cad/usb-audio-front-panel.step
+p1255	modules/usb-audio/panels/front-cad/usb-audio-front-panel.stl
+p1255	modules/usb-audio/panels/front-pcb/usb-audio-panel.kicad_pcb
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-B_Cu.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-B_Mask.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-B_Paste.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-B_Silkscreen.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-Edge_Cuts.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-F_Cu.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-F_Mask.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-F_Paste.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-F_Silkscreen.gbr
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-NPTH.drl
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-PTH.drl
+p1256	modules/usb-audio-max/jlcpcb/main/panel/usb-audio-max-panel-gerbers.zip
+p1256	modules/usb-audio-max/jlcpcb/main/usb-audio-max-panel-gerbers.zip
+p1256	modules/usb-audio-max/panels/front-cad/usb-audio-max-front-panel.FCStd
+p1256	modules/usb-audio-max/panels/front-cad/usb-audio-max-front-panel.step
+p1256	modules/usb-audio-max/panels/front-cad/usb-audio-max-front-panel.stl
+p1256	modules/usb-audio-max/panels/front-pcb/usb-audio-max-panel.kicad_pcb
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-B_Cu.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-B_Mask.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-B_Paste.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-B_Silkscreen.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-Edge_Cuts.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-F_Cu.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-F_Mask.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-F_Paste.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-F_Silkscreen.gbr
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-NPTH.drl
+p1257	modules/usb-power/jlcpcb/passive-panel/usb-power-panel-PTH.drl
+p1257	modules/usb-power/jlcpcb/usb-power-panel-gerbers.zip
+p1257	modules/usb-power/panels/bracket/usb-power-bracket.FCStd
+p1257	modules/usb-power/panels/bracket/usb-power-bracket.step
+p1257	modules/usb-power/panels/bracket/usb-power-bracket.stl
+p1257	modules/usb-power/panels/front-cad/usb-power-front-panel.FCStd
+p1257	modules/usb-power/panels/front-cad/usb-power-front-panel.step
+p1257	modules/usb-power/panels/front-cad/usb-power-front-panel.stl
+p1257	modules/usb-power/panels/front-pcb/usb-power-panel.kicad_pcb
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-B_Cu.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-B_Mask.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-B_Paste.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-B_Silkscreen.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-Edge_Cuts.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-F_Cu.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-F_Mask.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-F_Paste.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-F_Silkscreen.gbr
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-NPTH.drl
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-PTH.drl
+p1258	modules/usb-power-45w/jlcpcb/panel/usb-power-45w-panel-gerbers.zip
+p1258	modules/usb-power-45w/jlcpcb/usb-power-45w-panel-gerbers.zip
+p1258	modules/usb-power-45w/panels/bracket/usb-power-45w-bracket.FCStd
+p1258	modules/usb-power-45w/panels/bracket/usb-power-45w-bracket.step
+p1258	modules/usb-power-45w/panels/bracket/usb-power-45w-bracket.stl
+p1258	modules/usb-power-45w/panels/front-cad/usb-power-45w-front-panel.FCStd
+p1258	modules/usb-power-45w/panels/front-cad/usb-power-45w-front-panel.step
+p1258	modules/usb-power-45w/panels/front-cad/usb-power-45w-front-panel.stl
+p1258	modules/usb-power-45w/panels/front-pcb/usb-power-45w-panel.kicad_pcb
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-B_Cu.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-B_Mask.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-B_Paste.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-B_Silkscreen.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-Edge_Cuts.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-F_Cu.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-F_Mask.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-F_Paste.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-F_Silkscreen.gbr
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-NPTH.drl
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-PTH.drl
+p1259	modules/vca-mix/jlcpcb/panel/vca-mix-panel-gerbers.zip
+p1259	modules/vca-mix/jlcpcb/vca-mix-panel-gerbers.zip
+p1259	modules/vca-mix/panels/front-cad/vca-mix-front-panel.FCStd
+p1259	modules/vca-mix/panels/front-cad/vca-mix-front-panel.step
+p1259	modules/vca-mix/panels/front-cad/vca-mix-front-panel.stl
+p1259	modules/vca-mix/panels/front-pcb/vca-mix-panel.kicad_pcb
+p1266	Chronos/drawings/Chronos.svg
+p1266	Chronos/drawings/ChronosMk2.svg
+p1266	Chronos/drawings/TapTempo.svg

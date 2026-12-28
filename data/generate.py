@@ -34,7 +34,7 @@ if _due:
         raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
                          "  (to go on without it, for this run only: python3 data/generate.py --skip-recheck)")
     print(f"REMINDER: recheck skipped for this run - {_msg}; still to do: python3 data/recheck.py")
-import backup_files, component_results as results, file_evidence, public_text
+import backup_files, component_results as results, file_evidence, panel_files, public_text
 COLS = ["creator","module_name","type","license","schematic","layout","components","link","notes","prototype","panel","photos","build"]
 # 10th column (user, 2026-09-26): "prototype" - X when the repo clearly labels the build a prototype /
 # untested, ? when the wording is ambiguous, blank otherwise. The legend row reads "X | ?".
@@ -166,6 +166,7 @@ def validate(mods):
         for c in COLS + ["build_notes", "for_developers"]:
             if "\t" in (m.get(c) or "") or "\n" in (m.get(c) or ""):
                 errs.append(f"{i}: field {c} contains a tab or newline")
+    errs += panel_files.problems(mods)
     ids = {m["id"] for m in mods}
     for n, l in enumerate(open("data/bom-links.tsv", encoding="utf-8"), 1):      # a broken line would drop a link without a word (p1160, 2026-12-27)
         if l.strip() and not l.startswith(("#", "id\t")) and (not re.match(r"p\d+\thttps?://\S+\t[^\t]+\t[^\t]*$", l) or l.split("\t")[0] not in ids):

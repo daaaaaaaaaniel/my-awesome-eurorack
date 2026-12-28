@@ -82,7 +82,7 @@ if bad:
 if new and "panel" in cols:
     files = {e["module"]: e["files"] for e in listed}
     inp = "".join("\t".join([r["id"], r["repo"], r.get("module_dir") or ".", "", re.sub(r"[\t\r\n]+", " ", r["module_name"]), files.get(r["id"], "")]) + "\n" for r in new)
-    pp = subprocess.run(["python3", os.path.join(HERE, "panel_photos.py")], input=inp, capture_output=True, text=True, timeout=900)
+    pp = subprocess.run(["python3", os.path.join(HERE, "panel_photos.py"), "--save-files"], input=inp, capture_output=True, text=True, timeout=900)
     if pp.returncode: sys.exit(f"commit_chunk.py: nothing written - {pp.stderr.strip()[-300:]}")
     repofile.show_notes(pp.stderr); pp = pp.stdout
     got = {l.split("\t")[0]: l.rstrip("\n").split("\t") for l in pp.splitlines() if l.strip()}
