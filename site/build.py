@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "data"))
-import component_results as results, public_text
+import component_results as results, panel_files as panel_files_list, public_text
 sys.path.insert(0, os.path.join(ROOT, "site")); import developer
 TSV = os.path.join(ROOT, "data", "modules.tsv")
 TYPEMAP = os.path.join(ROOT, "data", "type-categories.tsv")
@@ -494,19 +494,13 @@ def panel_sources(r):
     p = r.get("panel") or ""
     return [x.strip() for x in p.split("·", 1)[1].split("+") if x.strip()] if "·" in p else []
 
+PANEL_FILES = panel_files_list.read()
+PANEL_ORDER = [".kicad_pcb", ".brd", ".json", ".epro", ".svg", ".dxf", ".ai", ".eps", ".pdf", ".fpd", ".zip"]
 def panel_files(r):
-    """Panel file paths (repo-relative) listed in panel_basis, and the total the basis states."""
-    # the list ends at the next " | " section (e.g. "| svg by panel outline: ...", added 2026-09-28)
-    m = re.search(r"panel files \((\d+)\): (.*?)(?: \| |$)", r.get("panel_basis") or "")
-    if not m:
-        return [], 0
-    # names exactly as listed: GroundGrown has " AC mixer v2 PANEL.brd" (leading space); stripping it 404s (2026-10-21)
-    n, files = int(m.group(1)), [x for x in m.group(2).split(", ") if x.strip()]
-    if len(files) > n:                       # a comma inside a filename: don't guess
-        return [], n
-    if len(files) < n and files and files[-1].endswith(("…", "...")):
-        files = files[:-1]
-    return files, n
+    """all panel files of the module, with their paths in its repo (data/panel-files.tsv, issue 26): design files first, a KiCad or
+    Eagle panel before drawings, then everything else. Files of one type stay in the order of the list"""
+    rank = lambda f: next((n for n, x in enumerate(PANEL_ORDER) if f.lower().endswith(x)), len(PANEL_ORDER))
+    return sorted(PANEL_FILES.get(r["id"], []), key=rank)
 
 def gh_blob(r, path):
     return f"https://github.com/{r['repo']}/blob/{repo_branch(r['repo'])}/{quote(path, safe='/')}"
@@ -1260,7 +1254,7 @@ STL_HEAD = ('<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.
             '"three/addons/":"https://cdn.jsdelivr.net/npm/three@' + THREE_V + '/examples/jsm/"}}</script>')
 
 def stl_files(r):
-    return [f for f in panel_files(r)[0] if f.lower().endswith(".stl")]
+    return [f for f in panel_files(r) if f.lower().endswith(".stl")]
 
 def stl_box(r):
     fs = stl_files(r)[:4]
@@ -1812,7 +1806,7 @@ def build_status(r):
 def panel_links(r):
     """[(file-type tag, link html)] for the panel files: design files first, gerber layers one link per folder, then a
     '+N more' line (tag '')."""
-    files, n = panel_files(r)
+    files = panel_files(r)
     out = []
     if files:
         LAYER = re.compile(r"\.(gbr|gtl|gbl|gts|gbs|gto|gbo|gtp|gbp|gko|gm\d*|gml|drl|xln|txt)$", re.I)
@@ -1829,9 +1823,8 @@ def panel_links(r):
                 u = f"https://github.com/{r['repo']}/tree/{repo_branch(r['repo'])}/{quote(d, safe='/')}" if d else r["link"]
                 items.append(("dir", f'<a href="{e(u)}">{e(d or "(repo root)")}/</a> <span class="mute small">{len(fs)} gerber layers</span>'))
         out = items[:8]
-        if len(items) > 8 or n > len(files):
-            more = (len(items) - 8 if len(items) > 8 else 0) + (n - len(files))
-            out.append(("", f'<span class="mute small">+{more} more in the <a href="{e(r["link"])}">source folder</a></span>'))
+        if len(items) > 8:
+            out.append(("", f'<span class="mute small">+{len(items) - 8} more in the <a href="{e(r["link"])}">source folder</a></span>'))
     return out
 
 def ftag(path):
@@ -1841,34 +1834,6 @@ def ftag(path):
     x = path.rsplit("/", 1)[-1].rsplit(".", 1)
     x = x[1].lower() if len(x) == 2 else ""
     return {"kicad_pcb": "pcb", "kicad_sch": "sch", "kicad_pro": "pro"}.get(x, x[:5])
-
-def panel_cell(r):
-    src = panel_sources(r)
-    if not src:
-        return nd("none found")
-    files, n = panel_files(r)
-    out = e(" · ".join(src))
-    if files:
-        # design files first; individual gerber layers collapse into one link per folder
-        LAYER = re.compile(r"\.(gbr|gtl|gbl|gts|gbs|gto|gbo|gtp|gbp|gko|gm\d*|gml|drl|xln|txt)$", re.I)
-        items, folders = [], {}
-        for f in files:
-            if LAYER.search(f):
-                folders.setdefault(os.path.dirname(f), []).append(f)
-            else:
-                items.append(f'<a href="{e(gh_blob(r, f))}" class="small">{e(f)}</a>')
-        for d, fs in folders.items():
-            if len(fs) == 1:
-                items.append(f'<a href="{e(gh_blob(r, fs[0]))}" class="small">{e(fs[0])}</a>')
-            else:
-                u = f"https://github.com/{r['repo']}/tree/{repo_branch(r['repo'])}/{quote(d, safe='/')}" if d else r["link"]
-                items.append(f'<a href="{e(u)}" class="small">{e(d or "(repo root)")}/</a> <span class="mute small">{len(fs)} gerber layers</span>')
-        out += "<br>" + "<br>".join(items[:8])
-        shown = len(files) if len(items) <= 8 else None
-        if len(items) > 8 or n > len(files):
-            more = (len(items) - 8 if len(items) > 8 else 0) + (n - len(files))
-            out += f'<br><span class="mute small">+{more} more in the <a href="{e(r["link"])}">source folder</a></span>'
-    return out
 
 def link_box(title, urls, fmt, fold=12):
     if not urls:
@@ -1919,7 +1884,7 @@ def fallback_thumb(r):
     Returns a github.com /blob/ URL or ''."""
     # .ai panel files too (d, 2026-09-28 07:38): Illustrator's PDF-compatible .ai renders through wsrv like a PDF - all 61
     # on the site tested in a browser, 07:34; SVG first when a module has both
-    fs = panel_files(r)[0]
+    fs = panel_files(r)
     svg = [p for p in fs if p.lower().endswith(".svg")] + [p for p in fs if p.lower().endswith(".ai")]
     return gh_blob(r, svg[0]) if svg else ""
 
@@ -2142,7 +2107,7 @@ def build_detail(r, by_maker, typemap, licmap):
     if len(bare) > 8: right.append(row("", "", f'<span class="mute small">+{len(bare) - 8} more in the <a href="{e(r["link"])}">source folder</a></span>'))
     render = ""
     if not side_draw:          # d 10:13: no rendering when the sidebar already shows the panel drawing
-        drw = [f for f in panel_files(r)[0] if f.lower().endswith((".svg", ".ai"))]
+        drw = [f for f in panel_files(r) if f.lower().endswith((".svg", ".ai"))]
         drw = sorted(drw, key=lambda f: not f.lower().endswith(".svg"))
         if drw:
             u, n = gh_blob(r, drw[0]), link_name(gh_blob(r, drw[0]))
