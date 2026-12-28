@@ -34,7 +34,7 @@ if _due:
         raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
                          "  (to go on without it, for this run only: python3 data/generate.py --skip-recheck)")
     print(f"REMINDER: recheck skipped for this run - {_msg}; still to do: python3 data/recheck.py")
-import backup_files, component_results as results, file_evidence, panel_files, public_text
+import backup_files, component_results as results, file_evidence, panel_files, public_text, questions
 COLS = ["creator","module_name","type","license","schematic","layout","components","link","notes","prototype","panel","photos","build"]
 # 10th column (user, 2026-09-26): "prototype" - X when the repo clearly labels the build a prototype /
 # untested, ? when the wording is ambiguous, blank otherwise. The legend row reads "X | ?".
@@ -290,10 +290,7 @@ open("enrichment-audit.md","w").write("\n".join(lines)+"\n")
 
 # --- everything that d or an agent should look at. The website only shows it, in developer mode (d 2026-12-28) ---
 look = []                 # (kind, module, repo, folder, text). A question about possible new modules has no module
-with open("data/needs-ruling.tsv", encoding="utf-8", newline="") as f:
-    for q in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-        n = re.match(r"(?:Row )?((?:p\d+[ ,]*)+)", q["question"]); by_id = [i for i in re.findall(r"p\d+", n.group(1) if n else "") if i in ANSWERS] or [""]
-        look += [("waits for d's decision", i, q["repo"], q["module_dir"], f"{q['question']} ({q['date']})") for i in by_id]
+look += [("waits for d's decision", i, q["repo"], q["module_dir"], f"{q['question']} ({q['date']})") for q, ids in questions.read(mods) for i in ids or [""]]      # one line for each module
 for m in mods:
     a, w = ANSWERS[m["id"]], (m["id"], m["repo"], m["module_dir"])
     look += [("nobody has checked it", *w, e[len("open "):]) for e in public_text.entries(m["for_developers"]) if e.startswith("open ")]
