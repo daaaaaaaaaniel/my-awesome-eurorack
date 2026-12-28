@@ -41,7 +41,7 @@ For the component program, d has also decided that somebody looks at every chang
 
 These proposals are about [updates without an agent](../README.md#a-second-rule-routine-updates-run-without-an-agent) (2026-12-28):
 
-- **A question about a possible new module is shown once.** It is shown again only if something about it has changed. Until somebody has decided, it stays in the list of open questions. It says:
+- **If it is unclear whether something is a new module, the question is shown once.** This isn't about every new module, only about the cases that [`modules`](../modules/spec.md#what-isnt-decided) can't settle by its rules. The question is shown again only if something about it has changed. Until somebody has decided, it stays in the list of open questions. It says:
   - the date when it was first seen
   - the files
   - what was decided about them before, if anything

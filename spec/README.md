@@ -26,7 +26,7 @@ Two pages help with the work on all of these functions:
 - **Texts on the website come from fields that a program fills in.** Nobody has to write or correct a sentence for each module.
 - **Agents develop the programs and look for bugs.** If the same work by hand is needed in every update, something is missing in a program.
 
-**What people still do:** they [decide what counts as a module](modules/spec.md#what-is-settled). Downloads and publishing need d's yes.
+**What still needs d's yes:** downloads and publishing.
 
 ## The functions
 
