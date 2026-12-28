@@ -88,3 +88,5 @@ CC BY-SA 4.0 (hardware, documentation) / MIT (firmware)	1	1	CC-BY-SA	4.0	hardwar
 CC BY-SA 4.0 (hardware, documentation) / MIT (firmware)	1	2	MIT		firmware	software	permissive	draft		repo
 CC0 1.0	1	1	CC0	1.0		unstated	public-domain	draft	set by hand 2026-12-19	repo
 CERN-OHL-S	1	1	CERN-OHL-S			unstated	copyleft	draft		repo
+MIT (hardware) / GPL v3 or later (VCV plugin)	1	1	MIT		hardware	hardware	permissive	draft		repo
+MIT (hardware) / GPL v3 or later (VCV plugin)	1	2	GPL	3	VCV plugin	software	copyleft	draft	or any later version	repo
