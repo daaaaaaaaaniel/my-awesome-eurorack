@@ -29,6 +29,7 @@ d has already made rules about how to read licences. They stand in `CLAUDE.md`, 
 
 ## What isn't solved
 
+- **`cards.py` misses a CC licence without a version** (found on 2026-12-27 with p1058). For 'Panels and PCBs licensed cc-by-sa', the card says 'unclear - see card' and doesn't show the sentence. Until it's corrected, read the README's text in `data/readme-extracts/`, and never add a version that the maker doesn't state.
 - **Versions:** `details` needs the same decision as `components` about which version counts. The [overview](../README.md#where-functions-still-overlap) lists this as an overlap.
 - **Panels:** the same panel is often there in several file types, and panels that are drawn inside the file of the main board aren't found ([issue 17](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/17)). For some modules, we name the type of a panel file but don't record the file itself ([issue 26](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/26)).
 - **Pictures that aren't photos:** drawings made with the program Fritzing are listed as photos, and the way to build the module that they show isn't recorded ([issue 2](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/2)).

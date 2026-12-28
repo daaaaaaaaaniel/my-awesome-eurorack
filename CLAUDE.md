@@ -44,9 +44,7 @@ older decisions stand between the lines. So don't read all of it, and search it 
 **What a file in `data/` is, and whether something still needs it:** `spec/old-scripts.md` has a line for each old script and table. The new programs are
 explained at the top of each script, and in `data/components/README.md`.
 
-**What belongs in this file** (d, 2026-12-27): instructions. Before you move an explanation out of it, check that it is right in the place where it will stand,
-and name that place here, unless the rule itself is shorter. A file that is only kept as a record gets its line in `spec/old-scripts.md`, until it is
-deleted. No counts that can go stale: not of rows, modules, columns, tokens or minutes.
+**Before you change this file, read `claude-md-rules.md`.** What only some sessions need goes under a section that says who has to read it, or on a page of its own.
 
 **Ideas and plans that are set aside or not started live in GitHub Issues** (d, 2026-12-21), one issue each, never in `STATE.md`:
 `gh issue list`. Look there before proposing new work, and close an issue when it is done. Set aside means: don't start it unasked.
@@ -254,7 +252,7 @@ from there. Never type them into `data/modules.tsv`: its columns `components`, `
 - **Which files belong to which module** is in `data/module-files.tsv`, where the folder alone doesn't show it. Files that count for no module are in
   `data/components-skips.tsv`.
 - **If an answer is wrong,** correct the cause: a rule of the program, or the list of files. If that costs more than it solves, enter the right answer in
-  `data/components-by-hand.tsv` with its evidence. An answer that d gives goes there too, with d's words. If the maker's documents say something else, tell d.
+  `data/components-by-hand.tsv` with its evidence. An answer that d gives goes there too, with d's words. If the program says something else, enter its answer in `rejected`, or the full check fails. If the maker's documents say something else, tell d.
   Then run `python3 data/by_hand.py --write` and `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
 - **How to run and change the program:** `data/components/README.md`. **How the table and the website use it:** `spec/components/switch.md`.
 - **Don't run or change the old scripts:** `components.sh`, `prefetch.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,
@@ -367,6 +365,9 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
     2026-12-27: 'I don't want to waste them all relaunching a bunch of old sessions'). So a job is finished only when its pages say what the next
     session has to know.
   - Every other session stays with its own job. If a different subject comes up there, the session may take a quick look, but doesn't research it in depth.
+  - **Small jobs go to a session for small fixes,** for example a wrong line or a few files to download. The coordinator collects these jobs and passes them on, and
+    doesn't do them itself (d, 2026-12-27: 'This isn't a job for the coordinator'). There is only one such session at a time, so that two don't change the same files.
+    When its work is merged, it ends, and the next small jobs go to a new one.
   - The coordinator automatically receives the last message of each answer from the sessions it started. It learns of anything else only when d or a session
     tells it.
   - When a different subject reaches the coordinator, it answers the question, records it or starts a session for it. It doesn't do long research itself.
@@ -378,7 +379,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
 - **The full check is one command:** `python3 data/full_check.py --site FOLDER`, where FOLDER holds the
-  website with the new data. Make it new each time: `git fetch`, then a new folder and branch from `origin/website`, and merge the new data into it. Don't use the local
+  website with the new data. Make it new each time: `git fetch`, then a new folder in `.claude/worktrees/` and a new branch from `origin/website`, and merge the new data into it. Don't use the local
   branches `main` and `website`, because they can be old, or the folder `my-awesome-eurorack-website`, because it holds another branch. It runs once, when finished work is
   ready for `main`. It doesn't update panels, photos and links.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
@@ -404,7 +405,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 "OPEN THESE PDFs". `pdfinfo` Creator `Eeschema`/`EAGLE`/`DipTrace` or a rendered first page settles it;
 `PCBNEW` means a layout print.
 - **A new module, or a newer version of a module that we already have:** `spec/components/switch.md`, 'A new module' and 'A newer version of a module', has the steps in
-  order. Don't skip the first one, `data/extract.sh`. Without it, a new module gets the evidence 'no LICENSE file', although nobody has looked. If modules share a
+  order. Don't skip `data/extract.sh`. Without it, a new module gets the evidence 'no LICENSE file', although nobody has looked. If modules share a
   folder, name the files of each one, or the program counts the wrong boards.
 - **A new text in `License`** also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
@@ -429,7 +430,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 - `docker/run.sh COMMAND` runs a script with all tools it needs (`docker/linux.Dockerfile`), and connects the file store and the backup. Start Colima first:
   `colima start`. `generate.py`, `commit_chunk.py` and `panel_photos.py` go through it. Only
   `python3 data/generate.py --table-only` works without it. It builds the table from the results that are there, for changes that have nothing to do with components.
-- Results have to be the same on every computer. If a script goes wrong only here, repair the script. At most two large runs at a time.
+- Results have to be the same on every computer. If a script goes wrong only here, repair the script. At most two large runs at a time. The full check counts as two.
 
 ## Makers' files
 
