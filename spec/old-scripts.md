@@ -117,10 +117,10 @@ This is only a list. d decides which issues are closed or changed.
 | `triage.tsv` | which repos we take, and why not | `modules`, when its beta is finished | `flat_boards.py`, `recheck.py`, `runlist.py`, `triage_md.py` | not yet |
 | `triage_md.py` | makes the page `triage.md` from `triage.tsv` | probably `modules`, with `repos.tsv` | by hand | not yet |
 | `skips.tsv` | folders without a row of their own, and why | `modules`, when its beta is finished | component program, 6 old scripts | not yet |
-| `needs-ruling.tsv` | questions for d | `modules`, for the questions about modules | `questions.py`, `cards.py`, `commit_chunk.py`, people | not yet |
+| `needs-ruling.tsv` | questions for d | `modules`, for the questions about modules | `questions.py`, `cards.py`, `commit_chunk.py`, `full_check.py`, people | not yet |
 | `questions.py`, `questions_test.py` | find out which modules of the table a question for d is about, by its repo and folder. They aren't old, but new since 2026-12-28 | `modules`, for the questions about modules | `generate.py`, for `to-look-at.tsv` | not yet |
 | `skip_panels.py`, `skip-panels.tsv` | work out which module a folder from `skips.tsv` belongs to | probably `modules` | table: component program, `panel_photos.py`, `backup_files.py`. Script: by hand | not yet |
-| `module-files.tsv` | which files belong to which module. It isn't old, but new since 2026-12-25. People keep it for now | `modules`, when its beta is finished | component program, `backup_files.py` | not yet |
+| `module-files.tsv` | which files belong to which module. It isn't old, but new since 2026-12-25. People keep it for now | `modules`, when its beta is finished | component program, `component_results.py`, `commit_chunk.py` (reads and writes it), `backup_files.py` | not yet |
 | `components-skips.tsv` | files that the component program leaves out. It isn't old, but new since December | probably `modules` | component program | not yet |
 | `more-places.tsv`, `same-hardware.tsv` | corrections for the input of the component program, from December | `module-files.tsv`, which has their content and their notes | nobody | ask d |
 | `flat_boards.py` | lists folders with several boards | probably `modules`, with its report | by hand, for example for [issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) | not yet |
