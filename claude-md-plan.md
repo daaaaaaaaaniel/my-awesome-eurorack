@@ -44,15 +44,11 @@ Every session adds what it finds: both places that contradict each other, and wh
 
 Found while p355 IRONMix moved from version 1 to version 3.0 (2026-12-27, branch `claude/ironmix-current-version-d78211`):
 
-- **No rule says how a module that we already have moves to a newer version.** `CLAUDE.md` only has steps for new modules. What was done: `inventory.tsv` (commit and date), the file list in `data/trees/` (delete it, then `clone_all.sh`), `repofile.py --index REPO`, the row in `modules.tsv`, its line in `module-files.tsv`, the old folders in `skips.tsv`, then `skip_panels.py`, `runlist.py`, `panel_photos.py` for this row, `readme_links.py` and `generate.py`.
 - **No rule says that a pinned commit gets old.** `recheck.py` only looks at repos that were left out, never at modules in the table. So no script noticed that the maker had called version 1 faulty.
 - **No rule says which version counts if the newest one isn't built yet.** Here the maker's own word decided (`Readme.md`: 'current'), and the column `prototype` has the warning.
 - `CLAUDE.md` says that the four old columns for components no longer count, but not what to do with them when a row changes. `spec/components/switch.md` says that they stay empty for a new module. They were emptied here, because they described version 1.
-- `CLAUDE.md` doesn't mention `data/panel-includes.tsv`. It is needed when the panel lies outside of the module's folder.
-- `CLAUDE.md` doesn't say that a new text in `License` also needs a line in `data/license-map.tsv` on the branch `website`. Without it, the website shows 'not mapped'.
 - `CLAUDE.md` says that `readme_links.py` never touches the lines of other people in `bom-links.tsv`. It doesn't change them, but it moves its own lines to the end of the file, so a small change looks like a large one. The old order was put back.
 - A manual with real assembly steps doesn't count as a build guide, because user manuals are left out. For p355, `Manual.md` is only linked as a BOM.
-- `CLAUDE.md` doesn't say that sessions share the file store, and that this changes results. While p355 was worked on, another session added a file of p1153 and removed one of p774, so the run here also changed lines about these two modules. They were left out of the commit. The full check after the merge has to settle them.
 - Hard rule 7 asks for d's yes before every download, but doesn't say how a session proves that it has it. A download that d had agreed to was blocked here, because the yes came through another session.
 - A job can reach two sessions at once: both worked on the layouts for stripboard. No rule says where a session sees that somebody else has a job already.
 

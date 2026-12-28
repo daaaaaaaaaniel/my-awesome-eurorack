@@ -160,7 +160,7 @@ On this branch and on `website`, these scripts read the four old columns too:
 `docker/run.sh python3 data/generate.py` does this in order:
 
 1. It fills the input folder.
-2. It runs the component program. Without changes, that takes about 4 minutes, and from nothing about 11.
+2. It runs the component program. Without changes, that takes about 4 minutes. The first run in a new worktree starts from nothing, because the folder `data/components/current/.state/`, which saves this time, isn't in git. Such a run takes about 11 minutes if nothing else is running, and much longer beside another large run: on 2026-12-27, it took 42 minutes beside a full check. So run it in the background, and don't stop it because it seems slow.
 3. It builds the main table and says what has changed: answers, grades and generated BOMs.
 4. It says which files are missing in the backup.
 
@@ -193,8 +193,16 @@ If a line in the list is needed and missing, the program names the module and st
 These steps come from the first module that was done this way (p355, 2026-12-27).
 
 1. Find out whether it is the same circuit. If it isn't, it is a new module.
-2. Correct the commit and its date in `data/inventory.tsv`. Delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`.
-3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`, and look at whether their files have changed too.
+2. Correct the commit and its date in `data/inventory.tsv`. No script does this. Ask GitHub for both with one command, where REPO is `owner/repo`, and copy them from its answer:
+
+   ```bash
+   gh api repos/REPO/commits/HEAD --jq '.sha[0:7], .commit.committer.date'
+   ```
+
+   - The first line of the answer is the newest commit, shortened to seven characters. Copy it into the column `head_sha`.
+   - The second line is the date of this commit. Write it into the column `updated` in the form that is used there: `2026-12-16T13:34:46Z` becomes `Dec 16, 2026`. `generate.py` can only read this form. If the date looks different, it doesn't compare it with `modules.tsv`, and doesn't say so. In most older lines, the date is the one that GitHub shows as 'Updated' in d's star list, so it can differ from the date of the commit.
+   - Then delete the repo's list in `data/trees/`, and run `data/clone_all.sh` and `python3 data/repofile.py --index REPO`. Do this right away: `clone_all.sh` always takes the list of the newest commit, and not of the one in `inventory.tsv`. If the maker changes something in between, the two don't match.
+3. The commit counts for all modules of this repo. Correct it in all their rows in `data/modules.tsv`: `sha` is the same as `head_sha`, and `date` is the year and the month, such as `2026-12`. `generate.py` stops if one of them differs from `inventory.tsv`. Look also at whether their files have changed.
 4. Correct everything in the module's row that describes the old version, and empty its old columns for components. Correct its line in `data/module-files.tsv`.
 5. Enter the old version's folder in `data/skips.tsv`, with the reason.
 6. Look at everything that was entered by hand for the old version: `components-by-hand.tsv`, `bom-links.tsv`, and the tables for photos and panels. If the old files still exist, no script notices that such an entry is out of date.
