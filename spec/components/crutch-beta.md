@@ -681,6 +681,7 @@ Behind each file name are the references, and their value if there is one.
 **Pattern:** something is `not a component` if one of these is true:
 
 - The document shows fewer than two pads for it.
+- It is a solder jumper: the name of its footprint contains the word `jumper`, and it has only flat pads, such as `JUMPER-3` (seen in p273). These are bare pads that somebody can connect with solder, so nobody has to buy or place anything. A pin header for a jumper has drilled pads.
 - Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
 - Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
@@ -695,7 +696,8 @@ Behind each file name are the references, and their value if there is one.
 - Something that has to be soldered, but is only called 'LED panel', for example, counts as `not a component`. We haven't seen this in any module.
 - If a note beside the bare board only says 'pre-soldered' or 'pre-assembled', nobody knows what is on the board. The program then leaves out the row, and the answer can be wrongly `THT`.
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
-- Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
+- Pads for soldering wires, and solder jumpers whose footprint has another name, such as `SJ_2S-NO`, count as components if they have two or more pads and the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
+- An SMD pin header whose footprint is called `jumper` would be left out. We haven't seen this in any module.
 
 ### Examples: `not_a_component(reference, description, marks, connected, component)`
 
@@ -730,6 +732,14 @@ The column `component` contains what the names and pads say. All of these have a
 | Main PCB | | pre-assembled | not a component | the note doesn't say what is on it |
 
 These examples are for rows without a reference.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result | Remark |
+|---|---|---|---|---|---|---|
+| JUMPER-3 | JUMPER-3 | JP1 | 3 | 0 | not a component | a solder jumper |
+| `PAD-JUMPER-2-NC_BY_TRACE_NO_SILK` | | A->B | 2 | 0 | not a component | |
+| `parts:Jumper_1x02` | | JP2 | 0 | 2 | panel hardware THT | a pin header |
 
 ## Marks that are meant for the factory
 
