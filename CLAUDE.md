@@ -356,7 +356,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   **Keys are copied, never composed**: a GitHub repo and a folder that exists in its recorded tree, or off
   GitHub the host and path split from the evidence URL. No invented repo names or labels.
 
-- **How to write to d.** d isn't a programmer. Write plain, short, full sentences, and explain a word before you use it. When you
+- **How to write to d.** d isn't a programmer. Write plain, full sentences, and explain a word before you use it. When you
   ask for comments on a text, quote it word for word or link the exact line (d, 2026-12-27).
   A question or a remark isn't an order, and only a plain yes to exactly this counts as a yes.
 - **One session is the coordinator; d says which one** (d, 2026-12-23).
