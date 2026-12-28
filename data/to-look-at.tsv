@@ -140,7 +140,6 @@ waits for d's decision		www.skullandcircuits.com	shop/sc-vcf1-p-vcf-1-diy-135	Ha
 waits for d's decision		L71/small_projects	.	L71 small_projects: 8 more Eagle boards in the folder of p901 p902 p903 p1068, never recorded as in or out. usb_dcdc_12v_power is a +/-12 V supply from USB with a eurorack power header (power supplies are IN). Eurorack_breadboard_PSU_ad (eurorack power to a breadboard) and Eurorack_current_measure_PCB are tools. 4xjacks_breakout, CS4354_breakout, TL2285_labpcb, tact_sw_breakout and touchpad_brk are small breakout or test boards. Which get a row? (2026-12-22)
 waits for d's decision		bastl-instruments/bastlSchematics	_eagle files	Bastl connector2: 7 jacks with LEDs and resistors on one board, no PDF, no name on the board. An expander of one of the modules in this archive, or something else? Row, part of another row, or leave out? (2026-12-22)
 waits for d's decision		DrJ3RK/DrJ3RK	.	Panels of DrJ3RK's modules (p802-p824, p913 and others): the folder Panels/ has 24 Front Panel Designer files, and about 14 name one of our modules, such as 3U-LW-PHASE.fpd. They don't seem to be eurorack panels: the widths stored in the files are steps of 12.7 mm (3U = 38.1 mm), and numbers that look like positions go up to 162 mm, while a eurorack panel is 128.5 mm high. Nobody has opened the files in Front Panel Designer. LW may stand for Loudest Warning, another format. Should Panel stay blank for these modules, or name the files? (2026-12-28)
-nobody has checked it	p05	Fihdi/MiniDrumkit	MiniDrumkit2	panel: the README says 30HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p12	TomWhitwell/Workshop_Computer	.	module: is it a module or a platform for developers?
 nobody has checked it	p71	kevinkewang/tiny_rack	v1/power pcb	creator: should it be the brand bitiworkshop?
 nobody has checked it	p73	AfterLaterAudio/Eurorack	Baker	type: the README doesn't say what the module does, because its text was copied from the Rainier
@@ -155,7 +154,6 @@ nobody has checked it	p263	kraakenstuff/ADSR	.	module: p236 and p263 have the sa
 nobody has checked it	p455	acobley/Analog-Voice	AJH_module_tester	prototype: the README says 'awaiting PCBs, not fully tested', but the mark is missing
 nobody has checked it	p457	acobley/Analog-Voice	as3320-Vowel	prototype: the README says 'In Design', but the mark is missing
 nobody has checked it	p458	acobley/Analog-Voice	as3320_BP	prototype: the README says 'In Design', but the mark is missing
-nobody has checked it	p566	Deftaudio/Midi-boards	Eurorack_MotorPot	panel: the build guide says 12HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p597	VincentPeters/Diy-Synth-Eurorack	DELAY/LMNC - 2399 tripple splashback	schematic: nobody has compared the two pictures yet. They could be two versions or two parts. d, 2026-12-25: 'these are both schematics'
 nobody has checked it	p604	VincentPeters/Diy-Synth-Eurorack	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr	schematic: not yet compared with the BOM. d, 2026-12-25: '1157+MINI+ADSR.jpg appears to be a more complete schematic'
 nobody has checked it	p610	VincentPeters/Diy-Synth-Eurorack	UTILITY/Elkayem - Midi 2 Cv	module: is it in eurorack format? Nobody has checked it
@@ -178,7 +176,6 @@ nobody has checked it	p1079	microresearch/allcolours	touch_toggle_final/touch_to
 nobody has checked it	p1082	microresearch/allcolours	populus/touch_toggle_KICAD	panel: `Panel` is blank, but there is a populus_panel in populus/POPULUS_kicad_old-panelnew
 nobody has checked it	p1085	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021	layout: the board was chosen by its name, and nobody has compared the two
 nobody has checked it	p1095	recursinging/kxmx_bluemchen	.	module: the kxmx_nehcmeulb and the 1U version have no entry yet
-nobody has checked it	p1096	apfaudio/eurorack-pmod	hardware/eurorack-pmod-r3.5	panel: the README says 3HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p1147	kstammits/Mutable	Beads	layout: what is the difference between the two?
 the program says something else than the answer by hand	p774	vult-dsp/Vult-DIY-Resources	Vorg	by hand: THT. The program: both
 the program says something else than the answer by hand	p1202	lennartquerter/euro-rack-synth	modules/clones/2-solina	by hand: blank. The program: both

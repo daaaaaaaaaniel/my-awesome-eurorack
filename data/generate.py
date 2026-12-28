@@ -55,8 +55,8 @@ NOTE_HEAD, NOTE_LEGEND = ["build notes"], ["known faults, traps, parts that you 
 # BOMs that the component program made. The archive has no header for them, so they are added here.
 PROGRAM_HEAD = ["assembly grade", "generated BOM"]
 PROGRAM_LEGEND = ["parts-identified | cpl-ready | needs-cleanup | no-smd", "link"]
-# bare "NHP": no panel files, HP stated in the module name/folder (0HP d 08:24; name d 09:06)
-PANEL_RE = re.compile(r"^\d{1,3}HP$|^((1U )?\d{1,3}HP|HP \?) · (kicad|eagle|easyeda|gerbers|svg|dxf|ai|pdf|fpd|3D)( \+ (kicad|eagle|easyeda|gerbers|svg|dxf|ai|pdf|fpd|3D))*$")
+# bare "NHP" or "1U NHP": no panel files, HP stated in the module name/folder (0HP d 08:24; name d 09:06), or in a README or build guide (d 2026-12-28)
+PANEL_RE = re.compile(r"^(1U )?\d{1,3}HP$|^((1U )?\d{1,3}HP|HP \?) · (kicad|eagle|easyeda|gerbers|svg|dxf|ai|pdf|fpd|3D)( \+ (kicad|eagle|easyeda|gerbers|svg|dxf|ai|pdf|fpd|3D))*$")
 
 # d's hand-picked photos that are full URLs (data/photo-includes.tsv: id, path, basis) - the only photo links
 # allowed outside a row's repo
@@ -159,7 +159,7 @@ def validate(mods):
         if pr and not (m.get("prototype_basis") or "").strip():
             errs.append(f"{i}: prototype={pr!r} without a prototype_basis quote")
         pn = m.get("panel") or ""
-        if pn and not PANEL_RE.match(pn): errs.append(f"{i}: panel {pn!r} does not read 'NHP · source + source' (or bare '0HP')")
+        if pn and not PANEL_RE.match(pn): errs.append(f"{i}: panel {pn!r} does not read 'NHP · source + source' (or a bare 'NHP', '1U NHP')")
         if pn and not (m.get("panel_basis") or "").strip(): errs.append(f"{i}: panel without panel_basis")
         for u in (m.get("photos") or "").split():
             # an external URL is allowed only when d listed it for this row in data/photo-includes.tsv (d 2026-09-28)

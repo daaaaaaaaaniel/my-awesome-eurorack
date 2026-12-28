@@ -2,3 +2,6 @@ id	hp	basis
 p1178	8HP	read by hand: 39.86 x 128.36 mm, the panel titled MiniVerb in Hardware/MiniVerb v1.1/Panel/MiniVerb.svg; the file also holds a 4HP panel titled MiniDelay (another module)
 p11	14HP	measured 70.80 x 128.50 mm outline in hardware/faceplate-1/faceplate.kicad_pcb, and the same in hardware/faceplate-2. The expander has its own faceplate, 2HP wide
 p886	4HP	measured 20.0 x 128.5 mm outline in tgo faceplate template.pdf. The file also shows a second version of the panel for 1U, 111.4 x 40.0 mm (22HP)
+p566	12HP	No panel files were found. The build guide says that the module is 12HP wide.
+p1096	3HP	The README says 3HP. The newest panel in the repo is the one for R3.3, in hardware/panel-r3.3. The maker's texts don't say whether it fits R3.5.
+p768	14HP	No panel files were found. The README links the module's board and panel in a shop, and the name of that page says 14hp.
