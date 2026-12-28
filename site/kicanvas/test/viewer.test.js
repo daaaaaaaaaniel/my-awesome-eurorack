@@ -9,7 +9,8 @@
 // Needs Playwright with Chromium (npm i -g playwright; npx playwright install chromium) and network access to
 // raw.githubusercontent.com. Pages are served from docs/ through a fake host, so nothing is deployed.
 // Google Fonts / CDNs are blocked on purpose: KiCanvas icons then show as words, which is fine.
-// Screenshots go to site/kicanvas/test/out/ (git-ignored). Exit code 1 if any check fails.
+// Only a page that fails gets a screenshot, in site/kicanvas/test/out/ (git-ignored). A screenshot never decides about the
+// result (until 2026-12-28, a slow one counted as a fault). Exit code 1 if any check fails.
 //
 // What a pass means: the viewer loads, opens on a schematic when there is one, every file link switches the
 // main pane to the right kind of view (schematic / board) and highlights the link, the page does not navigate
@@ -41,7 +42,14 @@ fs.mkdirSync(OUT, { recursive: true });
 const TYPES = { ".js": "text/javascript", ".css": "text/css", ".html": "text/html" };
 async function run(browser, slug, break404) {
   const p = await browser.newPage({ viewport: { width: 1100, height: 1100 } });
-  const errs = [];
+  const errs = [], fail = [];
+  await look(p, slug, break404, errs, fail).catch((e) => fail.push(e.message.slice(0, 160)));
+  fail.push(...errs.map((e) => `pageerror: ${e}`));
+  if (fail.length) await p.screenshot({ path: path.join(OUT, `${slug}${break404 ? "-404" : ""}.png`) }).catch(() => {});
+  await p.close();
+  return fail.map((f) => `${slug}${break404 ? " (forced 404)" : ""}: ${f}`);
+}
+async function look(p, slug, break404, errs, fail) {
   p.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
   await p.route(/wsrv\.nl|jsdelivr|fonts\.|github\.io/, (r) => r.abort());
   if (break404) await p.route(break404, (r) => r.fulfill({ status: 404, body: "nf", headers: { "access-control-allow-origin": "*" } }));
@@ -53,8 +61,7 @@ async function run(browser, slug, break404) {
       : r.fulfill({ status: 404, body: "nf" });
   });
   await p.goto(`http://site.test/m/${slug}/`);
-  const fail = [];
-  if (!(await p.locator("#kicanvas .kcbtn").count())) { await p.close(); return [`${slug}: no viewer on the page`]; }
+  if (!(await p.locator("#kicanvas .kcbtn").count())) { fail.push("no viewer on the page"); return; }
   const links = await p.$$eval(".kcfile", (a) => a.map((x) => ({ text: x.textContent, raw: x.dataset.raw })));
   const shown = () => p.evaluate(() => {
     const e = document.querySelector("kicanvas-embed");
@@ -67,7 +74,6 @@ async function run(browser, slug, break404) {
   const first = await p.evaluate(() => document.querySelector(".kcfile.on")?.textContent);
   const firstSch = links.find((l) => l.text.endsWith(".kicad_sch") && !(break404 && break404.test(l.raw)));
   if (firstSch && first !== firstSch.text) fail.push(`opened on ${first}, expected ${firstSch.text}`);
-  await p.locator("#kicanvas").screenshot({ path: path.join(OUT, `${slug}${break404 ? "-404" : ""}-open.png`) });
   for (let i = 0; i < links.length; i++) {
     const l = links[i];
     if (break404 && break404.test(l.raw)) {
@@ -87,10 +93,6 @@ async function run(browser, slug, break404) {
     else if (view.length !== 1 || view[0] !== want) fail.push(`${l.text}: shows ${view.join("+") || "nothing"}, want ${want}`);
   }
   if (!p.url().endsWith(`/m/${slug}/`)) fail.push(`navigated away to ${p.url()}`);
-  await p.locator("#kicanvas").screenshot({ path: path.join(OUT, `${slug}${break404 ? "-404" : ""}-last.png`) });
-  fail.push(...errs.map((e) => `pageerror: ${e}`));
-  await p.close();
-  return fail.map((f) => `${slug}${break404 ? " (forced 404)" : ""}: ${f}`);
 }
 
 (async () => {
@@ -131,6 +133,6 @@ async function run(browser, slug, break404) {
   console.log(g.length ? `FAIL ${FIXED[0]} (network hiccup)\n  ` + g.join("\n  ") : `ok   ${FIXED[0]} (network hiccup, Try again)`);
   all.push(...g);
   await b.close();
-  console.log(all.length ? `\n${all.length} problem(s); screenshots in ${path.relative(ROOT, OUT)}/` : `\nall passed; screenshots in ${path.relative(ROOT, OUT)}/`);
+  console.log(all.length ? `\n${all.length} problem(s); screenshots in ${path.relative(ROOT, OUT)}/` : `\nall passed`);
   process.exit(all.length ? 1 : 0);
 })();
