@@ -27,7 +27,6 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	breakfastelectroacoustics/basic-bipolar-input-eurorack-power-supply	.	1	1	done
 1	breakfastelectroacoustics/basic-eurorack-power-supply	.	1	1	done
 1	butchwarns/Eurorack_Bus_Board	.	1	1	done
-1	caseyjholmes/ADSR	.	1	1	done
 1	caseyjholmes/ATMX	.	1	1	done
 1	caseyjholmes/HMLFO	.	1	1	done
 1	caseyjholmes/HMPLPGVCA	.	1	1	done

@@ -3,19 +3,26 @@ import sys
 sys.dont_write_bytecode = True
 
 from collections import Counter, defaultdict
+import json
 import re
 
 from common import encode
 from parts_table import Matches, individuals, refkey
-from patterns import another_package, footprint_name, placeholder, same_side, valkey
+from patterns import SIZE, another_package, footprint_name, placeholder, same_side, valkey
 from solder import IGNORE
 
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
 FACTORY = 'module board references count value footprint side marks counts position numbers contradictions'.split()
 FACTORY_MARKS = {'not fitted','not in BOM','not in placement file'}
-# spec-post-beta.md: What does the factory need to know about each component? (Its position)
-NO_REFERENCE,TWICE,NOT_MARKED = UNCERTAIN = ('no reference','same reference twice','not marked as SMD')
+# spec-post-beta.md: What does the factory need to know about each component?
+NO_REFERENCE,TWICE = UNCERTAIN = ('no reference','same reference twice')
+# These never lower the grade (d, 2026-12-28).
+NOT_MARKED,NO_NUMBER = REMARKS = ('not marked as SMD','no number')
+# spec-post-beta.md: What if there is no placement file either?
+NO_VALUE,NOT_KNOWN_SMD = ('no value','nobody knows whether it is SMD')
+NO_SMD_KNOWN = 'nothing says whether the components are SMD'
+NOT_ENOUGH,FOR_SEVERAL = "the documents don't say enough about every part",'the parts list is also for other modules'
 # spec-post-beta.md: What if the documents contradict each other?
 NOT_IN_FILE,NOT_ON_BOARD,VALUE,PACKAGE,SIDE,MARK = ('not in the placement file','not on the board','another value',
                                                     'another package','another side','another mark')
@@ -162,17 +169,16 @@ def enough(ref,row,same,rows):
     return bool(own) and len(own)>=sum(e<=own for e in others) and len(set().union(*others))>=len(others)
 
 
-def position(ref,row,same,kicad,placement):
-    """`board`, the path of a placement file, or why the position isn't certain. `same`: the components of the board with this reference"""
+def position(ref,row,same,placement):
+    """`board`, the path of a placement file, or why nobody can tell which component is meant. `same`: the components of the board with this reference"""
     if placeholder(ref):
         return NO_REFERENCE
-    reason=TWICE if len(same)>1 else NOT_MARKED if kicad and row['mounting']!='SMD' else ''
-    if not reason:
+    if len(same)<2:
         return 'board'
     for (document,_),rows in placement:
         if enough(ref,row,same,rows):
             return document
-    return reason
+    return TWICE
 
 
 def lines_of(module,board,smd,placement,others,elsewhere,kicad=False):
@@ -188,8 +194,9 @@ def lines_of(module,board,smd,placement,others,elsewhere,kicad=False):
         if not counts and not contradictions:
             continue
         result.append(dict(module=module,board=board,reference=ref,row=row,counts=counts,contradictions=contradictions,
-                           position=('' if not counts else position(ref,row,same[refkey(ref)],kicad,placement)
+                           position=('' if not counts else position(ref,row,same[refkey(ref)],placement)
                                      if board else row['document']),
+                           unmarked=counts and kicad and row['mounting']!='SMD',
                            numbers=numbers_of(row,fitting)))
     return result
 
@@ -230,17 +237,26 @@ def listed(items):
 # spec-post-beta.md: How does the program work out the grade?
 def lacking(line):
     """What keeps the grade from being higher, or nothing"""
-    lacks=[line['position']]*(line['position'] in UNCERTAIN)+['no number']*(not line['numbers'])
+    lacks=[line['position']]*(line['position'] in UNCERTAIN)
     return lacks and lacks+list(dict.fromkeys(kind for kind,*_ in line['contradictions']))
+
+
+def remarks(line):
+    """What somebody who orders has to know, although it doesn't change the grade"""
+    if line.get('unmarked'):
+        yield NOT_MARKED
+    if not line['numbers']:
+        why=dict.fromkeys(kind for kind,*_ in line['contradictions'] if kind in (VALUE,PACKAGE))
+        yield ' · '.join([NO_NUMBER,*why])
 
 
 def set_grade(result,lines):
     counted=[l for l in lines if l['counts']]
-    lacks=sorted(((l['reference'],lacking(l)) for l in counted if lacking(l)),key=lambda m:m[1][0] not in UNCERTAIN)
+    lacks=[(l['reference'],lacking(l)) for l in counted if lacking(l)]
+    remarked=sorted(((l['reference'],text) for l in counted for text in remarks(l)),key=lambda m:m[1]!=NOT_MARKED)
     result.update({k:sum(any(field==k for field,*_ in l['numbers']) for l in counted) for k in NUMBERS},
                   identified=sum(bool(l['numbers']) for l in counted),lacking=listed((ref,' · '.join(why)) for ref,why in lacks),
-                  grade='no-smd' if not counted else 'needs-cleanup' if any(l['position'] in UNCERTAIN for l in counted)
-                  else 'cpl-ready' if lacks else 'parts-identified')
+                  remarks=listed(remarked),grade='no-smd' if not counted else 'needs-cleanup' if lacks else 'cpl-ready')
     return result
 
 
@@ -290,5 +306,58 @@ def grade_placement(module,placed,other_rows):
     set_grade(result,lines)
     if unclear and not smd:
         result.pop('grade')
-        result.update(lacking='',reason='nothing says whether the components are SMD')
+        result.update(lacking='',reason=NO_SMD_KNOWN)
+    return result,lines
+
+
+# spec-post-beta.md: What if there is no placement file either?
+def each(rows):
+    """Every component of a BOM, an iBOM or a schematic by itself, with its own facts. Without a reference, it is ''"""
+    for row in rows:
+        refs=json.loads(row['references']) or ['']
+        facts=json.loads(row['variants']) if row['variants'] else []
+        for i,ref in enumerate(refs):
+            yield ref,dict(row,component_kind=facts[i][0],soldered=facts[i][1]) if i<len(facts) else row
+
+
+# crutch-post-beta.md: Values that say which part it is
+MEASURE = re.compile(r'(?<![\w.])\d+(?:[.,]\d+)?[\s-]*(?:%|(?:mm|cm|mil|m?w|watts?|k?v|volts?|m?a|pins?|pos|positions?|ways?|poles?)(?![a-z]))',re.I)
+
+
+def says_which(row):
+    """Does the value say which part it is, or else the description? A general name, such as `Schottky`, has no digit."""
+    return bool(re.search(r'\d',row['value']) or re.search(r'\d',MEASURE.sub('',SIZE.sub('',row.get('description','')))))
+
+
+def grade_documents(module,named,other_rows):
+    """(what the grade says, the lines that it comes from), or nothing if no component can be SMD. `named`: the components that the THT/SMD
+    answer uses. They come from BOMs, iBOMs or schematics."""
+    found=[(ref,r) for ref,r in each(named) if eligible(r)]
+    smd=[p for p in found if is_smd(p[1])]
+    if not any(r['soldered']=='SMD' for _,r in smd):
+        smd=[]
+    unclear=[p for p in found if is_unclear(p[1])]
+    if not smd and not unclear:
+        return None
+    if not smd:
+        return dict(smd=0,unclear=len(unclear),reason=NO_SMD_KNOWN),[]
+    twice={k for k,n in Counter((refkey(ref),r['document']) for ref,r in smd+unclear).items() if n>1}
+    lines,lacks,seen=[],[],defaultdict(set)
+    for ref,row in sorted(smd+unclear,key=lambda p:not p[1]['value']):
+        value=valkey(row['value'])
+        if ref and (value in seen[refkey(ref)] or not value and seen[refkey(ref)]) and (refkey(ref),row['document']) not in twice:
+            continue                                   # another BOM names it too
+        seen[refkey(ref)].add(value)
+        fitting,contradictions=compare(ref,row,Documents([]),Documents(other_rows),Rows([]))
+        line=dict(module=module,board='',reference=ref,row=row,counts=True,contradictions=contradictions,position='',numbers=numbers_of(row,fitting))
+        lines.append(line)
+        why=[text for text,true in ((NO_REFERENCE,placeholder(ref)),(TWICE,not placeholder(ref) and (refkey(ref),row['document']) in twice),
+                                    (NO_VALUE,not line['numbers'] and not any(says_which(r) for r in [row,*(r for rows in fitting.values() for r in rows)])),
+                                    (NOT_KNOWN_SMD,row['soldered']=='unknown')) if true]
+        if why:
+            lacks.append((ref,' · '.join(why)))
+    result=set_grade(dict(smd=len(lines)-sum(is_unclear(l['row']) for l in lines),unclear=sum(is_unclear(l['row']) for l in lines)),lines)
+    result.update(lacking=listed(lacks),grade='' if lacks else 'parts-identified')
+    if lacks:
+        result['reason']=NOT_ENOUGH
     return result,lines

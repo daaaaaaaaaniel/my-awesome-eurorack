@@ -26,34 +26,6 @@ Each part can be finished by itself. Part 3 comes before part 1, because the sho
 
 **How we know that it's good:** a new session gets two or three real jobs and has to find the rules it needs. Then d looks at the whole page.
 
-## Waiting for d: the new columns of `data/modules.tsv`
-
-Since 2026-12-28, `followup` and the four old columns about components are deleted, and `build_notes`, `schematic_basis`, `layout_basis` and `for_developers` are new. d agreed to the columns, but hasn't seen the wording for `CLAUDE.md`. Until these sentences are changed there, `CLAUDE.md` is wrong in these places, and the top of `data/public_text.py` counts. The line numbers are those of commit `4a690d626`.
-
-1. **'The deliverable', line 67, the list of columns**
-   - Old: `prototype, Panel, photo, build guide, assembly grade, generated BOM`
-   - New: `prototype, Panel, photo, build guide, build notes, assembly grade, generated BOM`
-2. **`prototype`, line 103**
-   - Old: '`generate.py` refuses a mark without one and prints it in the audit's Follow-up column.'
-   - New: '`generate.py` refuses a mark without one.'
-3. **Where the maker's name comes from, line 157**
-   - Old: '**the user's own knowledge is a valid source** — record it with a `creator_basis` starting `user:`.'
-   - New: '**d's own knowledge is a valid source.** `creator_basis` then says that the editor of this table knows it, and `for_developers` has d's words and the date.'
-4. **Schematic split over several files, line 189**
-   - Old: '- and the complication is noted in the row's follow-up with every schematic file named. `generate.py` adds that note automatically ("schematic split over N files") for rows that have their folder to themselves; split rows sharing a folder get it by hand.'
-   - New: '- and `schematic_basis` names the schematic files. `data/file_evidence.py` writes them.'
-5. **`notes`, lines 203 and 207**
-   - Old: '**`notes` carries cross-references only**' and '**A required proprietary part is noted too** (user, 2026-09-26): Erica Delay's notes link the closed DSP MCU board it cannot be built without, and `License` names it `proprietary`.'
-   - New: the first sentence stays. The second becomes: '**A required proprietary part is named in `build_notes`** (d, 2026-09-26 and 2026-12-28): Erica Delay can't be built without the closed DSP MCU board, and `License` names it `proprietary`.'
-6. **Components, line 249**
-   - Old: 'Never type them into `data/modules.tsv`: its columns `components`, `comp_basis`, `comp_conf` and `detector_version` no longer count.'
-   - New: '`data/modules.tsv` has no columns for them.'
-7. **Components, line 257**
-   - Old: '**If d says what the answer is,** enter it in `data/components-by-hand.tsv`, with d's words.'
-   - New: '**If d says what the answer is,** enter it in `data/components-by-hand.tsv`. `reason` says what the maker's documents show, and `for_developers` has d's words.'
-8. **'Generated, not hand-maintained', a new paragraph after 'They therefore cannot drift apart.'**
-   - New: '**Which text belongs where** stands at the top of `data/public_text.py`. In short: `notes` names the relatives of a module, `build_notes` has warnings for builders and is empty for most modules, the columns ending in `_basis` say what a value rests on or why it is blank, and `for_developers` is for d and agents. Everything except `for_developers` is for visitors, and `generate.py` refuses our internal wording there. `data/to-look-at.tsv` lists what d or an agent should look at, and the website shows it with `?developer` at the end of the address.'
-
 ## Known faults and contradictions
 
 Every session adds what it finds: both places that contradict each other, and what it did. An entry goes when it is settled.
@@ -67,7 +39,6 @@ Every session adds what it finds: both places that contradict each other, and wh
 - Claude on GitHub isn't used. Both of its workflows are switched off in the settings of the repo, the second one since 2026-12-27 (d), but their files are still in `.github/workflows/`. To do, with d's yes: delete the two files and close issue 13.
 - Found in the final test (2026-12-27): `cards.py` should stop, or write 'not read yet', if `extract.sh` hasn't run. `docker/run.sh` still names `rerun_rows.py` in its example. The list of hand corrections in `STATE.md` sends people to issue 4, and nobody has said whether a type that d dictates belongs in it. It isn't settled whether a list of file names counts as a download that needs d's yes. Until then, ask.
 - Found in the last test (2026-12-27): the browser tests of the full check load makers' files from GitHub, and nobody has said whether that needs d's yes. `cards.py` and `extract.sh` write into files that git tracks, so their changes are easy to commit by accident. Nothing shows a session that another one already has the same job.
-- `CLAUDE.md` ('Components') still names `spec-beta.md`. The beta pages are an archive since 2026-12-28 (d: 'leave the beta unchanged. its archival now'), and `spec-post-beta.md` counts. `spec/README.md` and the comments in the code name the right pages since 2026-12-28. Changing the name in `CLAUDE.md` waits for d's yes.
 - Three comments in the code name a heading that isn't on the page any more: 'File names that say BOM' and 'Forms of values and quantities' in `data/components/patterns.py`, and 'Tables that the program leaves out' in `data/components/tables.py`.
 - `full_check.py` could refuse to run twice for the same commit. Then no rule is needed for that.
 

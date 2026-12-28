@@ -30,4 +30,15 @@ for what, name, text, want in BOARDS:
     got = [P.to_hp(w, h) for w, h in P.measure(name, text.encode())]
     if got != [("3U", want)]: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
 CASES += BOARDS
+import zlib
+PDFS = [   # what, page contents in points, HP expected
+    ("a rectangle on a bigger page (Panels/FP_CLK.pdf)", "q 1 0 0 1 20 20 cm 0 0 56.69 364.25 re S Q", [4]),
+    ("two long sides as separate lines (Mixer/faceplate.pdf)", "9 9 m 9 373.25 l S 136.8 9 m 136.8 373.25 l S", [9]),
+    ("four long sides: two panels on the page (p574)", "9 9 m 9 373 l S 123 9 m 123 373 l S 271 9 m 271 373 l S 280 9 m 280 373 l S", []),
+    ("only a frame for clipping (p491)", "0 0 56.69 364.25 re W n", []),
+]
+for what, page, want in PDFS:
+    got = [P.to_hp(w, h)[1] for w, h in P.pdf_drawn(b"%PDF-1.4\nstream\n" + zlib.compress(page.encode()) + b"\nendstream")]
+    if got != want: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
+CASES += PDFS
 print(f"{len(CASES) - bad}/{len(CASES)} passed"); sys.exit(1 if bad else 0)

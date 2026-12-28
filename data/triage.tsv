@@ -102,7 +102,7 @@ jakplugg/utidesII	IN	design files present	diptrace	3	8hp version of Tides II
 TimoRozendal/time-machine	IN	design files present		1	Repository for Timo Rozendal's version of the OAM Time Machine + expander
 mysticcircuits/Vert	IN	design files present	eagle	1	files for the Vert Eurorack module by Mystic Circuits.
 caseyjholmes/ATMX	IN	design files present	eagle	1	4HP Eurorack Attenumixer/multiple
-caseyjholmes/ADSR	IN	design files present	kicad	1	"2HP ADSR module based on ""Fastest Envelope in the West"" by Rene Schmitz"
+caseyjholmes/ADSR	OUT	copy (fork) of kraakenstuff/ADSR with the same last commit 983740d, so the same files. Only the original is in the table, as p263 (d 2026-12-28: 'yes i approve')	kicad	1	"2HP ADSR module based on ""Fastest Envelope in the West"" by Rene Schmitz"
 mzourack/QUAAD	IN	design files present	kicad	1	quad 4-step Eurorack CV sequencer
 vauxflores/Electronics	IN	design files present	eagle	33	NONE
 pingdynasty/Tonic	IN	design files present		1	Tonic is a Eurorack synthesizer module from Rebel Technology. It's an additive interval sequencer.

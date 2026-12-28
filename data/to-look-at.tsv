@@ -5,8 +5,6 @@ waits for d's decision	p235	butchwarns/Eurorack_Bus_Board	.	Row p235 (bus board)
 waits for d's decision	p918	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad	p918 Wobbler²: which of the three board files counts? 'TINRS - Wobbler (pico)sch', 'TiNRS - Wobbler SMDLeds' and 'TiNRS Wobbler2' are versions of one board (almost all references the same), but all three are added up: 357 SMD parts instead of about 120. The copy rule (detector v30) misses them because each file writes its values differently. The answer stays SMD. Name the chosen file in data/comp_pins.tsv and re-run p918 (2026-12-23)
 waits for d's decision	p12	TomWhitwell/Workshop_Computer	.	p12: is the Workshop Computer a module for this table, or a platform for developers? (2026-12-28)
 waits for d's decision	p142	odeliy/schema-cave	.	p142: this circuit replaces a voice chip of the Juno-106 synthesizer. Does it belong in the table, although it may not be a eurorack module? (2026-12-28)
-waits for d's decision	p236	caseyjholmes/ADSR	.	p236 p263: the repos kraakenstuff/ADSR and caseyjholmes/ADSR have the same files. One is a copy (fork) of the other. Keep only one of the two entries, and which one? (2026-12-28)
-waits for d's decision	p263	caseyjholmes/ADSR	.	p236 p263: the repos kraakenstuff/ADSR and caseyjholmes/ADSR have the same files. One is a copy (fork) of the other. Keep only one of the two entries, and which one? (2026-12-28)
 waits for d's decision	p610	VincentPeters/Diy-Synth-Eurorack	UTILITY/Elkayem - Midi 2 Cv	p610: the maker built this MIDI to CV converter into a home-built synthesizer, with banana jacks. The README doesn't name the eurorack format. Does it belong in the table? (2026-12-28)
 waits for d's decision		spielhuus/elektrophon	content/old/555	content/old legacy module with design files in main/ (+ mount/, panel/); no newer src/ hardware version (checked 2026-09-26 per d 11:45); not labelled prototype, so the 12:15 prototype rule does not settle it. Row it as the only version, or out? (2026-09-26)
 waits for d's decision		spielhuus/elektrophon	content/old/Fuzz/Overdrive 250	content/old Fuzz: guitar-pedal clone circuit (SPICE .cir + KiCad board, no eurorack panel/mount; parent Fuzz/ is a notebook + audio samples). Not labelled prototype, so the 12:15 prototype rule does not settle it. Pedal circuit -> out (as XT-09), or in? (rechecked 2026-09-26) (2026-09-26)
@@ -139,7 +137,6 @@ waits for d's decision		jhaible.com	legacy/tonline_stuff/jhasr.gif	Handwritten C
 waits for d's decision		www.skullandcircuits.com	shop/sc-vcf1-p-vcf-1-diy-135	Handwritten CSV row 17, Skull & Circuits VCF-1 (VCF (vactrol)), left the CSV with the other handwritten rows on 2026-10-24 (retirement step 4). d ruled it OUT on 2026-10-22 (terms forbid selling replicas, public use needs permission) and it is c770 in the commercial table on claude/diy-commercial, but STATE.md (2026-10-23, licence category) holds it out of the exclusion files until the licence-category policy is settled. Record it in skips.tsv now, or wait for the policy? (2026-10-24)
 waits for d's decision		L71/small_projects	.	L71 small_projects: 8 more Eagle boards in the folder of p901 p902 p903 p1068, never recorded as in or out. usb_dcdc_12v_power is a +/-12 V supply from USB with a eurorack power header (power supplies are IN). Eurorack_breadboard_PSU_ad (eurorack power to a breadboard) and Eurorack_current_measure_PCB are tools. 4xjacks_breakout, CS4354_breakout, TL2285_labpcb, tact_sw_breakout and touchpad_brk are small breakout or test boards. Which get a row? (2026-12-22)
 waits for d's decision		bastl-instruments/bastlSchematics	_eagle files	Bastl connector2: 7 jacks with LEDs and resistors on one board, no PDF, no name on the board. An expander of one of the modules in this archive, or something else? Row, part of another row, or leave out? (2026-12-22)
-nobody has checked it	p05	Fihdi/MiniDrumkit	MiniDrumkit2	panel: the README says 30HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p12	TomWhitwell/Workshop_Computer	.	module: is it a module or a platform for developers?
 nobody has checked it	p71	kevinkewang/tiny_rack	v1/power pcb	creator: should it be the brand bitiworkshop?
 nobody has checked it	p73	AfterLaterAudio/Eurorack	Baker	type: the README doesn't say what the module does, because its text was copied from the Rainier
@@ -149,33 +146,31 @@ nobody has checked it	p115	spielhuus/elektrophon	src/tiefpass	type: only the tit
 nobody has checked it	p116	Mental-Noise/Axon	.	build: the build guide 'Mental Noise - Axon.pdf' isn't linked in `build`
 nobody has checked it	p117	Mental-Noise/Synapse	.	build: the build guide 'Mental Noise - Synapse.pdf' isn't linked in `build`
 nobody has checked it	p142	odeliy/schema-cave	.	module: it replaces a voice chip of the Juno-106, so it may not be a eurorack module
-nobody has checked it	p236	caseyjholmes/ADSR	.	module: p236 and p263 have the same files. Keep only one of them?
-nobody has checked it	p263	kraakenstuff/ADSR	.	module: p236 and p263 have the same files. Keep only one of them?
-nobody has checked it	p324	Allen-Synthesis/EuroPi	hardware/through-hole	layout: which word should `layout` have for DesignSpark PCB?
 nobody has checked it	p455	acobley/Analog-Voice	AJH_module_tester	prototype: the README says 'awaiting PCBs, not fully tested', but the mark is missing
 nobody has checked it	p457	acobley/Analog-Voice	as3320-Vowel	prototype: the README says 'In Design', but the mark is missing
 nobody has checked it	p458	acobley/Analog-Voice	as3320_BP	prototype: the README says 'In Design', but the mark is missing
-nobody has checked it	p566	Deftaudio/Midi-boards	Eurorack_MotorPot	panel: the build guide says 12HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p597	VincentPeters/Diy-Synth-Eurorack	DELAY/LMNC - 2399 tripple splashback	schematic: nobody has compared the two pictures yet. They could be two versions or two parts. d, 2026-12-25: 'these are both schematics'
 nobody has checked it	p604	VincentPeters/Diy-Synth-Eurorack	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr	schematic: not yet compared with the BOM. d, 2026-12-25: '1157+MINI+ADSR.jpg appears to be a more complete schematic'
 nobody has checked it	p610	VincentPeters/Diy-Synth-Eurorack	UTILITY/Elkayem - Midi 2 Cv	module: is it in eurorack format? Nobody has checked it
 nobody has checked it	p772	QuinnFreedman/modular	modules/Lights	prototype: the README says 'coming soon', but the mark is missing
 nobody has checked it	p881	BurningForceKin/ModularSynthStuff	Omnitool	layout: should it say gerbers? The cell is blank
 nobody has checked it	p882	BurningForceKin/ModularSynthStuff	Wesp	layout: should it say gerbers? The cell is blank
-nobody has checked it	p890	yorkmodular-cc/resonant-filters	.	panel: should it name the KiCad file 2hp-bpf-panel.kicad_pcb?
 nobody has checked it	p914	ThisIsNotRocketScience/Eurorack-Modules	Production	layout: it says kicad and diptrace, but the board that counts is an Eagle file
+nobody has checked it	p914	ThisIsNotRocketScience/Eurorack-Modules	Production	panel: which of the drawings in Development/ (Eurorack Set 4/Frontpanels: tuesday.dxf, tuesdaysmt.dxf and others) fits the third batch?
 nobody has checked it	p915	ThisIsNotRocketScience/Eurorack-Modules	Production	layout: it says kicad and diptrace, but the board that counts is an Eagle file
+nobody has checked it	p915	ThisIsNotRocketScience/Eurorack-Modules	Production	panel: does Development/Eurorack Set 7(post Superbooth)/FrontPanels/Wobbler.dxf fit the board in Production/?
 nobody has checked it	p916	ThisIsNotRocketScience/Eurorack-Modules	Production	layout: it says kicad and diptrace, but the board that counts is an Eagle file
+nobody has checked it	p916	ThisIsNotRocketScience/Eurorack-Modules	Production	panel: does Development/Eurorack Set 7(post Superbooth)/FrontPanels/EdgeCutter.dxf fit the board in Production/?
 nobody has checked it	p917	ThisIsNotRocketScience/Eurorack-Modules	Production	layout: it says kicad and diptrace, but the board that counts is an Eagle file
+nobody has checked it	p921	RebelTechnology/RebelTechnology	Expander	panel: is Panels/FP_MagusExpander.pdf (4HP) the panel of this module?
 nobody has checked it	p930	RebelTechnology/RebelTechnology	VactrolMixer	layout: does VactrolMixer.brd in the same folder (SMD, 67 parts) belong to this module? The question is in data/needs-ruling.tsv
-nobody has checked it	p1047	yorkmodular-cc/resonant-filters	.	panel: should it name the KiCad file rhpf.kicad_pcb?
+nobody has checked it	p931	RebelTechnology/RebelTechnology	Wizard	panel: is Panels/FP_MagusEurorack.pdf the panel of this module?
 nobody has checked it	p1077	microresearch/allcolours	TOAD/FINAL_FINAL	layout: does the folder filter/ belong to this module? It has sheets with the same names (bintic, control, power)
 nobody has checked it	p1078	microresearch/allcolours	SR_segments/segments_fixed_adc	panel: `Panel` is blank, but there are panel boards in SR_segments/segments/segments_panel
 nobody has checked it	p1079	microresearch/allcolours	touch_toggle_final/touch_toggle_latest_ADG	panel: `Panel` is blank, but there is a panel in touch_toggle_final/touch_toggle_latest_panel
 nobody has checked it	p1082	microresearch/allcolours	populus/touch_toggle_KICAD	panel: `Panel` is blank, but there is a populus_panel in populus/POPULUS_kicad_old-panelnew
 nobody has checked it	p1085	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021	layout: the board was chosen by its name, and nobody has compared the two
 nobody has checked it	p1095	recursinging/kxmx_bluemchen	.	module: the kxmx_nehcmeulb and the 1U version have no entry yet
-nobody has checked it	p1096	apfaudio/eurorack-pmod	hardware/eurorack-pmod-r3.5	panel: the README says 3HP. Should `Panel` say it, although there are no panel files?
 nobody has checked it	p1147	kstammits/Mutable	Beads	layout: what is the difference between the two?
 the program says something else than the answer by hand	p774	vult-dsp/Vult-DIY-Resources	Vorg	by hand: THT. The program: both
 the program says something else than the answer by hand	p1202	lennartquerter/euro-rack-synth	modules/clones/2-solina	by hand: blank. The program: both

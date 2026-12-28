@@ -6,7 +6,7 @@ p84	KiCad	SMD / THT build in a shared folder
 p179	KiCad	autosave copy, not counted
 p180	KiCad	shared folder, three modules
 p181	KiCad	shared folder; its board name is the end of another board's name
-p236	KiCad	faceplate board, not counted
+p263	KiCad	faceplate board, not counted
 p243	KiCad	hand note after the tally (HELD)
 p278	KiCad	once misread; both
 p282	KiCad	the only SMD parts are panel parts

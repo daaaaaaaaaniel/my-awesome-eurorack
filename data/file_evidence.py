@@ -13,14 +13,17 @@ A cell can have two parts, separated by ' | ': a sentence that somebody wrote ('
 and after it 'Files: ...' from here. If the sentence already names all the files, there is no second part.
 If a value doesn't fit the files, nothing is written about it. find() returns these cases, and generate.py puts them into
 data/to-look-at.tsv. A blank `layout` only gets 'no board file and no gerbers' if that is certain: no such file, no archive and no file
-of a type that this script doesn't know. Otherwise the sentence names the files that leave it open (p324: its boards are for DesignSpark PCB, and the component program doesn't list them)."""
+of a type that this script doesn't know. Otherwise the sentence names the files that leave it open.
+`designspark` (d 2026-12-28: '`designspark` seems ok') is for boards made with DesignSpark PCB (.pcb). The component program doesn't list these
+files, so they are taken from the saved list of files (p324). Other programs also save .pcb files, so nothing writes the word by itself: the maker has to name the program."""
 import csv, os, re, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import component_results as results, layouts
 csv.field_size_limit(10**9)
 MARK, SEP, MOST = "Files: ", " | ", 8
 # a word of the column `layout` -> how the evidence calls it, and the files that it can rest on
 FORMATS = (("kicad", "KiCad", r"\.kicad_(pcb|sch)$"), ("eagle", "Eagle", r"\.(brd|sch)$"), ("easyeda", "EasyEDA", r"\.(json|epro)$"),
-           ("diptrace", "DipTrace", r"\.(dip|dch)$"), ("fritzing", "Fritzing", r"\.fzz?$"))
+           ("diptrace", "DipTrace", r"\.(dip|dch)$"), ("fritzing", "Fritzing", r"\.fzz?$"),
+           ("designspark", "DesignSpark PCB", r"\.pcb$"))
 DRAWN = ("stripboard", "protoboard", "breadboard")
 OURS = re.compile(r"Files: |The maker's files for this module include no board file|No (?:board|schematic) file |The board files? .* no components\.$")      # what this script writes
 NO_LAYOUT = "The maker's files for this module include no board file and no gerbers."
@@ -70,6 +73,7 @@ def layout(module, D):
             old = [d for d in used if d["kind"] == "board" and d["document"].endswith(".brd")]
             if all("PCBNEW" in d["reason"] for d in old) and "eagle" not in value: label, rx = "KiCad (old file format)", r"\.(brd|sch)$"
         boards = of(("board",), rx=rx) or (of(("unknown",)) if word in ("diptrace", "fritzing", "easyeda") else [])
+        if word == "designspark": boards = [f for f in files_of(module) or [] if re.search(rx, f, re.I)]
         if boards: out.append(f"{label} {with_older(boards, D, module, rx, ('board',))}")
         elif (s := of(("schematic",), rx=rx)): out.append(f"{label} {listed(s)} (only the schematic)")
         else: wrong.append(label)
@@ -105,7 +109,7 @@ def join(own, evidence):
     if not evidence: return own
     if OURS.match(evidence): return own or evidence
     names = re.sub(r" \((?:older version: .*?|only the schematic|repo [^)]*|old file format)\)", "", evidence)
-    names = [re.sub(r"^(?:KiCad|Eagle|EasyEDA|DipTrace|Fritzing|gerbers|stripboard|protoboard|breadboard) ", "", n) for n in re.split(r"; |, ", names)]
+    names = [re.sub(r"^(?:KiCad|Eagle|EasyEDA|DipTrace|Fritzing|DesignSpark PCB|gerbers|stripboard|protoboard|breadboard) ", "", n) for n in re.split(r"; |, ", names)]
     if own and all(os.path.basename(n.split("!")[-1]) in own for n in names): return own
     return SEP.join(filter(None, (own, MARK + evidence)))
 

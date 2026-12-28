@@ -200,13 +200,13 @@ class Update(unittest.TestCase):
     def test_three_edits(self):
         self.update()
         before=self.rows('answers')
-        self.assertEqual(self.rows('grades')[0]['grade'],'parts-identified')
+        self.assertEqual(self.rows('grades')[0]['grade'],'cpl-ready')
         self.files['unit/BOM.csv']='Ref,Value,MPN\nR1,4k7,\n'
         self.refresh()
         self.compare()
-        # In answers.tsv, only the grade of the whole module is different.
-        self.assertEqual((before[0]['grade'],self.rows('answers')),('parts-identified',[dict(before[0],grade='cpl-ready'),before[1]]))
-        self.assertEqual(self.rows('grades')[0]['grade'],'cpl-ready')
+        # A missing number doesn't change the grade. The line of the board only names the component.
+        self.assertEqual(self.rows('answers'),before)
+        self.assertEqual([self.rows('grades')[0][k] for k in ('grade','identified','remarks')],['cpl-ready','0','R1: no number'])
         file=self.lists/'reference-letters.tsv'
         checkpoint=common.state_dir(self.out,'owner/dev')/'extract.json'
         previous=checkpoint.stat().st_mtime_ns
@@ -255,7 +255,7 @@ class Update(unittest.TestCase):
                           'p7':('THT','Claude','','a photo',''),'p8':('','program','','','')})
         self.assertEqual({(answers[m]['reason'],answers[m]['grade_reason'],answers[m]['smd'],answers[m]['commit']) for m in ('p7','p8')},
                          {('the documents are only on a web page',)*2+('','')})
-        self.assertEqual([(r['smd'],r['tht'],r['unclear'],r['grade']) for r in answers.values()][0],('1','0','0','parts-identified'))
+        self.assertEqual([(r['smd'],r['tht'],r['unclear'],r['grade']) for r in answers.values()][0],('1','0','0','cpl-ready'))
         for table in ('grades','generated-boms'):
             self.assertEqual([r['reason'] for r in self.rows(table) if r['module']=='p8'],['the documents are only on a web page'])
         before=snapshot()

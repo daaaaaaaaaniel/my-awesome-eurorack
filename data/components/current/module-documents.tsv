@@ -3475,13 +3475,6 @@ p235	butchwarns/Eurorack_Bus_Board	Bus_Board.kicad_pcb	board	yes		no	p235	readab
 p235	butchwarns/Eurorack_Bus_Board	Bus_Board.kicad_sch	schematic	yes		no	p235	readable		no	no				no	
 p235	butchwarns/Eurorack_Bus_Board	bom/ibom.html	iBOM	yes		no	p235	readable		no	no				no	
 p235	butchwarns/Eurorack_Bus_Board	gerber_files/Eurorack_Bus_Board_v020.zip	gerbers	yes		no	p235	readable		no	no			no flat pads, but holes for components	no	
-p236	caseyjholmes/ADSR	ADSR-Panel.kicad_pcb	board	no	no components	yes	p236	readable		no	no				no	
-p236	caseyjholmes/ADSR	ADSR.kicad_pcb	board	yes		no	p236	readable		no	no				no	
-p236	caseyjholmes/ADSR	ADSR.sch	schematic	yes		no	p236	readable		no	no				no	
-p236	caseyjholmes/ADSR	Gerbers/	gerbers	yes		no	p236	readable		no	no			unknown	no	
-p236	caseyjholmes/ADSR	Gerbers/ADSR.zip	gerbers	yes		no	p236	readable		no	no			at least one flat pad	no	
-p236	caseyjholmes/ADSR	Gerbers/ADSRPanel.zip	gerbers	no	front panel	no	p236	readable		no	no			at least one flat pad	no	
-p236	caseyjholmes/ADSR	bom/ibom.html	iBOM	yes		no	p236	readable		no	no				no	
 p237	caseyjholmes/ATMX	passive attenumixer PANEL 5-8-23.brd	board	no	no components	yes	p237	readable		no	no				no	
 p237	caseyjholmes/ATMX	passive attenumixer.brd	board	yes		no	p237	readable		no	no				no	
 p237	caseyjholmes/ATMX	passive attenumixer.sch	schematic	yes		no	p237	readable		no	no				no	

@@ -142,7 +142,6 @@ p232	bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	cpl-ready	4	0	0	0	2017113
 p233	breakfastelectroacoustics/basic-bipolar-input-eurorack-power-supply	basic-bipolar-input-eurorack-power-supply.kicad_pcb	no-smd	0	0	0	0	20171130		
 p234	breakfastelectroacoustics/basic-eurorack-power-supply	basic-eurorack-power-supply.kicad_pcb	no-smd	0	0	0	0	20171130		
 p235	butchwarns/Eurorack_Bus_Board	Bus_Board.kicad_pcb	no-smd	0	0	0	0	20211014		
-p236	caseyjholmes/ADSR	ADSR.kicad_pcb	cpl-ready	35	0	0	0	20171130		
 p243	chairaudio/ILSE	mainboard/ilse.kicad_pcb	no-smd	0	0	0	0	20241229		
 p243	chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	no-smd	0	0	0	0	20221018		
 p246	coredon17/Octofex	GIT/FV1 V3.kicad_pcb	cpl-ready	86	0	0	0	20241229		
