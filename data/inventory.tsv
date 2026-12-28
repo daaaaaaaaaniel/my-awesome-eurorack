@@ -102,7 +102,6 @@ page	repo	description	language	updated	head_sha	default_branch
 4	TimoRozendal/time-machine	Repository for Timo Rozendal's version of the OAM Time Machine + expander	C++	Nov 10, 2025	cd28148	main
 4	mysticcircuits/Vert	files for the Vert Eurorack module by Mystic Circuits.	NONE	Jul 30, 2020	4456436	master
 4	caseyjholmes/ATMX	4HP Eurorack Attenumixer/multiple	NONE	May 29, 2023	abe43c4	main
-4	caseyjholmes/ADSR	"2HP ADSR module based on ""Fastest Envelope in the West"" by Rene Schmitz"	HTML	Aug 21, 2019	983740d	master
 4	mzourack/QUAAD	quad 4-step Eurorack CV sequencer	HTML	Nov 16, 2023	23c1895	main
 4	vauxflores/Electronics	NONE	NONE	Dec 11, 2025	9cdff40	master
 4	pingdynasty/Tonic	Tonic is a Eurorack synthesizer module from Rebel Technology. It's an additive interval sequencer.	NONE	Aug 21, 2017	7a47f4e	master
