@@ -1415,7 +1415,7 @@ function writeURL(){const p=new URLSearchParams();if(state.q)p.set("q",state.q);
 // --- facets
 const facetDefault={maker:"name"};
 // fixed value order (d 05:54): SMT grades in the audit's order; part-number kinds a-z, never by count (they rank equal)
-const SMTSHORT={"Parts identified":"parts identified","Placement-ready":"placement-ready","Needs footprint cleanup":"needs cleanup","No parts for a factory":"none for a factory","No SMD parts":"no SMD"};
+const SMTSHORT={"Parts identified":"parts identified","Placement-ready":"placement-ready","Needs footprint cleanup":"needs cleanup","No parts for a factory":"none for a factory","SMD parts optional":"SMD optional","No SMD parts":"no SMD"};
 const FIXED={smt:window.__SMT__};   // SMT_ORDER in build.py
 function facetHTML(name,key,counts){const by=state.fsort[name]||facetDefault[name]||"count";
  const vals=FIXED[name]?[...FIXED[name].filter(v=>counts.has(v)),...[...counts.keys()].filter(v=>!FIXED[name].includes(v)).sort()]:[...counts.keys()].sort((a,b)=>by==="name"?a.localeCompare(b):counts.get(b)-counts.get(a)||a.localeCompare(b));
@@ -1485,7 +1485,7 @@ render();
 # Every sentence about the assembly comes from the tables below, chosen by everything that decides whether it is true: the grade, the
 # THT/SMD answer, and what the grade rests on. A case that isn't in them stops the build (smt_problems) and never gets a general
 # sentence (d, 2026-12-27: 'why is so much of the text wrong?'). What each grade means: spec-beta.md, 'Assembly grade'.
-SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No parts for a factory", "No SMD parts", "Not checked"]
+SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No parts for a factory", "SMD parts optional", "No SMD parts", "Not checked"]
 SMT_WHERE = {   # what the grade rests on -> how the positions are known. {b}, {p}: 's' if there are several board or placement files
     "board": "a placement (CPL) file can be made from the board file{b}", "placement": "the designer's placement file{p} {show} where the SMD parts go",
     "both": "the board files or the designer's placement file{p} {show} where the SMD parts go", "no board": "the designer's placement file{p} {show} where the parts go"}
@@ -1510,6 +1510,8 @@ SMT_NOT = {     # why there is no grade -> sentence
     "empty board": "the board file has no components on it",
     "not usable": "the program found no board file or placement file that it can use for this module",
     "nothing": "no board file, gerbers or placement file found"}
+# THT although SMD parts were counted: the module can be built without them (spec-beta.md, 'What if the SMD components are optional?')
+SMT_OPTIONAL = "the maker lists {n} SMD part{s}, but the module can be built without SMD soldering"
 DESIGN = (".fzz", ".pcbdoc", ".schdoc", ".epro", ".dip", ".dch", ".lay6")     # formats that the program can't open
 
 _left_out = None
@@ -1519,6 +1521,10 @@ def left_out():
     if _left_out is None:
         with open(os.path.join(ROOT, "data", "components-skips.tsv"), encoding="utf-8", newline="") as f: _left_out = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
     return _left_out
+
+def for_readers(text):
+    """a reason or a piece of evidence without d's own words: they stand at its end, and a visitor doesn't know who d is. Evidence has all of it"""
+    return re.split(r"(?:^|(?:;|(?<=[.'])) )(?=d(?:'s)? )", text, maxsplit=1)[0].rstrip(". ")
 
 def smt_why_not(r):
     """(key of SMT_NOT, names) for a module without a grade"""
@@ -1542,7 +1548,11 @@ def smt(r):
     """dict(label for the filter, says, src, basis), or None if the tables have no sentence for this module"""
     if r["id"] not in _smt:
         g, G = ANSWERS[r["id"]]["grade"], [b for b in GRADES.get(r["id"], []) if b["grade"]]
-        if not g:
+        a = ANSWERS[r["id"]]; n = int(a["smd"] or 0)
+        if g in ("", "no-smd") and r["components"] == "THT" and n:
+            why = for_readers(a["reason_by_hand"])
+            _smt[r["id"]] = dict(label="SMD parts optional", says=SMT_OPTIONAL.format(n=n, s="s" if n > 1 else "") + (f". {why}" if why else ""), src="", basis="")
+        elif not g:
             key, names = smt_why_not(r)
             _smt[r["id"]] = None if key not in SMT_NOT else dict(label="No SMD parts" if key == "THT" else "Not checked", says=SMT_NOT[key].format(names=names), src="", basis="")
         else:
@@ -1569,7 +1579,7 @@ def pn_kind(r):
 def smt_cell(r):
     s = smt(r); pn = pn_kind(r)
     if s["label"] == "Not checked": return nd("not checked — " + s["says"])
-    if s["label"] in ("No SMD parts", "No parts for a factory"):    # no box without SMD parts (d 08:48), so the sentence stands here
+    if s["label"] in ("SMD parts optional", "No SMD parts", "No parts for a factory"):    # no box without SMD parts (d 08:48), so the sentence stands here
         return f'{e(s["label"])} <span class="mute small">· {e(s["says"])}</span>'
     return f'{e(s["label"])}{f" ({e(pn)})" if pn else ""} <span class="mute small">· {e(s["src"])} · <a href="#smt">details</a></span>'
 
@@ -1631,7 +1641,7 @@ def build_index(rows, typemap, licmap):
         + (facet("tags", "Type <span class=\"mute\" style=\"font-weight:400\">(draft tags)</span>") if typemap else "")
         + facet("files", "Files in repo")
         + facet("mount", "Mounting")
-        + facet("smt", "SMT assembly", after='<p class="small mute" style="margin:4px 0 0">From the design files; through-hole (THT) modules count as "no SMD parts"; "not checked" = no board or placement file that the program can use.</p>')
+        + facet("smt", "SMT assembly", after='<p class="small mute" style="margin:4px 0 0">From the design files; through-hole (THT) modules count as "no SMD parts", or as "SMD parts optional" if they can be built without the SMD parts; "not checked" = no board or placement file that the program can use.</p>')
 
         + (facet("terms", "License terms <span class=\"mute\" style=\"font-weight:400\">(draft)</span>") if licmap else facet("license", "License (as recorded)"))
         # the per-family "License" facet is hidden (d, 2026-09-26 14:17); ?lic=<family> in the URL still filters
@@ -1663,6 +1673,14 @@ def hp_cell(r):
     if t == "?":
         return nd("not determined")
     return nd("no panel files found")
+
+def build_status(r):
+    """the prototype mark with what it rests on, so that a warning of the maker stands where a builder looks (p355, 2026-12-27)"""
+    says = {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
+            "?": '<span class="chip warn">prototype?</span> — wording is ambiguous'}.get(r["prototype"])
+    if not says: return "no prototype mark"
+    why = for_readers(r["prototype_basis"])
+    return says + (f":<br>{e(why)}" if why else "")
 
 def panel_links(r):
     """[(file-type tag, link html)] for the panel files: design files first, gerber layers one link per folder, then a
@@ -1962,8 +1980,7 @@ def build_detail(r, by_maker, typemap, licmap):
         ("Basis for the mounting", nd(source_text(r))),
         ("SMT assembly", smt_cell(r)),
         ("License (as recorded)", nd(r["license"], "blank — " + no_lic)),
-        ("Build status", {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
-                          "?": '<span class="chip warn">prototype?</span> — wording is ambiguous'}.get(r["prototype"], "no prototype mark")),
+        ("Build status", build_status(r)),
         ("Page fetched" if web else "Last commit seen", nd(r["date"])),
     ]
     dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts)
