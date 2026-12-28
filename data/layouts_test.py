@@ -6,7 +6,7 @@ diy = lambda board: lambda p: f"<project><org.diylc.components.boards.{board}/><
 for name, file, read, want in (("a PDF named stripboard", "m/Bumm Bumm Garage EG II V0.1 Stripboard Layout.pdf", none, ["stripboard"]), ("with plus signs (p606)", "m/lfo+stripboard+layout.jpg", none, ["stripboard"]),
         ("perfboard is protoboard here", "m/MS20_PCB_Perfboard.pdf", none, ["protoboard"]), ("a .diy file says it inside", "m/unbuffered mixer.diy", diy("PerfBoard"), ["protoboard"]),
         ("... also when its name says something else", "m/perfboard.diy", diy("VeroBoard"), ["stripboard"]), ("a .diy file without a copy: by its name", "m/veroboard.diy", none, ["stripboard"]),
-        ("a photo of it on a breadboard", "m/breadboard-prototype.jpg", none, ["breadboard"]), ("the panel for a stripboard build", "m/Converter Stripboard 0.1 Panel.pdf", none, []),
+        ("a photo of it on a breadboard", "m/breadboard-prototype.jpg", none, ["breadboard"]), ("Fritzing's breadboard drawing", "m/candelabra_bb.jpg", none, ["breadboard"]), ("... but not any name with bb", "m/abb.jpg", none, []), ("the panel for a stripboard build", "m/Converter Stripboard 0.1 Panel.pdf", none, []),
         ("an ordinary board with such a name", "m/Eurorack_breadboard_PSU_ad.brd", none, []), ("a program", "m/tools/ProtoBoardGenerator.exe", none, []),
         ("a picture in a panel's folder", "m/x_panel/breadboard.svg", none, []), ("a photo of a prototype", "m/exits proto.jpg", none, []), ("firmware", "m/firmware/breadboard.md", none, [])):
     ok.append((name, sorted(L.found([file], "m", read)) == want))

@@ -5,13 +5,15 @@
   python3 data/layouts.py p625     only these modules
 
 cards.py uses found() to draft the `layout` of new modules. It goes by the file names, and by what is inside a .diy file (DIY Layout
-Creator names its board). So it finds candidates: open the file before you change the table. People say perfboard and stripboard
-for each other. On stripboard, the drawing shows cuts in the copper (often an x), and the wires run across the strips."""
+Creator names its board). Fritzing calls its breadboard drawing NAME_bb. So it finds candidates: open the file before you change the
+table. It can't find a layout whose name says only 'PCB' (p579, p586), and it doesn't look outside the module's folder (p459, p1166).
+People say perfboard and stripboard for each other. On stripboard, the drawing shows cuts in the copper (often an x), and the wires run
+across the strips. A photo of a module on perfboard counts too, unless the design is a circuit board now (2026-12-27)."""
 import csv, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import repofile
 FILE = re.compile(r"\.(diy|pdf|png|jpe?g|svg|gif|webp|md)$", re.I)
 BOARDS = (("stripboard", re.compile(r"strip[-_ +]?board|vero[-_ +]?board", re.I)), ("protoboard", re.compile(r"perf[-_ +]?board|proto[-_ +]?board", re.I)),
-          ("breadboard", re.compile(r"bread[-_ +]?board(?!.*\.(gbr|brd))", re.I)))
+          ("breadboard", re.compile(r"bread[-_ +]?board|_bb\.\w+$", re.I)))
 INSIDE = {"VeroBoard": "stripboard", "TriPadBoard": "stripboard", "PerfBoard": "protoboard", "Breadboard": "breadboard"}
 NOT = re.compile(r"(^|/)[^/]*(panel|firmware|software|datasheet|librar|footprint)[^/]*(/|$)", re.I)   # a panel for a build on stripboard isn't its layout
 def found(files, folder, read):
