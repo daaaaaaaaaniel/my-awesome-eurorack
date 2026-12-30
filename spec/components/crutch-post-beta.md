@@ -154,7 +154,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 - **Number at a shop or from the manufacturer:** the heading consists of one name and at least one word for 'number', and nothing else.
   - **Names:** `LCSC`, `JLC` and `JLCPCB` stand for LCSC, and `Mouser`, `Digikey`, `Digi-Key` and `Tayda` for themselves. `Arrow`, `Farnell`, `Newark`, `Reichelt`, `RS`, `TME` and `Conrad` stand for `other_order_number`. `manufacturer`, `manufacturers`, `mfr`, `mfgr`, `mfg`, `manuf` and `manf` stand for `part_number`.
   - **Words for 'number':** `part`, `parts`, `number`, `numbers`, `no`, `nr`, `num`, `pn`, `p/n`, `id`, `sku`, `ref`, `reference`, `code`, `order` and `optional`, and the sign `#`.
-- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`. `order` isn't one of these words: 'Order Qty.' is what somebody has ordered, with spare components, and not what one module needs. In p104, it is 100 for one component. [spec-post-beta.md](spec-post-beta.md#how-many-components-does-a-row-of-a-bom-stand-for) says what counts if a BOM has no other quantity.
+- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`. `order` isn't one of these words: 'Order Qty.' is what somebody has ordered, with spare parts, and not what one module needs. In p104, it is 100 for one component. [spec-post-beta.md](spec-post-beta.md#how-many-components-does-a-row-of-a-bom-stand-for) says what counts if a BOM has no other quantity.
 
 **What it gets wrong:** 'Total Qty' can be the quantity for several modules.
 
@@ -326,7 +326,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 
 **Pattern:**
 
-- **Which cells count:** only the filled ones below the row with the headings, and only in rows with at least two filled cells. A row with a single filled cell is usually a title, or a text that doesn't belong to the table.
+- **Which cells count:** only the filled ones below the row with the headings, and only in rows with at least two filled cells. A row with a single filled cell is usually a title, or a text that isn't part of the table.
 - **Which rows count for values:** only those for resistors, capacitors and inductors, because only these have such values. In the other rows, the same column often contains names such as `TL072`. These rows are the ones whose references have the letters `R`, `C` or `L`, and no other letters. So the program looks for the references first. If a table has no such rows, all rows count.
 - **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
@@ -605,7 +605,7 @@ The name and the format of the files don't matter. If two BOMs have equally many
   - A BOM without any references is never recognised as a copy, so its components count twice, unless the two files are exactly the same.
   - If the smaller BOM counts as a copy, its components without a reference aren't counted, even if the larger BOM lacks them. In p16, p19, p24, p606 and p609, the smaller BOM has such components. Nobody has checked yet whether some of them are really missing.
 - If a maker publishes two versions of a circuit board with different components, both BOMs count (seen in p174, which has one board for pushbuttons and one for toggle switches).
-- If some of the values are misread, both BOMs count.
+- If a part of the values is misread, both BOMs count.
 
 ### Examples: `boms_used(boms)`
 
@@ -644,7 +644,7 @@ Behind each file name are the references, and their value if there is one.
 - **Symbols that were saved in the wrong encoding:** if a maker opens a UTF-8 file as Windows-1252 and saves it again, `µ` turns into `Âµ` (seen in p681). If the value can be written in Windows-1252, and the bytes are valid UTF-8, the program compares the text that these bytes stand for. It does this before it ignores capitals, because `Â` would otherwise turn into `â`. The parts table keeps what the maker wrote.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
-- **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the section of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
+- **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the part of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
 
 **What it gets wrong:**
 
@@ -802,7 +802,7 @@ These examples are for rows without a reference.
 | `Optional Substitute: TL074` | | another product |
 | `Ceramic (Optional for 3.3V)` | | only in some cases |
 | `reverse power protection optional, could jumper these` | | not clear enough |
-| `10n opt` | | `opt` can also belong to a name |
+| `10n opt` | | `opt` can also be part of a name |
 
 ## Words in names
 
@@ -1138,7 +1138,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 ## Names of libraries in footprints
 
-**Gap:** the program only uses [the name of the library in a footprint](spec-post-beta.md#how-does-the-program-find-a-word-in-a-name) if it says SMD or THT outright. It has to know where in the footprint that is, and which words count.
+**Gap:** the program only uses [the name of the library in a footprint](spec-post-beta.md#how-does-the-program-find-a-word-in-a-name) if it says SMD or THT outright. It has to know which part of the footprint that is, and which words count.
 
 **Pattern:**
 
@@ -1146,7 +1146,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 - **Which words count:** only `smd`, `smt` and `tht`. If the name contains both SMD and THT, it says nothing.
 - **What counts more:** first a word in the rest of the footprint that says SMD or THT outright, then the name of the library, and then all other words.
 
-**What it gets wrong:** if another program writes the library in another way, its name counts as if it belonged to the footprint, and a word in it can mislead.
+**What it gets wrong:** if another program writes the library in another way, its name counts as a part of the footprint, and a word in it can mislead.
 
 ## BOMs that name only a few components
 
