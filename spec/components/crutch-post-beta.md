@@ -1189,7 +1189,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **Gap:** gerbers only show that everything is THT if they [cover all boards of the module](spec-post-beta.md#when-do-gerbers-show-that-everything-is-tht). But nothing says how many boards a module has.
 
-**Pattern:** the program compares two numbers. The first is the number of the module's gerbers that show holes for components. The second is the number of documents of the kind that the program uses for the answer. If the first number is at least as high as the second, the gerbers cover all boards. For example, if the program uses two BOMs, there have to be two such gerbers.
+**Pattern:** the program compares two numbers. The first is the number of the module's gerbers that show holes for components. The second is the number of documents whose components [count](spec-post-beta.md#which-components-count) for the answer. If the first number is at least as high as the second, the gerbers cover all boards. For example, if two BOMs count, there have to be two such gerbers.
 
 **What it gets wrong:**
 
