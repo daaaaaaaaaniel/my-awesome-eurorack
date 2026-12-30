@@ -3,13 +3,14 @@ from collections import Counter, defaultdict
 import json
 
 from common import NOT_KNOWN, Problem, read_table
-from parts_table import CLASS, refkey, valkey
+from parts_table import CLASS, refkey, repeats
 from solder import IGNORE, builder_needs, factory_marks, marks_of
 
 NUMBERS = 'smd smd_chips tht tht_chips panel_hardware unclear'.split()
 ON_WEB_PAGE = 'the documents are only on a web page'
 LOOK = 'answer by hand to look at'
 DOES_NOT_FIT = "numbers don't fit the answer"
+DIFFER = 'the numbers of SMD components differ without a known reason'
 
 
 # spec-post-beta.md: What if somebody has worked out the answer by hand?
@@ -77,13 +78,14 @@ def once(documents):
     return result
 
 
-def tally(rows,answer):
-    """(field, kind) -> number, for the rows that the program has counted for its answer"""
+def counted(rows,answer):
+    """(reference, Counter of (field, kind)) for the rows that the program has counted for its answer"""
     by_doc = defaultdict(list)
     for row in rows:
         by_doc[row['document']].append(row)
     factory = {doc:factory_marks(group) for doc,group in by_doc.items()}
-    total,named = Counter(),defaultdict(lambda:defaultdict(Counter))
+    copy_of = repeats(rows)
+    named = defaultdict(lambda:defaultdict(Counter))
     for row in rows:
         refs = json.loads(row['references'])
         facts = json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]*max(1,len(refs))
@@ -93,13 +95,20 @@ def tally(rows,answer):
             if kind in IGNORE:
                 continue
             what = field_of(kind,solder,builder_needs(kind,solder,marks_of(row),factory[row['document']]),answer),kind
-            # Each board has its own `R1`. In all other documents, the same reference and value is the same component.
+            # Each board has its own `R1`. Only if one document repeats another, it is the same component.
             if refs and refkey(refs[i]) and row['kind']!='board':
-                named[refkey(refs[i]),valkey(row['value'])][row['document']][what] += 1
+                named[copy_of.get(row['document'],row['document']),refkey(refs[i])][row['document']][what] += 1
             else:
-                total[what] += each
-    for documents in named.values():
-        total += once(list(documents.values()))
+                yield refkey(refs[i]) if refs else '',Counter({what:each})
+    for (_,ref),documents in named.items():
+        yield ref,once(list(documents.values()))
+
+
+def tally(rows,answer):
+    """(field, kind) -> number"""
+    total = Counter()
+    for _,numbers in counted(rows,answer):
+        total += numbers
     return total
 
 
@@ -121,6 +130,21 @@ def fits(answer,total):
     if answer=='SMD':
         return (n['smd']>0 and not n['tht_chips'] and not total['tht','chip socket'] and n['tht']-total['tht','transistor']<=5)
     return answer!='both' or n['smd']>0 and n['tht']>0
+
+
+# spec-post-beta.md: Why can the two numbers of SMD components differ?
+EXPLAINS = {'not fitted','not in BOM','not in placement file','board only','optional'}
+
+
+def unexplained(answer,grades,rows,placed):
+    """`answer`: reference -> number of SMD components that the numbers count. `grades`: the same for the grades. `rows`: everything that the documents say.
+    `placed`: the references in the placement files, or nothing if a board settles the grade. Returns text for the components that no known reason explains"""
+    explained = {refkey(ref) for r in rows if marks_of(r) & EXPLAINS for ref in json.loads(r['references'])}
+    def text(items):
+        return ', '.join((ref.upper() or '(no reference)')+(f' ({n}x)' if n>1 else '') for ref,n in sorted(items.items()))
+    more = Counter({ref:n for ref,n in (answer-grades).items() if ref not in explained and (not placed or ref in placed)})
+    fewer = Counter({ref:n for ref,n in (grades-answer).items() if ref not in explained})
+    return ' · '.join(filter(None,[more and 'only in answers.tsv: '+text(more),fewer and 'only in grades.tsv: '+text(fewer)]))
 
 
 # spec-post-beta.md: Which grade does the whole module get?

@@ -2859,7 +2859,7 @@ p1237	bread-modular/big-modular	modules/32bit/hardware/s4/32bit.kicad_pcb	board	
 p1237	bread-modular/big-modular	modules/32bit/hardware/s4/32bit.kicad_sch	schematic	yes		no	p1237	readable		no	no				no	
 p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/32bit-es-gerbers.zip	gerbers	yes		no	p1237	readable		no	no			at least one flat pad	no	
 p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/32bit-es-panel-gerbers.zip	gerbers	no	front panel	no	p1237	readable		no	no			no flat pads and no holes for components	no	
-p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/README.md	BOM	yes		no	p1237	readable		no	no				no	
+p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/README.md	BOM	completes	same BOM as modules/32bit/jlcpcb/es1/assembly/bom.csv	no	p1237	readable		no	no				no	
 p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/assembly/bom.csv	BOM	yes		no	p1237	readable		no	no				no	
 p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/assembly/positions.csv	placement file	yes		no	p1237	readable		no	no	modules/32bit/hardware/s4/32bit.kicad_pcb			no	
 p1237	bread-modular/big-modular	modules/32bit/jlcpcb/es1/carrier/	gerbers	no	identical copy	no	p1237	readable		no	no			at least one flat pad	no	
@@ -3028,7 +3028,7 @@ p1244	bread-modular/big-modular	modules/env/docs/research.md	unknown	yes		no	p12
 p1244	bread-modular/big-modular	modules/env/firmware/README.md	unknown	yes		no	p1244	missing	no local copy	no	no				no	
 p1244	bread-modular/big-modular	modules/env/hardware/env.kicad_pcb	board	yes		no	p1244	readable		no	no				no	
 p1244	bread-modular/big-modular	modules/env/hardware/env.kicad_sch	schematic	yes		no	p1244	readable		no	no				no	
-p1244	bread-modular/big-modular	modules/env/jlcpcb/README.md	BOM	yes		no	p1244	readable		no	no				no	
+p1244	bread-modular/big-modular	modules/env/jlcpcb/README.md	BOM	completes	same BOM as modules/env/jlcpcb/assembly/bom.csv	no	p1244	readable		no	no				no	
 p1244	bread-modular/big-modular	modules/env/jlcpcb/assembly/bom.csv	BOM	yes		no	p1244	readable		no	no				no	
 p1244	bread-modular/big-modular	modules/env/jlcpcb/assembly/positions.csv	placement file	yes		no	p1244	readable		no	no	modules/env/hardware/env.kicad_pcb			no	
 p1244	bread-modular/big-modular	modules/env/jlcpcb/carrier/	gerbers	yes		no	p1244	readable		no	no			at least one flat pad	no	
@@ -3381,7 +3381,7 @@ p1258	bread-modular/big-modular	modules/usb-power-45w/docs/routing/continuation.
 p1258	bread-modular/big-modular	modules/usb-power-45w/docs/routing/input-control-copper.json	unknown	yes		no	p1258	missing	no local copy	no	no				no	
 p1258	bread-modular/big-modular	modules/usb-power-45w/hardware/usb-power-45w.kicad_pcb	board	yes		no	p1258	readable		no	no				no	
 p1258	bread-modular/big-modular	modules/usb-power-45w/hardware/usb-power-45w.kicad_sch	schematic	yes		no	p1258	readable		no	no				no	modules/usb-power-45w/hardware/02_positive_12v.kicad_sch | modules/usb-power-45w/hardware/04_fault_reset.kicad_sch | modules/usb-power-45w/hardware/01_usb_input.kicad_sch | modules/usb-power-45w/hardware/05_outputs_status.kicad_sch | modules/usb-power-45w/hardware/03_negative_converter.kicad_sch
-p1258	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/README.md	BOM	yes		no	p1258	readable		no	no				no	
+p1258	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/README.md	BOM	completes	same BOM as modules/usb-power-45w/docs/design/bom.csv	no	p1258	readable		no	no				no	
 p1258	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/assembly/bom.csv	BOM	completes	same BOM as modules/usb-power-45w/docs/design/bom.csv	no	p1258	readable		no	no				no	
 p1258	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/assembly/positions.csv	placement file	yes		no	p1258	readable		no	no	modules/usb-power-45w/hardware/usb-power-45w.kicad_pcb			no	
 p1258	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/carrier/	gerbers	yes		no	p1258	readable		no	no			at least one flat pad	no	
@@ -3767,7 +3767,7 @@ p878	coriolisinstruments/EurorackModules	Multibus/hardware/Multibus/gerbers_fron
 p878	coriolisinstruments/EurorackModules	Multibus/hardware/Multibus/gerbers_mainboard.zip	gerbers	yes		no	p878	readable		no	no			at least one flat pad	no	
 p878	coriolisinstruments/EurorackModules	Multibus/hardware/Multibus/gerbers_mainboard/	gerbers	yes		no	p878	readable		no	no			at least one flat pad	no	
 p1108	craftbeat/Buchla-257-Voltage_Processor	BOM/voltage_processor_BOM.csv	BOM	yes		no	p1108	readable		no	no				no	
-p1108	craftbeat/Buchla-257-Voltage_Processor	BOM/voltage_processor_BOM.pdf	BOM	yes		no	p1108	readable		no	no				no	
+p1108	craftbeat/Buchla-257-Voltage_Processor	BOM/voltage_processor_BOM.pdf	BOM	completes	same BOM as BOM/voltage_processor_BOM.csv	no	p1108	readable		no	no				no	
 p1108	craftbeat/Buchla-257-Voltage_Processor	gerber/	gerbers	yes		no	p1108	readable		no	no			at least one flat pad	no	
 p1108	craftbeat/Buchla-257-Voltage_Processor	kicad/voltage_processor-backups/voltage_processor-2021-05-29_080454.zip!voltage_processor.kicad_pcb	board	no	backup	yes	p1108	readable		no	no				no	
 p1108	craftbeat/Buchla-257-Voltage_Processor	kicad/voltage_processor-backups/voltage_processor-2021-05-29_080454.zip!voltage_processor.kicad_sch	schematic	no	backup	yes	p1108	unreadable	sheet absent from index or excluded: kicad/voltage_processor-backups/voltage_processor-2021-05-29_080454.zip!voltage_processor_section.kicad_sch	no	no				no	kicad/voltage_processor-backups/voltage_processor-2021-05-29_080454.zip!voltage_processor_section.kicad_sch
@@ -3806,7 +3806,7 @@ p884	cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic
 p884	cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	yes		yes	p884	readable		no	no				no	
 p884	cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	yes		yes	p884	readable		no	no				no	
 p884	cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip	gerbers	no	front panel	no	p884	readable		no	no			at least one flat pad	no	
-p884	cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/Moog 3P front panel 7-13-22.txt	BOM	yes		no	p884	readable		no	no				no	
+p884	cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/Moog 3P front panel 7-13-22.txt	BOM	completes	same BOM as BOM.txt	no	p884	readable		no	no				no	
 p884	cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/PnP_Moog 3P front panel 7-13-22_back.txt	placement file	yes		no	p884	readable		no	no	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd			no	
 p884	cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/PnP_Moog 3P front panel 7-13-22_front.txt	placement file	no	no components	no	p884	readable		no	no		no components		no	
 p884	cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip	gerbers	yes		no	p884	readable		no	no			no flat pads, but holes for components	no	
@@ -3924,7 +3924,7 @@ p367	dchwebb/Punck	Hardware_v1_1/jlcpcb/production_files/CPL-Punck_Components.cs
 p368	dchwebb/Retrospector	Hardware/Gerbers/Components/	gerbers	yes		no	p368	readable		no	no			at least one flat pad	no	
 p368	dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components-all-pos.csv	placement file	yes		no	p368	readable		no	no	Hardware/Retrospector_Components.kicad_pcb			no	
 p368	dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	yes		no	p368	readable		no	no				no	
-p368	dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	yes		no	p368	readable		no	no				no	
+p368	dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	completes	same BOM as Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	no	p368	readable		no	no				no	
 p368	dchwebb/Retrospector	Hardware/Gerbers/Controls/	gerbers	yes		no	p368	readable		no	no			at least one flat pad	no	
 p368	dchwebb/Retrospector	Hardware/Gerbers/Panel/	gerbers	no	front panel	no	p368	readable		no	no			at least one flat pad	no	
 p368	dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	yes		no	p368	readable		no	no				no	
@@ -4092,12 +4092,12 @@ p250	drahosj/VCO-1	VCO-1.sch	schematic	yes		no	p250	readable		no	no				no
 p250	drahosj/VCO-1	VCO-1.sch-bak	schematic	no	backup	no	p250	readable		no	no				no	
 p474	dslamnig/GHOQ	PLLHO/board_A_build/pllho_board_A_BOM.pdf	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
 p474	dslamnig/GHOQ	PLLHO/board_A_build/pllho_board_A_BOM.xls	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_B_build/pllho_board_B_BOM.pdf	BOM	completes	same BOM as PLLHO/board_B_build/pllho_board_B_BOM.xls	no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_B_build/pllho_board_B_BOM.xls	BOM	yes		no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_C_build/pllho_board_C_BOM.pdf	BOM	completes	same BOM as PLLHO/board_C_build/pllho_board_C_BOM.xls	no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_C_build/pllho_board_C_BOM.xls	BOM	yes		no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_D_build/pllho_board_D_BOM.pdf	BOM	completes	same BOM as PLLHO/board_D_build/pllho_board_D_BOM.xls	no	p474	readable		no	no				no	
-p474	dslamnig/GHOQ	PLLHO/board_D_build/pllho_board_D_BOM.xls	BOM	yes		no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_B_build/pllho_board_B_BOM.pdf	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_B_build/pllho_board_B_BOM.xls	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_C_build/pllho_board_C_BOM.pdf	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_C_build/pllho_board_C_BOM.xls	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_D_build/pllho_board_D_BOM.pdf	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
+p474	dslamnig/GHOQ	PLLHO/board_D_build/pllho_board_D_BOM.xls	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
 p474	dslamnig/GHOQ	PLLHO/board_E_build/pllho_board_E_BOM.pdf	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
 p474	dslamnig/GHOQ	PLLHO/board_E_build/pllho_board_E_BOM.xls	BOM	completes	same BOM as PLLHO/module_build/pllho_FULL_BOM.pdf	no	p474	readable		no	no				no	
 p474	dslamnig/GHOQ	PLLHO/gerbers/pllho_gerbers_board_A.zip	gerbers	yes		no	p474	readable		no	no			no flat pads, but holes for components	no	
@@ -4778,7 +4778,7 @@ p02	kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	no	automatic copy of KiCa
 p1137	kstammits/crimps	crimps/RenumParameters.txt	unknown	yes		no	p1137	missing	no local copy	no	no				no	
 p1137	kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	yes		no	p1137	readable		no	no				no	
 p1137	kstammits/crimps	crimps/bom/BOM.csv	BOM	completes	same BOM as crimps/bom/BOM.Guide.xlsx	no	p1137	readable		no	no				no	
-p1137	kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	yes		no	p1137	readable		no	no				no	
+p1137	kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	completes	same BOM as crimps/bom/BOM.Guide.xlsx	no	p1137	readable		no	no				no	
 p1137	kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	completes	same BOM as crimps/bom/BOM.Guide.xlsx	no	p1137	readable		no	no				no	
 p1137	kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	yes		no	p1137	readable		no	no				no	
 p1137	kstammits/crimps	crimps/k2.csv	BOM	completes	same BOM as crimps/bom/BOM.Guide.xlsx	no	p1137	readable		no	no				no	
@@ -5119,7 +5119,7 @@ p70	ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb	board	no	no c
 p70	ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb-bak	board	no	no components	yes	p70	readable		no	no				no	
 p70	ltrooney/diy-synth	sequencer/panel_board/panel_board.sch	schematic	no	no components	no	p70	readable		no	no				no	
 p70	ltrooney/diy-synth	sequencer/panel_board/panel_board.sch-bak	schematic	no	no components	no	p70	readable		no	no				no	
-p1185	luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	yes		no	p1185	readable		no	no				no	
+p1185	luislutz/BitMap	BOM/BitMap_BOM.pdf	BOM	completes	same BOM as BOM/BitMap_BOM.xlsx	no	p1185	readable		no	no				no	
 p1185	luislutz/BitMap	BOM/BitMap_BOM.xlsx	BOM	yes		no	p1185	readable		no	no				no	
 p1185	luislutz/BitMap	GERBER/BITMAP_BACK_PCB.zip	gerbers	yes		no	p1185	readable		no	no			at least one flat pad	no	
 p1185	luislutz/BitMap	GERBER/BITMAP_FRONT_PCB.zip	gerbers	yes		no	p1185	readable		no	no			at least one flat pad	no	
@@ -5266,7 +5266,7 @@ p381	microresearch/WORM	revival/worm001_revised.brd	board	yes		no	p380 | p381	un
 p381	microresearch/WORM	revival/worm001_revised_reducing.brd	board	yes		no	p380 | p381	unreadable	legacy PCBNEW-BOARD KiCad format is unsupported	no	no				no	
 p381	microresearch/WORM	revival/worm001_revised_reducing002.brd	board	yes		no	p380 | p381	unreadable	legacy PCBNEW-BOARD KiCad format is unsupported	no	no				no	
 p381	microresearch/WORM	revival/worm001_revised_reducing003.brd	board	yes		no	p380 | p381	unreadable	legacy PCBNEW-BOARD KiCad format is unsupported	no	no				no	
-p381	microresearch/WORM	worm_bom.pdf	BOM	yes		no	p380 | p381	readable		no	no				no	
+p381	microresearch/WORM	worm_bom.pdf	BOM	completes	same BOM as revival/new_worm3.csv	no	p380 | p381	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/	gerbers	yes		no	p1076	readable		no	no			at least one flat pad	no	
 p1076	microresearch/allcolours	all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	BOM	yes		no	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours.sch	schematic	yes		no	p1076	readable		no	no				no	all_colours_kicad/file5AD5ACBA.sch | all_colours_kicad/allcolfilter.sch | all_colours_kicad/ionorms.sch
@@ -7125,10 +7125,10 @@ p860	supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCB
 p860	supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_JLCXY.csv	placement file	yes		no	p860	readable		no	no		no board matches more than half		no	
 p860	supersynthesis/eurorack	Production Modules/SCANNER/jlcpcb/scanner_REV2_gerber.zip	gerbers	yes		no	p860	unreadable	no coordinate format	no	no			unknown	no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_BOM.csv	BOM	yes		no	p861	readable		no	no				no	
-p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	yes		no	p861	readable		no	no				no	
+p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCBOM.csv	BOM	completes	same BOM as Unreleased/PNGBL/PNGBL_V2_BOM.csv	no	p861	readable		no	no				no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_JLCXY.csv	placement file	yes		no	p861	readable		no	no		no board matches more than half		no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_PANEL_gerber.zip	gerbers	no	front panel	no	p861	readable		no	no			unknown	no	
-p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_XY.csv	placement file	yes		no	p861	readable		no	no		no board matches more than half		no	
+p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_XY.csv	placement file	completes	same placement file as Unreleased/PNGBL/PNGBL_V2_JLCXY.csv	no	p861	readable		no	no		same placement file as Unreleased/PNGBL/PNGBL_V2_JLCXY.csv		no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/PNGBL_V2_gerber.zip	gerbers	yes		no	p861	unreadable	no coordinate format	no	no			unknown	no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/SVF_V2.dch	schematic	yes		no	p861	unreadable	unsupported format	no	no				no	
 p861	supersynthesis/eurorack	Unreleased/PNGBL/SVF_V2.dip	board	yes		yes	p861	unreadable	unsupported format	no	no				no	
@@ -7229,10 +7229,10 @@ p728	tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	yes		no	p728	read
 p729	tkilla64/eurorack	bassbuddy/Gerber_bb_pnl_v2.zip	gerbers	yes		no	p729	readable		no	no			no flat pads and no holes for components	no	
 p729	tkilla64/eurorack	bassbuddy/Gerber_bb_v3.zip	gerbers	yes		no	p729	readable		no	no			at least one flat pad	no	
 p729	tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	yes		no	p729	readable		no	no				no	
-p729	tkilla64/eurorack	bassbuddy/build/README.md	BOM	yes		no	p729	readable		no	no				no	
+p729	tkilla64/eurorack	bassbuddy/build/README.md	BOM	completes	same BOM as bassbuddy/bass_buddy_bom.html	no	p729	readable		no	no				no	
 p730	tkilla64/eurorack	bmult/Gerber_bmult_pnl_v1.zip	gerbers	yes		no	p730	readable		no	no			no flat pads and no holes for components	no	
 p730	tkilla64/eurorack	bmult/Gerber_bmult_v2.zip	gerbers	yes		no	p730	readable		no	no			at least one flat pad	no	
-p730	tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-bom.csv	BOM	yes		no	p730	readable		no	no				no	
+p730	tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-bom.csv	BOM	completes	same BOM as bmult/bmult.html	no	p730	readable		no	no				no	
 p730	tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-cpl.csv	placement file	yes		no	p730	readable		no	no		no board matches more than half		no	
 p730	tkilla64/eurorack	bmult/bmult.html	BOM	yes		no	p730	readable		no	no				no	
 p731	tkilla64/eurorack	bmult2/Gerber_bmult2_pnl_v1.zip	gerbers	yes		no	p731	readable		no	no			no flat pads and no holes for components	no	
@@ -7242,7 +7242,7 @@ p731	tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	yes		no	p731	read
 p731	tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!positions.csv	placement file	yes		no	p731	readable		no	no		no board matches more than half		no	
 p731	tkilla64/eurorack	bmult2/bom_v1.csv	BOM	completes	same BOM as bmult2/Gerber_bmult2_v2.zip!bom.csv	no	p731	readable		no	no				no	
 p731	tkilla64/eurorack	bmult2/ibom.html	iBOM	yes		no	p731	readable		no	no				no	
-p731	tkilla64/eurorack	bmult2/positions_v1.csv	placement file	yes		no	p731	readable		no	no		no board matches more than half		no	
+p731	tkilla64/eurorack	bmult2/positions_v1.csv	placement file	completes	same placement file as bmult2/Gerber_bmult2_v2.zip!positions.csv	no	p731	readable		no	no		same placement file as bmult2/Gerber_bmult2_v2.zip!positions.csv		no	
 p732	tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	yes		no	p732	readable		no	no				no	
 p732	tkilla64/eurorack	busboard/Gerbers_busboard_v2.zip	gerbers	yes		no	p732	readable		no	no			at least one flat pad	no	
 p733	tkilla64/eurorack	cvc/bom/ibom.html	iBOM	yes		no	p733	readable		no	no				no	

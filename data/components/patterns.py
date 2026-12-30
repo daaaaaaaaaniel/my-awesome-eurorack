@@ -848,13 +848,33 @@ def contained(small,large):
 
 
 # crutch-post-beta.md: The same BOM in two files
+def agree(first,second):
+    """Two values: the same, or one has all words of the other"""
+    if valkey(first)==valkey(second):
+        return True
+    a,b = ({valkey(w) for w in re.split(r'[\s,;/()]+',v)}-{''} for v in (first,second))
+    return bool(a and b) and (a<=b or b<=a)
+
+
 def same_bom(small,large):
-    """Two dictionaries: reference -> its values."""
+    """Two dictionaries: reference -> its values, as the maker wrote them."""
     both = small.keys() & large.keys()
     valued = [ref for ref in both if small[ref] and large[ref]]
-    return (len(small)>0 and len(both)*10>=9*len(small)
-            and sum(bool(small[ref] & large[ref]) for ref in valued)*4>=3*len(valued)
-            and (len(valued)*2>=len(small) or len(both)*10>=9*len(large)))
+    fits = sum(any(agree(a,b) for a in small[ref] for b in large[ref]) for ref in valued)
+    return (len(small)>0 and len(both)*10>=9*len(small) and fits*4>=3*len(valued)
+            and (fits>0 or len(both)*10>=9*len(large) or not any(small.values()) and any(large.values())))
+
+
+def lists_repeated(lists):
+    """`lists`: (name, reference -> its values), the ones that count first. Returns: name -> the list that it repeats"""
+    kept,result = [],{}
+    for name,values in lists:
+        same = next((other for other,v in kept if same_bom(values,v)),None)
+        if same is None:
+            kept.append((name,values))
+        else:
+            result[name]=same
+    return result
 
 
 # crutch-post-beta.md: Boards and their placement files

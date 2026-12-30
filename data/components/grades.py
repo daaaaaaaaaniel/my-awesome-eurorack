@@ -6,8 +6,8 @@ from collections import Counter, defaultdict
 import json
 import re
 
-from common import encode
-from parts_table import Matches, individuals, refkey
+from common import NOT_KNOWN, encode
+from parts_table import Matches, individuals, of_other_boards, refkey, repeats, values_of
 from patterns import SIZE, another_package, footprint_name, placeholder, same_side, valkey
 from solder import IGNORE
 
@@ -252,6 +252,7 @@ def remarks(line):
 
 def set_grade(result,lines):
     counted=[l for l in lines if l['counts']]
+    result['smd_references']=[refkey(l['reference']) for l in counted if not is_unclear(l['row'])]
     lacks=[(l['reference'],lacking(l)) for l in counted if lacking(l)]
     remarked=sorted(((l['reference'],text) for l in counted for text in remarks(l)),key=lambda m:m[1]!=NOT_MARKED)
     result.update({k:sum(any(field==k for field,*_ in l['numbers']) for l in counted) for k in NUMBERS},
@@ -289,15 +290,43 @@ def grade_board(module,board,rows,placement_rows,other_rows,other_boards):
 
 
 # spec-post-beta.md: What if the program can't read any board of the module?
+def left_out(ref,row,others):
+    """Do all documents that name this component say that the factory doesn't get it?"""
+    said=[marks(r) & {'not fitted','not in BOM'} for _,rows in others for r in rows.fits(ref,row)]
+    return bool(said) and all(said)
+
+
+def beside(placed,other_rows):
+    """For each placement file: the other documents, without those of other boards"""
+    lists=defaultdict(list)
+    for r in other_rows:
+        lists[r['document'],r['kind']].append(r)
+    lists={k:values_of(v) for k,v in lists.items() if k[1] in ('BOM','iBOM')}
+    result={}
+    for document in dict.fromkeys(r['document'] for r in placed):
+        named={refkey(ref) for ref,r in individuals(placed) if r['document']==document}-{''}
+        apart=of_other_boards(named,lists)
+        result[document]=Documents([r for r in other_rows if (r['document'],r['kind']) not in apart])
+    return result
+
+
 def grade_placement(module,placed,other_rows):
     """`placed`: the rows of the placement files, completed by the other documents"""
-    found=[(ref,r) for ref,r in individuals(placed) if eligible(r)]
+    others=beside(placed,other_rows)
+    named=[(ref,r) for ref,r in individuals(placed) if eligible(r)]
+    out=[p for p in named if left_out(*p,others[p[1]['document']])]
+    found=[p for p in named if not any(p[0]==ref and p[1] is r for ref,r in out)]
     smd=[p for p in found if eligible_smd(p[1])]
     if not any(r['soldered']=='SMD' for _,r in smd):
         smd=[]
     unclear=[p for p in found if is_unclear(p[1])]
     # Each placement file can be for another board, but a number in one of them counts for the same component in another one.
-    lines=lines_of(module,'',smd+unclear,Documents([]),Documents(other_rows),Rows(placed))
+    lines=[]
+    for document,documents in others.items():
+        def of(items):
+            return [p for p in items if p[1]['document']==document]
+        lines+=lines_of(module,'',of(smd+unclear),Documents([]),documents,Rows(placed))
+        lines+=[dict(l,counts=False,position='') for l in lines_of(module,'',of([p for p in out if is_smd(p[1])]),Documents([]),documents,Rows(placed))]
     files=Rows(placed)
     for l in lines:
         l['numbers']=numbers_of(l['row'],{1:files.fits(l['reference'],l['row'])}) if not l['numbers'] else l['numbers']
@@ -316,6 +345,8 @@ def each(rows):
     for row in rows:
         refs=json.loads(row['references']) or ['']
         facts=json.loads(row['variants']) if row['variants'] else []
+        if refs==[''] and row['quantity']!=NOT_KNOWN:
+            refs=refs*int(row['count'])
         for i,ref in enumerate(refs):
             yield ref,dict(row,component_kind=facts[i][0],soldered=facts[i][1]) if i<len(facts) else row
 
@@ -342,12 +373,13 @@ def grade_documents(module,named,other_rows):
     if not smd:
         return dict(smd=0,unclear=len(unclear),reason=NO_SMD_KNOWN),[]
     twice={k for k,n in Counter((refkey(ref),r['document']) for ref,r in smd+unclear).items() if n>1}
-    lines,lacks,seen=[],[],defaultdict(set)
-    for ref,row in sorted(smd+unclear,key=lambda p:not p[1]['value']):
-        value=valkey(row['value'])
-        if ref and (value in seen[refkey(ref)] or not value and seen[refkey(ref)]) and (refkey(ref),row['document']) not in twice:
-            continue                                   # another BOM names it too
-        seen[refkey(ref)].add(value)
+    lines,lacks,copy_of,seen=[],[],repeats(named),defaultdict(set)
+    for ref,row in sorted(smd+unclear,key=lambda p:(p[1]['document'] in copy_of,not p[1]['value'])):
+        document=row['document']
+        said=seen[copy_of.get(document,document),refkey(ref)]
+        if refkey(ref) and said-{document}:
+            continue                                   # this document repeats another one, which names it too
+        said.add(document)
         fitting,contradictions=compare(ref,row,Documents([]),Documents(other_rows),Rows([]))
         line=dict(module=module,board='',reference=ref,row=row,counts=True,contradictions=contradictions,position='',numbers=numbers_of(row,fitting))
         lines.append(line)

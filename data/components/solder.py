@@ -5,7 +5,7 @@ from math import comb
 import json
 
 from part_numbers import highest
-from parts_table import CLASS, Matches, refkey, socketed, valkey
+from parts_table import CLASS, Matches, of_other_boards, refkey, socketed, valkey, values_of
 from patterns import placeholder
 
 # spec-post-beta.md: How does the program work out the answer?
@@ -326,6 +326,8 @@ def completed(parts):
     if len(parts)<2 or not any(gap(r) for rows in parts.values() for r in rows):
         return before
     index = {source:Matches(rows) for source,rows in parts.items()}
+    lists = {source:values_of(rows) for source,rows in parts.items() if source[1] in ('BOM','iBOM')}
+    apart = {source:of_other_boards(set(index[source].index),lists) if source[1]=='placement file' and len(lists)>1 else set() for source in parts}
     def of(source,row):
         refs = json.loads(row['references'])
         infos = json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]*len(refs)
@@ -333,8 +335,8 @@ def completed(parts):
         for ref,info in zip(refs,infos):
             helpers = []
             if ('unknown' in info[:2] or info[4]=='yes') and not placeholder(ref):
-                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)],
-                                      [r for other,m in index.items() if other!=source for r in m.sockets(ref)])
+                near = [m for other,m in index.items() if other!=source and other not in apart[source]]
+                info,helpers = filled(info,[r for m in near for r in m.matches(ref,row)],[r for m in near for r in m.sockets(ref)])
             found.append(tuple(info))
             sources += [(r['document'],r['kind']) for r in helpers]
         if found==[tuple(i) for i in infos]:

@@ -407,7 +407,7 @@ The letter behind each path stands for the contents. Two documents with the same
 
 The program often has to know whether two documents, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `100n` and `0.1uF`. [crutch-post-beta.md](crutch-post-beta.md#spelling-of-values-and-references) says which spellings count as the same.
 
-When the program counts components, this isn't enough for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
+When the program counts components, this isn't enough for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. For the answer, step 4 takes this uncertainty into account. For [the numbers](#what-is-in-answerstsv) and [the grade](#assembly-grade), it has to decide. So it looks at all components together: if [one document repeats the other](crutch-post-beta.md#the-same-bom-in-two-files), each component counts once. If not, the documents belong to different boards, and each component counts for each of them.
 
 ## Which board does a placement file belong to?
 
@@ -799,7 +799,7 @@ There is one line for each module. An empty field means that there is nothing to
 - **What isn't counted:** accessories, everything that is `not a component`, and optional components that the program has left out for the answer.
 - **If the references and the quantity don't match,** the number of references counts here. A row whose quantity isn't known counts as one component.
 - **The numbers have to fit the program's answer.** A test checks this for every module. If the answer is `THT`, `smd` is 0. If it is `SMD`, `smd` is at least 1, `tht_chips` is 0, and `tht` contains no socket and at most five components that aren't transistors. If it is `both`, `smd` and `tht` are at least 1. If a module doesn't fit, either the way of counting or the answer is wrong.
-- **If two boards have a component with the same reference and value,** it counts twice, because each board has its own `R1`. In all other documents, it counts once. If one of them shows it as SMD and the other as THT, it's in `unclear`.
+- **If two boards have a component with the same reference and value,** it counts twice, because each board has its own `R1`. The same holds for two BOMs, iBOMs or schematics, unless [one of them repeats the other](crutch-post-beta.md#the-same-bom-in-two-files). Then it counts once, also if they spell its value differently. If one of them shows it as SMD and the other as THT, it's in `unclear`.
 - **If several modules share a document,** all of its components count for each of them, although some belong to another module.
 - **If the program has counted nothing,** all six fields are empty and not 0. That is the case if only gerbers show the answer, if a board is missing, or if the documents are only on a web page.
 
@@ -984,7 +984,8 @@ All components are SMD components on the front of a KiCad board, unless they say
 If there is a placement file, the module gets one grade from the placement files, because a factory can work with them. The program then looks at the components that they name, and takes from the other documents which of them are SMD and which have a number. As the placement files have the position of each of these components, the grade is `cpl-ready`.
 
 - **Components of which nobody knows whether they are SMD:** often, no document says how a component is soldered. `grades.tsv` then counts it separately as unclear, and not as SMD. This doesn't change the grade, because the file has the position anyway.
-- **The same reference in two placement files:** these are two components, because each file belongs to another board or to another side of it.
+- **The same reference in two placement files:** these are two components, because each file belongs to another board or to another side of it. But if [one file repeats the other](crutch-post-beta.md#the-same-bom-in-two-files), the program only counts the larger one.
+- **Components that the factory doesn't get:** if other documents name a component, and all of them mark it as `not fitted` or `not in BOM`, it doesn't count, although the placement file names it. A factory only places what is in its BOM (seen in p718, p726 and p858). It stays in `factory-parts.tsv` with the contradiction `another mark`.
 - **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same board. The program records them in `factory-parts.tsv` as `not in the placement file`, although there is no board to compare with. On 2026-12-28, this concerned one component, `Power` in p218.
 - **If the program doesn't know of any component that it is SMD,** there is no grade, unless all of them are THT, which leads to `no-smd`. The reason is then `nothing says whether the components are SMD`.
 
@@ -1016,7 +1017,8 @@ The package isn't on this list, because the program can't tell that a component 
 - **If no component is known to be SMD,** but some could be, there is no grade either. The reason is `nothing says whether the components are SMD`. If all components are THT, there is nothing to grade, and the reason stays `not available` or that the board is unreadable or missing. (`no-smd` needs a board or a placement file, because it says something about a factory order.)
 - **If the list is also for other modules** with different hardware, nobody can tell which components belong to this one. There is no grade, and the reason is `the parts list is also for other modules`.
 - **If a board or a schematic is missing,** and the THT/SMD answer therefore stays open, there is no grade.
-- **Several documents:** each of them can complete the others, for example with a number or a description. If two documents name the same reference with the same value, or one of them without a value, it is one component. If they name different values, the program saves the contradiction, as it does with a board, and the grade stays. In p738, for example, `R22` is `1k` in the iBOM and `100` in the BOM.
+- **Several documents:** each of them can complete the others, for example with a number or a description. If a BOM and an iBOM name the same reference, it is one component. If they name different values, the program saves the contradiction, as it does with a board, and the grade stays. Two documents of the same kind count as in [the numbers](#what-is-in-answerstsv): once if one repeats the other, and both if they belong to different boards. In p738, for example, `R22` is `1k` in the iBOM and `100` in the BOM.
+- **A row without a reference** stands for as many components as its quantity says.
 - **An iBOM shows positions on a drawing,** but the program doesn't read them as a placement file. So a module with only an iBOM gets `parts-identified`.
 - **What the program can't see:** a BOM can leave out a whole board, such as the expander of p695, if this board is unreadable too. The THT/SMD answer rests on the same list and has the same gap.
 
@@ -1080,6 +1082,17 @@ Somebody who looks for modules that a factory can assemble needs one grade for e
 | `main: cpl-ready, control: needs-cleanup` | needs-cleanup | |
 | `main: no-smd, control: no-smd` | no-smd | |
 | `main: cpl-ready, control: missing` | | `grade_reason` is `control: missing` |
+
+### Why can the two numbers of SMD components differ?
+
+`answers.tsv` and `grades.tsv` both say how many SMD components a module has, but they answer different questions. `answers.tsv` counts what the builder needs, and `grades.tsv` counts what a factory has to place. So for some modules, both numbers are right although they differ:
+
+- **Marks:** the maker has marked a component as `not fitted`, `not in BOM`, `not in placement file`, `board only` or optional. The two numbers [treat these marks differently](#what-do-the-makers-marks-mean-for-the-builder).
+- **Not in the placement file:** the module has no board that the program can read, and only the BOM names the component. Then the factory doesn't get a position for it (seen in p218).
+
+Every other difference shows that one of the numbers is wrong, or that the documents contradict each other. So at the end of each run, the program compares the references behind the two numbers. If a component is only in one of them, and none of these reasons explains it, the module is in `report.tsv` with the names of these components, and the program prints it. For modules without an answer or without a grade, there is nothing to compare.
+
+The comparison only looks at whether there is such a mark, not at whether it explains the difference completely. It doesn't notice a mistake that is in both numbers either, for example if both of them count a BOM twice.
 
 # When the program runs again
 

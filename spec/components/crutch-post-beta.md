@@ -590,8 +590,11 @@ A reference that is on two of the boards has the same footprint and the same val
 **Pattern:** the program begins with the BOM that has the most references, and keeps it. Then it goes on to the next smaller BOM, and compares it with each larger one that it has kept. It only counts as a copy if all of these are true for one of them:
 
 - At least nine in ten of its references are also in the larger BOM.
-- Of the references that have a value in both BOMs, at least three in four have the same value.
-- At least half of its references have a value in both BOMs. If not, at least nine in ten references of the larger BOM also have to be in the smaller one.
+- Of the references that have a value in both BOMs, the values agree for at least three in four. Two values agree if they are [the same](#spelling-of-values-and-references), or if one contains all words of the other, such as `100nF` and `100nF Unpolarized capacitor` (seen in p730 and p1185).
+- Something shows that the references mean the same components, and don't just happen to have the same names. One of these is enough:
+  - At least one value agrees (seen in p474, where the program can read only a few of the values in the PDF).
+  - At least nine in ten references of the larger BOM are also in the smaller one.
+  - The smaller BOM has no values at all, but the larger one has. Then it is only a list of some components, for example in a README (seen in p729).
 
 The name and the format of the files don't matter. If two BOMs have equally many references, one that isn't a PDF counts as the larger one, because the program can misread the columns of a PDF. After that, the one counts that says for more components whether they are SMD or THT. If that doesn't settle it, the one whose path comes first in the alphabet counts. Things of the kinds `accessory`, `chip socket` and `not a component` don't count here.
 
@@ -599,6 +602,7 @@ The name and the format of the files don't matter. If two BOMs have equally many
 
 - If a module has two different boards, and the BOM of one of them happens to have the same references and mostly the same values as the BOM of the other, its components are missing.
 - A BOM without references is never recognised as a copy, so its components count twice.
+- If a maker publishes two versions of a board with different parts, both BOMs count (seen in p174, which has one board for pushbuttons and one for toggle switches).
 - If a part of the values is misread, both BOMs count.
 
 ### Examples: `boms_used(boms)`
@@ -609,9 +613,20 @@ The name and the format of the files don't matter. If two BOMs have equally many
 | `all.csv: R1-R20 10k, C1-C20 100n; factory.csv: C1-C20 100n` | all.csv | |
 | `main.csv: R1-R20 10k; control.csv: R1-R10 47k` | control.csv, main.csv | the values differ |
 | `main.csv: R1-R20; control.csv: R1-R10` | control.csv, main.csv | nothing shows that these are the same components |
+| `a.csv: R1-R20 100nF; b.html: R1-R20 100nF Unpolarized capacitor` | a.csv | one value contains the other |
+| `full.pdf: R1-R20 10k, C1-C20; board.xls: R1-R2 10k, C1-C20` | full.pdf | few values, but they agree |
+| `bom.html: R1-R20 10k; README.md: R1-R5` | bom.html | the smaller one has no values at all |
+| `front.csv: R1-R20 10k; back.csv: R1-R10 10k, R11-R20 47k` | back.csv, front.csv | two boards, and only half of the values agree |
 | `a.csv: R1-R20; b.csv: R1-R19` | a.csv | nearly all references are the same |
 
 Behind each file name are the references, and their value if there is one.
+
+**The same pattern is used for other documents too:**
+
+- **iBOMs and schematics:** if two of them name the same components, [the numbers](spec-post-beta.md#what-is-in-answerstsv) count each component only once (seen in p279).
+- **Placement files of a module without a readable board:** if one repeats another, the program doesn't count it, and it completes the other one like a smaller BOM (seen in p731 and p861). Such files often have no values. Then nearly all references of both files have to be the same. So a file for the front of a board and another one for its back both count.
+
+**Which BOM belongs to a placement file?** This only matters if the module has several BOMs or iBOMs, and no board that the program can read. If one of them names at least nine in ten references of the placement file, those of the same kind that name fewer belong to another board, unless they are copies of the first one. The program then takes nothing from them for this placement file (seen in p728, where both boards have an `R5`).
 
 ## Spelling of values and references
 
