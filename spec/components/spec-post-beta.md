@@ -415,7 +415,50 @@ A module can have several boards, and file names don't show reliably which of th
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
-The program doesn't work out which schematic belongs to which board, because no result needs it. One schematic can also cover several boards.
+For schematics, BOMs and iBOMs, [the next section](#which-components-count) says how the program finds out which circuit board they describe.
+
+## Which components count?
+
+A module often has several documents, and each of them can name components that the others lack. The parts table shows what each document says. From this, the program works out once, for the whole module, which components count. The THT/SMD answer and the numbers in `answers.tsv` are both based on that. The [assembly grade](#assembly-grade) has its own rule, because a factory can only place what is on the board.
+
+'We should use all of them' (d, 2026-12-28). But using all documents doesn't mean adding everything that they name. Many differences come from an older version of the board, or from a different spelling. So the program goes through three steps.
+
+**1. Which circuit board does each document describe?** A module can consist of several circuit boards, and there isn't always a board file for each of them. So the program compares each schematic, BOM and iBOM with the boards of the module, one by one and all of them together. Kinds of documents that the module has no board for are compared with each other in the same way. There are three possible results:
+
+- **The same circuit board:** at least nine in ten references of the smaller document are in the larger one, and the values agree for at least three in four of them. These are the same limits as for [a BOM in two files](crutch-post-beta.md#the-same-bom-in-two-files).
+- **Another circuit board,** which has no document of a better kind. All of these have to be true:
+  - The document names at least ten components with a reference.
+  - Fewer than half of these references are in the other documents, and of those, the values agree for fewer than six in ten.
+  - Both sides name a value for at least half of their components.
+  - At least half of the components with a value can't be counted already. For this, the program compares how many components of each value there are. If a schematic has twelve of `10k` and the board has four, eight are new. Without this condition, a board with new references would count twice (seen in p923 and p926).
+- **Unclear:** everything else.
+
+**2. Which document counts for a circuit board?** The program uses the first of these that describes it: board, iBOM, layout drawing, BOM, schematic. It decides this for each circuit board and not for the whole module. For example, p304 has a board file for one circuit board, but its other circuit board seems to exist only as a schematic. Both count.
+
+**3. What do the other documents of the same circuit board add?**
+
+- **Details** that are missing, such as whether a component is SMD or THT. [They complete each other](#which-documents-does-the-program-use-for-the-answer), but never overrule the document that counts.
+- **Components that a board, an iBOM or a layout drawing lacks** don't count. These documents show every place where something is soldered, so there is no place for such a component. It usually belongs to another version of the board.
+- **Components that a BOM or a schematic lacks** can count, because these documents can be incomplete. This also holds for a smaller BOM that only completes a larger one. A component counts if the document that counts doesn't have its reference, but has its value and names fewer components of this value. For example, one BOM of p14 names a diode `1N4148` that the larger BOM lacks. If the value isn't there at all, it can be a different spelling, so the component doesn't count.
+
+**What doesn't count is recorded.** `module-documents.tsv` says for each document which circuit board it describes, or that this is unclear and why. It also has the references that only this document names and that don't count. So nothing is lost without a trace, and the website can tell the reader about it.
+
+**What this doesn't solve:**
+
+- **Old versions:** if nothing in the name of a document shows its version, the program can take an old version for another circuit board (seen in p554, in a folder called `OldVersions`).
+- **Components that are wired in** and not soldered to the board don't count if only the BOM names them, although the builder needs them.
+- **Components without a reference** in a document that doesn't count are never added.
+
+### Examples: `components_that_count(documents)`
+
+| documents | result | Remark |
+|---|---|---|
+| `main.kicad_pcb: R1-R20 10k; main.csv: R1-R20 10k` | 20 | |
+| `main.kicad_pcb: R1-R20 10k; main.csv: R1-R21 10k` | 20 | the board has no place for `R21` |
+| `main.csv: R1-R20 10k; main.kicad_sch: R1-R21 10k` | 21 | the BOM can be incomplete |
+| `main.csv: R1-R20 10k; main.kicad_sch: R1-R20 10k, R21 47k` | 20 | `47k` can be a different spelling, so `R21` is only recorded |
+| `control.kicad_pcb: R1-R20 10k; main.kicad_sch: R1-R15 47k, R21-R40 100n` | 55 | another circuit board that exists only as a schematic |
+| `main.kicad_pcb: R1-R20 10k; layout.pdf: R101-R120 10k` | 20 | the same circuit board with new references, so the PDF is unclear |
 
 ## What is in `module-documents.tsv`?
 
@@ -575,11 +618,11 @@ The documents of a module can disagree. For example, a BOM can be older than the
 - **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
 - **What stays open** isn't filled with a guess. A BOM can name many THT components and not a single SMD one, but say nothing about the rest. Then the module is probably THT, but the answer stays blank, and the reason says so: 'probably THT: the BOM names only THT parts, but doesn't say it for all, and nothing confirms it'. For a schematic, it says 'the schematic'. So somebody who looks at the blanks can begin with these. [This pattern](crutch-post-beta.md#boms-and-schematics-that-only-name-tht-parts) says when the reason is used.
 
-The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
+The program ignores everything of the kinds `accessory` and `not a component`. Then it looks for the answer in this order:
 
-1. **Board, iBOM, layout drawing, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the other documents and the gerbers can't settle what this kind leaves open, the answer stays blank.
-2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
-3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
+1. **The components that count.** [Step 3](#which-components-count) says which these are, for each circuit board of the module. They have to contain something other than panel hardware, also if this is a component of unknown kind. If the other documents and the gerbers can't settle what they leave open, the answer stays blank.
+2. **Gerbers,** if nothing but panel hardware counts. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
+3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the panel hardware that counts. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 
 ### Examples: `completed(component, elsewhere)`
 
@@ -786,7 +829,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |
 | the other fields | the documents that the program's answer comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels, or because they are too large |
 
-**The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
+**The numbers of components** show why the program's answer is as it is. They count [the components that count](#which-components-count), after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
 
 - **Each component is in only one of these four:**
   - `smd`: all SMD components, also SMD panel hardware, because the answer treats it in the same way
