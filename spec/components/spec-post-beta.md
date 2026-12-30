@@ -423,11 +423,15 @@ For schematics, BOMs and iBOMs, [the next section](#which-components-count) says
 
 A module often has several documents, and each of them can name components that the others lack. The parts table shows what each document says. From this, the program works out once, for the whole module, which components count. The THT/SMD answer and the numbers in `answers.tsv` are both based on that. The [assembly grade](#assembly-grade) has its own rule, because a factory can only place what is on the board.
 
-[Which documents does the program use for a module?](#which-documents-does-the-program-use-for-a-module) comes first. It has already left out copies, old versions and documents that repeat a larger one. This section only decides about the documents that are left. A smaller BOM and the schematic of a smaller board (points 7 and 8 there) never count by themselves, but they can add something in step 3.
+[Which documents does the program use for a module?](#which-documents-does-the-program-use-for-a-module) comes first. It has already left out copies, old versions, and boards and BOMs that repeat a larger one. This section only decides about the documents that are left. A smaller BOM and the schematic of a smaller board (points 7 and 8 there) never count by themselves, but they can add something in step 3.
 
 'We should use all of them' (d, 2026-12-28). But using all documents doesn't mean adding everything that they name. Many differences come from an older version of the circuit board, or from a different spelling. So the program goes through three steps.
 
-**1. It begins with the best kind of document that the module has.** The order is board, iBOM, layout drawing, BOM, schematic. The best kind is the first one that names something other than panel hardware. If none does, it is the first one that names any panel hardware. All documents of this kind count, and each of them describes a circuit board of its own, because the repeated ones are already left out. For example, if a module has no board and no iBOM, but one BOM for its main board and another one for its control board, both BOMs count.
+**1. It begins with the best kind of document that the module has.** The order is board, iBOM, layout drawing, BOM, schematic. The best kind is the first one that names something other than panel hardware. If none does, it is the first one that names any panel hardware. All documents of this kind count. For example, if a module has no board and no iBOM, but one BOM for its main board and another one for its control board, both BOMs count.
+
+There is one exception: if one of these documents repeats another one, only the larger one counts, and the smaller one can add something in step 3. Boards and BOMs that repeat a larger one are already left out, but iBOMs and schematics aren't. For them, [the same pattern](crutch-post-beta.md#the-same-bom-in-two-files) decides it here. For example, p279 has two schematics with the same 82 components, `gamma001.sch` and `gamma001_revised.sch`. They count once.
+
+The program then assumes that the remaining documents describe different circuit boards. It can't prove that, see 'What this doesn't solve'.
 
 **2. It looks for circuit boards that only another kind of document describes.** For this, it goes through the other documents in the same order, and compares each of them with the documents that count so far, one by one and all of them together. There are three possible results:
 
@@ -450,6 +454,7 @@ A module often has several documents, and each of them can name components that 
 **What this doesn't solve:**
 
 - **Old versions:** if nothing in the name of a document shows its version, the program can take an old version for another circuit board (seen in p554, in a folder called `OldVersions`).
+- **Two versions of the same circuit board** both count if they differ too much for the pattern, and their components count twice (seen in p174, which has one BOM for pushbuttons and one for toggle switches, and in p243 with the boards `ilse` and `ilseREV2`). The program can't tell this from two circuit boards of one module.
 - **Components that are wired in** and not soldered to the board don't count if only the BOM names them, although the builder needs them.
 - **Components without a reference** in a document that doesn't count are never added.
 
@@ -463,6 +468,7 @@ A module often has several documents, and each of them can name components that 
 | `main.csv: R1-R20 10k; main.kicad_sch: R1-R20 10k, R21 47k` | 20 | `47k` can be a different spelling, so `R21` is only recorded |
 | `control.kicad_pcb: R1-R20 10k; main.kicad_sch: R1-R15 47k, R21-R40 100n` | 55 | another circuit board that exists only as a schematic |
 | `main.csv: R1-R20 10k; control.csv: R1-R6 47k` | 26 | two BOMs, and neither repeats the other |
+| `main.kicad_sch: R1-R20 10k; main_revised.kicad_sch: R1-R20 10k` | 20 | the second schematic repeats the first |
 | `main.kicad_pcb: R1-R20 10k; layout.pdf: R101-R120 10k` | 20 | the same circuit board with new references, so the PDF is unclear |
 
 ## What is in `module-documents.tsv`?
