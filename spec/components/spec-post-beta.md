@@ -459,7 +459,6 @@ The program then assumes that the remaining documents describe different circuit
 - **Components that are wired in** and not soldered to the board don't count if only the BOM names them, although the builder needs them.
 - **Components without a reference** in a document that doesn't count are never added.
 - **A small circuit board** with fewer than ten components stays unclear if it has no document of the best kind. So its components don't count.
-- **The assembly grade** doesn't know a circuit board that has no board file. So p304 is `cpl-ready`, although nobody has the positions for its second circuit board.
 
 ### Examples: `components_that_count(documents)`
 
@@ -958,6 +957,8 @@ This table is for a board that the program can read. [Without one](#what-if-the-
 
 If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 
+**A circuit board without a board file** gets a line and a grade of its own too ('each board should get graded separately', d, 2026-12-30). This is the case if [only another document describes it](#which-components-count), for example a schematic. The program grades it like [a module without a board and without a placement file](#what-if-there-is-no-placement-file-either), but only with the components of this circuit board. So the best grade that it can get is `parts-identified`. If it gets none, the reason is `no board file`, and `lacking` says what the documents leave open. In p304, for example, `shiitakevmctl.brd` keeps its grade, whatever the circuit board of `shiitakevm.sch` gets.
+
 ### What doesn't change the grade?
 
 The program saves three things because they are useful for somebody who orders, although they never change a grade:
@@ -1112,9 +1113,9 @@ All components are SMD, unless they say something else. A `-` means that there i
 
 `factory-parts.tsv` stays on this computer, like `parts-table.tsv`. The website only uses `grades.tsv`. The program makes both from the same lines, so they can't disagree.
 
-**`grades.tsv` has one line for each board,** and one for each module without a board that the program can read. It contains:
+**`grades.tsv` has one line for each board,** one for each circuit board without a board file, and one for each module without a board that the program can read. It contains:
 
-- the name of the board, the grade or the reason why there is none, and whether the board is new
+- the name of the board, or of the document that describes the circuit board instead, the grade or the reason why there is none, and whether the board is new
 - the number of SMD components, the number of components that are unclear, and how many of them have a number and from which shop
 - the placement files that belong to the board
 - `contradictions`: the contradictions between the board and its placement files, with the references of the components and what each file says
@@ -1140,6 +1141,7 @@ Somebody who looks for modules that a factory can assemble needs one grade for e
 | `main: cpl-ready, control: needs-cleanup` | needs-cleanup | |
 | `main: no-smd, control: no-smd` | no-smd | |
 | `main: cpl-ready, control: missing` | | `grade_reason` is `control: missing` |
+| `main: cpl-ready, control: no board file` | | `grade_reason` is `control: no board file` |
 
 ### Why can the two numbers of SMD components differ?
 
@@ -1147,7 +1149,6 @@ Somebody who looks for modules that a factory can assemble needs one grade for e
 
 - **Marks:** the maker has marked a component as `not fitted`, `not in BOM`, `not in placement file`, `board only` or optional. The two numbers [treat these marks differently](#what-do-the-makers-marks-mean-for-the-builder).
 - **Not in the placement file:** the module has no board that the program can read, and only the BOM names the component. Then the factory doesn't get a position for it (seen in p218).
-- **No board file:** the module has a board for one circuit board, but only another document describes the other one. Then only `answers.tsv` counts the components of that one, because the program gives no grade without a board (seen in p304).
 
 Every other difference shows that one of the numbers is wrong, or that the documents contradict each other. So at the end of each run, the program compares the references behind the two numbers. If a component is only in one of them, and none of these reasons explains it, the module is in `report.tsv` with the references of these components, and the program prints it. For modules without an answer or without a grade, there is nothing to compare.
 
