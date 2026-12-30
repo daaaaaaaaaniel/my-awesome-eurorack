@@ -422,7 +422,7 @@ For schematics, BOMs and iBOMs, [the next section](#which-components-count) says
 
 A module often has several documents, and each of them can name components that the others lack. The parts table shows what each document says. From this, the program works out once, for the whole module, which components count. The THT/SMD answer and the numbers in `answers.tsv` are both based on that. The [assembly grade](#assembly-grade) has its own rule, because a factory can only place what is on the board. The [generated BOMs](#generated-bom) have one too, because each of them is made from a single board or schematic.
 
-Accessories and everything that is `not a component` never count. What is still uncertain about the components that count, for example whether the builder needs one that is marked `not fitted`, is [settled in step 4](#what-if-the-documents-are-incomplete).
+Two [kinds of components](#what-kind-of-component-is-it) never count: `accessory`, such as knobs and screws, and `not a component`, such as holes and test points. What is still uncertain about the components that count, for example whether the builder needs one that is marked `not fitted`, is [settled in step 4](#what-if-the-documents-are-incomplete).
 
 [Which documents does the program use for a module?](#which-documents-does-the-program-use-for-a-module) comes first. It has already left out copies, old versions, and boards and BOMs that repeat a larger one. This section only decides about the documents that are left. A smaller BOM and the schematic of a smaller board (points 7 and 8 there) never count by themselves, but they can add something in step 3.
 
