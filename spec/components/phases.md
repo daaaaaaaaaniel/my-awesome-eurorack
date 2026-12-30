@@ -35,6 +35,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Which documents count*
 
+- <a id="rules-without-code"></a>**Some rules in [spec-post-beta.md](spec-post-beta.md) have no code yet** (2026-12-30):
+  - [Which components count?](spec-post-beta.md#which-components-count) is a draft that d hasn't approved. In [the trial](trials.md), it added components in five modules, and none of these supports the rule. The sentences about it in the sections on `module-documents.tsv`, on incomplete documents and on `answers.tsv` depend on the same decision.
+  - A circuit board without a board file gets a line and a grade of its own in `grades.tsv`. d has decided this ('each board should get graded separately', 2026-12-30), but to find such a circuit board, the program needs a rule like the one in the draft.
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
 - Assembly templates and boards that are only an empty template count as boards, until somebody names them in `data/components-skips.tsv`.
 - When a maker's board is empty, but there is a backup of it, the backup counts as a board of its own, because the program leaves out empty boards before it looks for backups. If we have no copy of the backup, the answer is blank. This happens in 11 modules, for example p70, p212 and p266.

@@ -420,6 +420,8 @@ For schematics, BOMs and iBOMs, [the next section](#which-components-count) says
 
 ## Which components count?
 
+**The program doesn't work like this yet, and d hasn't approved these rules** (2026-12-30). [What the program doesn't do yet](phases.md#rules-without-code) lists the other places on this page that depend on them.
+
 A module often has several documents, and each of them can name components that the others lack. The parts table shows what each document says. From this, the program works out once, for the whole module, which components count. The THT/SMD answer and the numbers in `answers.tsv` are both based on that. The [assembly grade](#assembly-grade) has its own rule, because a factory can only place what is on the board. The [generated BOMs](#generated-bom) have one too, because each of them is made from a single board or schematic.
 
 Two [kinds of components](#what-kind-of-component-is-it) never count: `accessory`, such as knobs and screws, and `not a component`, such as holes and test points. What is still uncertain about the components that count, for example whether the builder needs one that is marked `not fitted`, is [settled in step 4](#what-if-the-documents-are-incomplete).
