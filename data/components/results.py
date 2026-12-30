@@ -7,8 +7,8 @@ from itertools import groupby
 import json
 import re
 
-from answers import (COMPARED, DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
-                     module_grade, tally, with_entry)
+from answers import (COMPARED, DIFFER, DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, counted, fits,
+                     module_grade, tally, unexplained, with_entry)
 from common import (LEFT_OUT, NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, digest, message, options,
                     parallel, read_state, read_table, state_dir, tsv, write_state)
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
@@ -239,18 +239,19 @@ def calculate(module,all_docs,all_parts,old,stamps):
     settled=evidence(docs,selected_too+layers,excluded)
     def answer():
         result,possible=decided(named)
-        counted=named
+        counts_for=named
         if optional and result['answer']!='THT' and kind!='gerbers' and not reason:
             other,needed=decided([r for r in named if 'optional' not in marks_of(r)])
             counts=answer_with_optional({result['answer']} if result['answer'] else possible,{other['answer']} if other['answer'] else needed)
             if counts=='needed':
-                result,counted=other,[r for r in named if 'optional' not in marks_of(r)]
+                result,counts_for=other,[r for r in named if 'optional' not in marks_of(r)]
             elif not counts:
                 result=dict(result,answer='',reason='incomplete · nobody knows whether all SMD components are optional')
         result=dict(result,nothing_found=empty)
-        if counted and not reason:
-            numbers=tally(counted,result['answer'])
-            result.update(component_numbers(numbers),fits=fits(result['answer'],numbers))
+        if counts_for and not reason:
+            numbers=tally(counts_for,result['answer'])
+            result.update(component_numbers(numbers),fits=fits(result['answer'],numbers),
+                          smd_references=[ref for ref,n in counted(counts_for,result['answer']) for (field,_),k in n.items() if field=='smd' for _ in range(k)])
         if empty and not result['answer']:
             nothing=result['reason'].startswith('not available')
             result['reason']=NOTHING_FOUND+' in a BOM' if nothing else result['reason']+' · '+NOTHING_FOUND+' in a BOM'
@@ -317,6 +318,17 @@ def calculate(module,all_docs,all_parts,old,stamps):
     return cache
 
 
+# spec-post-beta.md: Why can the two numbers of SMD components differ?
+def compared(cache,rows):
+    answer=cache['answer']['value']
+    graded=[c['value']['grade'] for k,c in cache.items() if k.startswith('grade/')]
+    if 'smd_references' not in answer or not graded or any('smd_references' not in g for g in graded):
+        return ''
+    rows=[r for r in rows if r['used'] in ('yes','completes')]
+    placed=set() if any(g.get('board') for g in graded) else {refkey(ref) for ref,r in individuals(rows) if r['kind']=='placement file'}
+    return unexplained(Counter(answer['smd_references']),Counter(ref for g in graded for ref in g['smd_references']),rows,placed)
+
+
 def make_repo(repo,out,modules,docs,parts,commits):
     """`commits`: the commits that the documents of each module come from"""
     path=state_dir(out,repo)/'results.json'
@@ -330,6 +342,7 @@ def make_repo(repo,out,modules,docs,parts,commits):
     for module in modules:
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
                                   previous.get(module,{}),stamps)
+        current[module]['compared']=dict(value=compared(current[module],by_module[module]))
         current[module]['commit']=commits[module]
     write_state(path,current)
     return len(current)
@@ -355,7 +368,7 @@ def jobs(out,assignments,failed,commits):
 
 def run(root,out):
     assignments,issues,failed=stage_info(out,'results')
-    issues=[i for i in issues if i['issue'] not in (LOOK,DOES_NOT_FIT)]
+    issues=[i for i in issues if i['issue'] not in (LOOK,DOES_NOT_FIT,DIFFER)]
     entries=by_hand(root)
     commits=read_state(out/'.state'/'commits.json',{})
     for repo,_,error in parallel(make_repo,jobs(out,assignments,failed,commits)):
@@ -379,6 +392,8 @@ def run(root,out):
         graded=[cache[k]['value'] for k in sorted(cache) if k.startswith('grade/')]
         add(cache['answer']['value'],[g['grade'] for g in graded],cache.get('commit',[]))
         factory+=[l for g in graded for l in g['lines']]+cache.get('only in BOM',{}).get('value',[])
+        if cache['compared']['value']:
+            issues.append(dict(local_repo=(cache.get('commit') or [''])[0].partition('@')[0],issue=DIFFER,path=cache['answer']['value']['module'],detail=cache['compared']['value']))
         product=cache['boms']['value']
         index.append(product['index'])
         module=product['index']['module']
@@ -414,7 +429,7 @@ def run(root,out):
     if entries:
         compared=Counter(a.get('compared') for a in answers)
         print('answers by hand, compared with the program: '+', '.join(f'{compared[c]} {c}' for c in COMPARED))
-    for issue in (LOOK,DOES_NOT_FIT):
+    for issue in (LOOK,DOES_NOT_FIT,DIFFER):
         if named:=sorted((i['path'],i['detail']) for i in issues if i['issue']==issue):
             print(f"{issue}: {'; '.join(': '.join(n) for n in named)}")
 

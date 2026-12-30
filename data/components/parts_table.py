@@ -10,7 +10,7 @@ import part_numbers
 from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_state, read_table, reference_letters, saved_name, split_references, state_dir, tsv, write_state)
 from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, saved_by_kicad, valkey, version, word_tokens)
+                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, lists_repeated, same_bom, saved_by_kicad, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware sheets').split()
@@ -283,6 +283,43 @@ def individuals(rows):
             yield ref,row
 
 
+def values_of(rows):
+    """reference -> its values. This is what the program compares to find out whether one document repeats another"""
+    result = defaultdict(set)
+    for ref,row in individuals(rows):
+        if refkey(ref) and row['component_kind'] not in ('accessory','chip socket','not a component'):
+            result[refkey(ref)] |= {row['value']} if valkey(row['value']) else set()
+    return result
+
+
+# crutch-post-beta.md: The same BOM in two files (The same pattern is used for other documents too)
+def repeats(rows):
+    """document -> the document of the same kind that it repeats. Boards never do: step 3 has compared them"""
+    by = defaultdict(list)
+    for r in rows:
+        if r['kind']!='board':
+            by[r['kind'],r['document']].append(r)
+    result = {}
+    for kind in {k for k,_ in by}:
+        lists = [(document,values_of(group)) for (k,document),group in by.items() if k==kind]
+        result.update(lists_repeated(sorted(lists,key=lambda l:(-len(l[1]),l[0]))))
+    return result
+
+
+# crutch-post-beta.md: The same BOM in two files (Which BOM belongs to a placement file?)
+def of_other_boards(placed,lists):
+    """`placed`: the references of a placement file. `lists`: (document, kind) -> its references and values. Returns the BOMs and iBOMs of other boards"""
+    result = set()
+    for kind in ('BOM','iBOM'):
+        group = {source:values for source,values in lists.items() if source[1]==kind}
+        best = max(sorted(group),key=lambda s:len(group[s].keys() & placed),default=None)
+        if best is None or len(group[best].keys() & placed)*10<9*len(placed):
+            continue
+        most = len(group[best].keys() & placed)
+        result |= {s for s,values in group.items() if len(values.keys() & placed)<most and not same_bom(values,group[best])}
+    return result
+
+
 class Matches:
     def __init__(self,rows):
         self.index=defaultdict(list)
@@ -444,14 +481,16 @@ def select_documents(docs):
             d['why']='another layout drawing counts: '+drawings[0]['document']
     # crutch-post-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
-    larger = []
-    for d,values in sorted(boms,key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document'])):
-        same = next((other for other,v in larger if same_bom(values,v)),None)
-        if same:
-            d['why']='same BOM as '+same['document']
-            d['completes']=True
-        else:
-            larger.append((d,values))
+    boms.sort(key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document']))
+    # With a board, each placement file belongs to one of the boards, and two of them can complete each other.
+    placed = [] if kept else sorted(((d,d['bom']) for d in active() if d['kind']=='placement file' and d['status']=='readable' and d.get('bom')),
+                                    key=lambda b:(-len(b[1]),b[0]['document']))
+    for what,group in (('BOM',boms),('placement file',placed)):
+        again = lists_repeated([(d['document'],values) for d,values in group])
+        for d,_ in group:
+            if d['document'] in again:
+                d['why']=f"same {what} as {again[d['document']]}"
+                d['completes']=True
     # spec-post-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
@@ -528,13 +567,13 @@ def build_module(module,repo,evidence,classifier):
         d['components']=sum(g['count'] for g in real)
         d['panel_only']=(all(g['component_kind']=='panel hardware' for g in real) and
                          sum(g['count'] for g in real if g['connected']=='no')*2>sum(g['count'] for g in real))
-        if d['kind']=='BOM':
+        if d['kind'] in ('BOM','placement file'):
             d['bom'],d['known'] = defaultdict(set),0
             for g in real:
                 if g['component_kind'] not in ('accessory','chip socket'):
                     d['known']+=g['count'] if g['soldered']!='unknown' else 0
                     for ref in filter(None,map(refkey,json.loads(g['references']))):
-                        d['bom'][ref] |= {valkey(g['value'])}-{''}
+                        d['bom'][ref] |= {g['value']} if valkey(g['value']) else set()
         d['points']=[]
         if d['kind'] in ('board','placement file'):
             for g in groups:

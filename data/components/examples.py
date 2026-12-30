@@ -121,7 +121,7 @@ def boms_used(boms):
         values = {}
         for group in content.split(', '):
             refs,_,value = group.partition(' ')
-            values.update({r:{valkey(value)}-{''} for r in references(refs)})
+            values.update({r:{value}-{''} for r in references(refs)})
         docs.append(dict(document(name,name),kind='BOM',bom=values,known=0))
     return selected(docs)
 

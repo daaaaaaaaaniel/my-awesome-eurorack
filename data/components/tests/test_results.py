@@ -1,5 +1,5 @@
 """Invented modules and components for Steps 3 and 4."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import sys
@@ -317,6 +317,53 @@ class Choice(unittest.TestCase):
     def test_letters_behind_the_part_of_the_circuit(self):
         self.assertEqual([pt.ref_letters(r) for r in ('S_R20','C_FB_A1','S_XY20','A:R8','R_LED')],['R','C','S','R','R'])
 
+    def test_smd_components_of_copies_and_of_other_boards(self):
+        def row(doc,kind,refs,value='',solder='SMD',count=None,**more):
+            return dict(dict.fromkeys(pt.PARTS,''),document=doc,kind=kind,used='yes',references=json.dumps(refs),count=str(count or len(refs)),quantity=str(count or ''),value=value,
+                        component_kind='other',soldered=solder,known_package='no',chip_reference='no',kind_by_letters='no',**more)
+        def many(letter,n):
+            return [letter+str(i) for i in range(1,n+1)]
+        def both(*rows):
+            found=grades.grade_documents('p1',list(rows),[])[0]
+            return answers.component_numbers(answers.tally(rows,'SMD'))['smd'],found['smd']
+        # Two boards: some components have the same reference and value by chance (p175)
+        self.assertEqual(both(row('front','BOM',many('R',4),'10k'),row('front','BOM',many('C',6),'1u'),row('back','BOM',many('R',4),'10k'),row('back','BOM',many('C',6),'10n')),(20,20))
+        # One list repeats the other, but spells the values differently (p730)
+        self.assertEqual(both(row('a','iBOM',many('C',10),'100nF'),row('b','iBOM',many('C',10),'100nF Unpolarized capacitor')),(10,10))
+        # A row without references stands for as many components as its quantity says (p286)
+        self.assertEqual(both(row('a','BOM',[],'10k',count=5),row('a','BOM',['R1'],'1k')),(6,6))
+        def placed(rows,others):
+            result,lines=grades.grade_placement('p1',rows,others)
+            return result['smd'],[(l['reference'],l['counts'],grades.written(l['contradictions'])) for l in lines if not l['counts']]
+        # The factory doesn't get what every other document leaves out (p718, p726)
+        files=[row('pos','placement file',['R1','R2'],'')]
+        self.assertEqual(placed(files,[row('bom','BOM',['R1'],'1k'),row('bom','BOM',['R2'],'1k',marks='not fitted')]),(1,[('R2',False,'another mark: not fitted [bom]')]))
+        self.assertEqual(placed(files,[row('bom','BOM',['R1','R2'],'1k'),row('ibom','iBOM',['R2'],'1k',marks='not in BOM')])[0],2)
+        # The BOM of the other board says nothing about this placement file (p728)
+        rows={('main pos','placement file'):[row('main pos','placement file',many('R',10),solder='unknown')],('main','BOM'):[row('main','BOM',many('R',10),'1k')],
+              ('voice','BOM'):[row('voice','BOM',many('R',8),'2k',solder='THT'),row('voice','BOM',many('C',9),'1u')]}
+        self.assertEqual({r['soldered'] for r in solder.completed(rows)['main pos','placement file']},{'SMD'})
+
+    def test_placement_file_that_repeats_another(self):
+        def select(first,second,board=()):
+            docs=[dict(document=name,kind='placement file',status='readable',fingerprint=name,new='no',points=[],has_parts=True,bom={r:set() for r in refs},known=0,components=1)
+                  for name,refs in (('a.csv',first),('b.csv',second))]
+            pt.select_documents(docs)
+            return [d['used'] for d in docs]
+        front,back=[f'r{i}' for i in range(10)],[f'c{i}' for i in range(10)]
+        self.assertEqual(select(front,front),['yes','completes'])
+        self.assertEqual(select(front,back),['yes','yes'])
+        self.assertEqual(select(front+back,front),['yes','yes'])       # it can also be a second board
+
+    def test_unexplained_difference(self):
+        def why(answer,graded,rows=(),placed=()):
+            return answers.unexplained(Counter(answer),Counter(graded),rows,set(placed))
+        marked=dict(references='["S1"]',marks='not in placement file')
+        self.assertEqual(why(['r1','r1'],['r1']),'only in answers.tsv: R1')
+        self.assertEqual(why([],['u1','']),'only in grades.tsv: (no reference), U1')
+        self.assertEqual(why(['r1','s1'],['r1'],[marked]),'')
+        self.assertEqual(why(['r1','j1'],['r1'],placed=['r1']),'')      # only the BOM names J1
+
     def test_numbers_of_components(self):
         def row(doc,refs,what,solder,**more):
             return dict(dict(document=doc,kind='BOM',references=json.dumps(refs),count=str(max(1,len(refs))),quantity='',variants='',marks='',value='',component_kind=what,
@@ -327,7 +374,7 @@ class Choice(unittest.TestCase):
         # The number of references counts, and a row without a known quantity is one component.
         self.assertEqual(numbers('THT',row('a',['R1','R2'],'other','THT',quantity='5'),row('a',[],'other','THT',quantity='?')),({'tht':3},True))
         # A component in two documents counts once. If they contradict each other, nobody knows what it is.
-        self.assertEqual(numbers('SMD',row('a',['R1','R2'],'other','SMD'),row('b',['R1'],'other','SMD')),({'smd':2},True))
+        self.assertEqual(numbers('SMD',row('a',['R1','R2'],'other','SMD',value='1k'),row('b',['R1'],'other','SMD',value='1k')),({'smd':2},True))
         self.assertEqual(numbers('',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','THT')),({'unclear':1},True))
         self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','unknown')),({'smd':1},True))
         self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD',value='1k'),row('b',['R1'],'other','SMD',value='2k')),({'smd':2},True))

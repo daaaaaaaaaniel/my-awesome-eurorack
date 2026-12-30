@@ -26,11 +26,12 @@ For each local repo, the program first reads all the documents, and then works o
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
 | module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document names or draws for a module, such as a resistor or a jack |
-| reference, value | the component's name in the document, such as `R11`, and what it is, such as `470R` |
+| reference, value | the short code that a document gives to a component, such as `R11`, and what the component is, such as `470R` |
+| board, circuit board | A board is a document, such as `main.kicad_pcb`. A circuit board is the thing itself, to which the components are soldered. Several documents can describe the same circuit board, for example a board, its schematic and its BOM |
 | package | the shape of the component itself, such as `0805` or `DIP-8` |
-| footprint | the shape on the board that the component is soldered to. It is usually named after the package |
-| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
-| placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL |
+| footprint | the shape on the circuit board that the component is soldered to. It is usually named after the package |
+| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the circuit board, or around a hole |
+| placement file | a document that says where each component sits on the circuit board, for a machine that places them. Also called CPL |
 | paste layer, mask layer | two of the gerbers. They show where solder paste goes, and where the protective lacquer is left open |
 | fingerprint | a short code that is calculated from the contents of one or more files. If the contents change, the fingerprint changes too |
 | word list | a table in `spec/components/lists/` that tells the program what file extensions, headings, names or cells mean |
@@ -220,10 +221,10 @@ The extraction report has one line for each document. It says whether the progra
 
 Boards, schematics, iBOMs and layout drawings have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Eight things need care:
 
-- **Files of DIY Layout Creator (`.diy`)** show how somebody builds the module without a printed board. Such a layout drawing is an XML file, in which each part has a class, such as `diylc.semiconductors.TransistorTO92`. The classes under `passive`, `semiconductors` and `electromechanical` are components. Those under `boards`, `connectivity`, `misc` and `shapes` are wires, cuts, labels and the board itself. If a file has classes under any other name, such as `tube`, the program doesn't save these parts, but the extraction report names them, so that somebody can add them to this rule. The program saves the name of the part as the reference, its value as the value, and the last word of the class as the footprint, with a space before each capital letter, such as `Transistor TO92`. The parts on these boards are THT, so the field `mounting` is `THT`, unless the class contains `SMD` or `SOIC`.
+- **Files of DIY Layout Creator (`.diy`)** show how somebody builds the module without a printed circuit board. Such a layout drawing is an XML file, in which everything that is drawn has a class, such as `diylc.semiconductors.TransistorTO92`. The classes under `passive`, `semiconductors` and `electromechanical` are components. Those under `boards`, `connectivity`, `misc` and `shapes` are wires, cuts, labels and the stripboard or breadboard itself. If a file has classes under any other name, such as `tube`, the program doesn't save what belongs to them, but the extraction report names these classes, so that somebody can add them to this rule. The program saves the component's name in the file as the reference, its value as the value, and the last word of the class as the footprint, with a space before each capital letter, such as `Transistor TO92`. The components in these drawings are THT, so the field `mounting` is `THT`, unless the class contains `SMD` or `SOIC`.
 - **Copper layers in KiCad:** a maker can rename them. The program takes their names from the layer table of the board.
 - **Schematics with several sheets:** each sheet is a file of its own, and the main sheet names the others. A maker can use one sheet several times. Then its components exist several times too, each time with other references.
-- **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The name alone doesn't show it, because a component can also be called `U14R`.
+- **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The reference alone doesn't show it, because a component can also have the reference `U14R`.
 - **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them. It recognises them by the type of the symbol and not by the name, because a connector can also be called `GND`.
 - **Pads:** all pads with the same number count as one, because they are one point of the circuit. All pads without a number count as one too. If one of them is flat, they count as a flat pad. Otherwise, a front panel with two mounting holes would look like a component. Holes without copper don't count. An iBOM doesn't show the numbers, so there every pad counts. An Eagle schematic contains the footprints of its components, so it shows the pads too.
 - **Connections:** a board also shows what each pad is connected to. If this is empty for all pads of a component, the component isn't connected to anything.
@@ -269,7 +270,7 @@ There are three exceptions. Everything is counted with references and quantities
 When the program looks at the cells, it follows these rules:
 
 - **Titles and other text don't belong to the table,** so they don't show what a column contains.
-- **Not every cell needs this form,** because makers also write notes or names of parts into such a column. [crutch-post-beta.md](crutch-post-beta.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
+- **Not every cell needs this form,** because makers also write notes or names of products into such a column. [crutch-post-beta.md](crutch-post-beta.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
 - **If several columns could contain the same information by their cells,** for example because a table without headings has two columns with values, the program uses none of them. It also doesn't use a column whose cells have two of the forms. In both cases, the cells don't settle what the column contains.
 
 **If several known headings mean the same,** such as 'LCSC' and 'JLC', the program compares the columns row by row. If only one of them is filled, or if they say the same, it uses that. Capital letters and spaces don't matter for this, including the space that doesn't allow a line break. If they differ, it leaves the field blank. The same holds for two fields of a component on a board or in a schematic.
@@ -359,22 +360,22 @@ This section covers how the program chooses the documents of a module, how it co
 
 ## Which documents does the program use for a module?
 
-The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
+The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. No component should count twice because of that. So the program leaves out some of the documents, in this order:
 
 1. **Solder stencils and front panels:** it leaves out a solder stencil, because this is a copy of a board with all its components, but nothing is soldered to it. It also leaves out the gerbers of a front panel, because they look like a board without SMD components (d, 2026-12-24). [crutch-post-beta.md](crutch-post-beta.md#solder-stencils-and-front-panels) says how the program recognises them. It can be wrong about that, so every result of the module names the files that were left out for this reason.
 2. **Documents without components:** it leaves out a document that names nothing at all, or nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
-3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch-post-beta.md#backups) recognises them. If a backup has no original, the program uses it like any other document. The copies that KiCad saves automatically are different: they only count if the module has no other document of the same kind that the program can use. Such a copy has the name of the maker's file. If this file is gone, the maker has renamed or deleted it, so the copy is out of date.
+3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch-post-beta.md#backups) recognises them. If a backup has no original, the program uses it like any other document. The copies that KiCad saves automatically are different: the program only uses them if the module has no other document of the same kind that it can use. Such a copy has the name of the maker's file. If this file is gone, the maker has renamed or deleted it, so the copy is out of date.
 4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch-post-beta.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps one that isn't new, because somebody has already decided that it belongs to the module (see step 1). If there are still several, it keeps the one whose path comes first in the alphabet.
 6. **The same board in two files:** some makers publish a board a second time with small changes, or publish the whole board and also its two halves. Components that are drawn in two files should count only once (d, 2026-12-23). Otherwise, somebody could order them twice. So if the components of a board are already on a larger board of the module, the program leaves out the smaller one. But if both file names contain [a version number](crutch-post-beta.md#versions), the board with the higher number stays. Some makers also draw the front panel as a board, and put the jacks and pots of the main board on it a second time to show where they sit. The program leaves out such a drawing too. [This pattern](crutch-post-beta.md#the-same-board-in-two-files) recognises both.
-7. **The same BOM in two files:** many makers publish a BOM in several file formats, or a complete one and another one for the factory. Here too, components that are listed in two files should count only once. So if the components of a BOM are already in a larger BOM of the module, the program doesn't count the smaller one. But the smaller one still [completes the larger one](#which-documents-does-the-program-use-for-the-answer), and its part numbers and order numbers count too. For example, a BOM for the factory often names order numbers that the other one lacks. [This pattern](crutch-post-beta.md#the-same-bom-in-two-files) recognises such BOMs.
+7. **The same BOM in two files:** many makers publish a BOM in several file formats, or a complete one and another one for the factory. Here too, components that are listed in two files should count only once. So if the components of a BOM are already in a larger BOM of the module, the program doesn't count them again. It only uses the smaller one to [complete the larger one](#which-components-count): with details, with part numbers and order numbers, and with components that the larger one lacks. For example, a BOM for the factory often names order numbers that the other one lacks. [This pattern](crutch-post-beta.md#the-same-bom-in-two-files) recognises such BOMs.
 
 8. **Schematics that belong to something left out:** a board and its schematic usually have the same path, apart from the extension. If the program has left out such a board for one of the reasons 1 to 6, it leaves out the schematic too. Otherwise, the jacks of a front panel would get a BOM of their own, and somebody could order them twice. But if the board was left out because its components are on a larger board (point 6), its schematic still [completes the other documents](#which-documents-does-the-program-use-for-the-answer), like a smaller BOM, because it can contain part numbers that the board lacks (seen in p898). All of this only holds if the module has another board with components that the program can read, because an empty board can also mean that the maker has only drawn the schematic so far. If a schematic exists as `.kicad_sch` and also as `.sch` with the same path, the program only uses the `.kicad_sch`, because KiCad has replaced the older format with it. But if the `.kicad_sch` is missing or unreadable, both stay, so that the old one isn't lost too.
-9. **Layout drawings beside a board, or beside each other:** a drawing for a stripboard or a breadboard shows another way to build the same module. If it counted beside a real board, all components would be there twice. So the program only uses a layout drawing if the module has no board and no iBOM with components that it can read. If there are several drawings, only one counts: one for a stripboard comes before one for a perfboard, and both come before one for a breadboard. If that doesn't settle it, the one with the most components counts, and then the one whose path comes first in the alphabet.
+9. **Layout drawings beside a board, or beside each other:** a drawing for a stripboard or a breadboard shows another way to build the same module. If it counted beside a real board, all components would be there twice. So the program only uses a layout drawing if the module has no board and no iBOM with components that it can read. If there are several drawings, it uses only one: one for a stripboard comes before one for a perfboard, and both come before one for a breadboard. If that doesn't settle it, it uses the one with the most components, and then the one whose path comes first in the alphabet.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable. The only exceptions are a smaller BOM that completes a larger one, and the schematic of a smaller board.
 
-The program uses all documents that are left:
+The program uses all documents that are left. That doesn't mean that all of their components count, because a board and its BOM name the same ones. [Which components count?](#which-components-count) says how the program decides that. It never brings back a document that was left out here. The two exceptions above only add what is missing.
 
 - **Several boards:** a module can consist of several boards, so the program uses all of them. The same holds for several schematics or BOMs.
 - **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account. If all modules that share the document have the same hardware (see step 1), there is no uncertainty: each of them has all of the components.
@@ -405,9 +406,9 @@ The letter behind each path stands for the contents. Two documents with the same
 
 ## When do two documents name the same component?
 
-The program often has to know whether two documents, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `100n` and `0.1uF`. [crutch-post-beta.md](crutch-post-beta.md#spelling-of-values-and-references) says which spellings count as the same.
+The program often has to know whether two documents, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two circuit boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `100n` and `0.1uF`. [crutch-post-beta.md](crutch-post-beta.md#spelling-of-values-and-references) says which spellings count as the same.
 
-When the program counts components, this isn't enough for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
+When the program counts components, this isn't enough for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. For the answer, step 4 takes this uncertainty into account. For [the numbers](#what-is-in-answerstsv) and [the grade](#assembly-grade), it has to decide. So it looks at all components together: if [one document repeats the other](crutch-post-beta.md#the-same-bom-in-two-files), each component counts once. If not, the documents belong to different circuit boards, and each component counts for each of them.
 
 ## Which board does a placement file belong to?
 
@@ -415,11 +416,68 @@ A module can have several boards, and file names don't show reliably which of th
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
-The program doesn't work out which schematic belongs to which board, because no result needs it. One schematic can also cover several boards.
+For schematics, BOMs and iBOMs, [the next section](#which-components-count) says how the program finds out which circuit board they describe.
+
+## Which components count?
+
+**The program doesn't work like this yet, and d hasn't approved these rules** (2026-12-30). [What the program doesn't do yet](phases.md#rules-without-code) lists the other places on this page that depend on them.
+
+A module often has several documents, and each of them can name components that the others lack. The parts table shows what each document says. From this, the program works out once, for the whole module, which components count. The THT/SMD answer and the numbers in `answers.tsv` are both based on that. The [assembly grade](#assembly-grade) has its own rule, because a factory can only place what is on the board. The [generated BOMs](#generated-bom) have one too, because each of them is made from a single board or schematic.
+
+Two [kinds of components](#what-kind-of-component-is-it) never count: `accessory`, such as knobs and screws, and `not a component`, such as holes and test points. What is still uncertain about the components that count, for example whether the builder needs one that is marked `not fitted`, is [settled in step 4](#what-if-the-documents-are-incomplete).
+
+[Which documents does the program use for a module?](#which-documents-does-the-program-use-for-a-module) comes first. It has already left out copies, old versions, and boards and BOMs that repeat a larger one. This section only decides about the documents that are left. A smaller BOM and the schematic of a smaller board (points 7 and 8 there) never count by themselves, but they can add something in step 3.
+
+'We should use all of them' (d, 2026-12-28). But using all documents doesn't mean adding everything that they name. Many differences come from an older version of the circuit board, or from a different spelling. So the program goes through three steps.
+
+**1. It begins with the best kind of document that the module has.** The order is board, iBOM, layout drawing, BOM, schematic. The best kind is the first one that names something other than panel hardware. If none does, it is the first one that names any panel hardware. All documents of this kind count. But if one of them is unreadable, the next kind [takes its place](#what-if-a-document-is-missing-or-unreadable). For example, if a module has no board and no iBOM, but one BOM for its main board and another one for its control board, both BOMs count.
+
+There is one exception: if one of these documents repeats another one, only the larger one counts, and the smaller one can add something in step 3. Boards and BOMs that repeat a larger one are already left out, but iBOMs and schematics aren't. For them, [the same pattern](crutch-post-beta.md#the-same-bom-in-two-files) decides it here. For example, p279 has two schematics with the same 82 components, `gamma001.sch` and `gamma001_revised.sch`. They count once.
+
+The program then assumes that the remaining documents describe different circuit boards. It can't prove that, see 'What this doesn't solve'.
+
+**2. It looks for circuit boards that only another kind of document describes.** For this, it goes through the other documents in the same order, and compares each of them with the documents that count so far, one by one and all of them together. There are three possible results:
+
+- **The same circuit board:** one of the two documents repeats the other. [The pattern for two BOMs](crutch-post-beta.md#the-same-bom-in-two-files) says when that is so. This is the usual case, for example a board and its schematic. The document then only adds something, see step 3.
+- **Another circuit board:** the document counts too. For example, p304 has a board for one circuit board, but its other circuit board seems to exist only as a schematic. All of these have to be true:
+  - The document names at least ten components with a reference.
+  - Fewer than half of these references are in the documents that count so far, and of those, the values agree for fewer than six in ten.
+  - Both sides name a value for at least half of their components.
+  - At least half of the components with a value can't be counted already. For this, the program compares how many components of each value there are. If a schematic has twelve of `10k` and the board has four, eight are new. Without this condition, a circuit board would count twice if one document gives its components other references (seen in p923 and p926).
+- **Unclear:** everything else. The document doesn't count.
+
+**3. The other documents of the same circuit board add what is missing:**
+
+- **Details,** such as whether a component is SMD or THT. [They complete each other](#which-documents-does-the-program-use-for-the-answer), but never overrule the document that counts. Unclear documents can do this too, because the reference and the value of the single component have to be the same.
+- **Components that a board, an iBOM or a layout drawing lacks** don't count. These documents show every place where something is soldered, so there is no place for such a component. It usually belongs to another version of the circuit board.
+- **Components that a BOM or a schematic lacks** can count, because these documents can be incomplete. A component counts if the document that counts doesn't have its reference, but has its value and names fewer components of this value. No module is known yet in which this gives a better number ([the trial](trials.md)). If the value isn't there at all, it can be a different spelling, so the component doesn't count.
+
+**What doesn't count is recorded.** `module-documents.tsv` says for each document that is left which circuit board it describes, or that this is unclear and why. It also has the references that only this document names and that don't count. So nothing is lost without a trace, and the website can tell the reader about it.
+
+**What this doesn't solve:**
+
+- **Old versions:** if nothing in the name of a document shows its version, the program can take an old version for another circuit board (seen in p554, in a folder called `OldVersions`).
+- **Two versions of the same circuit board** both count if they differ too much for the pattern, and their components count twice (seen in p174, which has one BOM for pushbuttons and one for toggle switches, and in p243 with the boards `ilse` and `ilseREV2`). The program can't tell this from two circuit boards of one module.
+- **Components that are wired in** and not soldered to the board don't count if only the BOM names them, although the builder needs them.
+- **Components without a reference** in a document that doesn't count are never added.
+- **A small circuit board** with fewer than ten components stays unclear if it has no document of the best kind. So its components don't count.
+
+### Examples: `components_that_count(documents)`
+
+| documents | result | Remark |
+|---|---|---|
+| `main.kicad_pcb: R1-R20 10k; main.csv: R1-R20 10k` | 20 | |
+| `main.kicad_pcb: R1-R20 10k; main.csv: R1-R21 10k` | 20 | the board has no place for `R21` |
+| `main.csv: R1-R20 10k; main.kicad_sch: R1-R21 10k` | 21 | the BOM can be incomplete |
+| `main.csv: R1-R20 10k; main.kicad_sch: R1-R20 10k, R21 47k` | 20 | `47k` can be a different spelling, so `R21` is only recorded |
+| `control.kicad_pcb: R1-R20 10k; main.kicad_sch: R1-R15 47k, R21-R40 100n` | 55 | another circuit board that exists only as a schematic |
+| `main.csv: R1-R20 10k; control.csv: R1-R6 47k` | 26 | two BOMs, and neither repeats the other |
+| `main.kicad_sch: R1-R20 10k; main_revised.kicad_sch: R1-R20 10k` | 20 | the second schematic repeats the first |
+| `main.kicad_pcb: R1-R20 10k; layout.pdf: R101-R120 10k` | 20 | the same circuit board with new references, so the PDF is unclear |
 
 ## What is in `module-documents.tsv`?
 
-It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). If the information comes from an earlier run, the line says so, and whether it is out of date (see step 2). For a schematic with several sheets, the line has the path of the main sheet and also those of the other sheets, because the website needs all of them to show the schematic. For a placement file, the line also says which board it belongs to, or why it belongs to none. For gerbers, it says what they show. Step 4 reads all of this from here.
+It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). If the information comes from an earlier run, the line says so, and whether it is out of date (see step 2). For a schematic with several sheets, the line has the path of the main sheet and also those of the other sheets, because the website needs all of them to show the schematic. For a placement file, the line also says which board it belongs to, or why it belongs to none. For a board, a schematic, a BOM or an iBOM, it says which circuit board the document describes, and which references only this document names (see [Which components count?](#which-components-count)). For gerbers, it says what they show. Step 4 reads all of this from here.
 
 ## What is each component?
 
@@ -452,7 +510,7 @@ Five rules prevent wrong conclusions:
 - **Some words don't name a kind.** For example, `SOT-23` is a package for transistors, chips and diodes. In the word list, such a word only says SMD or THT. The program then looks further: at the other words in the footprint, then at the value and the reference.
 - **A THT component is only a `chip` or a `transistor` if it has a typical THT package for one,** such as `DIP-8` or `TO-92`. The word list marks these packages with the kind and with THT. Without such a package, the letters of the reference aren't enough, because makers use the same letters for other things, such as voltage converters and crystals. The program then calls the component `other`.
 - **A chip with a socket is a THT `chip`.** Many BOMs name the socket beside the chip, and only THT chips are put into such sockets (d, 2026-12-25). So the program also knows then that the chip is THT. This also holds if the socket has a row of its own with the same reference, for example if a BOM lists `IC1` once as `TL084` and once as 'DIL socket'. The two rows can be in different documents of the module, unless another document shows how the chip is soldered.
-- **A socket isn't a chip.** d, 2026-12-25: 'an IC socket is not a chip: it's a socket for a chip.' If a row only names the socket, its kind is `chip socket`, and it is THT. It is a component of its own, even if the row has the reference of the chip. So a chip never takes over the kind `chip socket` from another document. [This pattern](crutch-post-beta.md#sockets-of-chips) says how the program recognises these sockets and tells them from chips, because other parts are called sockets too, such as jacks.
+- **A socket isn't a chip.** d, 2026-12-25: 'an IC socket is not a chip: it's a socket for a chip.' If a row only names the socket, its kind is `chip socket`, and it is THT. It is a component of its own, even if the row has the reference of the chip. So a chip never takes over the kind `chip socket` from another document. [This pattern](crutch-post-beta.md#sockets-of-chips) says how the program recognises these sockets and tells them from chips, because other components are called sockets too, such as jacks.
 - **Some panel hardware looks like something else.** For example, many displays look like a DIP chip, and some makers name the footprint of a pot only with a number. [This pattern](crutch-post-beta.md#panel-hardware-that-looks-like-something-else) says how the program recognises it.
 
 ### Is it SMD or THT?
@@ -461,13 +519,13 @@ The program uses the first of these that is available:
 
 1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT. There are two exceptions, and [this pattern](crutch-post-beta.md#flat-pads-that-dont-mean-smd) says how the program recognises them:
    - **Ordinary jacks and pots on flat pads.** Some makers draw flat pads for panel hardware that is made for holes. Others add flat pads that only hold the case, beside the drilled ones for the legs. It stays THT, because the builder needs no tools for SMD soldering (d, 2026-12-19).
-   - **Footprints for both types.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. The program then records `SMD or THT`.
+   - **Footprints for both types.** Some footprints take an SMD or a THT component, and the maker leaves the choice to the builder. The program then records `SMD or THT`.
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
 4. **The description.** The program has to be as careful here as with the kind, and [the same pattern](crutch-post-beta.md#words-in-descriptions) says how.
 5. **The title above the component,** such as 'SMT parts' or 'Resistors 0603'. [This pattern](crutch-post-beta.md#titles-in-a-bom) says what counts.
 6. **The name of the file or of its folders,** such as `BOM_THT.xlsx`. It comes this late because it was written for the whole module. [This pattern](crutch-post-beta.md#files-and-folders-whose-name-says-tht) says what counts.
-7. **The part number, the order number or the name of the footprint,** if [boards of other modules](#what-can-other-modules-show) show how this part is soldered. For a chip, the sockets in the same BOM can show it too.
+7. **The part number, the order number or the name of the footprint,** if [boards of other modules](#what-can-other-modules-show) show how this product is soldered. For a chip, the sockets in the same BOM can show it too.
 8. **The maker's notes** in the field `maker_notes`. The program reads them [like a description](crutch-post-beta.md#words-in-descriptions), but last of all, because a note can also be about something else. For example, one note beside a resistor mentions LEDs (seen in p286). For the same reason, notes never show what kind of component something is.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
@@ -502,15 +560,15 @@ The same package can also be spelled in different ways. For example, spreadsheet
 
 ## What can other modules show?
 
-**Part numbers and order numbers.** The number of a manufacturer or a shop stands for exactly one product. So if two modules contain a part with the same number, both of them contain the same product. What one document leaves out can then stand in a document of another module (d, 2026-12-25). For example, a BOM only names the order number `C17710`, and a board of another maker shows that this part is SMD.
+**Part numbers and order numbers.** The number of a manufacturer or a shop stands for exactly one product. So if two modules have a component with the same number, both of them contain the same product. What one document leaves out can then stand in a document of another module (d, 2026-12-25). For example, a BOM only names the order number `C17710`, and a board of another maker shows that this product is SMD.
 
 When the parts tables of all modules are ready, the program collects everything that the documents say about each number. With this, it fills the blank fields of other components that have the same number:
 
-- **Only full numbers count.** A full number also names the package, so that nothing about the part is left open. `TL072CDR` is full, but `TL072` isn't, because this chip is sold in several packages. Order numbers from shops are always full. [crutch-post-beta.md](crutch-post-beta.md#full-part-numbers) says how the program recognises the full numbers of manufacturers.
+- **Only full numbers count.** A full number also names the package, so that nothing about the product is left open. `TL072CDR` is full, but `TL072` isn't, because this chip is sold in several packages. Order numbers from shops are always full. [crutch-post-beta.md](crutch-post-beta.md#full-part-numbers) says how the program recognises the full numbers of manufacturers.
 - **Which fields it fills:** SMD or THT, the kind, the manufacturer, the part number, the order numbers, the voltage, the power and the tolerance. It doesn't fill references, quantities or anything else that belongs to a single module. [The rules for kinds](#what-kind-of-component-is-it) hold here too: if the pads only show that a chip or a transistor is THT, and nothing names a typical THT package, its kind becomes `other`.
 - **SMD or THT only comes from pads,** on a board or in an iBOM. Otherwise, the program would confirm its own guesses.
-- **Two makers have to say the same.** For all fields except the kind and SMD or THT, the documents have to come from at least two different makers. One maker can have written down a wrong number. For example, p541 gives a 47k resistor the LCSC number of a 100k resistor, and the 100k resistors of 74 modules got the Mouser number of the 47k one. Other makers name a similar part from another shop, which isn't the same product.
-- **The number has to fit the value.** Some makers write down an order number that doesn't belong to their own value. If the program then added a second number, somebody would order the wrong part. So if the component has a value of its own, and other makers give another value for this number, the program fills in nothing. The field `notes` then says that the number and the value don't fit together. [crutch-post-beta.md](crutch-post-beta.md#numbers-that-dont-fit-the-value) says how it compares them.
+- **Two makers have to say the same.** For all fields except the kind and SMD or THT, the documents have to come from at least two different makers. One maker can have written down a wrong number. For example, p541 gives a 47k resistor the LCSC number of a 100k resistor, and the 100k resistors of 74 modules got the Mouser number of the 47k one. Other makers name a similar product from another shop, which isn't the same one.
+- **The number has to fit the value.** Some makers write down an order number that doesn't belong to their own value. If the program then added a second number, somebody would order the wrong product. So if the component has a value of its own, and other makers give another value for this number, the program fills in nothing. The field `notes` then says that the number and the value don't fit together. [crutch-post-beta.md](crutch-post-beta.md#numbers-that-dont-fit-the-value) says how it compares them.
 - **If the documents contradict each other, the field stays blank.**
 - **What the module's own documents say always counts more.** The program only fills blank fields. If another document of the same module fills a field, this counts, and not what comes from another module.
 - **A filled field is no evidence.** The program doesn't use it to fill fields of other modules, because a mistake could then spread.
@@ -541,6 +599,7 @@ A row that only contains a quantity doesn't stand for a component, because it do
 - the fields from step 2
 - which fields [come from another module](#what-can-other-modules-show), and from which one
 - the kind of component, and whether it is `SMD`, `THT`, `SMD or THT` or unknown
+- which of the components in this line [count](#which-components-count)
 
 # Step 4: Work out the results
 
@@ -573,13 +632,13 @@ The documents of a module can disagree. For example, a BOM can be older than the
 - **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes over what is missing. If they contradict each other, it stays open. For example, if a BOM only says that `U1` is a chip, and the schematic shows it in the package `DIP-8`, it counts as a THT `chip`.
 - **Kinds that only the letters of a reference show:** these letters are a habit and not a statement. For example, `R5` can be a resistor or a pot. So if other documents name the kind of the same component and agree, that counts more than the letters. Documents that only show the kind by the same letters don't count here.
 - **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
-- **What stays open** isn't filled with a guess. A BOM can name many THT components and not a single SMD one, but say nothing about the rest. Then the module is probably THT, but the answer stays blank, and the reason says so: 'probably THT: the BOM names only THT parts, but doesn't say it for all, and nothing confirms it'. For a schematic, it says 'the schematic'. So somebody who looks at the blanks can begin with these. [This pattern](crutch-post-beta.md#boms-and-schematics-that-only-name-tht-parts) says when the reason is used.
+- **What stays open** isn't filled with a guess. A BOM can name many THT components and not a single SMD one, but say nothing about the rest. Then the module is probably THT, but the answer stays blank, and the reason says so: 'probably THT: the BOM names only THT parts, but doesn't say it for all, and nothing confirms it'. For a schematic, it says 'the schematic'. So somebody who looks at the blanks can begin with these. [This pattern](crutch-post-beta.md#boms-and-schematics-that-only-name-tht-components) says when the reason is used.
 
-The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
+The program ignores everything of the kinds `accessory` and `not a component`. Then it looks for the answer in this order:
 
-1. **Board, iBOM, layout drawing, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the other documents and the gerbers can't settle what this kind leaves open, the answer stays blank.
-2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
-3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
+1. **The components that count.** [Step 3](#which-components-count) says which these are, for each circuit board of the module. They have to contain something other than panel hardware, also if this is a component of unknown kind. If the other documents and the gerbers can't settle what they leave open, the answer stays blank.
+2. **Gerbers,** if nothing but panel hardware counts. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
+3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the panel hardware that counts. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 
 ### Examples: `completed(component, elsewhere)`
 
@@ -617,7 +676,7 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 - A `chip socket` counts like a THT chip, because the chip that goes into it is THT.
 - THT panel hardware and THT transistors don't lead to `both`, however many there are (d, 2026-09-26). Jacks and pots are THT in nearly every module, so they don't show a difference.
 - The program treats SMD panel hardware, such as an SMD LED, like any other SMD component, because the builder has to solder it too.
-- Components that are `SMD or THT` follow the others, because the answer only names soldering that the builder can't avoid. If no other component is SMD, the builder can use THT parts here, so the answer is `THT`. If another component is SMD anyway, the builder can use SMD parts here too, so these components don't count as THT. The answer is `both` only 'if a mix of SMD and THT is required' (d, 2026-12-24).
+- Components that are `SMD or THT` follow the others, because the answer only names soldering that the builder can't avoid. If no other component is SMD, the builder can use THT components here, so the answer is `THT`. If another component is SMD anyway, the builder can use SMD components here too, so these components don't count as THT. The answer is `both` only 'if a mix of SMD and THT is required' (d, 2026-12-24).
 
 ### What if the SMD components are optional?
 
@@ -631,7 +690,7 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 
 For example, the BOM of p404 names nine SMD capacitors, which are optional, and otherwise only components that count as THT. So p404 gets `THT`. In p1208, two SMD components are optional, but others aren't, so the answer stays `both`.
 
-**When is SMD soldering optional?** If there is a way to build the module without it. This is also the case if THT parts have to take the place of the SMD parts. d, 2026-12-27, about the Vorg (p774): 'It is optional, because you have the option to leave it out. If you leave it out, you must use THT transistors instead. That makes the SMD soldering optional.'
+**When is SMD soldering optional?** If there is a way to build the module without it. This is also the case if THT components have to take the place of the SMD components. d, 2026-12-27, about the Vorg (p774): 'It is optional, because you have the option to leave it out. If you leave it out, you must use THT transistors instead. That makes the SMD soldering optional.'
 
 ### Examples: `answer_with_optional(all, without_optional)`
 
@@ -646,7 +705,7 @@ For example, the BOM of p404 names nine SMD capacitors, which are optional, and 
 
 ### What if the documents are incomplete?
 
-Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, but `THT` is one of the possible answers and the gerbers [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht), the answer is `THT`. Otherwise, the program leaves the answer blank and names what the documents don't say. It chooses the kind of document only once, before it goes through the possibilities. If a possibility leaves only panel hardware, this leads to the answer. If it leaves nothing at all, there is no answer for it, and the result stays blank.
+Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, but `THT` is one of the possible answers and the gerbers [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht), the answer is `THT`. Otherwise, the program leaves the answer blank and names what the documents don't say. Step 3 has already worked out which components count, and that stays the same for all possibilities. If a possibility leaves only panel hardware, this leads to the answer. If it leaves nothing at all, there is no answer for it, and the result stays blank.
 
 | What the documents don't say | The possibilities |
 |---|---|
@@ -654,22 +713,22 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, or if the program knows that it is SMD, it is of the kind `other`, because somebody has to solder it. The parts table still says that its kind is unknown |
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only`, if [the rules for marks](#what-do-the-makers-marks-mean-for-the-builder) don't say it | The builder solders it, or doesn't |
 | How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says. If the quantity is smaller, any of the references can be the ones that count |
-| Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them. With three documents, there can be up to three, and so on. If it can be the same component, but one document shows it as SMD and the other as THT, both are possible |
+| Whether two documents that count mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them. The numbers can't leave this open, so there it counts as two, unless one of the documents repeats the other. With three documents, there can be up to three, and so on. If it can be the same component, but one document shows it as SMD and the other as THT, both are possible |
 | Which components belong to this module, if it shares a document with modules that have other hardware | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
 
 ### What if a document is missing or unreadable?
 
 - **A missing board:** the answer stays blank until we have a copy of the board, because a board is the best source.
-- **A missing schematic:** the answer stays blank only if the program reaches the schematics, so if no board, iBOM or BOM names anything but panel hardware.
-- **An unreadable document:** if the program reaches a kind of document and one of these documents is unreadable, it doesn't use the others of this kind either, because they show only a part of the module. It continues with the next kind, and the answer names the unreadable document. If a document could be of several kinds, such as a damaged `.csv` file, the program doesn't leave out any kind and only names the file.
+- **A missing schematic:** the answer stays blank only if no board, iBOM, layout drawing or BOM names anything but panel hardware. Otherwise, the missing schematic most likely belongs to one of them. But it could also describe another circuit board, so the answer names it.
+- **An unreadable document:** if a document of [the best kind](#which-components-count) is unreadable, the others of this kind don't count either, because they show only a part of the module. The next kind is then the best one, and the answer names the unreadable document. If a document of another kind is unreadable, the answer only names it. If a document could be of several kinds, such as a damaged `.csv` file, the program doesn't leave out any kind and only names the file.
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable. For gerbers, this also holds if they settle something that another document leaves open, because the missing document could show a further board.
 
 ### When isn't a BOM enough for `THT`?
 
-Some modules come with SMD components that the factory has already soldered. Their BOM often only lists what the builder adds, such as jacks, pots and pin headers, and doesn't mention the rest. In p1120, for example, the build guide speaks of pre-installed SMD parts, but the BOM doesn't name them. Such a BOM looks as if everything were THT.
+Some modules come with SMD components that the factory has already soldered. Their BOM often only lists what the builder adds, such as jacks, pots and pin headers, and doesn't mention the rest. In p1120, for example, the build guide speaks of pre-installed SMD components, but the BOM doesn't name them. Such a BOM looks as if everything were THT.
 
-So if a BOM leads to the answer `THT`, but names no chip, no chip socket and no transistor, something else has to confirm it. One of these is enough:
+So if the answer is `THT`, but one of the documents that count is a BOM that names no chip, no chip socket and no transistor, something else has to confirm it. One of these is enough:
 
 - The module has a schematic that the program can read, and it names no chip and no transistor either.
 - The gerbers [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
@@ -700,8 +759,8 @@ Otherwise, the answer stays blank, and the reason says that the BOM could be inc
 | `9 other THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 other SMD, 2 other THT, 3 other` | SMD | even if the three are THT, there are only five |
 | `42 other SMD, 1 chip` | | the chip is called `U1`, so it could be a THT chip |
-| `10 other THT, 53 other SMD or THT` | THT | the builder can choose THT parts |
-| `42 other SMD, 9 other SMD or THT` | SMD | the builder can choose SMD parts |
+| `10 other THT, 53 other SMD or THT` | THT | the builder can choose THT components |
+| `42 other SMD, 9 other SMD or THT` | SMD | the builder can choose SMD components |
 | `42 other SMD, 1 transistor` | SMD | |
 | `42 other SMD, 5 or 6 other THT` | | a row has five references, but the quantity 6 |
 
@@ -786,7 +845,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |
 | the other fields | the documents that the program's answer comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels, or because they are too large |
 
-**The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
+**The numbers of components** show why the program's answer is as it is. They count [the components that count](#which-components-count), after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
 
 - **Each component is in only one of these four:**
   - `smd`: all SMD components, also SMD panel hardware, because the answer treats it in the same way
@@ -799,7 +858,7 @@ There is one line for each module. An empty field means that there is nothing to
 - **What isn't counted:** accessories, everything that is `not a component`, and optional components that the program has left out for the answer.
 - **If the references and the quantity don't match,** the number of references counts here. A row whose quantity isn't known counts as one component.
 - **The numbers have to fit the program's answer.** A test checks this for every module. If the answer is `THT`, `smd` is 0. If it is `SMD`, `smd` is at least 1, `tht_chips` is 0, and `tht` contains no socket and at most five components that aren't transistors. If it is `both`, `smd` and `tht` are at least 1. If a module doesn't fit, either the way of counting or the answer is wrong.
-- **If two boards have a component with the same reference and value,** it counts twice, because each board has its own `R1`. In all other documents, it counts once. If one of them shows it as SMD and the other as THT, it's in `unclear`.
+- **If two boards have a component with the same reference and value,** it counts twice, because each board has its own `R1`. The same holds for two BOMs, iBOMs or schematics, unless [one of them repeats the other](crutch-post-beta.md#the-same-bom-in-two-files). Then it counts once, also if they spell its value differently. If one of them shows it as SMD and the other as THT, it's in `unclear`.
 - **If several modules share a document,** all of its components count for each of them, although some belong to another module.
 - **If the program has counted nothing,** all six fields are empty and not 0. That is the case if only gerbers show the answer, if a board is missing, or if the documents are only on a web page.
 
@@ -820,11 +879,11 @@ There is one line for each module. An empty field means that there is nothing to
 
 ## Generated BOM
 
-Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. And some BOMs only list a few of the components, for example only the THT parts, because a factory solders the others. If a module has no usable BOM from the maker, the program makes one from the board or schematic. The maker's BOM is usable if it names most of the components. [This pattern](crutch-post-beta.md#boms-that-name-only-a-few-components) says how the program checks that.
+Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. And some BOMs only list a few of the components, for example only the THT components, because a factory solders the others. If a module has no usable BOM from the maker, the program makes one from the board or schematic. The maker's BOM is usable if it names most of the components. [This pattern](crutch-post-beta.md#boms-that-name-only-a-few-components) says how the program checks that.
 
 - An iBOM counts as a BOM. So a module that only has a usable iBOM gets no generated BOM (d, 2026-12-24).
 - The program makes one BOM for each board that it uses.
-- It makes none from a layout drawing. These drawings mostly leave out the jacks and pots, some have placeholders as values, such as `999K` for 17 resistors in p634, and some show an early version. So a BOM from them would mislead somebody who orders parts.
+- It makes none from a layout drawing. These drawings mostly leave out the jacks and pots, some have placeholders as values, such as `999K` for 17 resistors in p634, and some show an early version. So a BOM from them would mislead somebody who orders components.
 - It also makes one for each schematic that names a component that none of these boards has. This happens if the module has no board, if one of its boards is unreadable, or if the schematic names another value, for example if `R11` is `470R` on the board and `470K` in the schematic.
 - Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end. But if [the builder needs a component](#what-do-the-makers-marks-mean-for-the-builder) in spite of its mark, the BOM lists it like all others.
 - If the module has boards and schematics, every generated BOM contains a warning about the components that are only on a board or only in a schematic, in a field of its own (d, 2026-09-28). For this, the program compares all boards together with all schematics together. The warning says where the component is missing, but not that something is wrong. For example, a maker can publish two boards, but the schematic of only one.
@@ -842,7 +901,7 @@ A generated BOM can only contain what is on the board or in the schematic. Knobs
 
 ## Assembly grade
 
-A factory that solders SMD components by machine needs to know where each of them sits on the board, and which part it is. The assembly grade says how much of this is in the maker's documents. From best to worst (d, 2026-12-28):
+A factory that solders SMD components by machine needs to know where each of them sits on the circuit board, and which product it is. The assembly grade says how much of this is in the maker's documents. From best to worst (d, 2026-12-28):
 
 | Grade | What it means |
 |---|---|
@@ -867,8 +926,8 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 It counts all SMD components that are on the board and that the factory has to place. The number of SMD components in `grades.tsv` is always the number that the grade is about.
 
 - **What the program leaves out:** everything of the kinds `accessory` and `not a component`, and everything that the board marks as `not fitted`, `not in BOM` or `not in placement file`.
-- **Components that are `SMD or THT`** only count if the board also has other SMD components for the factory. Otherwise, the builder can use THT parts for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
-- **If the placement file doesn't name a component of the board,** the component counts all the same. The maker can have left it out on purpose, the file can belong to an older version of the board, or the design file contains several circuit boards and the placement file is only for one of them (seen in p188, p189, p191, p192 and p193). The program can't tell which of these is true.
+- **Components that are `SMD or THT`** only count if the board also has other SMD components for the factory. Otherwise, the builder can use THT components for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
+- **If the placement file doesn't name a component of the board,** the component counts all the same. The maker can have left it out on purpose, the file can belong to an older version of the circuit board, or the design file contains several circuit boards and the placement file is only for one of them (seen in p188, p189, p191, p192 and p193). The program can't tell which of these is true.
 - **If the placement file names a component that the board doesn't have,** it doesn't count, because the factory can't solder something for which the board has no pads. In most cases, the file then belongs to another version of the board (seen in p1237). If nothing shows what kind of component it is, the program doesn't record it, because it can be a heading or a row that isn't a component (seen in p503 and p1225).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 
@@ -883,8 +942,8 @@ If two components have the same reference, a placement file of the maker can sti
 
 **When does another document mean the same component as the board?** For the grade, all of these have to be true:
 
-- **The reference and the value** are the same, as [everywhere in the program](#when-do-two-documents-name-the-same-component). It is also enough if one of the two values is only a more general name for the other. Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-post-beta.md#general-names-of-parts) says when this holds.
-- **The document doesn't name [another package](crutch-post-beta.md#sizes-of-packages).** Otherwise, it means another part.
+- **The reference and the value** are the same, as [everywhere in the program](#when-do-two-documents-name-the-same-component). It is also enough if one of the two values is only a more general name for the other. Makers often write the exact type into the BOM and only a general name on the board, such as `TL072CDT` and `TL072`, or `1N4148` and `D`. [This pattern](crutch-post-beta.md#general-names) says when this holds.
+- **The document doesn't name [another package](crutch-post-beta.md#sizes-of-packages).** Otherwise, it means another product.
 
 ### How does the program work out the grade?
 
@@ -900,11 +959,13 @@ This table is for a board that the program can read. [Without one](#what-if-the-
 
 If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 
+**A circuit board without a board file** gets a line and a grade of its own too ('each board should get graded separately', d, 2026-12-30). This is the case if [only another document describes it](#which-components-count), for example a schematic. The program grades it like [a module without a board and without a placement file](#what-if-there-is-no-placement-file-either), but only with the components of this circuit board. So the best grade that it can get is `parts-identified`. If it gets none, the reason is `no board file`, and `lacking` says what the documents leave open. In p304, for example, `shiitakevmctl.brd` keeps its grade, whatever the circuit board of `shiitakevm.sch` gets.
+
 ### What doesn't change the grade?
 
 The program saves three things because they are useful for somebody who orders, although they never change a grade:
 
-- **`no number`:** no document names a part number or an order number for this component. A number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It doesn't matter which manufacturer or shop it comes from (d, 2026-09-28). If two documents give different numbers, the program saves both. If a document has a number, but means another part, the contradiction stands beside it, such as `R4: no number · another value`.
+- **`no number`:** no document names a part number or an order number for this component. A number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It doesn't matter which manufacturer or shop it comes from (d, 2026-09-28). If two documents give different numbers, the program saves both. If a document has a number, but means another product, the contradiction stands beside it, such as `R4: no number · another value`.
 - **`not marked as SMD`:** it is a KiCad board, and the field `mounting` doesn't say `SMD` for this SMD component. When somebody exports a placement file, KiCad can leave out everything that isn't marked. So the website names these components and warns that they have to be in the file. The warning also stands there if a placement file of the maker names them, because it is about the next export.
 - **All contradictions** in the following section. For example, a component that the maker's placement file leaves out doesn't lower the grade, because the board has its position.
 
@@ -924,7 +985,7 @@ The program can't tell which document is right. So it saves what each of them sa
 - **Components that are never called `not in the placement file`:** those without a reference, because the program can't look for them there, and those with a mark on the board, because the mark already says why they are missing.
 - **Placement files:** if several belong to the board, the program compares each of them with it. A component is only `not in the placement file` if none of them names it, because one file can be for the front and another one for the back.
 - **BOMs, iBOMs and schematics:** they can cover several boards, and each board can have its own `R1`. So another value or another package is only a contradiction if no other board of the module has this component. If such a document doesn't name a component at all, the program doesn't call that a contradiction, because many BOMs only list a part of the components.
-- **Components that only a BOM or an iBOM names:** if an SMD component has a reference there that no board of the module has, the document is probably for another version of the board, or for another board (in p888, this concerns 92 components). The program records the component, but this doesn't change the grade. Everything else that only a BOM names isn't a contradiction, because BOMs also list things such as knobs. The program records nothing if a board of the module is missing or unreadable, or if the BOM belongs to several modules with different hardware (as in p429), because the component can then be on one of these boards. For schematics, [the generated BOMs](#generated-bom) warn about such components.
+- **Components that only a BOM or an iBOM names:** if an SMD component has a reference there that no board of the module has, the document is probably for another version of the circuit board, or for another circuit board (in p888, this concerns 92 components). The program records the component, but this doesn't change the grade. Everything else that only a BOM names isn't a contradiction, because BOMs also list things such as knobs. The program records nothing if a board of the module is missing or unreadable, or if the BOM belongs to several modules with different hardware (as in p429), because the component can then be on one of these boards. For schematics, [the generated BOMs](#generated-bom) warn about such components.
 - **Marks:** the mark on the board counts even if a placement file names the component, because a placement file only says where it is. `not fitted` contradicts a placement file that names the component, and a BOM or an iBOM that lists it without a mark. `not in BOM` only contradicts a BOM or an iBOM, and `not in placement file` only a placement file. If only another document has a mark, the component counts, because this document can belong to another version of the board.
 
 **No contradiction makes a grade better or worse by itself.** The position on the board counts. A contradiction only matters if two components have the same reference: then the placement file has to fit, or the grade stays `needs-cleanup`.
@@ -950,7 +1011,7 @@ The program can't tell which document is right. So it saves what each of them sa
 | `R1 10k, R1 47k` | `R2 1k` | `R1 10k, R1 47k` | needs-cleanup | R1 (2x): same reference twice · not in the placement file | | |
 | `R? 10k, R2 10k` | | `R2 10k` | needs-cleanup | R?: no reference | R?: no number | |
 | `R1 10k, R3 1R` | `R1 10k, R3 10R` | `R1 10k, R3 1R` | cpl-ready | | | another value, as in p447, but the board has the position |
-| `R1 10k, R4 4.8k` | | `R1 10k, R4 2.4k` | cpl-ready | | R4: no number · another value | the number belongs to another part (seen in p71) |
+| `R1 10k, R4 4.8k` | | `R1 10k, R4 2.4k` | cpl-ready | | R4: no number · another value | the number belongs to another product (seen in p71) |
 | `R1 10k, R4 1k 0603` | | `R1 10k, R4 1k 0402` | cpl-ready | | R4: no number · another package | as `R45` in p284 |
 | `R1 10k` | `R1 10k, C9 300pF` | `R1 10k` | cpl-ready | | | `C9` isn't on the board |
 | `R1 10k, R26 400k not fitted` | `R1 10k, R26 400k` | `R1 10k` | cpl-ready | | | the mark on the board counts |
@@ -984,8 +1045,9 @@ All components are SMD components on the front of a KiCad board, unless they say
 If there is a placement file, the module gets one grade from the placement files, because a factory can work with them. The program then looks at the components that they name, and takes from the other documents which of them are SMD and which have a number. As the placement files have the position of each of these components, the grade is `cpl-ready`.
 
 - **Components of which nobody knows whether they are SMD:** often, no document says how a component is soldered. `grades.tsv` then counts it separately as unclear, and not as SMD. This doesn't change the grade, because the file has the position anyway.
-- **The same reference in two placement files:** these are two components, because each file belongs to another board or to another side of it.
-- **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same board. The program records them in `factory-parts.tsv` as `not in the placement file`, although there is no board to compare with. On 2026-12-28, this concerned one component, `Power` in p218.
+- **The same reference in two placement files:** these are two components, because each file belongs to another circuit board or to another side of it. But if [one file repeats the other](crutch-post-beta.md#the-same-bom-in-two-files), the program only counts the larger one.
+- **Components that the factory doesn't get:** if other documents name a component, and all of them mark it as `not fitted` or `not in BOM`, it doesn't count, although the placement file names it. A factory only places what is in its BOM (seen in p718, p726 and p858). It stays in `factory-parts.tsv` with the contradiction `another mark`.
+- **SMD components that only a BOM or a schematic names** don't count, because nothing shows that they are on the same circuit board. The program records them in `factory-parts.tsv` as `not in the placement file`, although there is no board to compare with. On 2026-12-28, this concerned one component, `Power` in p218.
 - **If the program doesn't know of any component that it is SMD,** there is no grade, unless all of them are THT, which leads to `no-smd`. The reason is then `nothing says whether the components are SMD`.
 
 ### Examples: `grade_from_placement(components)`
@@ -1002,13 +1064,13 @@ These examples are for a module without a readable board. `unclear` means that n
 
 ### What if there is no placement file either?
 
-Then nobody can work out the positions from the documents that the program reads. But a BOM, an iBOM or a schematic can still say which SMD parts the module needs. Somebody can order them, or give the list to an assembler and add the positions later. For this, there is the grade `parts-identified`. The program uses the same documents as for the THT/SMD answer, if the answer comes from a BOM, an iBOM or a schematic. The grade needs all of the following, for each SMD component:
+Then nobody can work out the positions from the documents that the program reads. But a BOM, an iBOM or a schematic can still say which SMD components the module needs. Somebody can order them, or give the list to an assembler and add the positions later. For this, there is the grade `parts-identified`. The program uses [the components that count](#which-components-count), as for the THT/SMD answer, if they come from a BOM, an iBOM or a schematic. The grade needs all of the following, for each SMD component:
 
 | What the documents have to say | Why | The reason if it is missing |
 |---|---|---|
-| a reference, and no other component in the same document has the same one | Without it, nobody can tell later which position belongs to which part | `no reference`, `same reference twice` |
-| which part it is: a part number, an order number, or a value or description [with a digit that isn't only a measure](crutch-post-beta.md#values-that-say-which-part-it-is) | `10k` and `TL072` are enough to buy a part, but `Schottky` or `LED` isn't | `no value` |
-| that it is SMD | The list of SMD parts is only complete if there is no component left that could be one too. So a component that nobody knows about prevents the grade | `nobody knows whether it is SMD` |
+| a reference, and no other component in the same document has the same one | Without it, nobody can tell later which position belongs to which component | `no reference`, `same reference twice` |
+| which product it is: a part number, an order number, or a value or description [with a digit that isn't only a measure](crutch-post-beta.md#values-that-say-which-product-it-is) | `10k` and `TL072` are enough to buy it, but `Schottky` or `LED` isn't | `no value` |
+| that it is SMD | The list of SMD components is only complete if there is no component left that could be one too. So a component that nobody knows about prevents the grade | `nobody knows whether it is SMD` |
 
 The package isn't on this list, because the program can't tell that a component is SMD unless its package or its number says so.
 
@@ -1016,7 +1078,8 @@ The package isn't on this list, because the program can't tell that a component 
 - **If no component is known to be SMD,** but some could be, there is no grade either. The reason is `nothing says whether the components are SMD`. If all components are THT, there is nothing to grade, and the reason stays `not available` or that the board is unreadable or missing. (`no-smd` needs a board or a placement file, because it says something about a factory order.)
 - **If the list is also for other modules** with different hardware, nobody can tell which components belong to this one. There is no grade, and the reason is `the parts list is also for other modules`.
 - **If a board or a schematic is missing,** and the THT/SMD answer therefore stays open, there is no grade.
-- **Several documents:** each of them can complete the others, for example with a number or a description. If two documents name the same reference with the same value, or one of them without a value, it is one component. If they name different values, the program saves the contradiction, as it does with a board, and the grade stays. In p738, for example, `R22` is `1k` in the iBOM and `100` in the BOM.
+- **Several documents:** each of them can complete the others, for example with a number or a description. If a BOM and an iBOM name the same reference, it is one component. If they name different values, the program saves the contradiction, as it does with a board, and the grade stays. Two documents of the same kind count as in [the numbers](#what-is-in-answerstsv): once if one repeats the other, and both if they belong to different circuit boards. In p738, for example, `R22` is `1k` in the iBOM and `100` in the BOM.
+- **A row without a reference** stands for as many components as its quantity says.
 - **An iBOM shows positions on a drawing,** but the program doesn't read them as a placement file. So a module with only an iBOM gets `parts-identified`.
 - **What the program can't see:** a BOM can leave out a whole board, such as the expander of p695, if this board is unreadable too. The THT/SMD answer rests on the same list and has the same gap.
 
@@ -1052,9 +1115,9 @@ All components are SMD, unless they say something else. A `-` means that there i
 
 `factory-parts.tsv` stays on this computer, like `parts-table.tsv`. The website only uses `grades.tsv`. The program makes both from the same lines, so they can't disagree.
 
-**`grades.tsv` has one line for each board,** and one for each module without a board that the program can read. It contains:
+**`grades.tsv` has one line for each board,** one for each circuit board without a board file, and one for each module without a board that the program can read. It contains:
 
-- the name of the board, the grade or the reason why there is none, and whether the board is new
+- the name of the board, or of the document that describes the circuit board instead, the grade or the reason why there is none, and whether the board is new
 - the number of SMD components, the number of components that are unclear, and how many of them have a number and from which shop
 - the placement files that belong to the board
 - `contradictions`: the contradictions between the board and its placement files, with the references of the components and what each file says
@@ -1080,6 +1143,18 @@ Somebody who looks for modules that a factory can assemble needs one grade for e
 | `main: cpl-ready, control: needs-cleanup` | needs-cleanup | |
 | `main: no-smd, control: no-smd` | no-smd | |
 | `main: cpl-ready, control: missing` | | `grade_reason` is `control: missing` |
+| `main: cpl-ready, control: no board file` | | `grade_reason` is `control: no board file` |
+
+### Why can the two numbers of SMD components differ?
+
+`answers.tsv` and `grades.tsv` both say how many SMD components a module has, but they answer different questions. `answers.tsv` counts what the builder needs, and `grades.tsv` counts what a factory has to place. So for some modules, both numbers are right although they differ:
+
+- **Marks:** the maker has marked a component as `not fitted`, `not in BOM`, `not in placement file`, `board only` or optional. The two numbers [treat these marks differently](#what-do-the-makers-marks-mean-for-the-builder).
+- **Not in the placement file:** the module has no board that the program can read, and only the BOM names the component. Then the factory doesn't get a position for it (seen in p218).
+
+Every other difference shows that one of the numbers is wrong, or that the documents contradict each other. So at the end of each run, the program compares the references behind the two numbers. If a component is only in one of them, and none of these reasons explains it, the module is in `report.tsv` with the references of these components, and the program prints it. For modules without an answer or without a grade, there is nothing to compare.
+
+The comparison only looks at whether there is such a mark, not at whether it explains the difference completely. It doesn't notice a mistake that is in both numbers either, for example if both of them count a BOM twice.
 
 # When the program runs again
 

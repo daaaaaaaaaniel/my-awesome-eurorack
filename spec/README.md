@@ -28,6 +28,21 @@ Two pages help with the work on all of these functions:
 
 **What still needs d's yes:** downloads and publishing.
 
+## A third rule: every column has a reason
+
+**This section is a proposal. d hasn't approved it yet** (written on 2026-12-29).
+
+**Every column of a table that a program saves is listed in the program's spec, with its meaning and its reason.** The reason says who needs the column: the website, another program, a person who decides something with it, or a planned feature, with a link to its plan.
+
+- **Why:** when the columns of the component program were made, nobody wrote down what they are for. So nobody can tell today which of them are needed, and what some of them mean.
+- **Without a reason, there is no column.** Nothing is lost, because we keep the copies of the makers' files. If a fact is needed later, a program can read it from them again.
+- **Each fact is recorded in one place.** The table in 'Who works out what' names this place, and everything else reads the fact there.
+- **Columns with the same name mean the same thing.** If they don't, the names of the files have to show the difference.
+- **Information that only helps to find a mistake in a program belongs in a separate report,** for example in `extraction-report.tsv`. A table of results shouldn't have such columns, because then its readers have to find out first which columns matter to them. But if a field is blank, the reason stays beside it, because the reader needs it.
+- **If two programs, or two parts of one program, work out numbers that should agree, a program compares them after every run.** It names each case in which they differ, and the reason if it knows one. For example, `answers.tsv` and `grades.tsv` both count SMD components. A difference is fine if the maker marked a component as 'not fitted'. Without such a reason, one of the numbers is probably wrong, and somebody has to look at it. If a number is only copied from one table to another, comparing the two shows nothing, because a mistake is copied too.
+
+**What isn't done yet:** the component program doesn't follow this rule. The reasons for its columns still have to be written, and d reviews them before any column changes. After that, `spec_test.py` can check whether the columns in the spec and in the program are the same.
+
 ## The functions
 
 | Function | What it does | Page |
@@ -79,6 +94,7 @@ The rule settles these cases, in which two functions need the same fact:
 | Which files a maker's repo contains | `crawler`. It makes one full list for each repo, with every file | all functions. Each one ignores the files that it doesn't need |
 | What has changed in a repo | `crawler`, also for repos that we have left out | `download`, `modules` |
 | Which boards, schematics, gerbers and BOMs a module has, and which of them count, for example only the newest version | `components`, for now. It saves this in `module-documents.tsv` | `details`. It adds what `components` doesn't read: schematics as PDFs or pictures, and links to shopping carts and online sheets |
+| What a document says about its components, including part numbers and order numbers (proposal, belongs to the third rule) | `components`. It saves this in `data/components/current/saved/` | the later steps of `components`, and the planned list of all parts of a module |
 | The licence of a module, its evidence, and its group for the website | `details` | `table`, `website` and `checking`. d needs it to decide between the main table and the commercial list |
 
 ## Where functions still overlap
