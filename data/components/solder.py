@@ -358,7 +358,7 @@ def completed(parts):
     return result
 
 
-# crutch-post-beta.md: BOMs and schematics that only name THT parts
+# crutch-post-beta.md: BOMs and schematics that only name THT components
 def facts(row):
     """(facts, number of components) in a row"""
     if row['variants']:

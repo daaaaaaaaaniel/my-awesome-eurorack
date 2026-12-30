@@ -49,7 +49,7 @@ def is_unclear(row):
     return row['soldered']=='unknown' and row['component_kind']!='panel hardware' and eligible(row)
 
 
-# crutch-post-beta.md: General names of parts
+# crutch-post-beta.md: General names
 def same_part(first,second):
     """(reference, value, footprint) of a component on the board and of one in another document"""
     def bare(text):
@@ -351,12 +351,12 @@ def each(rows):
             yield ref,dict(row,component_kind=facts[i][0],soldered=facts[i][1]) if i<len(facts) else row
 
 
-# crutch-post-beta.md: Values that say which part it is
+# crutch-post-beta.md: Values that say which product it is
 MEASURE = re.compile(r'(?<![\w.])\d+(?:[.,]\d+)?[\s-]*(?:%|(?:mm|cm|mil|m?w|watts?|k?v|volts?|m?a|pins?|pos|positions?|ways?|poles?)(?![a-z]))',re.I)
 
 
 def says_which(row):
-    """Does the value say which part it is, or else the description? A general name, such as `Schottky`, has no digit."""
+    """Does the value say which product it is, or else the description? A general name, such as `Schottky`, has no digit."""
     return bool(re.search(r'\d',row['value']) or re.search(r'\d',MEASURE.sub('',SIZE.sub('',row.get('description','')))))
 
 
