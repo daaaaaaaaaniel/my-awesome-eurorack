@@ -601,7 +601,9 @@ The name and the format of the files don't matter. If two BOMs have equally many
 **What it gets wrong:**
 
 - If a module has two different boards, and the BOM of one of them happens to have the same references and mostly the same values as the BOM of the other, its components are missing.
-- A BOM without references is never recognised as a copy, so its components count twice.
+- The program only compares components that have a reference, such as `R1`:
+  - A BOM without any references is never recognised as a copy, so its components count twice, unless the two files are exactly the same.
+  - If the smaller BOM counts as a copy, its components without a reference aren't counted, even if the larger BOM lacks them. In p16, p19, p24, p606 and p609, the smaller BOM has such components. Nobody has checked yet whether some of them are really missing.
 - If a maker publishes two versions of a board with different parts, both BOMs count (seen in p174, which has one board for pushbuttons and one for toggle switches).
 - If a part of the values is misread, both BOMs count.
 
