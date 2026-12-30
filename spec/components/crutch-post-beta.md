@@ -58,7 +58,7 @@ Capitals never matter in these patterns.
 3. In a text file, a single space also separates two cells if the next word begins exactly where a column begins. A column begins where at least 12% of all lines with three or more cells have the beginning of a cell, and at least three lines. For example, the longest value in a list often reaches up to the next column.
 4. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
 5. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one. If two cells end up in the same column, they are joined with a space.
-6. Two narrow columns can run into each other, so that the number of the row or the quantity stands in front of the references, as in `7 C13` or `2 D1, D2`. If the cell for the references is empty, and exactly one other cell of the row consists of a number and then one or more references, these are the references of the row. Here, only references with letters from `reference-letters.tsv` count, because names of parts can look the same, such as `19 AS2164`. The program doesn't use the number.
+6. Two narrow columns can run into each other, so that the number of the row or the quantity stands in front of the references, as in `7 C13` or `2 D1, D2`. If the cell for the references is empty, and exactly one other cell of the row consists of a number and then one or more references, these are the references of the row. Here, only references with letters from `reference-letters.tsv` count, because names of products can look the same, such as `19 AS2164`. The program doesn't use the number.
 
 **Second way, with the positions of the words:**
 
@@ -94,7 +94,7 @@ Some makers change such a file by hand, and a column then begins one or two char
 **Pattern:** a `.txt` or `.md` file contains such a list if at least five lines begin with a number of up to three digits, then an `x` or `×`, and then a space. A hyphen, a star or a dot can stand in front of them. The program makes a table from these lines:
 
 - **Quantity:** the number in front of the `x`.
-- **References:** those at the beginning of the first brackets that begin with a reference. Names of parts look the same, as in `2x op amp (TL074)` or `2x screw (M3)`. So the letters of all references have to be in `reference-letters.tsv`. Other letters only count if there are at least two references, as many as the quantity says, all with the same letters and a number with at most two digits, as in `2x trimmer (TR1, TR2)`.
+- **References:** those at the beginning of the first brackets that begin with a reference. Names of products look the same, as in `2x op amp (TL074)` or `2x screw (M3)`. So the letters of all references have to be in `reference-letters.tsv`. Other letters only count if there are at least two references, as many as the quantity says, all with the same letters and a number with at most two digits, as in `2x trimmer (TR1, TR2)`.
 - **Notes:** what else stands in these brackets. It goes into the field `maker_notes`.
 - **Description:** the rest of the line, without these brackets.
 
@@ -154,7 +154,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 - **Number at a shop or from the manufacturer:** the heading consists of one name and at least one word for 'number', and nothing else.
   - **Names:** `LCSC`, `JLC` and `JLCPCB` stand for LCSC, and `Mouser`, `Digikey`, `Digi-Key` and `Tayda` for themselves. `Arrow`, `Farnell`, `Newark`, `Reichelt`, `RS`, `TME` and `Conrad` stand for `other_order_number`. `manufacturer`, `manufacturers`, `mfr`, `mfgr`, `mfg`, `manuf` and `manf` stand for `part_number`.
   - **Words for 'number':** `part`, `parts`, `number`, `numbers`, `no`, `nr`, `num`, `pn`, `p/n`, `id`, `sku`, `ref`, `reference`, `code`, `order` and `optional`, and the sign `#`.
-- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`. `order` isn't one of these words: 'Order Qty.' is what somebody has ordered, with spare parts, and not what one module needs. In p104, it is 100 for one part. [spec-post-beta.md](spec-post-beta.md#how-many-components-does-a-row-of-a-bom-stand-for) says what counts if a BOM has no other quantity.
+- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`. `order` isn't one of these words: 'Order Qty.' is what somebody has ordered, with spare parts, and not what one module needs. In p104, it is 100 for one component. [spec-post-beta.md](spec-post-beta.md#how-many-components-does-a-row-of-a-bom-stand-for) says what counts if a BOM has no other quantity.
 
 **What it gets wrong:** 'Total Qty' can be the quantity for several modules.
 
@@ -185,7 +185,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 
 It doesn't matter which column the cell is in. The number then goes into the field of the shop, and the cell no longer counts as anything else. If the row already has an order number from a column for this shop, that one stays.
 
-**What it gets wrong:** if the cell also contains other words, the program doesn't recognise the number. It can belong to another part then: in p362, it is a substitute for some builders, and somebody would order the wrong part. That also leaves out right ones, such as '3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7' (seen in p286).
+**What it gets wrong:** if the cell also contains other words, the program doesn't recognise the number. It can belong to another product then: in p362, it is a substitute for some builders, and somebody would order the wrong product. That also leaves out right ones, such as '3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7' (seen in p286).
 
 ### Examples: `number_with_shop(cell)`
 
@@ -322,7 +322,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 
 ## Limits for the columns of a table
 
-**Gap:** the program recognises a column [by the form of its cells](spec-post-beta.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
+**Gap:** the program recognises a column [by the form of its cells](spec-post-beta.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many products look the same. Nobody knows yet which limits are right.
 
 **Pattern:**
 
@@ -331,7 +331,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
-- **If no column has the references,** but a column has the unclear heading 'Part', 'Parts' or 'Name', it contains the references if at least half of its filled cells, and at least three, consist only of references. For this count, the letters of each reference have to be in `reference-letters.tsv`, because such a column often contains names of parts, such as `TL072`. Here too, it doesn't matter how often a reference occurs. In this column, a cell only has references if more than half of its words look like references. Otherwise, the whole cell is a description, such as `HEX NUT M3` (seen in p387).
+- **If no column has the references,** but a column has the unclear heading 'Part', 'Parts' or 'Name', it contains the references if at least half of its filled cells, and at least three, consist only of references. For this count, the letters of each reference have to be in `reference-letters.tsv`, because such a column often contains names of products, such as `TL072`. Here too, it doesn't matter how often a reference occurs. In this column, a cell only has references if more than half of its words look like references. Otherwise, the whole cell is a description, such as `HEX NUT M3` (seen in p387).
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes. Its few filled cells don't give it another meaning either.
 - **'Most cells'** means more than half of them.
@@ -343,7 +343,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 
 - A short BOM without a known heading for the references isn't recognised if one reference is there twice, because that is already more than one in ten. The same happens if a BOM names many chips a second time for their sockets.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
-- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references if its heading isn't known, or if it says 'References'.
+- Names of products such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references if its heading isn't known, or if it says 'References'.
 - If the references are in a column with the heading 'Part', 'Parts' or 'Name', and a cell has as many other words as references, such as `R1 matched`, the program takes the cell for a description. The row then only counts if it has a quantity.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
 
@@ -354,7 +354,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 | `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
 | `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
 | `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | 'Name' is unclear, but all its cells are references |
-| `Name; Qty` | `TL072 op amp; 2 / BC547 transistor; 4 / LM358 op amp; 1` | description; quantity | names of parts that look like references |
+| `Name; Qty` | `TL072 op amp; 2 / BC547 transistor; 4 / LM358 op amp; 1` | description; quantity | names of products that look like references |
 | `#; Part` | `2x; red knob / 4x; screw` | quantity; description | 'Part' is unclear, and its cells have no typical form |
 | `Designator; Comment` | `C1; / C2; / U1; LQFP-64` | reference; - | only one of three cells is filled, so these are notes and not values |
 | `Designator; Details` | `R1; 0805 / C1; 0603` | reference; footprint | 'Details' is unclear, and the cells are packages |
@@ -389,17 +389,17 @@ The extraction report names every table that was left out. If no table of a file
 3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
 4. If a number stands behind a reference without letters of its own, as in `R3,5,9,11`, it gets the letters of the reference before it. This only holds if the cell contains a comma, if every word is a reference or a number with at most four digits, and if the result matches the quantity. If the row has no quantity, the numbers have to go up instead, as in `R11,25,26`. As long as the program is still looking for the columns, neither of these two conditions counts.
 5. A range can leave out the letters of its end, as in `R4-12`. It only counts as a range if the row then has exactly as many references as the quantity says. For example, `R1, R2, R4-12` with the quantity 11 stands for `R1`, `R2` and `R4` to `R12`.
-6. If the quantity says that there are exactly as many components as words, all words are references. But `IC SOCKET` with the quantity 2 isn't two components. So if only spaces separate the words, all of them have to look like references. A name in capitals with an underscore does too, such as `M_IN`. Or there are at least three words without small letters, and one of them begins with letters and a number, as in `ATT DECAY F1 F2`. As long as the program is still looking for the column with the quantities, it leaves out this point.
-7. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. A name such as `C_LED` or `R_INS_PROT` is one too, if the letters before the first underscore are in `reference-letters.tsv`. So is a name that Eagle has made up, such as `U$3`. This doesn't count as long as the program is still looking for the columns. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit. If a word without a number stands in front of a reference, its letters have to be in `reference-letters.tsv`. So `HEX NUT M3` and `SOCKET TL084` contain no reference, but `DA1 1` does. Other letters only count if at least two references in the cell have them, each with a number of at most two digits, as in `USB A USB1, USB2`. This last condition doesn't count while the program is still looking for the columns.
+6. If the quantity says that there are exactly as many components as words, all words are references. But `IC SOCKET` with the quantity 2 isn't two components. So if only spaces separate the words, all of them have to look like references. A word in capitals with an underscore does too, such as `M_IN`. Or there are at least three words without small letters, and one of them begins with letters and a number, as in `ATT DECAY F1 F2`. As long as the program is still looking for the column with the quantities, it leaves out this point.
+7. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. A word such as `C_LED` or `R_INS_PROT` is one too, if the letters before the first underscore are in `reference-letters.tsv`. So is a word that Eagle has made up, such as `U$3`. This doesn't count as long as the program is still looking for the columns. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit. If a word without a number stands in front of a reference, its letters have to be in `reference-letters.tsv`. So `HEX NUT M3` and `SOCKET TL084` contain no reference, but `DA1 1` does. Other letters only count if at least two references in the cell have them, each with a number of at most two digits, as in `USB A USB1, USB2`. This last condition doesn't count while the program is still looking for the columns.
 
 In boards, schematics, iBOMs and placement files, every reference stays as it is.
 
 **What it gets wrong:**
 
 - In a BOM without quantities, names such as `DOWN-TRIG` don't count.
-- If a note in this column names a part, such as `TL072`, it counts as a reference.
-- A name can still get lost, such as `RL3` in p404, `VCA1IN` in p808, and `Q` in the row with the knobs of p124.
-- `R1-4` isn't a range if the row has no quantity, or another one, because names of parts look the same, such as `LED3-10`. The program then uses the quantity.
+- If a note in this column names a product, such as `TL072`, it counts as a reference.
+- A reference can still get lost, such as `RL3` in p404, `VCA1IN` in p808, and `Q` in the row with the knobs of p124.
+- `R1-4` isn't a range if the row has no quantity, or another one, because names of products look the same, such as `LED3-10`. The program then uses the quantity.
 
 ### Examples: `references(cell, quantity)`
 
@@ -585,20 +585,26 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## The same BOM in two files
 
-**Gap:** the program [counts the components of a BOM only once](spec-post-beta.md#which-documents-does-the-program-use-for-a-module), but the two files are rarely exactly the same. For example, a BOM for the factory often lacks the THT parts, and some columns get lost when the program reads a PDF.
+**Gap:** the program [counts the components of a BOM only once](spec-post-beta.md#which-documents-does-the-program-use-for-a-module), but the two files are rarely exactly the same. For example, a BOM for the factory often lacks the THT components, and some columns get lost when the program reads a PDF.
 
 **Pattern:** the program begins with the BOM that has the most references, and keeps it. Then it goes on to the next smaller BOM, and compares it with each larger one that it has kept. It only counts as a copy if all of these are true for one of them:
 
 - At least nine in ten of its references are also in the larger BOM.
-- Of the references that have a value in both BOMs, at least three in four have the same value.
-- At least half of its references have a value in both BOMs. If not, at least nine in ten references of the larger BOM also have to be in the smaller one.
+- Of the references that have a value in both BOMs, the values agree for at least three in four. Two values agree if they are [the same](#spelling-of-values-and-references), or if one contains all words of the other, such as `100nF` and `100nF Unpolarized capacitor` (seen in p730 and p1185).
+- Something shows that the references mean the same components, and don't just happen to have the same names. One of these is enough:
+  - At least one value agrees (seen in p474, where the program can read only a few of the values in the PDF).
+  - At least nine in ten references of the larger BOM are also in the smaller one.
+  - The smaller BOM has no values at all, but the larger one has. Then it is only a list of some components, for example in a README (seen in p729).
 
 The name and the format of the files don't matter. If two BOMs have equally many references, one that isn't a PDF counts as the larger one, because the program can misread the columns of a PDF. After that, the one counts that says for more components whether they are SMD or THT. If that doesn't settle it, the one whose path comes first in the alphabet counts. Things of the kinds `accessory`, `chip socket` and `not a component` don't count here.
 
 **What it gets wrong:**
 
 - If a module has two different boards, and the BOM of one of them happens to have the same references and mostly the same values as the BOM of the other, its components are missing.
-- A BOM without references is never recognised as a copy, so its components count twice.
+- The program only compares components that have a reference, such as `R1`:
+  - A BOM without any references is never recognised as a copy, so its components count twice, unless the two files are exactly the same.
+  - If the smaller BOM counts as a copy, its components without a reference aren't counted, even if the larger BOM lacks them. In p16, p19, p24, p606 and p609, the smaller BOM has such components. Nobody has checked yet whether some of them are really missing.
+- If a maker publishes two versions of a circuit board with different components, both BOMs count (seen in p174, which has one board for pushbuttons and one for toggle switches).
 - If a part of the values is misread, both BOMs count.
 
 ### Examples: `boms_used(boms)`
@@ -609,9 +615,20 @@ The name and the format of the files don't matter. If two BOMs have equally many
 | `all.csv: R1-R20 10k, C1-C20 100n; factory.csv: C1-C20 100n` | all.csv | |
 | `main.csv: R1-R20 10k; control.csv: R1-R10 47k` | control.csv, main.csv | the values differ |
 | `main.csv: R1-R20; control.csv: R1-R10` | control.csv, main.csv | nothing shows that these are the same components |
+| `a.csv: R1-R20 100nF; b.html: R1-R20 100nF Unpolarized capacitor` | a.csv | one value contains the other |
+| `full.pdf: R1-R20 10k, C1-C20; board.xls: R1-R2 10k, C1-C20` | full.pdf | few values, but they agree |
+| `bom.html: R1-R20 10k; README.md: R1-R5` | bom.html | the smaller one has no values at all |
+| `front.csv: R1-R20 10k; back.csv: R1-R10 10k, R11-R20 47k` | back.csv, front.csv | two boards, and only half of the values agree |
 | `a.csv: R1-R20; b.csv: R1-R19` | a.csv | nearly all references are the same |
 
 Behind each file name are the references, and their value if there is one.
+
+**The same pattern is used for other documents too:**
+
+- **iBOMs and schematics:** if two of them name the same components, [the numbers](spec-post-beta.md#what-is-in-answerstsv) count each component only once (seen in p279).
+- **Placement files of a module without a readable board:** if one repeats another, the program doesn't count it, and it completes the other one like a smaller BOM (seen in p731 and p861). Such files often have no values. Then nearly all references of both files have to be the same. So a file for the front of a board and another one for its back both count.
+
+**Which BOM belongs to a placement file?** This only matters if the module has several BOMs or iBOMs, and no board that the program can read. If one of them names at least nine in ten references of the placement file, those of the same kind that name fewer belong to another board, unless they are copies of the first one. The program then takes nothing from them for this placement file (seen in p728, where both boards have an `R5`).
 
 ## Spelling of values and references
 
@@ -684,10 +701,10 @@ Behind each file name are the references, and their value if there is one.
 - It is a solder jumper: the name of its footprint contains the word `jumper`, and it has only flat pads, such as `JUMPER-3` (seen in p273). These are bare pads that somebody can connect with solder, so nobody has to buy or place anything. A pin header for a jumper has drilled pads.
 - Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
-- Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
+- Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the components of another circuit board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
 - Its reference begins with `PCB` or `PPCB`, and nothing else names a kind. Some makers list the bare board in their BOM.
 - Its reference is `Hole`, `IMG`, `Copper Fill`, `Pad` or `Fiducial`, with or without a number, and nothing else names a kind. Some placement files also list the holes, pictures and copper areas of a board (seen in p285).
-- It has no reference, nothing names its kind, and its value ends with `PCB`, `panel` or `faceplate`, such as 'Main PCB' or 'Aluminium front panel'. If it has no value, its description counts. It may have at most eight words, because a longer text says something else. But if the maker's notes, or a description beside a value, contain `SMD` or `SMT`, the row counts as SMD of unknown kind. Some boards come with SMD parts that are already soldered, and often only such a note says so. Without it, the module could wrongly become `THT`.
+- It has no reference, nothing names its kind, and its value ends with `PCB`, `panel` or `faceplate`, such as 'Main PCB' or 'Aluminium front panel'. If it has no value, its description counts. It may have at most eight words, because a longer text says something else. But if the maker's notes, or a description beside a value, contain `SMD` or `SMT`, the row counts as SMD of unknown kind. Some boards come with SMD components that are already soldered, and often only such a note says so. Without it, the module could wrongly become `THT`.
 - None of its pads is connected, its reference isn't an ordinary one, and it isn't THT panel hardware. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. THT panel hardware is an exception, because some makers don't connect their jacks and pots in the file, although the builder needs them (seen in p508). If nothing on the whole board is connected, this point doesn't count.
 
 **What it gets wrong:**
@@ -764,7 +781,7 @@ These examples are for rows without a reference.
 
 ## Components that the maker calls optional
 
-**Gap:** the program treats components differently [if the module works without them](spec-post-beta.md#what-if-the-smd-components-are-optional). Makers write this in many ways, and often they mean something else, such as a different part.
+**Gap:** the program treats components differently [if the module works without them](spec-post-beta.md#what-if-the-smd-components-are-optional). Makers write this in many ways, and often they mean something else, such as a different product.
 
 **Pattern:** a component is optional if the word `optional` or `opt` stands by itself in its value, its description, its title or the maker's notes. It stands by itself if it is the whole cell, or if there is nothing else between two commas or brackets. The beginning and the end of the cell count like a comma, and so does the end of a bracket. Capitals don't matter.
 
@@ -782,7 +799,7 @@ These examples are for rows without a reference.
 | `TDK_B72500 [OPT]` | yes | |
 | `optional, should improve switching noise filtering` | yes | |
 | `(optional) should be subminiature` | yes | |
-| `Optional Substitute: TL074` | | another part |
+| `Optional Substitute: TL074` | | another product |
 | `Ceramic (Optional for 3.3V)` | | only in some cases |
 | `reverse power protection optional, could jumper these` | | not clear enough |
 | `10n opt` | | `opt` can also be part of a name |
@@ -803,7 +820,7 @@ These examples are for rows without a reference.
 
 - An SMD resistor that is only described as '1/4 W' or 'metal film' is taken for THT.
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
-- A part whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a pin header.
+- A component whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a pin header.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -838,7 +855,7 @@ These examples are for rows without a reference.
 
 - **Pots and trimmers with a letter in their value:** its value is a resistance with the letter A, B or C before or after it, such as `B100K` or `10kA`. The letter says how the resistance changes when somebody turns the pot. `100mA` doesn't count, because it is a current.
 - **Pots and trimmers with their pads:** its value is a resistance, such as `10k`, and it has three to five drilled pads and no flat ones. A resistor only has two. If the name of the footprint contains `array` or `network`, or if the letters of the reference are `RN`, it is a group of resistors instead.
-- **Jacks, pots, switches and LEDs that are connected with wires:** the name of the footprint says that it is for wires, so it contains `wire pad`, `solder pad` or `solder wire`, in any spelling. It has at least two pads, or the document doesn't show them. And the letters of the reference are `RV`, `VR`, `POT` or `SW`, or the value contains the word `jack`, `pot`, `switch` or `LED`. Then the footprint stands for the part at the other end of the wires, and the builder needs it. It is THT, also if the pads are flat.
+- **Jacks, pots, switches and LEDs that are connected with wires:** the name of the footprint says that it is for wires, so it contains `wire pad`, `solder pad` or `solder wire`, in any spelling. It has at least two pads, or the document doesn't show them. And the letters of the reference are `RV`, `VR`, `POT` or `SW`, or the value contains the word `jack`, `pot`, `switch` or `LED`. Then the footprint stands for the component at the other end of the wires, and the builder needs it. It is THT, also if the pads are flat.
 - **Displays and test sockets:** the footprint names the package of a THT chip, but the letters of the reference stand for panel hardware, such as `DISP` or `J`.
 
 **What it gets wrong:**
@@ -846,7 +863,7 @@ These examples are for rows without a reference.
 - A display with a reference such as `U1` is taken for a chip.
 - A group of resistors with three to five pads is taken for a pot if neither its name nor its reference says what it is.
 - A jack that is connected with wires is missing if neither its value nor its letters say what it is. For example, `J1` can also be a connector for something else (seen in p340).
-- If a maker draws a single pad for each wire, as in p276, the part at the other end is missing.
+- If a maker draws a single pad for each wire, as in p276, the component at the other end is missing.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -881,7 +898,7 @@ The row means **only the socket**, so its kind is `chip socket`, if one of these
 
 - The letters of the reference are `SK`, `SKT` or `SOCKET`.
 - The value names the socket or its size and nothing else, such as `SOCKET`, `DIP14`, `8 pin` or `8-pin DIP socket`. A number with more than two digits, such as `4051`, is the name of a chip, and `IC` alone isn't enough.
-- The value is empty, and the description names the socket. A value that only names sizes and a number of pins counts as empty here, such as `2.54mm, 14 pins`, `8 pin, 2.54mm pitch` or `IC Header, 2x7`, because it doesn't say what the part is.
+- The value is empty, and the description names the socket. A value that only names sizes and a number of pins counts as empty here, such as `2.54mm, 14 pins`, `8 pin, 2.54mm pitch` or `IC Header, 2x7`, because it doesn't say what the component is.
 
 In all other cases, the row means **the chip**, for example if the value is `TL074`. This is also the usual case on boards, because KiCad has footprints such as `DIP-14_W7.62mm_Socket` for chips with a socket.
 
@@ -923,7 +940,7 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 ## Flat pads that don't mean SMD
 
-**Gap:** [two kinds of footprints](spec-post-beta.md#is-it-smd-or-tht) have flat pads, although the builder can solder a THT part there. The files don't say so directly.
+**Gap:** [two kinds of footprints](spec-post-beta.md#is-it-smd-or-tht) have flat pads, although the builder can solder a THT component there. The files don't say so directly.
 
 **Pattern:**
 
@@ -958,7 +975,7 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 - If such a file also names a few SMD components without saying so, the program takes them for THT.
 
-## BOMs and schematics that only name THT parts
+## BOMs and schematics that only name THT components
 
 **Gap:** if a BOM leaves some components open, the answer is blank. The reason should say if the module [is probably THT all the same](spec-post-beta.md#which-documents-does-the-program-use-for-the-answer), so that somebody can look for a proof. The BOM doesn't say this itself.
 
@@ -985,7 +1002,7 @@ Until 2026-12-26, the pattern led to the answer `THT` by itself. It is right in 
 | `53 other THT, 7 other, 1 chip` | yes | |
 | `53 other THT, 7 other` | | no chip and no transistor, so the BOM is probably incomplete |
 | `9 other THT, 3 other` | | too few to be sure |
-| `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD parts |
+| `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD components |
 | `4 chip THT, 20 other` | | the resistors can be SMD |
 | `53 other THT, 7 other, 1 chip / 20 unknown` | | the program recognises nothing in the second BOM |
 | `8 other THT, 1 chip / 5 other THT, 2 other` | yes | together, they name enough THT components |
@@ -1039,7 +1056,7 @@ Until 2026-12-26, the pattern led to the answer `THT` by itself. It is right in 
 
 **Pattern:** the program takes everything after the name of the website. The characters `/`, `_`, `-`, `+`, `%`, `=`, `&`, `?` and `.` separate the words. It adds the words to the description of the component when it reads the document, so the saved components and the parts table contain them. [The rules for descriptions](#words-in-descriptions) hold for them too. If a row contains nothing except numbers and a link, the program doesn't use the link. Otherwise, a row that only contains a price would count as a component.
 
-**What it gets wrong:** if a link leads to another version of the part, its words can be wrong. In most cases, the value or the footprint counts before that.
+**What it gets wrong:** if a link leads to another version of the product, its words can be wrong. In most cases, the value or the footprint counts before that.
 
 ## Full part numbers
 
@@ -1047,7 +1064,7 @@ Until 2026-12-26, the pattern led to the answer `THT` by itself. It is right in 
 
 **Pattern:** a number in the field `part_number` counts as full if it has at least six characters and contains both a letter and a digit. Spaces and capital letters make no difference. The fields `lcsc`, `mouser`, `digikey` and `tayda` always contain full numbers.
 
-**What it gets wrong:** `1N4148` and `TL074CN` both count as full, but the first one is sold in several packages. If the boards of several makers show different packages, the field stays blank. But if only one board shows the part, the program takes its package.
+**What it gets wrong:** `1N4148` and `TL074CN` both count as full, but the first one is sold in several packages. If the boards of several makers show different packages, the field stays blank. But if only one board shows the product, the program takes its package.
 
 ## Numbers that don't fit the value
 
@@ -1087,7 +1104,7 @@ In `others`, there is one value for each of the other makers.
 
 The name of the library doesn't belong to the name of the footprint. Capital letters don't matter, and neither do punctuation marks, except for the dot. The program only uses this if a document doesn't show the pads, and not for panel hardware. If a chip or a transistor is THT because of this alone, [its kind becomes `other`](spec-post-beta.md#what-kind-of-component-is-it).
 
-**What it gets wrong:** if two makers use a name for an SMD part, and a third one uses it for a THT part but only publishes a BOM, the program takes the third one for SMD. In our trial, this never happened: 187 more components were right and none was wrong.
+**What it gets wrong:** if two makers use a name for an SMD component, and a third one uses it for a THT component but only publishes a BOM, the program takes the third one for SMD. In our trial, this never happened: 187 more components were right and none was wrong.
 
 ### Examples: `learned(name, boards)`
 
@@ -1139,7 +1156,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **What it gets wrong:**
 
-- A BOM with only the THT parts, or only the SMD parts, counts as usable if these are more than half of all components (seen in p758 and p1244).
+- A BOM with only the THT components, or only the SMD components, counts as usable if these are more than half of all components (seen in p758 and p1244).
 - If the maker's BOM names most of the components, but leaves out one of several boards, the module gets no BOM for this board (seen in p369).
 
 ### Examples: `usable(maker, boards)`
@@ -1172,7 +1189,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **Gap:** gerbers only show that everything is THT if they [cover all boards of the module](spec-post-beta.md#when-do-gerbers-show-that-everything-is-tht). But nothing says how many boards a module has.
 
-**Pattern:** the program compares two numbers. The first is the number of the module's gerbers that show holes for components. The second is the number of documents of the kind that the program uses for the answer. If the first number is at least as high as the second, the gerbers cover all boards. For example, if the program uses two BOMs, there have to be two such gerbers.
+**Pattern:** the program compares two numbers. The first is the number of the module's gerbers that show holes for components. The second is the number of documents whose components [count](spec-post-beta.md#which-components-count) for the answer. If the first number is at least as high as the second, the gerbers cover all boards. For example, if two BOMs count, there have to be two such gerbers.
 
 **What it gets wrong:**
 
@@ -1182,9 +1199,9 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 - A board can be called 'panel', although it carries components. Then its gerbers are left out [as those of a front panel](#solder-stencils-and-front-panels). In p207, the answer stays blank because of that, although the gerbers of both boards show no flat pads.
 - The gerbers can belong to another version of the board. In p31, the folder of an SMD board contains the gerbers of a THT version. The answer is right there, because the board file decides. With only a BOM, it could be wrongly `THT`.
 
-## General names of parts
+## General names
 
-**Gap:** for the grade, the program has to know [whether another document means the same component as the board](spec-post-beta.md#what-does-the-factory-need-to-know-about-each-component), but the two often call the same part by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
+**Gap:** for the grade, the program has to know [whether another document means the same component as the board](spec-post-beta.md#when-is-a-position-known), but the two often call the same component by different names. The same reference isn't enough, because a BOM can belong to another version of the board.
 
 **Pattern:** another document means the same component as the board, although the values differ, if all of these are true:
 
@@ -1214,16 +1231,16 @@ This only holds for the grade. Everywhere else, [two values have to be the same]
 
 Each entry contains the reference, the value and the footprint. `-` means that there is no value.
 
-## Values that say which part it is
+## Values that say which product it is
 
-**Gap:** without a board or a placement file, the grade needs to know [whether a BOM, an iBOM or a schematic says which part a component is](spec-post-beta.md#what-if-there-is-no-placement-file-either). Many documents only have a general name in this place, such as `Schottky` or `INDUCTOR`.
+**Gap:** without a board or a placement file, the grade needs to know [whether a BOM, an iBOM or a schematic says which product a component is](spec-post-beta.md#what-if-there-is-no-placement-file-either). Many documents only have a general name in this place, such as `Schottky` or `INDUCTOR`.
 
-**Pattern:** the document says which part it is if the component has a part number or an order number, or if one of these is true:
+**Pattern:** the document says which product it is if the component has a part number or an order number, or if one of these is true:
 
 - The value contains a digit, such as `10k`, `TL072` or `IDC_10`.
 - The description contains a digit after sizes of packages, percentages and measures with a unit are taken out. The units are those of length, power, voltage and current, and pins, positions, ways and poles. Makers such as Mutable Instruments leave the value blank and write `1N5819HW diode` or `V2164 Quad VCA` into the description.
 
-**What it gets wrong:** some digits don't say which part it is, such as `2-pin header` as a value, or `dual 16-bit` as a description. And some parts have a name without a digit, such as `Ferrite bead`. They then need a number.
+**What it gets wrong:** some digits don't say which product it is, such as `2-pin header` as a value, or `dual 16-bit` as a description. And some products have a name without a digit, such as `Ferrite bead`. They then need a number.
 
 ### Examples: `says_which(value, description)`
 

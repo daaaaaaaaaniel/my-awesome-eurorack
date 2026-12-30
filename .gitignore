@@ -6,3 +6,5 @@ data/web-cache/
 __pycache__/
 .measure/
 .file-store/
+# all tables in one spreadsheet, for d to read; data/spreadsheet.py makes it
+/all-tables.xlsx
